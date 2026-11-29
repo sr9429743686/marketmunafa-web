@@ -1,48 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://marketmunafa-web.sr9429743686.workers.dev/</loc>
+    <loc>https://marketmunafa.com/</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://marketmunafa-web.sr9429743686.workers.dev/tools.html</loc>
+    <loc>https://marketmunafa.com/tools.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://marketmunafa-web.sr9429743686.workers.dev/about.html</loc>
+    <loc>https://marketmunafa.com/about.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://marketmunafa-web.sr9429743686.workers.dev/privacy.html</loc>
+    <loc>https://marketmunafa.com/privacy.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://marketmunafa-web.sr9429743686.workers.dev/disclaimer.html</loc>
+    <loc>https://marketmunafa.com/disclaimer.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa-web.sr9429743686.workers.dev/posts/2026-11-29-ashok-leyland-intraday-technical-analysis-29-nov-2026-s1-r1-pivots.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa-web.sr9429743686.workers.dev/posts/2026-11-29-tcs-intraday-technical-analysis-standard-pivots-for-29-nov-2026.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa-web.sr9429743686.workers.dev/posts/2026-11-29-nifty-50-at-25607-and-bank-nifty-outlook-for-29-nov-2026.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa-web.sr9429743686.workers.dev/posts/2026-11-29-market-munafa-timex-group-hindustan-zinc-and-mobavenue-lead-29-nov-earni.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <priority>0.8</priority>
   </url>
 </urlset>
