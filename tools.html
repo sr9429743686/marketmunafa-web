@@ -3,22 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Free Stock Market Calculators | Market Munafa</title>
-  <meta name="description" content="Free Indian Stock Market Calculators on Market Munafa: Stock Average Calculator, Intraday Pivot Point Calculator, SIP Calculator, and Profit/Loss Calculator." />
+  <title>Free Stock Market Calculators &amp; Stock Research Tool | Market Munafa</title>
+  <meta name="description" content="Free Indian Stock Market Tools on Market Munafa: Stock Research Tool, Fundamental Scorecard, Stock Average, Intraday Pivot Point, SIP, and Profit/Loss Calculator." />
   <link rel="canonical" href="https://marketmunafa.com/tools.html" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; background: #f1f5f9; color: #0f172a; line-height: 1.6; }
+    body { font-family: 'Noto Sans Gujarati', 'Noto Sans Devanagari', 'Segoe UI', Roboto, Arial, sans-serif; background: #f1f5f9; color: #0f172a; line-height: 1.6; }
     header { background: #0f172a; color: #fff; padding: 16px 20px; text-align: center; }
     header a { color: #facc15; text-decoration: none; font-weight: 800; font-size: 22px; }
     nav { margin-top: 8px; display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; font-size: 14px; }
     nav a { color: #cbd5e1; text-decoration: none; font-weight: 600; }
     nav a:hover { color: #fff; }
-    .container { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+    .container { max-width: 920px; margin: 24px auto; padding: 0 14px; }
     h1 { font-size: 24px; margin-bottom: 6px; color: #0f172a; text-align: center; }
-    .sub { text-align: center; color: #475569; font-size: 14.5px; margin-bottom: 24px; }
+    .sub { text-align: center; color: #475569; font-size: 14.5px; margin-bottom: 22px; }
     .tabs { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px; }
-    .tab-btn { padding: 10px 18px; border: 1px solid #cbd5e1; background: #fff; color: #0f172a; font-weight: 700; border-radius: 8px; cursor: pointer; font-size: 14px; }
+    .tab-btn { padding: 10px 16px; border: 1px solid #cbd5e1; background: #fff; color: #0f172a; font-weight: 700; border-radius: 8px; cursor: pointer; font-size: 14px; }
     .tab-btn.active { background: #0f172a; color: #fff; border-color: #0f172a; }
     .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 22px; box-shadow: 0 2px 10px rgba(15,23,42,0.05); display: none; }
     .card.active { display: block; }
@@ -32,8 +32,42 @@
     .result strong { color: #0f172a; }
     .pos { color: #0f766e; font-weight: 700; }
     .neg { color: #b91c1c; font-weight: 700; }
+    .mid { color: #d97706; font-weight: 700; }
+
+    /* Stock Research Tool Styles */
+    .mm-top-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; background: #f4f8fc; padding: 12px 14px; border-radius: 12px; border: 1px solid #dbe8f6; }
+    .mm-app-title { font-size: 17px; font-weight: 700; color: #0d47a1; margin: 0; border: none !important; padding: 0 !important; }
+    .mm-lang-group { display: flex; gap: 6px; flex-wrap: wrap; }
+    .mm-lang-btn { border: 1px solid #1976d2; background: #fff; color: #1976d2; padding: 5px 12px; border-radius: 20px; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .mm-lang-btn.active, .mm-lang-btn:hover { background: #1976d2; color: #fff; }
+    .mm-search-wrap { position: relative; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .mm-search-input { flex: 1 1 180px; min-width: 0; padding: 11px 13px; font-size: 15px; border: 2px solid #cbd5e1; border-radius: 10px; outline: none; }
+    .mm-search-input:focus { border-color: #1976d2; }
+    .mm-search-btn { flex: 0 1 auto; background: #1976d2; color: #fff; border: none; padding: 11px 18px; border-radius: 10px; font-size: 15px; font-weight: 600; cursor: pointer; }
+    .mm-search-btn:hover { background: #125aa3; }
+    .mm-suggest-box { position: absolute; top: 100%; left: 0; right: 0; background: #fff; border: 1px solid #d1d5db; border-radius: 8px; box-shadow: 0 8px 20px rgba(0,0,0,0.12); z-index: 999; display: none; max-height: 260px; overflow-y: auto; margin-top: 4px; }
+    .mm-suggest-item { padding: 10px 14px; cursor: pointer; border-bottom: 1px solid #f1f5f9; font-size: 14px; }
+    .mm-suggest-item:hover { background: #eef6ff; color: #0d47a1; }
+    .mm-quick-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 16px; align-items: center; font-size: 13px; color: #555; }
+    .mm-chip { background: #eef2f6; padding: 5px 11px; border-radius: 16px; cursor: pointer; font-weight: 500; color: #334155; border: 1px solid #e2e8f0; }
+    .mm-chip:hover { background: #dbeafe; color: #1d4ed8; }
+    .mm-res-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 18px; box-shadow: 0 4px 14px rgba(0,0,0,0.06); display: none; margin-top: 12px; }
+    .mm-card-header { font-size: 18px; font-weight: 700; color: #1e293b; padding-bottom: 10px; margin-bottom: 14px; border-bottom: 2px solid #2b82c9; }
+    .mm-list { margin: 0; padding-left: 18px; line-height: 1.8; font-size: 14.5px; color: #334155; }
+    .mm-list li { margin-bottom: 7px; }
+    .mm-list b { color: #111827; }
+    .mm-summary-box { margin-top: 16px; padding: 14px 15px; border-radius: 8px; font-size: 14px; line-height: 1.7; color: #1e293b; border-left: 5px solid #2563eb; background: #f8fafc; }
+    .mm-summary-points { margin-top: 8px; font-size: 13.5px; color: #334155; }
+    .mm-loader { text-align: center; padding: 20px 12px; display: none; color: #1976d2; font-weight: 600; font-size: 14.5px; }
+    .mm-error { background: #fef2f2; color: #b91c1c; padding: 12px 14px; border-radius: 8px; display: none; margin-top: 10px; font-size: 14px; }
+    .mm-disclaimer { margin-top: 14px; font-size: 12px; color: #64748b; text-align: center; line-height: 1.5; }
+
     footer { text-align: center; padding: 24px 16px; color: #64748b; font-size: 13px; margin-top: 30px; }
     footer a { color: #1d4ed8; text-decoration: none; margin: 0 8px; }
+    @media (max-width: 520px) {
+      .card { padding: 14px; }
+      .mm-search-btn { width: 100%; }
+    }
   </style>
 </head>
 <body>
@@ -41,25 +75,79 @@
     <a href="https://marketmunafa.com/">MARKET MUNAFA</a>
     <nav>
       <a href="https://marketmunafa.com/">Home</a>
-      <a href="https://marketmunafa.com/tools.html">Free Tools</a>
+      <a href="https://marketmunafa.com/tools.html#research">Stock Research</a>
+      <a href="https://marketmunafa.com/tools.html#scorecard">Scorecard</a>
+      <a href="https://marketmunafa.com/tools.html#avg">Calculators</a>
       <a href="https://marketmunafa.com/about.html">About</a>
       <a href="https://marketmunafa.com/disclaimer.html">Disclaimer</a>
     </nav>
   </header>
 
   <main class="container">
-    <h1>Free Indian Stock Market Calculators</h1>
-    <p class="sub">Stock Average, Intraday Pivot Points, SIP Returns &amp; Trade Profit/Loss Calculator</p>
+    <h1>Free Stock Research Tools &amp; Calculators</h1>
+    <p class="sub">Stock Research, Fundamental Scorecard, Stock Average, Pivot Points, SIP &amp; Profit/Loss</p>
 
     <div class="tabs">
-      <button class="tab-btn active" onclick="openTab('avg', this)">Stock Average</button>
-      <button class="tab-btn" onclick="openTab('pivot', this)">Pivot Point</button>
-      <button class="tab-btn" onclick="openTab('sip', this)">SIP Calculator</button>
-      <button class="tab-btn" onclick="openTab('pnl', this)">Profit / Loss</button>
+      <button id="btn-research" class="tab-btn active" onclick="openTab('research', this)" type="button">Stock Research</button>
+      <button id="btn-scorecard" class="tab-btn" onclick="openTab('scorecard', this)" type="button">Fundamental Scorecard</button>
+      <button id="btn-avg" class="tab-btn" onclick="openTab('avg', this)" type="button">Stock Average</button>
+      <button id="btn-pivot" class="tab-btn" onclick="openTab('pivot', this)" type="button">Pivot Point</button>
+      <button id="btn-sip" class="tab-btn" onclick="openTab('sip', this)" type="button">SIP Calculator</button>
+      <button id="btn-pnl" class="tab-btn" onclick="openTab('pnl', this)" type="button">Profit / Loss</button>
     </div>
 
-    <!-- 1. Stock Average Calculator -->
-    <section id="avg" class="card active">
+    <!-- 1. Stock Research Tool -->
+    <section id="research" class="card active">
+      <div class="mm-top-bar">
+        <h2 class="mm-app-title" id="mm-ui-title">🔍 સ્ટોક્સ રિસર્ચ ટૂલ્સ</h2>
+        <div class="mm-lang-group">
+          <button class="mm-lang-btn active" onclick="mmSetLang('gu', this)" type="button">ગુજરાતી</button>
+          <button class="mm-lang-btn" onclick="mmSetLang('hi', this)" type="button">हिन्दी</button>
+          <button class="mm-lang-btn" onclick="mmSetLang('en', this)" type="button">English</button>
+          <button class="mm-lang-btn" onclick="mmSetLang('mr', this)" type="button">मराठी</button>
+        </div>
+      </div>
+
+      <div class="mm-search-wrap">
+        <input autocomplete="off" class="mm-search-input" id="mm-stock-input" placeholder="કોઈપણ શેરનું નામ લખો (દા.ત. Hindustan Zinc, Reliance, TCS)..." type="text" />
+        <button class="mm-search-btn" id="mm-ui-btn" onclick="mmSearchStock()" type="button">રિસર્ચ કરો</button>
+        <div class="mm-suggest-box" id="mm-suggest-box"></div>
+      </div>
+
+      <div class="mm-quick-chips">
+        <span id="mm-ui-popular">લોકપ્રિય શેર:</span>
+        <span class="mm-chip" onclick="mmQuickSearch('Hindustan Zinc')">Hindustan Zinc</span>
+        <span class="mm-chip" onclick="mmQuickSearch('Reliance Industries')">Reliance</span>
+        <span class="mm-chip" onclick="mmQuickSearch('Tata Motors')">Tata Motors</span>
+        <span class="mm-chip" onclick="mmQuickSearch('HDFC Bank')">HDFC Bank</span>
+        <span class="mm-chip" onclick="mmQuickSearch('TCS')">TCS</span>
+      </div>
+
+      <div class="mm-loader" id="mm-loader">⏳ લાઈવ ડેટા રિસર્ચ થઈ રહ્યો છે...</div>
+      <div class="mm-error" id="mm-error"></div>
+      <div class="mm-res-card" id="mm-result-card"></div>
+
+      <div class="mm-disclaimer" id="mm-ui-disclaimer">
+        નોંધ: આ ડેટા માત્ર શૈક્ષણિક અને માહિતીના હેતુ માટે પ્રદર્શિત થાય છે. આ કોઈ ખરીદ-વેચાણની ભલામણ નથી; નિર્ણય લેતા પહેલા SEBI-રજિસ્ટર્ડ સલાહકારની સલાહ લો.
+      </div>
+    </section>
+
+    <!-- 2. Fundamental Scorecard -->
+    <section id="scorecard" class="card">
+      <h2>Stock Fundamental Scorecard (Out of 100)</h2>
+      <div class="grid">
+        <div><label>Stock P/E Ratio</label><input type="number" step="0.1" id="sc-pe" placeholder="e.g. 22" /></div>
+        <div><label>ROE (%)</label><input type="number" step="0.1" id="sc-roe" placeholder="e.g. 18" /></div>
+        <div><label>Debt to Equity Ratio</label><input type="number" step="0.01" id="sc-de" placeholder="e.g. 0.2" /></div>
+        <div><label>YoY Profit Growth (%)</label><input type="number" step="0.1" id="sc-pat" placeholder="e.g. 25" /></div>
+        <div><label>Promoter Holding (%)</label><input type="number" step="0.1" id="sc-prom" placeholder="e.g. 55" /></div>
+      </div>
+      <button class="btn" onclick="calcScorecard()" type="button">Check Fundamental Score</button>
+      <div id="sc-res" class="result"></div>
+    </section>
+
+    <!-- 3. Stock Average Calculator -->
+    <section id="avg" class="card">
       <h2>Stock Average Price Calculator</h2>
       <div class="grid">
         <div><label>First Buy Qty</label><input type="number" id="q1" placeholder="e.g. 50" /></div>
@@ -67,11 +155,11 @@
         <div><label>Second Buy Qty</label><input type="number" id="q2" placeholder="e.g. 50" /></div>
         <div><label>Second Buy Price (₹)</label><input type="number" id="p2" placeholder="e.g. 200" /></div>
       </div>
-      <button class="btn" onclick="calcAvg()">Calculate Average Price</button>
+      <button class="btn" onclick="calcAvg()" type="button">Calculate Average Price</button>
       <div id="avg-res" class="result"></div>
     </section>
 
-    <!-- 2. Pivot Point Calculator -->
+    <!-- 4. Pivot Point Calculator -->
     <section id="pivot" class="card">
       <h2>Intraday Pivot Point Calculator (Standard)</h2>
       <div class="grid">
@@ -79,11 +167,11 @@
         <div><label>Previous Low (₹)</label><input type="number" id="pl" placeholder="e.g. 1480" /></div>
         <div><label>Previous Close (₹)</label><input type="number" id="pc" placeholder="e.g. 1505" /></div>
       </div>
-      <button class="btn" onclick="calcPivot()">Calculate Support &amp; Resistance</button>
+      <button class="btn" onclick="calcPivot()" type="button">Calculate Support &amp; Resistance</button>
       <div id="pivot-res" class="result"></div>
     </section>
 
-    <!-- 3. SIP Calculator -->
+    <!-- 5. SIP Calculator -->
     <section id="sip" class="card">
       <h2>Mutual Fund / Equity SIP Calculator</h2>
       <div class="grid">
@@ -91,11 +179,11 @@
         <div><label>Expected Annual Return (%)</label><input type="number" id="sip-rate" placeholder="e.g. 12" /></div>
         <div><label>Time Period (Years)</label><input type="number" id="sip-yr" placeholder="e.g. 10" /></div>
       </div>
-      <button class="btn" onclick="calcSIP()">Calculate SIP Value</button>
+      <button class="btn" onclick="calcSIP()" type="button">Calculate SIP Value</button>
       <div id="sip-res" class="result"></div>
     </section>
 
-    <!-- 4. Profit / Loss Calculator -->
+    <!-- 6. Profit / Loss Calculator -->
     <section id="pnl" class="card">
       <h2>Stock Profit &amp; Loss Calculator</h2>
       <div class="grid">
@@ -103,7 +191,7 @@
         <div><label>Buy Price (₹)</label><input type="number" id="pnl-buy" placeholder="e.g. 500" /></div>
         <div><label>Sell Price (₹)</label><input type="number" id="pnl-sell" placeholder="e.g. 560" /></div>
       </div>
-      <button class="btn" onclick="calcPnL()">Calculate Profit / Loss</button>
+      <button class="btn" onclick="calcPnL()" type="button">Calculate Profit / Loss</button>
       <div id="pnl-res" class="result"></div>
     </section>
   </main>
@@ -117,12 +205,30 @@
   </footer>
 
   <script>
+    const TAB_IDS = ['research', 'scorecard', 'avg', 'pivot', 'sip', 'pnl'];
+
     function openTab(id, btn) {
+      if (!TAB_IDS.includes(id)) return;
       document.querySelectorAll('.card').forEach(c => c.classList.remove('active'));
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      document.getElementById(id).classList.add('active');
-      btn.classList.add('active');
+      const card = document.getElementById(id);
+      const activeBtn = btn || document.getElementById('btn-' + id);
+      if (card) {
+        card.classList.add('active');
+        card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+      if (activeBtn) activeBtn.classList.add('active');
     }
+
+    function checkHashTab() {
+      const h = window.location.hash.replace('#', '').toLowerCase();
+      if (TAB_IDS.includes(h)) {
+        openTab(h, document.getElementById('btn-' + h));
+      }
+    }
+    window.addEventListener('load', checkHashTab);
+    window.addEventListener('hashchange', checkHashTab);
+
     function calcAvg() {
       const q1 = +document.getElementById('q1').value, p1 = +document.getElementById('p1').value;
       const q2 = +document.getElementById('q2').value, p2 = +document.getElementById('p2').value;
@@ -134,6 +240,26 @@
       el.style.display = 'block';
       el.innerHTML = `Total Shares: <strong>${totQ}</strong><br>Total Investment: <strong>₹${totAmt.toLocaleString('en-IN', {maximumFractionDigits:2})}</strong><br>Average Price: <span class="pos">₹${avg.toFixed(2)}</span>`;
     }
+
+    function calcScorecard() {
+      const pe = +document.getElementById('sc-pe').value;
+      const roe = +document.getElementById('sc-roe').value;
+      const de = +document.getElementById('sc-de').value;
+      const pat = +document.getElementById('sc-pat').value;
+      const prom = +document.getElementById('sc-prom').value;
+      let score = 0;
+      if (pe > 0 && pe <= 25) score += 20; else if (pe > 25 && pe <= 45) score += 12; else if (pe > 45) score += 5;
+      if (roe >= 18) score += 20; else if (roe >= 12) score += 12; else if (roe > 0) score += 5;
+      if (de <= 0.2) score += 20; else if (de <= 0.7) score += 12; else if (de <= 1.2) score += 5;
+      if (pat >= 20) score += 20; else if (pat >= 10) score += 12; else if (pat > 0) score += 5;
+      if (prom >= 50) score += 20; else if (prom >= 35) score += 12; else if (prom > 0) score += 5;
+
+      let status = score >= 75 ? '<span class="pos">Strong Fundamentals</span>' : (score >= 50 ? '<span class="mid">Average / Watchlist</span>' : '<span class="neg">Weak / High Risk</span>');
+      const el = document.getElementById('sc-res');
+      el.style.display = 'block';
+      el.innerHTML = `Fundamental Score: <strong>${score} / 100</strong><br>Rating: ${status}`;
+    }
+
     function calcPivot() {
       const h = +document.getElementById('ph').value, l = +document.getElementById('pl').value, c = +document.getElementById('pc').value;
       if (!h || !l || !c) return;
@@ -144,6 +270,7 @@
       el.style.display = 'block';
       el.innerHTML = `<strong>Pivot (PP):</strong> ₹${p.toFixed(2)}<br><span class="pos">R1: ₹${r1.toFixed(2)} | R2: ₹${r2.toFixed(2)}</span><br><span class="neg">S1: ₹${s1.toFixed(2)} | S2: ₹${s2.toFixed(2)}</span>`;
     }
+
     function calcSIP() {
       const m = +document.getElementById('sip-amt').value, r = (+document.getElementById('sip-rate').value) / 1200, n = (+document.getElementById('sip-yr').value) * 12;
       if (!m || !r || !n) return;
@@ -153,6 +280,7 @@
       el.style.display = 'block';
       el.innerHTML = `Invested Amount: <strong>₹${inv.toLocaleString('en-IN', {maximumFractionDigits:0})}</strong><br>Est. Returns: <span class="pos">₹${gain.toLocaleString('en-IN', {maximumFractionDigits:0})}</span><br>Total Value: <strong>₹${fv.toLocaleString('en-IN', {maximumFractionDigits:0})}</strong>`;
     }
+
     function calcPnL() {
       const q = +document.getElementById('pnl-qty').value, b = +document.getElementById('pnl-buy').value, s = +document.getElementById('pnl-sell').value;
       if (!q || !b || !s) return;
@@ -161,6 +289,448 @@
       const el = document.getElementById('pnl-res');
       el.style.display = 'block';
       el.innerHTML = `Buy Value: <strong>₹${inv.toLocaleString('en-IN', {maximumFractionDigits:2})}</strong><br>Net P&amp;L: <span class="${cls}">₹${diff.toLocaleString('en-IN', {maximumFractionDigits:2})} (${pct.toFixed(2)}%)</span>`;
+    }
+
+    /* Stock Research Tool Script */
+    const MM_API_BASE = "https://stock-research-api-jij9.onrender.com";
+
+    function mmDec(str) {
+      if (typeof str !== "string") return str;
+      return str
+        .replace(/&amp;#(\d+);/g, function(_, d) { return String.fromCodePoint(Number(d)); })
+        .replace(/&#(\d+);/g, function(_, d) { return String.fromCodePoint(Number(d)); })
+        .replace(/&#x([0-9a-fA-F]+);/g, function(_, h) { return String.fromCodePoint(parseInt(h, 16)); });
+    }
+
+    let mmCurrentLang = "gu";
+    let mmLastData = null;
+    let mmSelectedUrl = "";
+    let mmSuggestTimer = null;
+
+    const MM_TEXT = {
+      gu: {
+        title: "🔍 સ્ટોક્સ રિસર્ચ ટૂલ્સ",
+        placeholder: "કોઈપણ શેરનું નામ લખો (દા.ત. Hindustan Zinc, Reliance, TCS)...",
+        btn: "રિસર્ચ કરો",
+        popular: "લોકપ્રિય શેર:",
+        loading: "⏳ લાઈવ ડેટા રિસર્ચ થઈ રહ્યો છે... (પહેલી વાર 20-40 સેકન્ડ લાગી શકે છે)",
+        disclaimer: "નોંધ: આ ડેટા માત્ર શૈક્ષણિક અને માહિતીના હેતુ માટે પ્રદર્શિત થાય છે. આ કોઈ ખરીદ-વેચાણની ભલામણ નથી; નિર્ણય લેતા પહેલા SEBI-રજિસ્ટર્ડ સલાહકારની સલાહ લો.",
+        business: "બિઝનેસ અને સેક્ટર",
+        results: "નાણાકીય પરિણામ",
+        na: "ડેટા ઉપલબ્ધ નથી",
+        largeCap: "Large-Cap શ્રેણી (₹20,000 Cr+)",
+        midCap: "Mid-Cap શ્રેણી (₹5,000 – ₹20,000 Cr)",
+        smallCap: "Small-Cap શ્રેણી (₹5,000 Cr થી ઓછું)",
+        peGood: "P/E 30 થી નીચે",
+        peMod: "P/E 30 થી 45 વચ્ચે",
+        peOver: "P/E 45 થી ઉપર",
+        peLoss: "P/E ઉપલબ્ધ નથી / નકારાત્મક",
+        roeGood: "ROE 15% અથવા તેથી વધુ",
+        roeAvg: "ROE 10% થી 15% વચ્ચે",
+        roeWeak: "ROE 10% થી ઓછું",
+        epsGood: "EPS ₹15 અથવા તેથી વધુ",
+        epsLow: "EPS ₹0 થી ₹15 વચ્ચે",
+        epsNeg: "EPS નકારાત્મક",
+        pbGood: "P/B 3.5 થી નીચે",
+        pbMod: "P/B 3.5 થી 6 વચ્ચે",
+        pbOver: "P/B 6 થી ઉપર",
+        debtLow: "Debt/Equity 0.5 થી નીચે",
+        debtMod: "Debt/Equity 0.5 થી 1.0 વચ્ચે",
+        debtHigh: "Debt/Equity 1.0 થી ઉપર",
+        promGood: "પ્રમોટર હોલ્ડિંગ 50% અથવા વધુ",
+        promMod: "પ્રમોટર હોલ્ડિંગ 30% થી 50% વચ્ચે",
+        promLow: "પ્રમોટર હોલ્ડિંગ 30% થી ઓછું",
+        divMsg: (v) => v > 0 ? `ડિવિડન્ડ યીલ્ડ ${v}%` : `હાલ કોઈ ડિવિડન્ડ યીલ્ડ નોંધાયેલ નથી`,
+        fvMsg: (v) => `ફેસ વેલ્યુ ₹${v}`,
+        brokPrefix: "જાહેર થયેલા રિપોર્ટ્સ મુજબ",
+        brokNone: "હાલમાં કોઈ તાજેતરનો બ્રોકરેજ નોંધાયેલ રિપોર્ટ નથી.",
+        summaryTitle: "📊 ડેટા સારાંશ (માત્ર માહિતી માટે):",
+        highMetrics: "ઊંચા / સકારાત્મક આંકડા:",
+        lowMetrics: "નીચા / ધ્યાનપાત્ર આંકડા:",
+        tags: {
+          lowDebt: (v) => `D/E: ${v}`,
+          highRoe: (v) => `ROE: ${v}%`,
+          fairPe: (v) => `P/E: ${v}`,
+          goodProfit: (v) => `Profit YoY: +${v}%`,
+          highProm: (v) => `Promoter: ${v}%`,
+          overPe: (v) => `High P/E: ${v}`,
+          highPb: (v) => `High P/B: ${v}`,
+          weakRoe: (v) => `Low ROE: ${v}%`,
+          highDebt: (v) => `High D/E: ${v}`,
+          negProfit: (v) => `Profit YoY: ${v}%`,
+          lossEps: () => `Negative EPS/P/E`,
+          lowProm: (v) => `Low Promoter: ${v}%`,
+          smallCap: () => `Small-Cap`
+        }
+      },
+      hi: {
+        title: "🔍 स्टॉक्स रिसर्च टूल्स",
+        placeholder: "किसी भी शेयर का नाम लिखें (जैसे Hindustan Zinc, Reliance, TCS)...",
+        btn: "रिसर्च करें",
+        popular: "लोकप्रिय शेयर:",
+        loading: "⏳ लाइव डेटा रिसर्च हो रहा है... (पहली बार 20-40 सेकंड लग सकते हैं)",
+        disclaimer: "नोट: यह डेटा केवल शैक्षणिक और सूचना के उद्देश्य से है। यह कोई निवेश सलाह नहीं है; निर्णय लेने से पहले SEBI-पंजीकृत सलाहकार से संपर्क करें।",
+        business: "बिजनेस और सेक्टर",
+        results: "वित्तीय परिणाम",
+        na: "डेटा उपलब्ध नहीं है",
+        largeCap: "Large-Cap श्रेणी (₹20,000 Cr+)",
+        midCap: "Mid-Cap श्रेणी (₹5,000 – ₹20,000 Cr)",
+        smallCap: "Small-Cap श्रेणी (₹5,000 Cr से कम)",
+        peGood: "P/E 30 से कम",
+        peMod: "P/E 30 से 45 के बीच",
+        peOver: "P/E 45 से अधिक",
+        peLoss: "P/E उपलब्ध नहीं / नकारात्मक",
+        roeGood: "ROE 15% या अधिक",
+        roeAvg: "ROE 10% से 15% के बीच",
+        roeWeak: "ROE 10% से कम",
+        epsGood: "EPS ₹15 या अधिक",
+        epsLow: "EPS ₹0 से ₹15 के बीच",
+        epsNeg: "EPS नकारात्मक",
+        pbGood: "P/B 3.5 से कम",
+        pbMod: "P/B 3.5 से 6 के बीच",
+        pbOver: "P/B 6 से अधिक",
+        debtLow: "Debt/Equity 0.5 से कम",
+        debtMod: "Debt/Equity 0.5 से 1.0 के बीच",
+        debtHigh: "Debt/Equity 1.0 से अधिक",
+        promGood: "प्रमोटर होल्डिंग 50% या अधिक",
+        promMod: "प्रमोटर होल्डिंग 30% से 50% के बीच",
+        promLow: "प्रमोटर होल्डिंग 30% से कम",
+        divMsg: (v) => v > 0 ? `डिविडेंड यील्ड ${v}%` : `कोई डिविडेंड यील्ड दर्ज नहीं`,
+        fvMsg: (v) => `फेस वैल्यू ₹${v}`,
+        brokPrefix: "उपलब्ध रिपोर्ट्स के अनुसार",
+        brokNone: "कोई हालिया ब्रोकरेज रिपोर्ट दर्ज नहीं है।",
+        summaryTitle: "📊 डेटा सारांश (केवल सूचना हेतु):",
+        highMetrics: "उच्च / सकारात्मक आंकड़े:",
+        lowMetrics: "निम्न / ध्यान देने योग्य आंकड़े:",
+        tags: {
+          lowDebt: (v) => `D/E: ${v}`,
+          highRoe: (v) => `ROE: ${v}%`,
+          fairPe: (v) => `P/E: ${v}`,
+          goodProfit: (v) => `Profit YoY: +${v}%`,
+          highProm: (v) => `Promoter: ${v}%`,
+          overPe: (v) => `High P/E: ${v}`,
+          highPb: (v) => `High P/B: ${v}`,
+          weakRoe: (v) => `Low ROE: ${v}%`,
+          highDebt: (v) => `High D/E: ${v}`,
+          negProfit: (v) => `Profit YoY: ${v}%`,
+          lossEps: () => `Negative EPS/P/E`,
+          lowProm: (v) => `Low Promoter: ${v}%`,
+          smallCap: () => `Small-Cap`
+        }
+      },
+      en: {
+        title: "🔍 Stocks Research Tools",
+        placeholder: "Type any Indian stock name (e.g. Hindustan Zinc, Reliance, TCS)...",
+        btn: "Research",
+        popular: "Popular:",
+        loading: "⏳ Fetching live research data... (First request may take 20-40 sec)",
+        disclaimer: "Disclaimer: Data is displayed for informational and educational purposes only. Not investment advice; consult a SEBI-registered advisor before making any decision.",
+        business: "Business & Sector",
+        results: "Financial Results",
+        na: "Data not available",
+        largeCap: "Large-Cap bracket (₹20,000 Cr+)",
+        midCap: "Mid-Cap bracket (₹5,000 – ₹20,000 Cr)",
+        smallCap: "Small-Cap bracket (Below ₹5,000 Cr)",
+        peGood: "P/E below 30",
+        peMod: "P/E between 30 and 45",
+        peOver: "P/E above 45",
+        peLoss: "P/E unavailable / negative",
+        roeGood: "ROE 15% or above",
+        roeAvg: "ROE between 10% and 15%",
+        roeWeak: "ROE below 10%",
+        epsGood: "EPS ₹15 or above",
+        epsLow: "EPS between ₹0 and ₹15",
+        epsNeg: "Negative EPS",
+        pbGood: "P/B below 3.5",
+        pbMod: "P/B between 3.5 and 6",
+        pbOver: "P/B above 6",
+        debtLow: "Debt/Equity below 0.5",
+        debtMod: "Debt/Equity between 0.5 and 1.0",
+        debtHigh: "Debt/Equity above 1.0",
+        promGood: "Promoter holding 50% or above",
+        promMod: "Promoter holding between 30% and 50%",
+        promLow: "Promoter holding below 30%",
+        divMsg: (v) => v > 0 ? `Dividend yield ${v}%` : `No dividend yield recorded`,
+        fvMsg: (v) => `Face value ₹${v}`,
+        brokPrefix: "As per published reports",
+        brokNone: "No recent brokerage report recorded.",
+        summaryTitle: "📊 Data Snapshot (For Information Only):",
+        highMetrics: "Higher / Positive Metrics:",
+        lowMetrics: "Lower / Notable Metrics:",
+        tags: {
+          lowDebt: (v) => `D/E: ${v}`,
+          highRoe: (v) => `ROE: ${v}%`,
+          fairPe: (v) => `P/E: ${v}`,
+          goodProfit: (v) => `Profit YoY: +${v}%`,
+          highProm: (v) => `Promoter: ${v}%`,
+          overPe: (v) => `High P/E: ${v}`,
+          highPb: (v) => `High P/B: ${v}`,
+          weakRoe: (v) => `Low ROE: ${v}%`,
+          highDebt: (v) => `High D/E: ${v}`,
+          negProfit: (v) => `Profit YoY: ${v}%`,
+          lossEps: () => `Negative EPS/P/E`,
+          lowProm: (v) => `Low Promoter: ${v}%`,
+          smallCap: () => `Small-Cap`
+        }
+      },
+      mr: {
+        title: "🔍 स्टॉक्स रिसर्च टूल्स",
+        placeholder: "कोणत्याही शेअरचे नाव टाका (उदा. Hindustan Zinc, Reliance, TCS)...",
+        btn: "रिसर्च करा",
+        popular: "लोकप्रिय शेअर्स:",
+        loading: "⏳ लाईव्ह डेटा शोधला जात आहे... (पहिल्या वेळी 20-40 सेकंद लागू शकतात)",
+        disclaimer: "टीप: हा डेटा केवळ शैक्षणिक आणि माहितीच्या उद्देशाने दिला आहे. ही गुंतवणूक सल्ला नाही; कोणताही निर्णय घेण्यापूर्वी SEBI-नोंदणीकृत सल्लागाराचा सल्ला घ्या.",
+        business: "व्यवसाय आणि सेक्टर",
+        results: "आर्थिक निकाल",
+        na: "डेटा उपलब्ध नाही",
+        largeCap: "Large-Cap श्रेणी (₹20,000 Cr+)",
+        midCap: "Mid-Cap श्रेणी (₹5,000 – ₹20,000 Cr)",
+        smallCap: "Small-Cap श्रेणी (₹5,000 Cr पेक्षा कमी)",
+        peGood: "P/E 30 पेक्षा कमी",
+        peMod: "P/E 30 ते 45 दरम्यान",
+        peOver: "P/E 45 पेक्षा जास्त",
+        peLoss: "P/E उपलब्ध नाही / नकारात्मक",
+        roeGood: "ROE 15% किंवा अधिक",
+        roeAvg: "ROE 10% ते 15% दरम्यान",
+        roeWeak: "ROE 10% पेक्षा कमी",
+        epsGood: "EPS ₹15 किंवा अधिक",
+        epsLow: "EPS ₹0 ते ₹15 दरम्यान",
+        epsNeg: "EPS नकारात्मक",
+        pbGood: "P/B 3.5 पेक्षा कमी",
+        pbMod: "P/B 3.5 ते 6 दरम्यान",
+        pbOver: "P/B 6 पेक्षा जास्त",
+        debtLow: "Debt/Equity 0.5 पेक्षा कमी",
+        debtMod: "Debt/Equity 0.5 ते 1.0 दरम्यान",
+        debtHigh: "Debt/Equity 1.0 पेक्षा जास्त",
+        promGood: "प्रमोटर होल्डिंग 50% किंवा अधिक",
+        promMod: "प्रमोटर होल्डिंग 30% ते 50% दरम्यान",
+        promLow: "प्रमोटर होल्डिंग 30% पेक्षा कमी",
+        divMsg: (v) => v > 0 ? `डिव्हिडंड यील्ड ${v}%` : `कोणताही डिव्हिडंड यील्ड नोंदवलेला नाही`,
+        fvMsg: (v) => `फेस व्हॅल्यू ₹${v}`,
+        brokPrefix: "उपलब्ध अहवालानुसार",
+        brokNone: "कोणताही ताजा ब्रोकरेज अहवाल नोंदवलेला नाही.",
+        summaryTitle: "📊 डेटा सारांश (केवळ माहितीसाठी):",
+        highMetrics: "उच्च / सकारात्मक आकडे:",
+        lowMetrics: "कमी / लक्षणीय आकडे:",
+        tags: {
+          lowDebt: (v) => `D/E: ${v}`,
+          highRoe: (v) => `ROE: ${v}%`,
+          fairPe: (v) => `P/E: ${v}`,
+          goodProfit: (v) => `Profit YoY: +${v}%`,
+          highProm: (v) => `Promoter: ${v}%`,
+          overPe: (v) => `High P/E: ${v}`,
+          highPb: (v) => `High P/B: ${v}`,
+          weakRoe: (v) => `Low ROE: ${v}%`,
+          highDebt: (v) => `High D/E: ${v}`,
+          negProfit: (v) => `Profit YoY: ${v}%`,
+          lossEps: () => `Negative EPS/P/E`,
+          lowProm: (v) => `Low Promoter: ${v}%`,
+          smallCap: () => `Small-Cap`
+        }
+      }
+    };
+
+    function mmSetLang(lang, btn) {
+      mmCurrentLang = lang;
+      document.querySelectorAll(".mm-lang-btn").forEach(b => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+      const t = MM_TEXT[lang];
+      document.getElementById("mm-ui-title").textContent = mmDec(t.title);
+      document.getElementById("mm-stock-input").placeholder = mmDec(t.placeholder);
+      document.getElementById("mm-ui-btn").textContent = mmDec(t.btn);
+      document.getElementById("mm-ui-popular").textContent = mmDec(t.popular);
+      document.getElementById("mm-loader").textContent = mmDec(t.loading);
+      document.getElementById("mm-ui-disclaimer").textContent = mmDec(t.disclaimer);
+      if (mmLastData) mmRenderCard(mmLastData);
+    }
+
+    const inputEl = document.getElementById("mm-stock-input");
+    const suggestEl = document.getElementById("mm-suggest-box");
+
+    inputEl.addEventListener("input", () => {
+      mmSelectedUrl = "";
+      const q = inputEl.value.trim();
+      clearTimeout(mmSuggestTimer);
+      if (q.length < 2) {
+        suggestEl.style.display = "none";
+        return;
+      }
+      mmSuggestTimer = setTimeout(async () => {
+        try {
+          const res = await fetch(`${MM_API_BASE}/api/suggest?q=${encodeURIComponent(q)}`);
+          const items = await res.json();
+          if (!Array.isArray(items) || !items.length) {
+            suggestEl.style.display = "none";
+            return;
+          }
+          suggestEl.innerHTML = "";
+          items.forEach(item => {
+            const div = document.createElement("div");
+            div.className = "mm-suggest-item";
+            div.textContent = item.name;
+            div.onclick = () => mmPickStock(item.name, item.url);
+            suggestEl.appendChild(div);
+          });
+          suggestEl.style.display = "block";
+        } catch (e) {}
+      }, 300);
+    });
+
+    inputEl.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") mmSearchStock();
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest(".mm-search-wrap")) {
+        suggestEl.style.display = "none";
+      }
+    });
+
+    function mmPickStock(name, url) {
+      inputEl.value = name;
+      mmSelectedUrl = url;
+      suggestEl.style.display = "none";
+      mmSearchStock();
+    }
+
+    function mmQuickSearch(name) {
+      inputEl.value = name;
+      mmSelectedUrl = "";
+      mmSearchStock();
+    }
+
+    async function mmSearchStock() {
+      const q = inputEl.value.trim();
+      if (!q) return;
+      suggestEl.style.display = "none";
+      document.getElementById("mm-error").style.display = "none";
+      document.getElementById("mm-result-card").style.display = "none";
+      document.getElementById("mm-loader").textContent = mmDec(MM_TEXT[mmCurrentLang].loading);
+      document.getElementById("mm-loader").style.display = "block";
+
+      try {
+        const apiUrl = mmSelectedUrl
+          ? `${MM_API_BASE}/api/research?url=${encodeURIComponent(mmSelectedUrl)}`
+          : `${MM_API_BASE}/api/research?q=${encodeURIComponent(q)}`;
+
+        const res = await fetch(apiUrl);
+        const data = await res.json();
+        if (!res.ok || data.error) throw new Error(data.error || "Stock not found");
+
+        mmLastData = data;
+        mmRenderCard(data);
+      } catch (err) {
+        const errBox = document.getElementById("mm-error");
+        errBox.textContent = mmDec("⚠️ ડેટા મેળવવામાં મુશ્કેલી આવી: ") + err.message;
+        errBox.style.display = "block";
+      } finally {
+        document.getElementById("mm-loader").style.display = "none";
+      }
+    }
+
+    function fmtPct(v) {
+      if (v === null || v === undefined) return "";
+      return ` (${v > 0 ? "+" : ""}${v}%)`;
+    }
+
+    function mmBuildSummary(d, t) {
+      const higher = [];
+      const lower = [];
+
+      if (d.pe === null || d.pe <= 0) {
+        lower.push(t.tags.lossEps());
+      } else if (d.pe > 45) {
+        lower.push(t.tags.overPe(d.pe));
+      } else if (d.pe <= 30) {
+        higher.push(t.tags.fairPe(d.pe));
+      }
+
+      if (d.pb !== null && d.pb > 6) {
+        lower.push(t.tags.highPb(d.pb));
+      }
+
+      if (d.roe !== null) {
+        if (d.roe >= 15) higher.push(t.tags.highRoe(d.roe));
+        else if (d.roe < 10) lower.push(t.tags.weakRoe(d.roe));
+      }
+
+      if (d.debt_to_equity !== null) {
+        if (d.debt_to_equity <= 0.5) higher.push(t.tags.lowDebt(d.debt_to_equity));
+        else if (d.debt_to_equity > 1) lower.push(t.tags.highDebt(d.debt_to_equity));
+      }
+
+      if (d.net_profit_yoy !== null) {
+        if (d.net_profit_yoy >= 15) higher.push(t.tags.goodProfit(d.net_profit_yoy));
+        else if (d.net_profit_yoy < 0) lower.push(t.tags.negProfit(d.net_profit_yoy));
+      }
+
+      if (d.promoter_holding !== null) {
+        if (d.promoter_holding >= 50) higher.push(t.tags.highProm(d.promoter_holding));
+        else if (d.promoter_holding < 30) lower.push(t.tags.lowProm(d.promoter_holding));
+      }
+
+      if (d.mkt_cap !== null && d.mkt_cap < 5000) {
+        lower.push(t.tags.smallCap());
+      }
+
+      let pointsHtml = "";
+      if (higher.length) {
+        pointsHtml += `<div><b>${t.highMetrics}</b> ${higher.join(" | ")}</div>`;
+      }
+      if (lower.length) {
+        pointsHtml += `<div><b>${t.lowMetrics}</b> ${lower.join(" | ")}</div>`;
+      }
+
+      return `
+        <div class="mm-summary-box">
+          <div><b>${t.summaryTitle}</b></div>
+          ${pointsHtml ? `<div class="mm-summary-points">${pointsHtml}</div>` : ""}
+        </div>
+      `;
+    }
+
+    function mmRenderCard(d) {
+      const t = MM_TEXT[mmCurrentLang];
+
+      const capText = d.mkt_cap === null ? t.na : (d.mkt_cap >= 20000 ? t.largeCap : (d.mkt_cap >= 5000 ? t.midCap : t.smallCap));
+      const peText = (d.pe === null || d.pe <= 0) ? t.peLoss : (d.pe <= 30 ? t.peGood : (d.pe <= 45 ? t.peMod : t.peOver));
+      const roeText = d.roe === null ? t.na : (d.roe >= 15 ? t.roeGood : (d.roe >= 10 ? t.roeAvg : t.roeWeak));
+      const epsText = d.eps === null ? t.na : (d.eps < 0 ? t.epsNeg : (d.eps >= 15 ? t.epsGood : t.epsLow));
+      const pbText = d.pb === null ? t.na : (d.pb <= 3.5 ? t.pbGood : (d.pb <= 6 ? t.pbMod : t.pbOver));
+      const debtText = d.debt_to_equity === null ? t.na : (d.debt_to_equity <= 0.5 ? t.debtLow : (d.debt_to_equity <= 1 ? t.debtMod : t.debtHigh));
+      const promText = d.promoter_holding === null ? t.na : (d.promoter_holding >= 50 ? t.promGood : (d.promoter_holding >= 30 ? t.promMod : t.promLow));
+
+      const summaryHtml = mmBuildSummary(d, t);
+
+      const html = `
+        <div class="mm-card-header">
+          ${d.name} (CMP: ₹${d.cmp ?? 'N/A'} | 52W High: ₹${d.high_52w ?? 'N/A'})
+        </div>
+        <ul class="mm-list">
+          <li><b>${t.business}:</b> ${d.sector} — ${d.about || 'N/A'}</li>
+          <li><b>${t.results}:</b>
+            Revenue: ₹${d.revenue ?? 'N/A'} Cr${fmtPct(d.revenue_yoy)} |
+            EBITDA: ₹${d.ebitda ?? 'N/A'} Cr${fmtPct(d.ebitda_yoy)} |
+            Net Profit: ₹${d.net_profit ?? 'N/A'} Cr${fmtPct(d.net_profit_yoy)}
+            ${d.annual_profit_growth !== null ? `| Annual Profit Growth: ${d.annual_profit_growth > 0 ? '+' : ''}${d.annual_profit_growth}%` : ''}
+          </li>
+          <li><b>Mkt Cap: ₹${d.mkt_cap ?? 'N/A'} Cr</b> — ${capText}</li>
+          <li><b>P/E Ratio (TTM): ${d.pe ?? 'N/A'}</b> — ${peText}</li>
+          <li><b>ROE: ${d.roe ?? 'N/A'}%</b> — ${roeText}</li>
+          <li><b>EPS (TTM): ₹${d.eps ?? 'N/A'}</b> — ${epsText}</li>
+          <li><b>P/B Ratio: ${d.pb ?? 'N/A'} | Book Value: ₹${d.book_value ?? 'N/A'}</b> — ${pbText}</li>
+          <li><b>Debt to Equity: ${d.debt_to_equity ?? 'N/A'}</b> — ${debtText}</li>
+          <li><b>Promoter Holding: ${d.promoter_holding ?? 'N/A'}%</b> — ${promText}</li>
+          <li><b>Div Yield: ${d.div_yield ?? 0}%</b> — ${t.divMsg(d.div_yield ?? 0)}</li>
+          <li><b>Face Value: ₹${d.face_value ?? 'N/A'}</b> — ${t.fvMsg(d.face_value ?? 'N/A')}</li>
+          <li><b>Brokerage / Analyst Call:</b> ${d.brokerage_call ? `${t.brokPrefix} — ${d.brokerage_call}` : t.brokNone}</li>
+        </ul>
+        ${summaryHtml}
+      `;
+
+      const card = document.getElementById("mm-result-card");
+      card.innerHTML = mmDec(html);
+      card.style.display = "block";
     }
   </script>
 </body>
