@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Stock Market Calculators | Market Munafa</title>
+  <meta name="description" content="Free Indian Stock Market Calculators on Market Munafa: Stock Average Calculator, Intraday Pivot Point Calculator, SIP Calculator, and Profit/Loss Calculator." />
+  <link rel="canonical" href="https://marketmunafa.com/tools.html" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; background: #f1f5f9; color: #0f172a; line-height: 1.6; }
+    header { background: #0f172a; color: #fff; padding: 16px 20px; text-align: center; }
+    header a { color: #facc15; text-decoration: none; font-weight: 800; font-size: 22px; }
+    nav { margin-top: 8px; display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; font-size: 14px; }
+    nav a { color: #cbd5e1; text-decoration: none; font-weight: 600; }
+    nav a:hover { color: #fff; }
+    .container { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+    h1 { font-size: 24px; margin-bottom: 6px; color: #0f172a; text-align: center; }
+    .sub { text-align: center; color: #475569; font-size: 14.5px; margin-bottom: 24px; }
+    .tabs { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px; }
+    .tab-btn { padding: 10px 18px; border: 1px solid #cbd5e1; background: #fff; color: #0f172a; font-weight: 700; border-radius: 8px; cursor: pointer; font-size: 14px; }
+    .tab-btn.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 22px; box-shadow: 0 2px 10px rgba(15,23,42,0.05); display: none; }
+    .card.active { display: block; }
+    .card h2 { font-size: 19px; margin-bottom: 14px; border-left: 4px solid #0f766e; padding-left: 10px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 16px; }
+    label { display: block; font-size: 13px; font-weight: 600; color: #334155; margin-bottom: 5px; }
+    input { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 15px; }
+    .btn { background: #0f766e; color: #fff; border: none; padding: 11px 22px; border-radius: 8px; font-weight: 700; font-size: 15px; cursor: pointer; width: 100%; }
+    .btn:hover { background: #115e59; }
+    .result { margin-top: 18px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 14px; font-size: 15px; display: none; }
+    .result strong { color: #0f172a; }
+    .pos { color: #0f766e; font-weight: 700; }
+    .neg { color: #b91c1c; font-weight: 700; }
+    footer { text-align: center; padding: 24px 16px; color: #64748b; font-size: 13px; margin-top: 30px; }
+    footer a { color: #1d4ed8; text-decoration: none; margin: 0 8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="https://marketmunafa.com/">MARKET MUNAFA</a>
+    <nav>
+      <a href="https://marketmunafa.com/">Home</a>
+      <a href="https://marketmunafa.com/tools.html">Free Tools</a>
+      <a href="https://marketmunafa.com/about.html">About</a>
+      <a href="https://marketmunafa.com/disclaimer.html">Disclaimer</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Free Indian Stock Market Calculators</h1>
+    <p class="sub">Stock Average, Intraday Pivot Points, SIP Returns &amp; Trade Profit/Loss Calculator</p>
+
+    <div class="tabs">
+      <button class="tab-btn active" onclick="openTab('avg', this)">Stock Average</button>
+      <button class="tab-btn" onclick="openTab('pivot', this)">Pivot Point</button>
+      <button class="tab-btn" onclick="openTab('sip', this)">SIP Calculator</button>
+      <button class="tab-btn" onclick="openTab('pnl', this)">Profit / Loss</button>
+    </div>
+
+    <!-- 1. Stock Average Calculator -->
+    <section id="avg" class="card active">
+      <h2>Stock Average Price Calculator</h2>
+      <div class="grid">
+        <div><label>First Buy Qty</label><input type="number" id="q1" placeholder="e.g. 50" /></div>
+        <div><label>First Buy Price (₹)</label><input type="number" id="p1" placeholder="e.g. 240" /></div>
+        <div><label>Second Buy Qty</label><input type="number" id="q2" placeholder="e.g. 50" /></div>
+        <div><label>Second Buy Price (₹)</label><input type="number" id="p2" placeholder="e.g. 200" /></div>
+      </div>
+      <button class="btn" onclick="calcAvg()">Calculate Average Price</button>
+      <div id="avg-res" class="result"></div>
+    </section>
+
+    <!-- 2. Pivot Point Calculator -->
+    <section id="pivot" class="card">
+      <h2>Intraday Pivot Point Calculator (Standard)</h2>
+      <div class="grid">
+        <div><label>Previous High (₹)</label><input type="number" id="ph" placeholder="e.g. 1520" /></div>
+        <div><label>Previous Low (₹)</label><input type="number" id="pl" placeholder="e.g. 1480" /></div>
+        <div><label>Previous Close (₹)</label><input type="number" id="pc" placeholder="e.g. 1505" /></div>
+      </div>
+      <button class="btn" onclick="calcPivot()">Calculate Support &amp; Resistance</button>
+      <div id="pivot-res" class="result"></div>
+    </section>
+
+    <!-- 3. SIP Calculator -->
+    <section id="sip" class="card">
+      <h2>Mutual Fund / Equity SIP Calculator</h2>
+      <div class="grid">
+        <div><label>Monthly Investment (₹)</label><input type="number" id="sip-amt" placeholder="e.g. 5000" /></div>
+        <div><label>Expected Annual Return (%)</label><input type="number" id="sip-rate" placeholder="e.g. 12" /></div>
+        <div><label>Time Period (Years)</label><input type="number" id="sip-yr" placeholder="e.g. 10" /></div>
+      </div>
+      <button class="btn" onclick="calcSIP()">Calculate SIP Value</button>
+      <div id="sip-res" class="result"></div>
+    </section>
+
+    <!-- 4. Profit / Loss Calculator -->
+    <section id="pnl" class="card">
+      <h2>Stock Profit &amp; Loss Calculator</h2>
+      <div class="grid">
+        <div><label>Quantity</label><input type="number" id="pnl-qty" placeholder="e.g. 100" /></div>
+        <div><label>Buy Price (₹)</label><input type="number" id="pnl-buy" placeholder="e.g. 500" /></div>
+        <div><label>Sell Price (₹)</label><input type="number" id="pnl-sell" placeholder="e.g. 560" /></div>
+      </div>
+      <button class="btn" onclick="calcPnL()">Calculate Profit / Loss</button>
+      <div id="pnl-res" class="result"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Market Munafa | Educational &amp; Informational Tools Only</p>
+    <p style="margin-top:6px;">
+      <a href="https://marketmunafa.com/privacy.html">Privacy Policy</a> |
+      <a href="https://marketmunafa.com/disclaimer.html">Disclaimer</a>
+    </p>
+  </footer>
+
+  <script>
+    function openTab(id, btn) {
+      document.querySelectorAll('.card').forEach(c => c.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      btn.classList.add('active');
+    }
+    function calcAvg() {
+      const q1 = +document.getElementById('q1').value, p1 = +document.getElementById('p1').value;
+      const q2 = +document.getElementById('q2').value, p2 = +document.getElementById('p2').value;
+      const totQ = q1 + q2;
+      if (totQ <= 0) return;
+      const totAmt = (q1 * p1) + (q2 * p2);
+      const avg = totAmt / totQ;
+      const el = document.getElementById('avg-res');
+      el.style.display = 'block';
+      el.innerHTML = `Total Shares: <strong>${totQ}</strong><br>Total Investment: <strong>₹${totAmt.toLocaleString('en-IN', {maximumFractionDigits:2})}</strong><br>Average Price: <span class="pos">₹${avg.toFixed(2)}</span>`;
+    }
+    function calcPivot() {
+      const h = +document.getElementById('ph').value, l = +document.getElementById('pl').value, c = +document.getElementById('pc').value;
+      if (!h || !l || !c) return;
+      const p = (h + l + c) / 3;
+      const r1 = (2 * p) - l, s1 = (2 * p) - h;
+      const r2 = p + (h - l), s2 = p - (h - l);
+      const el = document.getElementById('pivot-res');
+      el.style.display = 'block';
+      el.innerHTML = `<strong>Pivot (PP):</strong> ₹${p.toFixed(2)}<br><span class="pos">R1: ₹${r1.toFixed(2)} | R2: ₹${r2.toFixed(2)}</span><br><span class="neg">S1: ₹${s1.toFixed(2)} | S2: ₹${s2.toFixed(2)}</span>`;
+    }
+    function calcSIP() {
+      const m = +document.getElementById('sip-amt').value, r = (+document.getElementById('sip-rate').value) / 1200, n = (+document.getElementById('sip-yr').value) * 12;
+      if (!m || !r || !n) return;
+      const fv = m * (((Math.pow(1 + r, n) - 1) / r) * (1 + r));
+      const inv = m * n, gain = fv - inv;
+      const el = document.getElementById('sip-res');
+      el.style.display = 'block';
+      el.innerHTML = `Invested Amount: <strong>₹${inv.toLocaleString('en-IN', {maximumFractionDigits:0})}</strong><br>Est. Returns: <span class="pos">₹${gain.toLocaleString('en-IN', {maximumFractionDigits:0})}</span><br>Total Value: <strong>₹${fv.toLocaleString('en-IN', {maximumFractionDigits:0})}</strong>`;
+    }
+    function calcPnL() {
+      const q = +document.getElementById('pnl-qty').value, b = +document.getElementById('pnl-buy').value, s = +document.getElementById('pnl-sell').value;
+      if (!q || !b || !s) return;
+      const inv = q * b, diff = (s - b) * q, pct = ((s - b) / b) * 100;
+      const cls = diff >= 0 ? 'pos' : 'neg';
+      const el = document.getElementById('pnl-res');
+      el.style.display = 'block';
+      el.innerHTML = `Buy Value: <strong>₹${inv.toLocaleString('en-IN', {maximumFractionDigits:2})}</strong><br>Net P&amp;L: <span class="${cls}">₹${diff.toLocaleString('en-IN', {maximumFractionDigits:2})} (${pct.toFixed(2)}%)</span>`;
+    }
+  </script>
+</body>
+</html>
