@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Free Stock Market Calculators | Market Munafa</title>
-  <meta name="description" content="Free Indian Stock Market Calculators on Market Munafa: Stock Average Calculator, Intraday Pivot Point Calculator, SIP Calculator, and Profit/Loss Calculator." />
+  <title>Free Stock Market Calculators & Fundamental Scorecard | Market Munafa</title>
+  <meta name="description" content="Free Indian Stock Market Tools on Market Munafa: Stock Average Calculator, Fundamental Scorecard, Intraday Pivot Point, SIP, and Profit/Loss Calculator." />
   <link rel="canonical" href="https://marketmunafa.com/tools.html" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -18,7 +18,7 @@
     h1 { font-size: 24px; margin-bottom: 6px; color: #0f172a; text-align: center; }
     .sub { text-align: center; color: #475569; font-size: 14.5px; margin-bottom: 24px; }
     .tabs { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px; }
-    .tab-btn { padding: 10px 18px; border: 1px solid #cbd5e1; background: #fff; color: #0f172a; font-weight: 700; border-radius: 8px; cursor: pointer; font-size: 14px; }
+    .tab-btn { padding: 10px 16px; border: 1px solid #cbd5e1; background: #fff; color: #0f172a; font-weight: 700; border-radius: 8px; cursor: pointer; font-size: 14px; }
     .tab-btn.active { background: #0f172a; color: #fff; border-color: #0f172a; }
     .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 22px; box-shadow: 0 2px 10px rgba(15,23,42,0.05); display: none; }
     .card.active { display: block; }
@@ -32,6 +32,7 @@
     .result strong { color: #0f172a; }
     .pos { color: #0f766e; font-weight: 700; }
     .neg { color: #b91c1c; font-weight: 700; }
+    .mid { color: #d97706; font-weight: 700; }
     footer { text-align: center; padding: 24px 16px; color: #64748b; font-size: 13px; margin-top: 30px; }
     footer a { color: #1d4ed8; text-decoration: none; margin: 0 8px; }
   </style>
@@ -41,21 +42,23 @@
     <a href="https://marketmunafa.com/">MARKET MUNAFA</a>
     <nav>
       <a href="https://marketmunafa.com/">Home</a>
-      <a href="https://marketmunafa.com/tools.html">Free Tools</a>
+      <a href="https://marketmunafa.com/tools.html">Calculators</a>
+      <a href="https://marketmunafa.com/tools.html#scorecard">Scorecard</a>
       <a href="https://marketmunafa.com/about.html">About</a>
       <a href="https://marketmunafa.com/disclaimer.html">Disclaimer</a>
     </nav>
   </header>
 
   <main class="container">
-    <h1>Free Indian Stock Market Calculators</h1>
-    <p class="sub">Stock Average, Intraday Pivot Points, SIP Returns &amp; Trade Profit/Loss Calculator</p>
+    <h1>Free Stock Research Tools &amp; Calculators</h1>
+    <p class="sub">Stock Average, Fundamental Scorecard, Intraday Pivot Points, SIP &amp; Profit/Loss</p>
 
     <div class="tabs">
-      <button class="tab-btn active" onclick="openTab('avg', this)">Stock Average</button>
-      <button class="tab-btn" onclick="openTab('pivot', this)">Pivot Point</button>
-      <button class="tab-btn" onclick="openTab('sip', this)">SIP Calculator</button>
-      <button class="tab-btn" onclick="openTab('pnl', this)">Profit / Loss</button>
+      <button id="btn-avg" class="tab-btn active" onclick="openTab('avg', this)">Stock Average</button>
+      <button id="btn-scorecard" class="tab-btn" onclick="openTab('scorecard', this)">Fundamental Scorecard</button>
+      <button id="btn-pivot" class="tab-btn" onclick="openTab('pivot', this)">Pivot Point</button>
+      <button id="btn-sip" class="tab-btn" onclick="openTab('sip', this)">SIP Calculator</button>
+      <button id="btn-pnl" class="tab-btn" onclick="openTab('pnl', this)">Profit / Loss</button>
     </div>
 
     <!-- 1. Stock Average Calculator -->
@@ -71,7 +74,21 @@
       <div id="avg-res" class="result"></div>
     </section>
 
-    <!-- 2. Pivot Point Calculator -->
+    <!-- 2. Fundamental Scorecard -->
+    <section id="scorecard" class="card">
+      <h2>Stock Fundamental Scorecard (Out of 100)</h2>
+      <div class="grid">
+        <div><label>Stock P/E Ratio</label><input type="number" step="0.1" id="sc-pe" placeholder="e.g. 22" /></div>
+        <div><label>ROE (%)</label><input type="number" step="0.1" id="sc-roe" placeholder="e.g. 18" /></div>
+        <div><label>Debt to Equity Ratio</label><input type="number" step="0.01" id="sc-de" placeholder="e.g. 0.2" /></div>
+        <div><label>YoY Profit Growth (%)</label><input type="number" step="0.1" id="sc-pat" placeholder="e.g. 25" /></div>
+        <div><label>Promoter Holding (%)</label><input type="number" step="0.1" id="sc-prom" placeholder="e.g. 55" /></div>
+      </div>
+      <button class="btn" onclick="calcScorecard()">Check Fundamental Score</button>
+      <div id="sc-res" class="result"></div>
+    </section>
+
+    <!-- 3. Pivot Point Calculator -->
     <section id="pivot" class="card">
       <h2>Intraday Pivot Point Calculator (Standard)</h2>
       <div class="grid">
@@ -83,7 +100,7 @@
       <div id="pivot-res" class="result"></div>
     </section>
 
-    <!-- 3. SIP Calculator -->
+    <!-- 4. SIP Calculator -->
     <section id="sip" class="card">
       <h2>Mutual Fund / Equity SIP Calculator</h2>
       <div class="grid">
@@ -95,7 +112,7 @@
       <div id="sip-res" class="result"></div>
     </section>
 
-    <!-- 4. Profit / Loss Calculator -->
+    <!-- 5. Profit / Loss Calculator -->
     <section id="pnl" class="card">
       <h2>Stock Profit &amp; Loss Calculator</h2>
       <div class="grid">
@@ -120,9 +137,20 @@
     function openTab(id, btn) {
       document.querySelectorAll('.card').forEach(c => c.classList.remove('active'));
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      document.getElementById(id).classList.add('active');
-      btn.classList.add('active');
+      const card = document.getElementById(id);
+      if (card) card.classList.add('active');
+      if (btn) btn.classList.add('active');
     }
+
+    function checkHashTab() {
+      const h = window.location.hash.replace('#', '').toLowerCase();
+      if (['avg', 'scorecard', 'pivot', 'sip', 'pnl'].includes(h)) {
+        openTab(h, document.getElementById('btn-' + h));
+      }
+    }
+    window.addEventListener('load', checkHashTab);
+    window.addEventListener('hashchange', checkHashTab);
+
     function calcAvg() {
       const q1 = +document.getElementById('q1').value, p1 = +document.getElementById('p1').value;
       const q2 = +document.getElementById('q2').value, p2 = +document.getElementById('p2').value;
@@ -134,6 +162,26 @@
       el.style.display = 'block';
       el.innerHTML = `Total Shares: <strong>${totQ}</strong><br>Total Investment: <strong>₹${totAmt.toLocaleString('en-IN', {maximumFractionDigits:2})}</strong><br>Average Price: <span class="pos">₹${avg.toFixed(2)}</span>`;
     }
+
+    function calcScorecard() {
+      const pe = +document.getElementById('sc-pe').value;
+      const roe = +document.getElementById('sc-roe').value;
+      const de = +document.getElementById('sc-de').value;
+      const pat = +document.getElementById('sc-pat').value;
+      const prom = +document.getElementById('sc-prom').value;
+      let score = 0;
+      if (pe > 0 && pe <= 25) score += 20; else if (pe > 25 && pe <= 45) score += 12; else if (pe > 45) score += 5;
+      if (roe >= 18) score += 20; else if (roe >= 12) score += 12; else if (roe > 0) score += 5;
+      if (de <= 0.2) score += 20; else if (de <= 0.7) score += 12; else if (de <= 1.2) score += 5;
+      if (pat >= 20) score += 20; else if (pat >= 10) score += 12; else if (pat > 0) score += 5;
+      if (prom >= 50) score += 20; else if (prom >= 35) score += 12; else if (prom > 0) score += 5;
+
+      let status = score >= 75 ? '<span class="pos">Strong Fundamentals</span>' : (score >= 50 ? '<span class="mid">Average / Watchlist</span>' : '<span class="neg">Weak / High Risk</span>');
+      const el = document.getElementById('sc-res');
+      el.style.display = 'block';
+      el.innerHTML = `Fundamental Score: <strong>${score} / 100</strong><br>Rating: ${status}`;
+    }
+
     function calcPivot() {
       const h = +document.getElementById('ph').value, l = +document.getElementById('pl').value, c = +document.getElementById('pc').value;
       if (!h || !l || !c) return;
@@ -144,6 +192,7 @@
       el.style.display = 'block';
       el.innerHTML = `<strong>Pivot (PP):</strong> ₹${p.toFixed(2)}<br><span class="pos">R1: ₹${r1.toFixed(2)} | R2: ₹${r2.toFixed(2)}</span><br><span class="neg">S1: ₹${s1.toFixed(2)} | S2: ₹${s2.toFixed(2)}</span>`;
     }
+
     function calcSIP() {
       const m = +document.getElementById('sip-amt').value, r = (+document.getElementById('sip-rate').value) / 1200, n = (+document.getElementById('sip-yr').value) * 12;
       if (!m || !r || !n) return;
@@ -153,6 +202,7 @@
       el.style.display = 'block';
       el.innerHTML = `Invested Amount: <strong>₹${inv.toLocaleString('en-IN', {maximumFractionDigits:0})}</strong><br>Est. Returns: <span class="pos">₹${gain.toLocaleString('en-IN', {maximumFractionDigits:0})}</span><br>Total Value: <strong>₹${fv.toLocaleString('en-IN', {maximumFractionDigits:0})}</strong>`;
     }
+
     function calcPnL() {
       const q = +document.getElementById('pnl-qty').value, b = +document.getElementById('pnl-buy').value, s = +document.getElementById('pnl-sell').value;
       if (!q || !b || !s) return;
