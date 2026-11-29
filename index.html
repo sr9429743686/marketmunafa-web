@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Market Munafa — Indian Stock Market Results, News &amp; Free Tools</title>
+  <meta name="description" content="Market Munafa: Official NSE/BSE quarterly results, corporate filings, debt-free stocks research, and free Indian stock market calculators in Gujarati, Hindi, and English." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Noto Sans Gujarati', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; background: #f1f5f9; color: #1e293b; line-height: 1.6; }
+    header { background: #0f172a; color: #ffffff; border-bottom: 4px solid #facc15; position: sticky; top: 0; z-index: 50; }
+    .nav-wrap { max-width: 1100px; margin: 0 auto; padding: 12px 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .brand { font-size: 22px; font-weight: 800; color: #facc15; text-decoration: none; letter-spacing: 0.4px; }
+    .brand span { color: #ffffff; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    nav a { color: #e2e8f0; text-decoration: none; font-size: 13.5px; font-weight: 700; padding: 6px 12px; border-radius: 6px; transition: 0.2s; }
+    nav a:hover { background: #1e293b; color: #ffffff; }
+    nav a.tools-cta { background: #facc15; color: #0f172a; }
+    nav a.tools-cta:hover { background: #fde047; }
+    .container { max-width: 1100px; margin: 22px auto; padding: 0 16px; }
+    .cat-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .cat-btn { padding: 7px 14px; border: 1px solid #cbd5e1; background: #ffffff; color: #0f172a; border-radius: 99px; font-size: 13px; font-weight: 700; cursor: pointer; }
+    .cat-btn.active { background: #0f172a; color: #ffffff; border-color: #0f172a; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+    .card { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: transform 0.15s, box-shadow 0.15s; }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(15,23,42,0.1); }
+    .card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; background: #0f172a; }
+    .card-body { padding: 14px 16px; flex: 1; display: flex; flex-direction: column; }
+    .card-tag { display: inline-block; font-size: 11px; font-weight: 800; color: #0f766e; background: #f0fdfa; border: 1px solid #99f6e4; padding: 2px 8px; border-radius: 99px; margin-bottom: 8px; width: fit-content; }
+    .card-title { font-size: 16px; font-weight: 800; color: #0f172a; margin-bottom: 8px; line-height: 1.4; }
+    .card-meta { font-size: 12px; color: #64748b; margin-top: auto; }
+    .empty-box { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 36px 20px; text-align: center; color: #475569; }
+    footer { background: #0f172a; color: #94a3b8; margin-top: 40px; padding: 26px 16px; font-size: 13px; text-align: center; }
+    footer a { color: #e2e8f0; margin: 0 10px; text-decoration: none; font-weight: 600; }
+    footer p { margin-top: 10px; max-width: 780px; margin-left: auto; margin-right: auto; font-size: 12px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="/">MARKET <span>MUNAFA</span></a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="#results" onclick="filterCat('STOCKS RESULT')">Stocks Result</a>
+        <a href="#news" onclick="filterCat('MARKET NEWS')">Market News</a>
+        <a href="#intraday" onclick="filterCat('INTRADAY')">Intraday</a>
+        <a href="#debtfree" onclick="filterCat('DEBT FREE 10 STOCKS')">Debt Free</a>
+        <a class="tools-cta" href="/tools.html">Free Tools</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="cat-bar">
+      <button class="cat-btn active" onclick="filterCat('ALL', this)">બધી પોસ્ટ (All)</button>
+      <button class="cat-btn" onclick="filterCat('STOCKS RESULT', this)">Stocks Result</button>
+      <button class="cat-btn" onclick="filterCat('MARKET NEWS', this)">Market News</button>
+      <button class="cat-btn" onclick="filterCat('INTRADAY', this)">Intraday</button>
+      <button class="cat-btn" onclick="filterCat('DEBT FREE 10 STOCKS', this)">Debt Free</button>
+    </div>
+
+    <div id="posts-grid" class="grid">
+      <div class="empty-box">તાજા અહેવાલો લોડ થઈ રહ્યા છે...</div>
+    </div>
+  </main>
+
+  <footer>
+    <div>
+      <a href="/">Home</a>
+      <a href="/tools.html">Free Stock Market Tools</a>
+      <a href="/about.html">About Us</a>
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/disclaimer.html">Disclaimer</a>
+    </div>
+    <p><strong>Disclaimer:</strong> Market Munafa પરની તમામ માહિતી, પરિણામો અને કેલ્ક્યુલેટર માત્ર શૈક્ષણિક અને માહિતીના હેતુ માટે છે. આ કોઈ રોકાણની સલાહ નથી; કોઈ પણ નાણાકીય નિર્ણય લેતા પહેલા SEBI રજિસ્ટર્ડ સલાહકારની સલાહ લો.</p>
+    <p style="margin-top:8px;">&copy; 2026 Market Munafa. All rights reserved.</p>
+  </footer>
+
+  <script>
+    var ALL_POSTS = [];
+    function renderPosts(list) {
+      var grid = document.getElementById("posts-grid");
+      if (!list.length) {
+        grid.innerHTML = '<div class="empty-box"><h3>નવી વેબસાઈટ તૈયાર છે!</h3><p style="margin-top:8px;">તમારા Python બોટ્સમાંથી પહેલી પોસ્ટ આવતા જ અહીં દેખાવા લાગશે. ત્યાં સુધી ઉપરના <strong>Free Tools</strong> બટન પર ક્લિક કરીને બધા 6 ફ્રી કેલ્ક્યુલેટર ચેક કરી લો.</p></div>';
+        return;
+      }
+      grid.innerHTML = list.map(function(p) {
+        var tag = (p.labels && p.labels[0]) ? p.labels[0] : "MARKET NEWS";
+        var img = p.thumb ? '<img src="' + p.thumb + '" alt="' + p.title.replace(/"/g, '') + '" loading="lazy" />' : '';
+        return '<a class="card" href="' + p.url + '">' + img +
+          '<div class="card-body">' +
+            '<span class="card-tag">' + tag + '</span>' +
+            '<div class="card-title">' + p.title + '</div>' +
+            '<div class="card-meta">' + (p.date || '') + '</div>' +
+          '</div></a>';
+      }).join("");
+    }
+    window.filterCat = function(cat, btn) {
+      if (btn) {
+        document.querySelectorAll(".cat-btn").forEach(function(b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+      }
+      if (cat === "ALL") { renderPosts(ALL_POSTS); return; }
+      var filtered = ALL_POSTS.filter(function(p) { return (p.labels || []).indexOf(cat) !== -1; });
+      renderPosts(filtered);
+    };
+    fetch("/posts/index.json?v=" + Date.now())
+      .then(function(r) { return r.ok ? r.json() : []; })
+      .then(function(data) { ALL_POSTS = Array.isArray(data) ? data : []; renderPosts(ALL_POSTS); })
+      .catch(function() { renderPosts([]); });
+  </script>
+</body>
+</html>
