@@ -3,19 +3,1323 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Free Stock Market Tools &amp; Calculators — Market Munafa</title>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <meta name="robots" content="max-image-preview:large" />
+  <title>Free Stock Market Tools &amp; Calculators | Market Munafa</title>
+  <meta name="description" content="Free Indian stock market calculators in Gujarati, English, and Hindi: Stock Average, Standard/Fibonacci/Camarilla Pivot Points, Brokerage & Tax, IPO Listing Gain, Step-Up SIP, and 100-Point Fundamental Scorecard." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&display=swap" rel="stylesheet" />
+
   <style>
-    body { margin: 0; background: #f1f5f9; font-family: 'Noto Sans Gujarati', 'Segoe UI', Roboto, Arial, sans-serif; }
-    .top-bar { background: #0f172a; padding: 12px 16px; border-bottom: 4px solid #facc15; text-align: center; }
-    .top-bar a { color: #facc15; text-decoration: none; font-weight: 800; font-size: 20px; }
-    .wrap { max-width: 940px; margin: 20px auto; padding: 0 14px 30px 14px; }
+    :root {
+      --navy-dark: #060f1e;
+      --navy-main: #0b1b34;
+      --brand-blue: #1d4ed8;
+      --brand-emerald: #0f766e;
+      --brand-gold: #f59e0b;
+      --bg-page: #f0f4f8;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f8fafc;
+      --text-heading: #0f172a;
+      --text-body: #1e293b;
+      --text-muted: #475569;
+      --border-color: #cbd5e1;
+      --soft-border: #e2e8f0;
+    }
+    body.dark-mode {
+      --bg-page: #0a101d;
+      --bg-surface: #121b2e;
+      --bg-subtle: #19243b;
+      --text-heading: #f8fafc;
+      --text-body: #e2e8f0;
+      --text-muted: #94a3b8;
+      --border-color: #334155;
+      --soft-border: #25324b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', 'Noto Sans Gujarati', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-body);
+      line-height: 1.65;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    a { text-decoration: none; }
+
+    /* Site Header */
+    .site-header {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-main) 100%);
+      border-bottom: 3px solid var(--brand-gold);
+      padding: 12px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #ffffff;
+    }
+    .brand-link img {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 2px solid #facc15;
+      object-fit: cover;
+    }
+    .brand-name {
+      font-size: 20px;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: -0.3px;
+    }
+    .header-btns {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .hdr-btn {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.22);
+      color: #ffffff;
+      padding: 7px 13px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .hdr-btn:hover { background: rgba(255,255,255,0.2); }
+
+    /* Main Container */
+    #mm-tools-app {
+      max-width: 940px;
+      margin: 20px auto 34px;
+      padding: 0 14px;
+    }
+    .mmt-hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+      padding: 22px 20px;
+      border-radius: 14px;
+      margin-bottom: 14px;
+      text-align: center;
+      border-bottom: 4px solid #facc15;
+    }
+    .mmt-hero h1 {
+      margin: 0 0 6px 0;
+      font-size: 23px;
+      color: #ffffff;
+    }
+    .mmt-hero p {
+      margin: 0;
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+    .mmt-langbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+    }
+    .mmt-lang-label {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-right: 4px;
+    }
+    .mmt-lbtn {
+      padding: 7px 18px;
+      border: 1px solid var(--border-color);
+      border-radius: 7px;
+      background: var(--bg-subtle);
+      color: var(--text-heading);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .mmt-lbtn.active {
+      background: #1d4ed8;
+      color: #ffffff;
+      border-color: #1d4ed8;
+    }
+    .mmt-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 640px) {
+      .mmt-tabs { grid-template-columns: repeat(2, 1fr); }
+    }
+    .mmt-tab-btn {
+      padding: 11px 10px;
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      background: var(--bg-surface);
+      color: var(--text-heading);
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-align: center;
+    }
+    .mmt-tab-btn:hover { border-color: var(--brand-blue); }
+    .mmt-tab-btn.active {
+      background: #0f172a;
+      color: #facc15;
+      border-color: #facc15;
+      box-shadow: 0 4px 10px rgba(15, 23, 42, 0.2);
+    }
+    .mmt-panel {
+      display: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+      margin-bottom: 22px;
+    }
+    .mmt-panel.active { display: block; }
+    .mmt-panel h2 {
+      margin: 0 0 6px 0;
+      font-size: 19px;
+      color: var(--text-heading);
+      border-left: 4px solid #0f766e;
+      padding-left: 10px;
+    }
+    .mmt-sub {
+      margin: 0 0 16px 0;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+    .mmt-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .mmt-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 600px) {
+      .mmt-grid-2, .mmt-grid-3 { grid-template-columns: 1fr; }
+    }
+    .mmt-field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-body);
+      margin-bottom: 5px;
+    }
+    .mmt-field input, .mmt-field select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      font-size: 15px;
+      color: var(--text-heading);
+      background: var(--bg-subtle);
+      outline: none;
+    }
+    .mmt-field input:focus, .mmt-field select:focus {
+      border-color: var(--brand-blue);
+    }
+    .mmt-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 14px 0 18px 0;
+    }
+    .mmt-btn {
+      padding: 11px 20px;
+      border: none;
+      border-radius: 8px;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .mmt-btn-primary { background: #0f766e; color: #ffffff; }
+    .mmt-btn-primary:hover { background: #115e59; }
+    .mmt-btn-secondary { background: #e2e8f0; color: #0f172a; }
+    .mmt-btn-add { background: #1d4ed8; color: #ffffff; }
+    .mmt-result-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .mmt-stat {
+      background: var(--bg-subtle);
+      border: 1px solid var(--soft-border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      text-align: center;
+    }
+    .mmt-stat.highlight {
+      border-color: #14b8a6;
+      background: rgba(20, 184, 166, 0.08);
+    }
+    .mmt-stat-label {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+    .mmt-stat-val {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text-heading);
+    }
+    .mmt-green { color: #059669 !important; }
+    .mmt-red { color: #dc2626 !important; }
+    .mmt-blue { color: #2563eb !important; }
+    body.dark-mode .mmt-green { color: #34d399 !important; }
+    body.dark-mode .mmt-red { color: #f87171 !important; }
+    body.dark-mode .mmt-blue { color: #60a5fa !important; }
+    .mmt-table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin-top: 14px;
+    }
+    .mmt-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    .mmt-table th {
+      background: #0b1b34;
+      color: #ffffff;
+      padding: 9px 10px;
+      text-align: left;
+      border: 1px solid var(--border-color);
+    }
+    .mmt-table td {
+      padding: 9px 10px;
+      border: 1px solid var(--soft-border);
+      background: var(--bg-surface);
+      color: var(--text-body);
+    }
+    .mmt-table tr:nth-child(even) td { background: var(--bg-subtle); }
+    .mmt-buy-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr auto;
+      gap: 10px;
+      align-items: end;
+      margin-bottom: 10px;
+      background: var(--bg-subtle);
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid var(--soft-border);
+    }
+    .mmt-del-btn {
+      padding: 10px 12px;
+      border: none;
+      border-radius: 8px;
+      background: #fee2e2;
+      color: #b91c1c;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .mmt-bar-wrap {
+      height: 14px;
+      background: var(--soft-border);
+      border-radius: 99px;
+      overflow: hidden;
+      margin: 14px 0 6px 0;
+      display: flex;
+    }
+    .mmt-bar-inv { background: #1d4ed8; height: 100%; }
+    .mmt-bar-ret { background: #0f766e; height: 100%; }
+    .mmt-score-badge {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 99px;
+      font-weight: 800;
+      font-size: 15px;
+      margin-top: 6px;
+    }
+    .mmt-check-list {
+      list-style: none;
+      padding: 0;
+      margin: 14px 0 0 0;
+    }
+    .mmt-check-list li {
+      padding: 9px 12px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      font-size: 14px;
+      border: 1px solid var(--soft-border);
+      background: var(--bg-subtle);
+      color: var(--text-body);
+    }
+    .mmt-faq {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 18px;
+      margin-top: 22px;
+    }
+    .mmt-faq h3 {
+      margin: 0 0 12px 0;
+      font-size: 18px;
+      color: var(--text-heading);
+    }
+    .mmt-faq details {
+      background: var(--bg-subtle);
+      border: 1px solid var(--soft-border);
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 9px;
+    }
+    .mmt-faq summary {
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 14.5px;
+      color: var(--text-heading);
+    }
+    .mmt-faq p {
+      margin: 8px 0 0 0;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    .mmt-disclaimer {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 16px;
+      padding: 12px 14px;
+      background: var(--bg-surface);
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--navy-dark);
+      color: #94a3b8;
+      border-top: 4px solid var(--brand-gold);
+      padding: 26px 16px;
+      text-align: center;
+      font-size: 13px;
+    }
+    .site-footer a {
+      color: #e2e8f0;
+      margin: 0 10px;
+      font-weight: 600;
+    }
+    .wa-foot-btn {
+      display: inline-block;
+      margin-top: 12px;
+      background: #25d366;
+      color: #052e16 !important;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 800;
+    }
   </style>
 </head>
 <body>
-  <div class="top-bar"><a href="/">← MARKET MUNAFA (Home)</a></div>
-  <div class="wrap">
-    <!-- અહીં ઉપર આપેલો 3-ભાષાનો Free Tools HTML કોડ પેસ્ટ કરો -->
-  </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="/">
+        <img alt="Market Munafa" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXG-GojgyTIZWy4ftRRsgpLsDMxrAEKCRb_BnZsfVTKT0_T9IELdKQYKgACOQkhus69xfx_xg-iVyLvP2-RAki8voVBwja88Dfsg_tQRQR7JvgegMGFfEQfm73oO00WeTo1vPUHghTXmXd_by6k0C-m3Y_5JhoYEjUF8Y8V3KKTbGnUn53dUY-6AN32_A/s1254/1001173067.png" />
+        <span class="brand-name">Market Munafa</span>
+      </a>
+      <div class="header-btns">
+        <a class="hdr-btn" href="/">← Home</a>
+        <button class="hdr-btn" id="dark-mode-btn" type="button">Dark Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="mm-tools-app">
+    <div class="mmt-hero">
+      <h1 data-i18n="heroTitle">Market Munafa — Free Stock Market Tools</h1>
+      <p data-i18n="heroSub">શેર એવરેજ, પિવોટ પોઈન્ટ, બ્રોકરેજ, IPO GMP, SIP અને ફંડામેન્ટલ સ્કોરકાર્ડ — 100% ફ્રી</p>
+    </div>
+
+    <!-- 3-Language Switchboard -->
+    <div class="mmt-langbar">
+      <span class="mmt-lang-label" data-i18n="langLabel">ભાષા / Language:</span>
+      <button type="button" class="mmt-lbtn active" onclick="mmSetToolLang('gu', this)">ગુજરાતી</button>
+      <button type="button" class="mmt-lbtn" onclick="mmSetToolLang('en', this)">English</button>
+      <button type="button" class="mmt-lbtn" onclick="mmSetToolLang('hi', this)">हिन्दी</button>
+    </div>
+
+    <!-- Tool Navigation Tabs -->
+    <div class="mmt-tabs">
+      <button type="button" class="mmt-tab-btn active" data-tab="avg" onclick="mmOpenTool('avg', this)" data-i18n="tabAvg">1. Stock Average</button>
+      <button type="button" class="mmt-tab-btn" data-tab="pivot" onclick="mmOpenTool('pivot', this)" data-i18n="tabPivot">2. Pivot Point</button>
+      <button type="button" class="mmt-tab-btn" data-tab="brokerage" onclick="mmOpenTool('brokerage', this)" data-i18n="tabBrk">3. Brokerage &amp; Tax</button>
+      <button type="button" class="mmt-tab-btn" data-tab="ipo" onclick="mmOpenTool('ipo', this)" data-i18n="tabIpo">4. IPO Listing Gain</button>
+      <button type="button" class="mmt-tab-btn" data-tab="sip" onclick="mmOpenTool('sip', this)" data-i18n="tabSip">5. SIP + Step-Up</button>
+      <button type="button" class="mmt-tab-btn" data-tab="score" onclick="mmOpenTool('score', this)" data-i18n="tabScore">6. Fundamental Score</button>
+    </div>
+
+    <!-- TOOL 1: STOCK AVERAGE CALCULATOR -->
+    <section id="mmt-panel-avg" class="mmt-panel active">
+      <h2 data-i18n="avgH">Stock Average Calculator (શેર એવરેજ કેલ્ક્યુલેટર)</h2>
+      <p class="mmt-sub" data-i18n="avgSub">અલગ-અલગ ભાવે ખરીદેલા શેરની કુલ ક્વોન્ટિટી, નવો એવરેજ ભાવ અને હાલના ભાવ મુજબ નફો-નુકસાન જાણો.</p>
+
+      <div id="mmt-avg-rows"></div>
+
+      <div class="mmt-grid-2" style="margin-top:12px;">
+        <div class="mmt-field">
+          <label data-i18n="avgCmpLbl">Current Market Price - CMP (વૈકલ્પિક - નફો/નુકસાન જોવા)</label>
+          <input type="number" id="avg-cmp" data-i18n-ph="avgCmpPh" placeholder="દા.ત. 460" step="any" oninput="mmCalcAvg()" />
+        </div>
+      </div>
+
+      <div class="mmt-actions">
+        <button type="button" class="mmt-btn mmt-btn-add" onclick="mmAddAvgRow()" data-i18n="btnAddBuy">+ વધુ ખરીદી ઉમેરો</button>
+        <button type="button" class="mmt-btn mmt-btn-primary" onclick="mmCalcAvg()" data-i18n="btnCalc">ગણતરી કરો</button>
+        <button type="button" class="mmt-btn mmt-btn-secondary" onclick="mmResetAvg()" data-i18n="btnReset">રીસેટ</button>
+      </div>
+
+      <div id="avg-output" class="mmt-result-grid"></div>
+    </section>
+
+    <!-- TOOL 2: PIVOT POINT CALCULATOR -->
+    <section id="mmt-panel-pivot" class="mmt-panel">
+      <h2 data-i18n="pivH">Pivot Point Calculator (ઇન્ટ્રાડે સપોર્ટ અને રેઝિસ્ટન્સ)</h2>
+      <p class="mmt-sub" data-i18n="pivSub">અગાઉના સેશનનો High, Low અને Close ભાવ નાખતા જ Standard, Fibonacci અને Camarilla લેવલ્સ મળી જશે.</p>
+
+      <div class="mmt-grid-3">
+        <div class="mmt-field">
+          <label data-i18n="pivHigh">High Price (₹)</label>
+          <input type="number" id="piv-h" value="24680" step="any" oninput="mmCalcPivot()" />
+        </div>
+        <div class="mmt-field">
+          <label data-i18n="pivLow">Low Price (₹)</label>
+          <input type="number" id="piv-l" value="24420" step="any" oninput="mmCalcPivot()" />
+        </div>
+        <div class="mmt-field">
+          <label data-i18n="pivClose">Close Price (₹)</label>
+          <input type="number" id="piv-c" value="24590" step="any" oninput="mmCalcPivot()" />
+        </div>
+      </div>
+
+      <div class="mmt-actions">
+        <button type="button" class="mmt-btn mmt-btn-primary" onclick="mmCalcPivot()" data-i18n="btnLevels">લેવલ્સ ગણો</button>
+      </div>
+
+      <div id="pivot-output" class="mmt-table-wrap"></div>
+    </section>
+
+    <!-- TOOL 3: BROKERAGE & CHARGES CALCULATOR -->
+    <section id="mmt-panel-brokerage" class="mmt-panel">
+      <h2 data-i18n="brkH">Brokerage &amp; Charges Calculator (બ્રોકરેજ અને ટેક્સ)</h2>
+      <p class="mmt-sub" data-i18n="brkSub">NSE Equity Delivery અને Intraday ટ્રેડમાં કુલ ચાર્જ (STT, GST, Stamp Duty, SEBI) અને ચોખ્ખો નફો જાણો.</p>
+
+      <div class="mmt-grid-2">
+        <div class="mmt-field">
+          <label data-i18n="brkSeg">ટ્રેડનો પ્રકાર (Segment)</label>
+          <select id="brk-type" onchange="mmOnBrkTypeChange()">
+            <option value="delivery" data-i18n="brkDel">Equity Delivery (CNC)</option>
+            <option value="intraday" data-i18n="brkIntra">Equity Intraday (MIS)</option>
+          </select>
+        </div>
+        <div class="mmt-field">
+          <label data-i18n="brkFee">Brokerage per Order (₹)</label>
+          <input type="number" id="brk-fee" value="0" step="any" oninput="mmCalcBrk()" />
+        </div>
+      </div>
+      <div class="mmt-grid-3">
+        <div class="mmt-field">
+          <label data-i18n="brkBuy">Buy Price (₹)</label>
+          <input type="number" id="brk-buy" value="500" step="any" oninput="mmCalcBrk()" />
+        </div>
+        <div class="mmt-field">
+          <label data-i18n="brkSell">Sell Price (₹)</label>
+          <input type="number" id="brk-sell" value="525" step="any" oninput="mmCalcBrk()" />
+        </div>
+        <div class="mmt-field">
+          <label data-i18n="brkQty">Quantity (શેર)</label>
+          <input type="number" id="brk-qty" value="100" step="1" oninput="mmCalcBrk()" />
+        </div>
+      </div>
+
+      <div id="brk-output"></div>
+    </section>
+
+    <!-- TOOL 4: IPO LISTING GAIN CALCULATOR -->
+    <section id="mmt-panel-ipo" class="mmt-panel">
+      <h2 data-i18n="ipoH">IPO Listing Gain &amp; GMP Calculator</h2>
+      <p class="mmt-sub" data-i18n="ipoSub">IPO પ્રાઈઝ બેન્ડ, લોટ સાઈઝ અને અંદાજિત GMP નાખીને લિસ્ટિંગ પ્રાઈઝ અને સંભવિત નફો ગણો.</p>
+
+      <div class="mmt-grid-2">
+        <div class="mmt-field">
+          <label data-i18n="ipoPrice">IPO Issue Price (કટ-ઓફ ભાવ ₹)</label>
+          <input type="number" id="ipo-price" value="250" step="any" oninput="mmCalcIpo()" />
+        </div>
+        <div class="mmt-field">
+          <label data-i18n="ipoLotSize">Lot Size (1 લોટમાં કુલ શેર)</label>
+          <input type="number" id="ipo-lotsize" value="60" step="1" oninput="mmCalcIpo()" />
+        </div>
+        <div class="mmt-field">
+          <label data-i18n="ipoLots">Number of Lots (કુલ લોટ)</label>
+          <input type="number" id="ipo-lots" value="1" step="1" min="1" oninput="mmCalcIpo()" />
+        </div>
+        <div class="mmt-field">
+          <label data-i18n="ipoGmp">Expected GMP (અંદાજિત પ્રીમિયમ ₹)</label>
+          <input type="number" id="ipo-gmp" value="45" step="any" oninput="mmCalcIpo()" />
+        </div>
+      </div>
+
+      <div id="ipo-output" class="mmt-result-grid"></div>
+    </section>
+
+    <!-- TOOL 5: SIP + STEP-UP CALCULATOR -->
+    <section id="mmt-panel-sip" class="mmt-panel">
+      <h2 data-i18n="sipH">SIP &amp; Step-Up Calculator (મ્યુચ્યુઅલ ફંડ SIP)</h2>
+      <p class="mmt-sub" data-i18n="sipSub">દર મહિને SIP અને દર વર્ષે થોડો વધારો (Step-Up %) કરવાથી લાંબા ગાળે કેટલું ફંડ બને તે ગણો.</p>
+
+      <div class="mmt-grid-2">
+        <div class="mmt-field">
+          <label data-i18n="sipAmt">Monthly SIP (માસિક રોકાણ ₹)</label>
+          <input type="number" id="sip-amt" value="5000" step="500" oninput="mmCalcSip()" />
+        </div>
+        <div class="mmt-field">
+          <label data-i18n="sipRate">Expected Return (% વાર્ષિક)</label>
+          <input type="number" id="sip-rate" value="12" step="0.5" oninput="mmCalcSip()" />
+        </div>
+        <div class="mmt-field">
+          <label data-i18n="sipYears">Time Period (વર્ષ)</label>
+          <input type="number" id="sip-years" value="10" step="1" min="1" max="40" oninput="mmCalcSip()" />
+        </div>
+        <div class="mmt-field">
+          <label data-i18n="sipStep">Annual Step-Up (% દર વર્ષે વધારો)</label>
+          <input type="number" id="sip-step" value="10" step="1" min="0" max="50" oninput="mmCalcSip()" />
+        </div>
+      </div>
+
+      <div id="sip-output"></div>
+    </section>
+
+    <!-- TOOL 6: STOCK FUNDAMENTAL SCORECARD -->
+    <section id="mmt-panel-score" class="mmt-panel">
+      <h2 data-i18n="scH">Stock Fundamental Health Scorecard (100 પોઈન્ટ)</h2>
+      <p class="mmt-sub" data-i18n="scSub">કોઈ પણ કંપનીના P/E, ROE, ROCE, દેવું અને નફાનો ગ્રોથ નાખીને તેનો ફંડામેન્ટલ હેલ્થ સ્કોર ચેક કરો.</p>
+
+      <div class="mmt-grid-3">
+        <div class="mmt-field">
+          <label>Stock P/E Ratio</label>
+          <input type="number" id="sc-pe" value="22" step="any" oninput="mmCalcScore()" />
+        </div>
+        <div class="mmt-field">
+          <label>Industry P/E Ratio</label>
+          <input type="number" id="sc-indpe" value="28" step="any" oninput="mmCalcScore()" />
+        </div>
+        <div class="mmt-field">
+          <label>ROE (%)</label>
+          <input type="number" id="sc-roe" value="19" step="any" oninput="mmCalcScore()" />
+        </div>
+        <div class="mmt-field">
+          <label>ROCE (%)</label>
+          <input type="number" id="sc-roce" value="21" step="any" oninput="mmCalcScore()" />
+        </div>
+        <div class="mmt-field">
+          <label>Debt to Equity Ratio</label>
+          <input type="number" id="sc-de" value="0.15" step="any" oninput="mmCalcScore()" />
+        </div>
+        <div class="mmt-field">
+          <label>Net Profit Growth YoY (%)</label>
+          <input type="number" id="sc-pg" value="24" step="any" oninput="mmCalcScore()" />
+        </div>
+      </div>
+
+      <div id="score-output"></div>
+    </section>
+
+    <!-- SEO FAQs -->
+    <section class="mmt-faq">
+      <h3 data-i18n="faqTitle">વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h3>
+      <details open>
+        <summary data-i18n="faq1Q">Stock Average Calculator નો ઉપયોગ કેવી રીતે કરવો?</summary>
+        <p data-i18n="faq1A">તમે પહેલી વાર ખરીદેલા શેરની ક્વોન્ટિટી અને ભાવ નાખો, ત્યારબાદ બીજી ખરીદીની વિગતો નાખો. કેલ્ક્યુલેટર આપમેળે કુલ રોકાણ અને નવો એવરેજ ભાવ બતાવી દેશે.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq2Q">Standard, Fibonacci અને Camarilla Pivot Points માં શું ફરક છે?</summary>
+        <p data-i18n="faq2A">Standard Pivot પોઈન્ટ્સ સામાન્ય સપોર્ટ-રેઝિસ્ટન્સ બતાવે છે, Fibonacci Pivot માં 38.2% અને 61.8% રેશિયો વપરાય છે, જ્યારે Camarilla લેવલ્સ ઇન્ટ્રાડે બ્રેકઆઉટ અને રિવર્સલ ટ્રેક કરવા માટે વધુ વપરાય છે.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq3Q">શું આ બધા ટૂલ્સ વાપરવા માટે કોઈ ચાર્જ છે?</summary>
+        <p data-i18n="faq3A">ના, Market Munafa પરના આ તમામ સ્ટોક માર્કેટ કેલ્ક્યુલેટર અને ફંડામેન્ટલ સ્કોરકાર્ડ રોકાણકારો માટે 100% ફ્રી છે.</p>
+      </details>
+    </section>
+
+    <div class="mmt-disclaimer">
+      <strong>Disclaimer:</strong> <span data-i18n="discText">આ પેજ પરના તમામ કેલ્ક્યુલેટર અને સ્કોરકાર્ડ માત્ર શૈક્ષણિક અને અંદાજિત ગણતરી માટે છે. બ્રોકરેજ, STT અને અન્ય સરકારી ટેક્સ બ્રોકર તથા એક્સચેન્જના નિયમો મુજબ બદલાઈ શકે છે. આ કોઈ રોકાણની સલાહ નથી.</span>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <a href="/">Home</a>
+      <a href="/tools.html">Free Tools</a>
+      <a href="/about.html">About Us</a>
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/disclaimer.html">Disclaimer</a>
+    </div>
+    <div>
+      <a class="wa-foot-btn" href="https://whatsapp.com/channel/0029VbDO2ieL2ATpYUYuPN2T" rel="noopener" target="_blank">Join Official WhatsApp Channel</a>
+    </div>
+    <p style="margin-top:14px; font-size:12px;">&copy; 2026 Market Munafa. Educational Purpose Only | Not SEBI Registered.</p>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Market Munafa Free Stock Market Calculators & Tools",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "All",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+    "description": "Free Indian stock market calculators in Gujarati, English, and Hindi: Stock Average, Pivot Point, Brokerage & Tax, IPO Listing Gain, Step-Up SIP, and 100-Point Fundamental Health Scorecard."
+  }
+  </script>
+
+  <script>
+  (function() {
+    var darkBtn = document.getElementById("dark-mode-btn");
+    if (localStorage.getItem("mm_dark") === "1") {
+      document.body.classList.add("dark-mode");
+      if (darkBtn) darkBtn.textContent = "Light Mode";
+    }
+    if (darkBtn) {
+      darkBtn.addEventListener("click", function() {
+        document.body.classList.toggle("dark-mode");
+        var isDark = document.body.classList.contains("dark-mode");
+        localStorage.setItem("mm_dark", isDark ? "1" : "0");
+        darkBtn.textContent = isDark ? "Light Mode" : "Dark Mode";
+      });
+    }
+
+    var CUR_LANG = "gu";
+
+    var I18N = {
+      gu: {
+        heroTitle: "Market Munafa — Free Stock Market Tools",
+        heroSub: "શેર એવરેજ, પિવોટ પોઈન્ટ, બ્રોકરેજ, IPO GMP, SIP અને ફંડામેન્ટલ સ્કોરકાર્ડ — 100% ફ્રી",
+        langLabel: "ભાષા / Language:",
+        tabAvg: "1. Stock Average",
+        tabPivot: "2. Pivot Point",
+        tabBrk: "3. Brokerage & Tax",
+        tabIpo: "4. IPO Listing Gain",
+        tabSip: "5. SIP + Step-Up",
+        tabScore: "6. Fundamental Score",
+        avgH: "Stock Average Calculator (શેર એવરેજ કેલ્ક્યુલેટર)",
+        avgSub: "અલગ-અલગ ભાવે ખરીદેલા શેરની કુલ ક્વોન્ટિટી, નવો એવરેજ ભાવ અને હાલના ભાવ મુજબ નફો-નુકસાન જાણો.",
+        avgCmpLbl: "Current Market Price - CMP (વૈકલ્પિક - નફો/નુકસાન જોવા)",
+        avgCmpPh: "દા.ત. 460",
+        avgRowQty: "ખરીદી #{n} - Quantity (શેર)",
+        avgRowPrice: "ખરીદ ભાવ (₹)",
+        avgPhQty: "દા.ત. 50",
+        avgPhPrice: "દા.ત. 500",
+        btnAddBuy: "+ વધુ ખરીદી ઉમેરો",
+        btnCalc: "ગણતરી કરો",
+        btnReset: "રીસેટ",
+        outTotalQty: "કુલ શેર (Total Qty)",
+        outNewAvg: "નવો એવરેજ ભાવ",
+        outTotalInv: "કુલ રોકાણ",
+        outCurrPnl: "હાલનો નફો / નુકસાન",
+        pivH: "Pivot Point Calculator (ઇન્ટ્રાડે સપોર્ટ અને રેઝિસ્ટન્સ)",
+        pivSub: "અગાઉના સેશનનો High, Low અને Close ભાવ નાખતા જ Standard, Fibonacci અને Camarilla લેવલ્સ મળી જશે.",
+        pivHigh: "High Price (₹)",
+        pivLow: "Low Price (₹)",
+        pivClose: "Close Price (₹)",
+        btnLevels: "લેવલ્સ ગણો",
+        pivErr: "મહેરબાની કરીને સાચા High, Low અને Close ભાવ નાખો (High >= Low).",
+        pivColLvl: "લેવલ (Level)",
+        brkH: "Brokerage & Charges Calculator (બ્રોકરેજ અને ટેક્સ)",
+        brkSub: "NSE Equity Delivery અને Intraday ટ્રેડમાં કુલ ચાર્જ (STT, GST, Stamp Duty, SEBI) અને ચોખ્ખો નફો જાણો.",
+        brkSeg: "ટ્રેડનો પ્રકાર (Segment)",
+        brkDel: "Equity Delivery (CNC)",
+        brkIntra: "Equity Intraday (MIS)",
+        brkFee: "Brokerage per Order (₹)",
+        brkBuy: "Buy Price (₹)",
+        brkSell: "Sell Price (₹)",
+        brkQty: "Quantity (શેર)",
+        brkTurnover: "કુલ ટર્નઓવર",
+        brkTotalChg: "કુલ ટેક્સ અને ચાર્જ",
+        brkNetPnl: "ચોખ્ખો નફો / નુકસાન",
+        brkBE: "Points to Breakeven",
+        ipoH: "IPO Listing Gain & GMP Calculator",
+        ipoSub: "IPO પ્રાઈઝ બેન્ડ, લોટ સાઈઝ અને અંદાજિત GMP નાખીને લિસ્ટિંગ પ્રાઈઝ અને સંભવિત નફો ગણો.",
+        ipoPrice: "IPO Issue Price (કટ-ઓફ ભાવ ₹)",
+        ipoLotSize: "Lot Size (1 લોટમાં કુલ શેર)",
+        ipoLots: "Number of Lots (કુલ લોટ)",
+        ipoGmp: "Expected GMP (અંદાજિત પ્રીમિયમ ₹)",
+        ipoShares: "કુલ શેર",
+        ipoInv: "કુલ રોકાણ",
+        ipoListP: "અંદાજિત લિસ્ટિંગ ભાવ",
+        ipoGain: "અંદાજિત લિસ્ટિંગ ગેઈન",
+        sipH: "SIP & Step-Up Calculator (મ્યુચ્યુઅલ ફંડ SIP)",
+        sipSub: "દર મહિને SIP અને દર વર્ષે થોડો વધારો (Step-Up %) કરવાથી લાંબા ગાળે કેટલું ફંડ બને તે ગણો.",
+        sipAmt: "Monthly SIP (માસિક રોકાણ ₹)",
+        sipRate: "Expected Return (% વાર્ષિક)",
+        sipYears: "Time Period (વર્ષ)",
+        sipStep: "Annual Step-Up (% દર વર્ષે વધારો)",
+        sipInvLbl: "તમારું કુલ રોકાણ",
+        sipRetLbl: "અંદાજિત રિટર્ન (નફો)",
+        sipTotLbl: "{y} વર્ષ પછી કુલ ફંડ",
+        sipBarInv: "રોકાણ",
+        sipBarRet: "રિટર્ન",
+        scH: "Stock Fundamental Health Scorecard (100 પોઈન્ટ)",
+        scSub: "કોઈ પણ કંપનીના P/E, ROE, ROCE, દેવું અને નફાનો ગ્રોથ નાખીને તેનો ફંડામેન્ટલ હેલ્થ સ્કોર ચેક કરો.",
+        scTotalLbl: "કુલ ફંડામેન્ટલ હેલ્થ સ્કોર",
+        scGradeHigh: "STRONG FUNDAMENTALS",
+        scGradeMid: "MODERATE / BALANCED",
+        scGradeLow: "HIGH CAUTION",
+        scPeGood: "✅ <strong>વેલ્યુએશન વાજબી (20/20):</strong> Stock P/E ({pe}) ઇન્ડસ્ટ્રી P/E ({ind}) કરતા ઓછો કે સમાન છે.",
+        scPeMid: "⚠️ <strong>વેલ્યુએશન મધ્યમ (12/20):</strong> Stock P/E ({pe}) સેક્ટર સરેરાશ ({ind}) થી થોડો ઊંચો છે.",
+        scPeBad: "❌ <strong>વેલ્યુએશન મોંઘું (4/20):</strong> Stock P/E ({pe}) ઊંચો અથવા નકારાત્મક છે, સાવધાની રાખવી.",
+        scRoeGood: "✅ <strong>મજબૂત ROE (20/20):</strong> {v}% ROE શેરધારકોની મૂડી પર ઉત્તમ કમાણી દર્શાવે છે.",
+        scRoeMid: "⚠️ <strong>સંતોષકારક ROE (13/20):</strong> {v}% ROE સ્થિર કામગીરી બતાવે છે.",
+        scRoeBad: "❌ <strong>નબળો ROE (4/20):</strong> {v}% ROE પ્રમાણમાં ઓછો ગણાય.",
+        scRoceGood: "✅ <strong>મજબૂત ROCE (20/20):</strong> {v}% ROCE બિઝનેસની ઊંચી કાર્યક્ષમતા દર્શાવે છે.",
+        scRoceMid: "⚠️ <strong>સંતોષકારક ROCE (13/20):</strong> {v}% ROCE મધ્યમ ગણાય.",
+        scRoceBad: "❌ <strong>નબળો ROCE (4/20):</strong> {v}% ROCE સુધારાની જરૂર બતાવે છે.",
+        scDeGood: "✅ <strong>લગભગ દેવામુક્ત (20/20):</strong> Debt/Equity ({v}) ખૂબ જ સુરક્ષિત બેલેન્સ શીટ બતાવે છે.",
+        scDeMid: "⚠️ <strong>નિયંત્રણમાં દેવું (12/20):</strong> Debt/Equity ({v}) મેનેજેબલ સ્તરે છે.",
+        scDeBad: "❌ <strong>વધુ દેવું (3/20):</strong> Debt/Equity ({v}) ઊંચું હોવાથી વ્યાજનું જોખમ રહે છે.",
+        scPgGood: "✅ <strong>ઝડપી નફા વૃદ્ધિ (20/20):</strong> {v}% YoY પ્રોફિટ ગ્રોથ મજબૂત મોમેન્ટમ બતાવે છે.",
+        scPgMid: "⚠️ <strong>સ્થિર વૃદ્ધિ (12/20):</strong> {v}% YoY પ્રોફિટ ગ્રોથ સામાન્ય છે.",
+        scPgBad: "❌ <strong>ધીમી ગતિ / ઘટાડો (2/20):</strong> {v}% પ્રોફિટ ગ્રોથ નબળો સંકેત છે.",
+        faqTitle: "વારંવાર પૂછાતા પ્રશ્નો (FAQs)",
+        faq1Q: "Stock Average Calculator નો ઉપયોગ કેવી રીતે કરવો?",
+        faq1A: "તમે પહેલી વાર ખરીદેલા શેરની ક્વોન્ટિટી અને ભાવ નાખો, ત્યારબાદ બીજી ખરીદીની વિગતો નાખો. કેલ્ક્યુલેટર આપમેળે કુલ રોકાણ અને નવો એવરેજ ભાવ બતાવી દેશે.",
+        faq2Q: "Standard, Fibonacci અને Camarilla Pivot Points માં શું ફરક છે?",
+        faq2A: "Standard Pivot પોઈન્ટ્સ સામાન્ય સપોર્ટ-રેઝિસ્ટન્સ બતાવે છે, Fibonacci Pivot માં 38.2% અને 61.8% રેશિયો વપરાય છે, જ્યારે Camarilla લેવલ્સ ઇન્ટ્રાડે બ્રેકઆઉટ અને રિવર્સલ ટ્રેક કરવા માટે વધુ વપરાય છે.",
+        faq3Q: "શું આ બધા ટૂલ્સ વાપરવા માટે કોઈ ચાર્જ છે?",
+        faq3A: "ના, Market Munafa પરના આ તમામ સ્ટોક માર્કેટ કેલ્ક્યુલેટર અને ફંડામેન્ટલ સ્કોરકાર્ડ રોકાણકારો માટે 100% ફ્રી છે.",
+        discText: "આ પેજ પરના તમામ કેલ્ક્યુલેટર અને સ્કોરકાર્ડ માત્ર શૈક્ષણિક અને અંદાજિત ગણતરી માટે છે. બ્રોકરેજ, STT અને અન્ય સરકારી ટેક્સ બ્રોકર તથા એક્સચેન્જના નિયમો મુજબ બદલાઈ શકે છે. આ કોઈ રોકાણની સલાહ નથી."
+      },
+      en: {
+        heroTitle: "Market Munafa — Free Stock Market Tools",
+        heroSub: "Stock Average, Pivot Points, Brokerage, IPO GMP, Step-Up SIP & Fundamental Scorecard — 100% Free",
+        langLabel: "Language:",
+        tabAvg: "1. Stock Average",
+        tabPivot: "2. Pivot Point",
+        tabBrk: "3. Brokerage & Tax",
+        tabIpo: "4. IPO Listing Gain",
+        tabSip: "5. SIP + Step-Up",
+        tabScore: "6. Fundamental Score",
+        avgH: "Stock Average Calculator",
+        avgSub: "Calculate your new average buy price, total shares, invested amount, and live P&L across multiple stock purchases.",
+        avgCmpLbl: "Current Market Price - CMP (Optional for P&L)",
+        avgCmpPh: "e.g. 460",
+        avgRowQty: "Purchase #{n} - Quantity",
+        avgRowPrice: "Buy Price (₹)",
+        avgPhQty: "e.g. 50",
+        avgPhPrice: "e.g. 500",
+        btnAddBuy: "+ Add Purchase",
+        btnCalc: "Calculate",
+        btnReset: "Reset",
+        outTotalQty: "Total Shares",
+        outNewAvg: "New Average Price",
+        outTotalInv: "Total Invested",
+        outCurrPnl: "Current Profit / Loss",
+        pivH: "Pivot Point Calculator (Intraday Support & Resistance)",
+        pivSub: "Enter previous session High, Low, and Close to calculate Standard, Fibonacci, and Camarilla levels instantly.",
+        pivHigh: "High Price (₹)",
+        pivLow: "Low Price (₹)",
+        pivClose: "Close Price (₹)",
+        btnLevels: "Calculate Levels",
+        pivErr: "Please enter valid High, Low, and Close prices (High >= Low).",
+        pivColLvl: "Level",
+        brkH: "Brokerage & Charges Calculator (NSE Equity)",
+        brkSub: "Estimate exact brokerage, STT, GST, Stamp Duty, SEBI charges, breakeven points, and net profit for Delivery & Intraday.",
+        brkSeg: "Trade Segment",
+        brkDel: "Equity Delivery (CNC)",
+        brkIntra: "Equity Intraday (MIS)",
+        brkFee: "Brokerage per Order (₹)",
+        brkBuy: "Buy Price (₹)",
+        brkSell: "Sell Price (₹)",
+        brkQty: "Quantity (Shares)",
+        brkTurnover: "Total Turnover",
+        brkTotalChg: "Total Tax & Charges",
+        brkNetPnl: "Net Profit / Loss",
+        brkBE: "Points to Breakeven",
+        ipoH: "IPO Listing Gain & GMP Calculator",
+        ipoSub: "Enter IPO cut-off price, lot size, number of lots, and expected GMP to estimate listing price and potential profit.",
+        ipoPrice: "IPO Issue Price (₹)",
+        ipoLotSize: "Lot Size (Shares per Lot)",
+        ipoLots: "Number of Lots",
+        ipoGmp: "Expected GMP (₹ per Share)",
+        ipoShares: "Total Shares",
+        ipoInv: "Total Investment",
+        ipoListP: "Estimated Listing Price",
+        ipoGain: "Estimated Listing Gain",
+        sipH: "SIP & Step-Up Calculator (Mutual Funds)",
+        sipSub: "Calculate long-term wealth creation with monthly SIP and an optional annual Step-Up percentage.",
+        sipAmt: "Monthly SIP Amount (₹)",
+        sipRate: "Expected Annual Return (%)",
+        sipYears: "Time Period (Years)",
+        sipStep: "Annual Step-Up (%)",
+        sipInvLbl: "Total Invested",
+        sipRetLbl: "Estimated Returns",
+        sipTotLbl: "Total Corpus after {y} Years",
+        sipBarInv: "Invested",
+        sipBarRet: "Returns",
+        scH: "Stock Fundamental Health Scorecard (100 Points)",
+        scSub: "Enter any company's P/E, Industry P/E, ROE, ROCE, Debt-to-Equity, and Profit Growth for an instant health score.",
+        scTotalLbl: "Overall Fundamental Health Score",
+        scGradeHigh: "STRONG FUNDAMENTALS",
+        scGradeMid: "MODERATE / BALANCED",
+        scGradeLow: "HIGH CAUTION",
+        scPeGood: "✅ <strong>Reasonable Valuation (20/20):</strong> Stock P/E ({pe}) is below or equal to Industry P/E ({ind}).",
+        scPeMid: "⚠️ <strong>Moderate Valuation (12/20):</strong> Stock P/E ({pe}) trades slightly above Industry P/E ({ind}).",
+        scPeBad: "❌ <strong>Expensive Valuation (4/20):</strong> Stock P/E ({pe}) is significantly above peers or negative.",
+        scRoeGood: "✅ <strong>Strong ROE (20/20):</strong> {v}% ROE reflects strong profitability on shareholder equity.",
+        scRoeMid: "⚠️ <strong>Satisfactory ROE (13/20):</strong> {v}% ROE shows steady capital returns.",
+        scRoeBad: "❌ <strong>Weak ROE (4/20):</strong> {v}% ROE is on the lower side.",
+        scRoceGood: "✅ <strong>Strong ROCE (20/20):</strong> {v}% ROCE highlights strong operational efficiency.",
+        scRoceMid: "⚠️ <strong>Moderate ROCE (13/20):</strong> {v}% ROCE indicates average capital efficiency.",
+        scRoceBad: "❌ <strong>Low ROCE (4/20):</strong> {v}% ROCE suggests room for operational improvement.",
+        scDeGood: "✅ <strong>Virtually Debt-Free (20/20):</strong> Debt/Equity ({v}) signals a resilient balance sheet.",
+        scDeMid: "⚠️ <strong>Manageable Debt (12/20):</strong> Debt/Equity ({v}) is within reasonable limits.",
+        scDeBad: "❌ <strong>High Leverage (3/20):</strong> Debt/Equity ({v}) carries higher interest burden risk.",
+        scPgGood: "✅ <strong>Strong Profit Growth (20/20):</strong> {v}% YoY profit growth reflects healthy momentum.",
+        scPgMid: "⚠️ <strong>Steady Growth (12/20):</strong> {v}% YoY profit growth is moderate.",
+        scPgBad: "❌ <strong>Slowdown / Decline (2/20):</strong> {v}% YoY profit growth is weak.",
+        faqTitle: "Frequently Asked Questions (FAQs)",
+        faq1Q: "How do I use the Stock Average Calculator?",
+        faq1A: "Enter the share quantity and buy price of your first purchase, then add subsequent purchase details. The calculator automatically computes total invested capital and your new average price.",
+        faq2Q: "What is the difference between Standard, Fibonacci, and Camarilla Pivot Points?",
+        faq2A: "Standard Pivots provide classic support and resistance levels, Fibonacci Pivots apply 38.2% and 61.8% retracement ratios, and Camarilla levels are widely tracked for intraday breakouts and reversals.",
+        faq3Q: "Are these stock market tools completely free to use?",
+        faq3A: "Yes, every calculator and scorecard on Market Munafa is 100% free with no login or subscription required.",
+        discText: "All calculators and scorecards on this page are for educational and estimation purposes only. Brokerage, STT, and statutory levies vary by broker and exchange rules. This is not investment advice."
+      },
+      hi: {
+        heroTitle: "Market Munafa — Free Stock Market Tools",
+        heroSub: "शेयर एवरेज, पिवट पॉइंट, ब्रोकरेज, IPO GMP, SIP और फंडामेंटल स्कोरकार्ड — 100% फ्री",
+        langLabel: "भाषा / Language:",
+        tabAvg: "1. Stock Average",
+        tabPivot: "2. Pivot Point",
+        tabBrk: "3. Brokerage & Tax",
+        tabIpo: "4. IPO Listing Gain",
+        tabSip: "5. SIP + Step-Up",
+        tabScore: "6. Fundamental Score",
+        avgH: "Stock Average Calculator (शेयर एवरेज कैलकुलेटर)",
+        avgSub: "अलग-अलग कीमत पर खरीदे गए शेयरों की कुल संख्या, नया एवरेज प्राइस और मौजूदा भाव के हिसाब से मुनाफा-नुकसान जानें।",
+        avgCmpLbl: "Current Market Price - CMP (वैकल्पिक - मुनाफा/नुकसान देखने के लिए)",
+        avgCmpPh: "जैसे 460",
+        avgRowQty: "खरीदारी #{n} - Quantity (शेयर)",
+        avgRowPrice: "खरीद भाव (₹)",
+        avgPhQty: "जैसे 50",
+        avgPhPrice: "जैसे 500",
+        btnAddBuy: "+ और खरीदारी जोड़ें",
+        btnCalc: "गणना करें",
+        btnReset: "रीसेट",
+        outTotalQty: "कुल शेयर (Total Qty)",
+        outNewAvg: "नया एवरेज प्राइस",
+        outTotalInv: "कुल निवेश",
+        outCurrPnl: "मौजूदा मुनाफा / नुकसान",
+        pivH: "Pivot Point Calculator (इंट्राडे सपोर्ट और रेजिस्टेंस)",
+        pivSub: "पिछले सेशन का High, Low और Close डालते ही Standard, Fibonacci और Camarilla लेवल्स मिल जाएंगे।",
+        pivHigh: "High Price (₹)",
+        pivLow: "Low Price (₹)",
+        pivClose: "Close Price (₹)",
+        btnLevels: "लेवल्स निकालें",
+        pivErr: "कृपया सही High, Low और Close भाव डालें (High >= Low)।",
+        pivColLvl: "लेवल (Level)",
+        brkH: "Brokerage & Charges Calculator (ब्रोकरेज और टैक्स)",
+        brkSub: "NSE Equity Delivery और Intraday ट्रेड में कुल चार्ज (STT, GST, Stamp Duty, SEBI) और शुद्ध मुनाफा जानें।",
+        brkSeg: "ट्रेड का प्रकार (Segment)",
+        brkDel: "Equity Delivery (CNC)",
+        brkIntra: "Equity Intraday (MIS)",
+        brkFee: "Brokerage per Order (₹)",
+        brkBuy: "Buy Price (₹)",
+        brkSell: "Sell Price (₹)",
+        brkQty: "Quantity (शेयर)",
+        brkTurnover: "कुल टर्नओवर",
+        brkTotalChg: "कुल टैक्स और चार्ज",
+        brkNetPnl: "शुद्ध मुनाफा / नुकसान",
+        brkBE: "Points to Breakeven",
+        ipoH: "IPO Listing Gain & GMP Calculator",
+        ipoSub: "IPO इश्यू प्राइस, लॉट साइज और अनुमानित GMP डालकर लिस्टिंग प्राइस और संभावित मुनाफा जानें।",
+        ipoPrice: "IPO Issue Price (कट-ऑफ भाव ₹)",
+        ipoLotSize: "Lot Size (1 लॉट में कुल शेयर)",
+        ipoLots: "Number of Lots (कुल लॉट)",
+        ipoGmp: "Expected GMP (अनुमानित प्रीमियम ₹)",
+        ipoShares: "कुल शेयर",
+        ipoInv: "कुल निवेश",
+        ipoListP: "अनुमानित लिस्टिंग भाव",
+        ipoGain: "अनुमानित लिस्टिंग गेन",
+        sipH: "SIP & Step-Up Calculator (म्यूचुअल फंड SIP)",
+        sipSub: "मासिक SIP और सालाना Step-Up (%) जोड़कर लंबे समय में बनने वाला कुल फंड कैलकुलेट करें।",
+        sipAmt: "Monthly SIP (मासिक निवेश ₹)",
+        sipRate: "Expected Return (% सालाना)",
+        sipYears: "Time Period (वर्ष)",
+        sipStep: "Annual Step-Up (% सालाना बढ़ोतरी)",
+        sipInvLbl: "आपका कुल निवेश",
+        sipRetLbl: "अनुमानित रिटर्न (मुनाफा)",
+        sipTotLbl: "{y} साल बाद कुल फंड",
+        sipBarInv: "निवेश",
+        sipBarRet: "रिटर्न",
+        scH: "Stock Fundamental Health Scorecard (100 पॉइंट)",
+        scSub: "किसी भी कंपनी के P/E, ROE, ROCE, कर्ज और मुनाफा ग्रोथ डालकर उसका फंडामेंटल हेल्थ स्कोर चेक करें।",
+        scTotalLbl: "कुल फंडामेंटल हेल्थ स्कोर",
+        scGradeHigh: "STRONG FUNDAMENTALS",
+        scGradeMid: "MODERATE / BALANCED",
+        scGradeLow: "HIGH CAUTION",
+        scPeGood: "✅ <strong>वाजिब वैल्यूएशन (20/20):</strong> Stock P/E ({pe}) इंडस्ट्री P/E ({ind}) से कम या बराबर है।",
+        scPeMid: "⚠️ <strong>मध्यम वैल्यूएशन (12/20):</strong> Stock P/E ({pe}) सेक्टर औसत ({ind}) से थोड़ा ऊपर है।",
+        scPeBad: "❌ <strong>महंगा वैल्यूएशन (4/20):</strong> Stock P/E ({pe}) काफी अधिक या नेगेटिव है, सावधानी रखें।",
+        scRoeGood: "✅ <strong>मजबूत ROE (20/20):</strong> {v}% ROE शेयरधारकों की पूंजी पर बेहतरीन कमाई दर्शाता है।",
+        scRoeMid: "⚠️ <strong>संतोषजनक ROE (13/20):</strong> {v}% ROE स्थिर प्रदर्शन दिखाता है।",
+        scRoeBad: "❌ <strong>कमजोर ROE (4/20):</strong> {v}% ROE अपेक्षाकृत कम है।",
+        scRoceGood: "✅ <strong>मजबूत ROCE (20/20):</strong> {v}% ROCE बेहतर बिजनेस एफिशिएंसी दिखाता है।",
+        scRoceMid: "⚠️ <strong>संतोषजनक ROCE (13/20):</strong> {v}% ROCE औसत स्तर पर है।",
+        scRoceBad: "❌ <strong>कमजोर ROCE (4/20):</strong> {v}% ROCE में सुधार की गुंजाइश है।",
+        scDeGood: "✅ <strong>लगभग कर्जमुक्त (20/20):</strong> Debt/Equity ({v}) मजबूत बैलेंस शीट दर्शाता है।",
+        scDeMid: "⚠️ <strong>नियंत्रित कर्ज (12/20):</strong> Debt/Equity ({v}) संभलने योग्य स्तर पर है।",
+        scDeBad: "❌ <strong>अधिक कर्ज (3/20):</strong> Debt/Equity ({v}) अधिक होने से ब्याज का जोखिम बढ़ता है।",
+        scPgGood: "✅ <strong>तेज मुनाफा ग्रोथ (20/20):</strong> {v}% YoY प्रॉफिट ग्रोथ मजबूत मोमेंटम दिखाती है।",
+        scPgMid: "⚠️ <strong>स्थिर ग्रोथ (12/20):</strong> {v}% YoY प्रॉफिट ग्रोथ सामान्य है।",
+        scPgBad: "❌ <strong>सुस्त ग्रोथ / गिरावट (2/20):</strong> {v}% प्रॉफिट ग्रोथ कमजोर संकेत है।",
+        faqTitle: "अक्सर पूछे जाने वाले प्रश्न (FAQs)",
+        faq1Q: "Stock Average Calculator का उपयोग कैसे करें?",
+        faq1A: "पहली खरीदारी के शेयर और भाव डालें, फिर अगली खरीदारी की जानकारी जोड़ें। कैलकुलेटर अपने आप कुल निवेश और नया एवरेज भाव दिखा देगा।",
+        faq2Q: "Standard, Fibonacci और Camarilla Pivot Points में क्या अंतर है?",
+        faq2A: "Standard Pivot सामान्य सपोर्ट-रेजिस्टेंस बताता है, Fibonacci Pivot में 38.2% और 61.8% रेशियो लगते हैं, जबकि Camarilla लेवल्स इंट्राडे ब्रेकआउट और रिवर्सल ट्रैक करने के लिए अधिक उपयोग होते हैं।",
+        faq3Q: "क्या इन सभी टूल्स के लिए कोई शुल्क लगता है?",
+        faq3A: "नहीं, Market Munafa पर मौजूद सभी स्टॉक मार्केट कैलकुलेटर और फंडामेंटल स्कोरकार्ड निवेशकों के लिए 100% फ्री हैं।",
+        discText: "इस पेज पर दिए गए सभी कैलकुलेटर और स्कोरकार्ड केवल शैक्षणिक और अनुमानित गणना के लिए हैं। ब्रोकरेज, STT और सरकारी शुल्क ब्रोकर व एक्सचेंज के नियमों के अनुसार बदल सकते हैं। यह कोई निवेश सलाह नहीं है।"
+      }
+    };
+
+    function t(key) {
+      return (I18N[CUR_LANG] && I18N[CUR_LANG][key]) || I18N.gu[key] || key;
+    }
+    function fmtINR(num) {
+      if (!isFinite(num)) return "₹0";
+      var sign = num < 0 ? "-" : "";
+      return sign + "₹" + Math.abs(num).toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+    function fmtIntINR(num) {
+      if (!isFinite(num)) return "₹0";
+      var sign = num < 0 ? "-" : "";
+      return sign + "₹" + Math.round(Math.abs(num)).toLocaleString("en-IN");
+    }
+    function val(id) {
+      var el = document.getElementById(id);
+      return el ? (parseFloat(el.value) || 0) : 0;
+    }
+
+    function refreshAvgRowLabels() {
+      var rows = document.querySelectorAll("#mmt-avg-rows .mmt-buy-row");
+      for (var i = 0; i < rows.length; i++) {
+        var qLbl = rows[i].querySelector(".avg-q-lbl");
+        var pLbl = rows[i].querySelector(".avg-p-lbl");
+        var qIn = rows[i].querySelector(".avg-q");
+        var pIn = rows[i].querySelector(".avg-p");
+        if (qLbl) qLbl.textContent = t("avgRowQty").replace("{n}", i + 1);
+        if (pLbl) pLbl.textContent = t("avgRowPrice");
+        if (qIn) qIn.placeholder = t("avgPhQty");
+        if (pIn) pIn.placeholder = t("avgPhPrice");
+      }
+    }
+
+    window.mmSetToolLang = function(lang, btn) {
+      if (!I18N[lang]) return;
+      CUR_LANG = lang;
+      document.querySelectorAll("#mm-tools-app .mmt-lbtn").forEach(function(b) { b.classList.remove("active"); });
+      if (btn) btn.classList.add("active");
+
+      document.querySelectorAll("#mm-tools-app [data-i18n]").forEach(function(el) {
+        var k = el.getAttribute("data-i18n");
+        if (I18N[lang][k] !== undefined) el.textContent = I18N[lang][k];
+      });
+      document.querySelectorAll("#mm-tools-app [data-i18n-ph]").forEach(function(el) {
+        var k = el.getAttribute("data-i18n-ph");
+        if (I18N[lang][k] !== undefined) el.placeholder = I18N[lang][k];
+      });
+
+      refreshAvgRowLabels();
+      mmCalcAvg();
+      mmCalcPivot();
+      mmCalcBrk();
+      mmCalcIpo();
+      mmCalcSip();
+      mmCalcScore();
+    };
+
+    window.mmOpenTool = function(name, btn) {
+      document.querySelectorAll("#mm-tools-app .mmt-panel").forEach(function(p) { p.classList.remove("active"); });
+      document.querySelectorAll("#mm-tools-app .mmt-tab-btn").forEach(function(b) { b.classList.remove("active"); });
+      var target = document.getElementById("mmt-panel-" + name);
+      if (target) target.classList.add("active");
+      if (btn) {
+        btn.classList.add("active");
+      } else {
+        var tabBtn = document.querySelector('#mm-tools-app .mmt-tab-btn[data-tab="' + name + '"]');
+        if (tabBtn) tabBtn.classList.add("active");
+      }
+    };
+
+    /* 1. STOCK AVERAGE */
+    window.mmAddAvgRow = function(defaultQty, defaultPrice) {
+      var box = document.getElementById("mmt-avg-rows");
+      var row = document.createElement("div");
+      row.className = "mmt-buy-row";
+      row.innerHTML =
+        '<div class="mmt-field"><label class="avg-q-lbl"></label>' +
+        '<input type="number" class="avg-q" value="' + (defaultQty || "") + '" step="1" oninput="mmCalcAvg()" /></div>' +
+        '<div class="mmt-field"><label class="avg-p-lbl"></label>' +
+        '<input type="number" class="avg-p" value="' + (defaultPrice || "") + '" step="any" oninput="mmCalcAvg()" /></div>' +
+        '<button type="button" class="mmt-del-btn" onclick="this.parentElement.remove(); mmAfterDelAvg();">✕</button>';
+      box.appendChild(row);
+      refreshAvgRowLabels();
+      mmCalcAvg();
+    };
+
+    window.mmAfterDelAvg = function() {
+      refreshAvgRowLabels();
+      mmCalcAvg();
+    };
+
+    window.mmResetAvg = function() {
+      document.getElementById("mmt-avg-rows").innerHTML = "";
+      document.getElementById("avg-cmp").value = "";
+      mmAddAvgRow(50, 500);
+      mmAddAvgRow(50, 420);
+    };
+
+    window.mmCalcAvg = function() {
+      var qs = document.querySelectorAll("#mmt-avg-rows .avg-q");
+      var ps = document.querySelectorAll("#mmt-avg-rows .avg-p");
+      var totalQty = 0, totalInv = 0;
+      for (var i = 0; i < qs.length; i++) {
+        var q = parseFloat(qs[i].value) || 0;
+        var p = parseFloat(ps[i].value) || 0;
+        if (q > 0 && p > 0) {
+          totalQty += q;
+          totalInv += q * p;
+        }
+      }
+      var avg = totalQty > 0 ? (totalInv / totalQty) : 0;
+      var cmp = val("avg-cmp");
+      var html =
+        '<div class="mmt-stat"><div class="mmt-stat-label">' + t("outTotalQty") + '</div><div class="mmt-stat-val">' + totalQty.toLocaleString("en-IN") + '</div></div>' +
+        '<div class="mmt-stat highlight"><div class="mmt-stat-label">' + t("outNewAvg") + '</div><div class="mmt-stat-val mmt-green">' + fmtINR(avg) + '</div></div>' +
+        '<div class="mmt-stat"><div class="mmt-stat-label">' + t("outTotalInv") + '</div><div class="mmt-stat-val">' + fmtINR(totalInv) + '</div></div>';
+      if (cmp > 0 && totalQty > 0) {
+        var pnl = (cmp * totalQty) - totalInv;
+        var pct = totalInv > 0 ? (pnl / totalInv) * 100 : 0;
+        var cls = pnl >= 0 ? "mmt-green" : "mmt-red";
+        html += '<div class="mmt-stat"><div class="mmt-stat-label">' + t("outCurrPnl") + '</div><div class="mmt-stat-val ' + cls + '">' + fmtINR(pnl) + ' (' + (pct >= 0 ? "+" : "") + pct.toFixed(2) + '%)</div></div>';
+      }
+      document.getElementById("avg-output").innerHTML = html;
+    };
+
+    /* 2. PIVOT POINT */
+    window.mmCalcPivot = function() {
+      var h = val("piv-h"), l = val("piv-l"), c = val("piv-c");
+      var out = document.getElementById("pivot-output");
+      if (h <= 0 || l <= 0 || c <= 0 || h < l) {
+        out.innerHTML = '<p style="color:#dc2626; font-weight:700;">' + t("pivErr") + '</p>';
+        return;
+      }
+      var range = h - l;
+      var pp = (h + l + c) / 3;
+      var sR1 = 2 * pp - l, sS1 = 2 * pp - h;
+      var sR2 = pp + range, sS2 = pp - range;
+      var sR3 = h + 2 * (pp - l), sS3 = l - 2 * (h - pp);
+
+      var fR1 = pp + 0.382 * range, fS1 = pp - 0.382 * range;
+      var fR2 = pp + 0.618 * range, fS2 = pp - 0.618 * range;
+      var fR3 = pp + 1.000 * range, fS3 = pp - 1.000 * range;
+
+      var cR3 = c + range * 1.1 / 2, cR2 = c + range * 1.1 / 4, cR1 = c + range * 1.1 / 6;
+      var cS1 = c - range * 1.1 / 6, cS2 = c - range * 1.1 / 4, cS3 = c - range * 1.1 / 2;
+
+      out.innerHTML =
+        '<table class="mmt-table">' +
+        '<thead><tr><th>' + t("pivColLvl") + '</th><th>Standard Pivot</th><th>Fibonacci Pivot</th><th>Camarilla Pivot</th></tr></thead>' +
+        '<tbody>' +
+        '<tr><td><strong>Resistance 3 (R3 / H4)</strong></td><td class="mmt-green"><strong>' + fmtINR(sR3) + '</strong></td><td class="mmt-green">' + fmtINR(fR3) + '</td><td class="mmt-green">' + fmtINR(cR3) + '</td></tr>' +
+        '<tr><td><strong>Resistance 2 (R2 / H3)</strong></td><td class="mmt-green"><strong>' + fmtINR(sR2) + '</strong></td><td class="mmt-green">' + fmtINR(fR2) + '</td><td class="mmt-green">' + fmtINR(cR2) + '</td></tr>' +
+        '<tr><td><strong>Resistance 1 (R1 / H2)</strong></td><td class="mmt-green"><strong>' + fmtINR(sR1) + '</strong></td><td class="mmt-green">' + fmtINR(fR1) + '</td><td class="mmt-green">' + fmtINR(cR1) + '</td></tr>' +
+        '<tr><td><strong>Central Pivot (PP)</strong></td><td class="mmt-blue"><strong>' + fmtINR(pp) + '</strong></td><td class="mmt-blue"><strong>' + fmtINR(pp) + '</strong></td><td class="mmt-blue"><strong>' + fmtINR(pp) + '</strong></td></tr>' +
+        '<tr><td><strong>Support 1 (S1 / L2)</strong></td><td class="mmt-red"><strong>' + fmtINR(sS1) + '</strong></td><td class="mmt-red">' + fmtINR(fS1) + '</td><td class="mmt-red">' + fmtINR(cS1) + '</td></tr>' +
+        '<tr><td><strong>Support 2 (S2 / L3)</strong></td><td class="mmt-red"><strong>' + fmtINR(sS2) + '</strong></td><td class="mmt-red">' + fmtINR(fS2) + '</td><td class="mmt-red">' + fmtINR(cS2) + '</td></tr>' +
+        '<tr><td><strong>Support 3 (S3 / L4)</strong></td><td class="mmt-red"><strong>' + fmtINR(sS3) + '</strong></td><td class="mmt-red">' + fmtINR(fS3) + '</td><td class="mmt-red">' + fmtINR(cS3) + '</td></tr>' +
+        '</tbody></table>';
+    };
+
+    /* 3. BROKERAGE CALCULATOR */
+    window.mmOnBrkTypeChange = function() {
+      var type = document.getElementById("brk-type").value;
+      document.getElementById("brk-fee").value = (type === "intraday") ? 20 : 0;
+      mmCalcBrk();
+    };
+
+    window.mmCalcBrk = function() {
+      var type = document.getElementById("brk-type").value;
+      var bp = val("brk-buy"), sp = val("brk-sell"), qty = val("brk-qty"), fee = val("brk-fee");
+      var buyVal = bp * qty, sellVal = sp * qty, turnover = buyVal + sellVal;
+      var grossPnl = sellVal - buyVal;
+
+      var brokerage = (type === "intraday")
+        ? (Math.min(fee, buyVal * 0.0003) + Math.min(fee, sellVal * 0.0003))
+        : (fee * 2);
+
+      var stt = (type === "delivery") ? (turnover * 0.001) : (sellVal * 0.00025);
+      var exch = turnover * 0.0000297;
+      var sebi = turnover * 0.000001;
+      var stamp = (type === "delivery") ? (buyVal * 0.00015) : (buyVal * 0.00003);
+      var gst = (brokerage + exch + sebi) * 0.18;
+      var totalChg = brokerage + stt + exch + sebi + stamp + gst;
+      var netPnl = grossPnl - totalChg;
+      var breakeven = qty > 0 ? (totalChg / qty) : 0;
+      var pnlCls = netPnl >= 0 ? "mmt-green" : "mmt-red";
+
+      document.getElementById("brk-output").innerHTML =
+        '<div class="mmt-result-grid">' +
+          '<div class="mmt-stat"><div class="mmt-stat-label">' + t("brkTurnover") + '</div><div class="mmt-stat-val">' + fmtINR(turnover) + '</div></div>' +
+          '<div class="mmt-stat"><div class="mmt-stat-label">' + t("brkTotalChg") + '</div><div class="mmt-stat-val mmt-red">' + fmtINR(totalChg) + '</div></div>' +
+          '<div class="mmt-stat highlight"><div class="mmt-stat-label">' + t("brkNetPnl") + '</div><div class="mmt-stat-val ' + pnlCls + '">' + fmtINR(netPnl) + '</div></div>' +
+          '<div class="mmt-stat"><div class="mmt-stat-label">' + t("brkBE") + '</div><div class="mmt-stat-val mmt-blue">' + fmtINR(breakeven) + '</div></div>' +
+        '</div>' +
+        '<div class="mmt-table-wrap"><table class="mmt-table">' +
+          '<tr><td>Brokerage</td><td style="text-align:right;">' + fmtINR(brokerage) + '</td></tr>' +
+          '<tr><td>STT (Securities Transaction Tax)</td><td style="text-align:right;">' + fmtINR(stt) + '</td></tr>' +
+          '<tr><td>NSE Transaction + SEBI Charges</td><td style="text-align:right;">' + fmtINR(exch + sebi) + '</td></tr>' +
+          '<tr><td>Stamp Duty</td><td style="text-align:right;">' + fmtINR(stamp) + '</td></tr>' +
+          '<tr><td>GST (18%)</td><td style="text-align:right;">' + fmtINR(gst) + '</td></tr>' +
+        '</table></div>';
+    };
+
+    /* 4. IPO LISTING GAIN */
+    window.mmCalcIpo = function() {
+      var price = val("ipo-price"), lotSize = val("ipo-lotsize"), lots = Math.max(1, val("ipo-lots")), gmp = val("ipo-gmp");
+      var totalShares = lotSize * lots;
+      var totalInv = price * totalShares;
+      var listPrice = price + gmp;
+      var estProfit = gmp * totalShares;
+      var retPct = price > 0 ? (gmp / price) * 100 : 0;
+      var cls = estProfit >= 0 ? "mmt-green" : "mmt-red";
+      var cat = totalInv > 200000 ? "HNI / NII" : "Retail";
+
+      document.getElementById("ipo-output").innerHTML =
+        '<div class="mmt-stat"><div class="mmt-stat-label">' + t("ipoShares") + ' (' + cat + ')</div><div class="mmt-stat-val">' + totalShares.toLocaleString("en-IN") + '</div></div>' +
+        '<div class="mmt-stat"><div class="mmt-stat-label">' + t("ipoInv") + '</div><div class="mmt-stat-val">' + fmtIntINR(totalInv) + '</div></div>' +
+        '<div class="mmt-stat"><div class="mmt-stat-label">' + t("ipoListP") + '</div><div class="mmt-stat-val mmt-blue">' + fmtINR(listPrice) + '</div></div>' +
+        '<div class="mmt-stat highlight"><div class="mmt-stat-label">' + t("ipoGain") + '</div><div class="mmt-stat-val ' + cls + '">' + fmtIntINR(estProfit) + ' (' + (retPct >= 0 ? "+" : "") + retPct.toFixed(1) + '%)</div></div>';
+    };
+
+    /* 5. SIP + STEP-UP */
+    window.mmCalcSip = function() {
+      var sip = val("sip-amt"), rate = val("sip-rate"), years = Math.min(40, Math.max(1, val("sip-years"))), step = Math.max(0, val("sip-step"));
+      var mRate = (rate / 100) / 12;
+      var invested = 0, fv = 0, currSip = sip;
+      for (var y = 1; y <= years; y++) {
+        for (var m = 1; m <= 12; m++) {
+          invested += currSip;
+          fv = (fv + currSip) * (1 + mRate);
+        }
+        currSip = currSip * (1 + step / 100);
+      }
+      var returns = fv - invested;
+      var invPct = fv > 0 ? (invested / fv) * 100 : 50;
+      var retPct = 100 - invPct;
+
+      document.getElementById("sip-output").innerHTML =
+        '<div class="mmt-result-grid">' +
+          '<div class="mmt-stat"><div class="mmt-stat-label">' + t("sipInvLbl") + '</div><div class="mmt-stat-val mmt-blue">' + fmtIntINR(invested) + '</div></div>' +
+          '<div class="mmt-stat"><div class="mmt-stat-label">' + t("sipRetLbl") + '</div><div class="mmt-stat-val mmt-green">' + fmtIntINR(returns) + '</div></div>' +
+          '<div class="mmt-stat highlight"><div class="mmt-stat-label">' + t("sipTotLbl").replace("{y}", years) + '</div><div class="mmt-stat-val">' + fmtIntINR(fv) + '</div></div>' +
+        '</div>' +
+        '<div class="mmt-bar-wrap">' +
+          '<div class="mmt-bar-inv" style="width:' + invPct.toFixed(1) + '%;"></div>' +
+          '<div class="mmt-bar-ret" style="width:' + retPct.toFixed(1) + '%;"></div>' +
+        '</div>' +
+        '<div style="display:flex; justify-content:space-between; font-size:12.5px; color:var(--text-muted);">' +
+          '<span>🟦 ' + t("sipBarInv") + ': ' + invPct.toFixed(1) + '%</span>' +
+          '<span>🟩 ' + t("sipBarRet") + ': ' + retPct.toFixed(1) + '%</span>' +
+        '</div>';
+    };
+
+    /* 6. STOCK FUNDAMENTAL SCORECARD */
+    window.mmCalcScore = function() {
+      var pe = val("sc-pe"), indPe = val("sc-indpe"), roe = val("sc-roe"), roce = val("sc-roce"), de = val("sc-de"), pg = val("sc-pg");
+      var score = 0, checks = [];
+
+      if (pe > 0 && indPe > 0 && pe <= indPe) {
+        score += 20;
+        checks.push(t("scPeGood").replace("{pe}", pe).replace("{ind}", indPe));
+      } else if (pe > 0 && indPe > 0 && pe <= indPe * 1.25) {
+        score += 12;
+        checks.push(t("scPeMid").replace("{pe}", pe).replace("{ind}", indPe));
+      } else {
+        score += 4;
+        checks.push(t("scPeBad").replace("{pe}", pe).replace("{ind}", indPe));
+      }
+
+      if (roe >= 18) { score += 20; checks.push(t("scRoeGood").replace("{v}", roe)); }
+      else if (roe >= 12) { score += 13; checks.push(t("scRoeMid").replace("{v}", roe)); }
+      else { score += 4; checks.push(t("scRoeBad").replace("{v}", roe)); }
+
+      if (roce >= 18) { score += 20; checks.push(t("scRoceGood").replace("{v}", roce)); }
+      else if (roce >= 12) { score += 13; checks.push(t("scRoceMid").replace("{v}", roce)); }
+      else { score += 4; checks.push(t("scRoceBad").replace("{v}", roce)); }
+
+      if (de <= 0.25) { score += 20; checks.push(t("scDeGood").replace("{v}", de)); }
+      else if (de <= 0.8) { score += 12; checks.push(t("scDeMid").replace("{v}", de)); }
+      else { score += 3; checks.push(t("scDeBad").replace("{v}", de)); }
+
+      if (pg >= 15) { score += 20; checks.push(t("scPgGood").replace("{v}", pg)); }
+      else if (pg >= 5) { score += 12; checks.push(t("scPgMid").replace("{v}", pg)); }
+      else { score += 2; checks.push(t("scPgBad").replace("{v}", pg)); }
+
+      var grade = score >= 78 ? t("scGradeHigh") : (score >= 52 ? t("scGradeMid") : t("scGradeLow"));
+      var bg = score >= 78 ? "#dcfce7" : (score >= 52 ? "#fef9c3" : "#fee2e2");
+      var col = score >= 78 ? "#166534" : (score >= 52 ? "#854d0e" : "#991b1b");
+
+      document.getElementById("score-output").innerHTML =
+        '<div style="text-align:center; background:var(--bg-subtle); border:1px solid var(--border-color); border-radius:12px; padding:16px; margin-top:12px;">' +
+          '<div style="font-size:13.5px; color:var(--text-muted); font-weight:700;">' + t("scTotalLbl") + '</div>' +
+          '<div style="font-size:38px; font-weight:900; color:var(--text-heading); line-height:1.2;">' + score + ' / 100</div>' +
+          '<span class="mmt-score-badge" style="background:' + bg + '; color:' + col + ';">' + grade + '</span>' +
+        '</div>' +
+        '<ul class="mmt-check-list">' + checks.map(function(c) { return "<li>" + c + "</li>"; }).join("") + '</ul>';
+    };
+
+    mmResetAvg();
+    mmCalcPivot();
+    mmCalcBrk();
+    mmCalcIpo();
+    mmCalcSip();
+    mmCalcScore();
+
+    var hashTab = (window.location.hash || "").replace("#", "");
+    if (["avg", "pivot", "brokerage", "ipo", "sip", "score"].indexOf(hashTab) !== -1) {
+      mmOpenTool(hashTab);
+    }
+  })();
+  </script>
 </body>
 </html>
