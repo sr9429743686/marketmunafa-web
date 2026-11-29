@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://marketmunafa-web.sr9429743686.workers.dev/sitemap.xml
+Sitemap: https://marketmunafa.com/sitemap.xml
