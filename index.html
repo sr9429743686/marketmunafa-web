@@ -3,113 +3,776 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="max-image-preview:large" />
   <title>Market Munafa — Indian Stock Market Results, News &amp; Free Tools</title>
-  <meta name="description" content="Market Munafa: Official NSE/BSE quarterly results, corporate filings, debt-free stocks research, and free Indian stock market calculators in Gujarati, Hindi, and English." />
+  <meta name="description" content="Market Munafa: Official NSE/BSE quarterly results, corporate filings, debt-free fundamental stocks, IPO updates, and free Indian stock market calculators in Gujarati, Hindi, and English." />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Gujarati:wght@400;600;700&display=swap" rel="stylesheet" />
+
   <style>
+    :root {
+      --navy-dark: #060f1e;
+      --navy-main: #0b1b34;
+      --brand-blue: #1d4ed8;
+      --brand-emerald: #059669;
+      --brand-gold: #f59e0b;
+      --brand-red: #dc2626;
+      --wa-green: #16a34a;
+      --bg-page: #f0f4f8;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f8fafc;
+      --text-heading: #0f172a;
+      --text-body: #1e293b;
+      --text-muted: #64748b;
+      --border-color: #e2e8f0;
+      --card-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    }
+    body.dark-mode {
+      --bg-page: #0a101d;
+      --bg-surface: #121b2e;
+      --bg-subtle: #19243b;
+      --text-heading: #f8fafc;
+      --text-body: #cbd5e1;
+      --text-muted: #94a3b8;
+      --border-color: #25324b;
+      --card-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Noto Sans Gujarati', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; background: #f1f5f9; color: #1e293b; line-height: 1.6; }
-    header { background: #0f172a; color: #ffffff; border-bottom: 4px solid #facc15; position: sticky; top: 0; z-index: 50; }
-    .nav-wrap { max-width: 1100px; margin: 0 auto; padding: 12px 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
-    .brand { font-size: 22px; font-weight: 800; color: #facc15; text-decoration: none; letter-spacing: 0.4px; }
-    .brand span { color: #ffffff; }
-    nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-    nav a { color: #e2e8f0; text-decoration: none; font-size: 13.5px; font-weight: 700; padding: 6px 12px; border-radius: 6px; transition: 0.2s; }
-    nav a:hover { background: #1e293b; color: #ffffff; }
-    nav a.tools-cta { background: #facc15; color: #0f172a; }
-    nav a.tools-cta:hover { background: #fde047; }
-    .container { max-width: 1100px; margin: 22px auto; padding: 0 16px; }
-    .cat-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
-    .cat-btn { padding: 7px 14px; border: 1px solid #cbd5e1; background: #ffffff; color: #0f172a; border-radius: 99px; font-size: 13px; font-weight: 700; cursor: pointer; }
-    .cat-btn.active { background: #0f172a; color: #ffffff; border-color: #0f172a; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
-    .card { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: transform 0.15s, box-shadow 0.15s; }
-    .card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(15,23,42,0.1); }
-    .card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; background: #0f172a; }
-    .card-body { padding: 14px 16px; flex: 1; display: flex; flex-direction: column; }
-    .card-tag { display: inline-block; font-size: 11px; font-weight: 800; color: #0f766e; background: #f0fdfa; border: 1px solid #99f6e4; padding: 2px 8px; border-radius: 99px; margin-bottom: 8px; width: fit-content; }
-    .card-title { font-size: 16px; font-weight: 800; color: #0f172a; margin-bottom: 8px; line-height: 1.4; }
-    .card-meta { font-size: 12px; color: #64748b; margin-top: auto; }
-    .empty-box { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 36px 20px; text-align: center; color: #475569; }
-    footer { background: #0f172a; color: #94a3b8; margin-top: 40px; padding: 26px 16px; font-size: 13px; text-align: center; }
-    footer a { color: #e2e8f0; margin: 0 10px; text-decoration: none; font-weight: 600; }
-    footer p { margin-top: 10px; max-width: 780px; margin-left: auto; margin-right: auto; font-size: 12px; color: #64748b; }
+    html, body { width: 100%; }
+    body {
+      font-family: 'Inter', 'Noto Sans Gujarati', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-body);
+      line-height: 1.7;
+      font-size: 16px;
+      padding-bottom: 64px;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--brand-blue); text-decoration: none; transition: all 0.2s ease; }
+    body.dark-mode a { color: #60a5fa; }
+    a:hover { opacity: 0.92; }
+    img { max-width: 100%; height: auto; display: block; }
+
+    /* Top Utility Strip */
+    .top-strip {
+      background: var(--navy-dark); color: #cbd5e1;
+      font-size: 12.5px; padding: 7px 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .top-strip-inner {
+      max-width: 1240px; margin: 0 auto;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 8px;
+    }
+    .date-pill { font-weight: 500; color: #e2e8f0; }
+    .top-pages-nav { display: flex; gap: 14px; flex-wrap: wrap; list-style: none; }
+    .top-pages-nav a { color: #cbd5e1 !important; font-weight: 500; }
+    .top-pages-nav a:hover { color: #ffffff !important; text-decoration: underline; }
+
+    /* Masthead Header */
+    .masthead {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-main) 100%);
+      color: #ffffff; padding: 16px 14px;
+      border-bottom: 3px solid var(--brand-gold);
+    }
+    .masthead-inner {
+      max-width: 1240px; margin: 0 auto;
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 14px; flex-wrap: wrap;
+    }
+    .brand-link { display: flex; align-items: center; gap: 12px; color: #ffffff !important; }
+    .brand-logo-img {
+      width: 56px; height: 56px; border-radius: 12px;
+      border: 2px solid #facc15; object-fit: cover; flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    }
+    .brand-text-wrap { display: flex; flex-direction: column; }
+    .brand-title { font-size: 25px; font-weight: 800; letter-spacing: -0.4px; line-height: 1.2; color: #ffffff; }
+    .brand-tagline { font-size: 12.5px; color: #94a3b8; margin-top: 3px; font-weight: 500; }
+    .header-actions { display: flex; align-items: center; gap: 8px; }
+    .search-box form {
+      display: flex; flex-wrap: nowrap; width: 100%;
+      background: rgba(255,255,255,0.09); border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 8px; overflow: hidden;
+    }
+    .search-box input {
+      background: transparent; border: none; color: #ffffff;
+      padding: 9px 12px; font-size: 13.5px; width: 210px; min-width: 0; flex: 1; outline: none;
+    }
+    .search-box input::placeholder { color: #94a3b8; }
+    .search-box button {
+      background: var(--brand-emerald); color: #ffffff; border: none;
+      padding: 9px 14px; font-weight: 700; font-size: 13px; flex-shrink: 0; cursor: pointer;
+    }
+    .theme-toggle-btn {
+      background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22);
+      color: #ffffff; padding: 9px 12px; border-radius: 8px;
+      font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap;
+    }
+
+    /* Sticky Category Navigation */
+    .sticky-nav {
+      background: var(--bg-surface); border-bottom: 1px solid var(--border-color);
+      position: sticky; top: 0; z-index: 990;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+    }
+    .nav-container {
+      max-width: 1240px; margin: 0 auto; padding: 0 14px;
+      display: flex; align-items: center; justify-content: space-between; min-height: 48px;
+    }
+    #nav-labels { width: 100%; }
+    #nav-labels ul.cat-nav-list {
+      display: flex; flex-wrap: nowrap; list-style: none; gap: 4px;
+      align-items: center; overflow-x: auto; scrollbar-width: none; width: 100%;
+    }
+    #nav-labels ul.cat-nav-list::-webkit-scrollbar { display: none; }
+    #nav-labels li { white-space: nowrap; }
+    #nav-labels li a {
+      display: block; border-bottom: 3px solid transparent; color: var(--text-heading);
+      font-weight: 700; font-size: 13.2px; text-transform: uppercase;
+      letter-spacing: 0.3px; padding: 13px 11px; cursor: pointer;
+    }
+    #nav-labels li a:hover, #nav-labels li a.active-cat {
+      color: var(--brand-blue); border-bottom-color: var(--brand-blue); background: var(--bg-subtle);
+    }
+    #nav-labels li a.nav-tools-highlight {
+      background: #facc15; color: #0f172a !important; border-radius: 6px;
+      padding: 7px 13px; margin: 6px 4px; border-bottom: none;
+    }
+    #nav-labels li a.nav-tools-highlight:hover { background: #fde047; }
+    .mobile-menu-btn {
+      display: none; background: var(--bg-subtle); border: 1px solid var(--border-color);
+      color: var(--text-heading); padding: 8px 14px; border-radius: 6px;
+      font-weight: 700; font-size: 14px; cursor: pointer;
+    }
+
+    /* Breaking News Ticker */
+    .breaking-wrap { max-width: 1240px; margin: 14px auto 0; padding: 0 14px; }
+    .breaking-bar {
+      background: var(--bg-surface); border: 1px solid var(--border-color);
+      border-radius: 8px; display: flex; align-items: center; overflow: hidden;
+      box-shadow: var(--card-shadow);
+    }
+    .breaking-tag {
+      background: var(--brand-red); color: #ffffff; font-weight: 800; font-size: 11.5px;
+      padding: 9px 12px; text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap;
+    }
+    .breaking-items {
+      padding: 8px 14px; display: flex; gap: 22px; overflow-x: auto;
+      white-space: nowrap; scrollbar-width: none; font-size: 13.5px;
+    }
+    .breaking-items::-webkit-scrollbar { display: none; }
+    .breaking-items a { color: var(--text-heading); font-weight: 600; }
+
+    /* Main Layout Grid */
+    .main-wrapper {
+      max-width: 1240px; margin: 20px auto; padding: 0 14px;
+      display: grid; grid-template-columns: minmax(0, 2.3fr) minmax(300px, 1fr);
+      gap: 24px; align-items: start;
+    }
+    .main-wrapper > main, .main-wrapper > aside { min-width: 0; width: 100%; }
+
+    /* Stocks Research Tools Banner */
+    .tools-strip {
+      background: var(--bg-surface); border: 1px solid var(--border-color);
+      border-radius: 10px; padding: 12px 16px; margin-bottom: 16px;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 10px; box-shadow: var(--card-shadow);
+    }
+    .tools-strip h2 { font-size: 14px; font-weight: 800; color: var(--text-heading); text-transform: uppercase; }
+    .tools-btn-group { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tools-btn-group a {
+      display: inline-block; background: var(--brand-blue); color: #ffffff !important;
+      padding: 6px 13px; border-radius: 6px; font-size: 13px; font-weight: 700;
+    }
+    .tools-btn-group a.tools-green { background: var(--brand-emerald); }
+
+    /* Archive / Category Header */
+    .archive-header {
+      background: var(--bg-surface); border: 1px solid var(--border-color);
+      border-left: 5px solid var(--brand-blue); border-radius: 10px;
+      padding: 14px 18px; margin-bottom: 16px; box-shadow: var(--card-shadow);
+      display: none; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+    }
+    .archive-header h1 { font-size: 20px; font-weight: 800; color: var(--text-heading); }
+    .smart-status-pill {
+      font-size: 12.5px; font-weight: 700; color: var(--brand-emerald);
+      background: rgba(5, 150, 105, 0.1); padding: 4px 10px; border-radius: 20px;
+    }
+
+    /* Magazine Editorial Grid */
+    .editorial-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .mag-card {
+      background: var(--bg-surface); border: 1px solid var(--border-color);
+      border-radius: 12px; overflow: hidden; display: flex; flex-direction: column;
+      box-shadow: var(--card-shadow);
+    }
+    .mag-thumb { position: relative; background: #1e293b; overflow: hidden; }
+    .mag-thumb img { width: 100%; height: 195px; object-fit: cover; }
+    .thumb-fallback {
+      width: 100%; height: 195px;
+      background: linear-gradient(135deg, #060f1e 0%, #0f294a 100%);
+      color: #facc15; display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 18px; text-align: center; padding: 16px;
+    }
+    .mag-body { padding: 16px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+    .editorial-grid .mag-card:first-child { grid-column: 1 / -1; flex-direction: row; align-items: stretch; }
+    .editorial-grid .mag-card:first-child .mag-thumb { flex: 0 0 54%; }
+    .editorial-grid .mag-card:first-child .mag-thumb img,
+    .editorial-grid .mag-card:first-child .thumb-fallback { height: 100%; min-height: 280px; }
+    .editorial-grid .mag-card:first-child .mag-body { padding: 22px; }
+    .editorial-grid .mag-card:first-child .mag-title { font-size: 22px; line-height: 1.32; }
+
+    .badges-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .pill-badge {
+      background: rgba(37, 99, 235, 0.1); color: var(--brand-blue);
+      font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 5px;
+      text-transform: uppercase; letter-spacing: 0.4px; cursor: pointer;
+    }
+    body.dark-mode .pill-badge { background: rgba(96, 165, 250, 0.16); color: #93c5fd; }
+    .mag-title { font-size: 17.5px; font-weight: 800; line-height: 1.38; margin-bottom: 8px; }
+    .mag-title a { color: var(--text-heading); }
+    .mag-title a:hover { color: var(--brand-blue); }
+    .mag-excerpt {
+      font-size: 14px; color: var(--text-muted); display: -webkit-box;
+      -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 12px;
+    }
+    .mag-footer-meta {
+      font-size: 12.5px; color: var(--text-muted); padding-top: 10px;
+      border-top: 1px solid var(--border-color);
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .empty-state {
+      grid-column: 1 / -1; background: var(--bg-surface); border: 1px solid var(--border-color);
+      border-radius: 12px; padding: 32px 20px; text-align: center; box-shadow: var(--card-shadow);
+    }
+
+    /* Auto Category Blocks on Homepage */
+    .topic-block {
+      background: var(--bg-surface); border: 1px solid var(--border-color);
+      border-radius: 12px; padding: 20px; margin-top: 24px; box-shadow: var(--card-shadow);
+    }
+    .topic-header {
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 2px solid var(--border-color); padding-bottom: 10px;
+      margin-bottom: 16px; position: relative;
+    }
+    .topic-header::after {
+      content: ''; position: absolute; left: 0; bottom: -2px;
+      width: 75px; height: 2px; background: var(--brand-emerald);
+    }
+    .topic-title { font-size: 18px; font-weight: 800; color: var(--text-heading); text-transform: uppercase; }
+    .topic-more {
+      font-size: 13px; font-weight: 700; background: var(--bg-subtle);
+      border: 1px solid var(--border-color); padding: 5px 12px; border-radius: 6px; cursor: pointer;
+    }
+    .topic-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .topic-item {
+      display: flex; gap: 12px; align-items: center; background: var(--bg-subtle);
+      border: 1px solid var(--border-color); border-radius: 8px; padding: 10px;
+    }
+    .topic-item img { width: 100px; height: 74px; object-fit: cover; border-radius: 6px; flex-shrink: 0; }
+    .topic-item-title { font-size: 14.5px; font-weight: 700; line-height: 1.38; margin-bottom: 4px; }
+    .topic-item-title a { color: var(--text-heading); }
+    .topic-item-date { font-size: 11.5px; color: var(--text-muted); }
+
+    /* Sticky Sidebar */
+    .sidebar-col { position: sticky; top: 68px; }
+    .sidebar-col .widget {
+      background: var(--bg-surface); border: 1px solid var(--border-color);
+      border-radius: 12px; padding: 18px; margin-bottom: 20px; box-shadow: var(--card-shadow);
+    }
+    .sidebar-col h2 {
+      font-size: 15.5px; font-weight: 800; color: var(--text-heading);
+      text-transform: uppercase; letter-spacing: 0.4px; padding-bottom: 10px;
+      margin-bottom: 14px; border-bottom: 2px solid var(--border-color); position: relative;
+    }
+    .sidebar-col h2::after {
+      content: ''; position: absolute; left: 0; bottom: -2px;
+      width: 55px; height: 2px; background: var(--brand-blue);
+    }
+    .popular-list { list-style: none; counter-reset: pop-counter; }
+    .popular-list li {
+      counter-increment: pop-counter; position: relative;
+      padding: 10px 0 10px 36px; border-bottom: 1px solid var(--border-color);
+      font-size: 14px; font-weight: 600; line-height: 1.45;
+    }
+    .popular-list li:last-child { border-bottom: none; }
+    .popular-list li::before {
+      content: counter(pop-counter); position: absolute; left: 0; top: 10px;
+      width: 26px; height: 26px; background: var(--brand-blue); color: #ffffff;
+      font-size: 12px; font-weight: 800; border-radius: 6px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .popular-list a { color: var(--text-heading); }
+    .topics-cloud { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+    .topics-cloud li a {
+      display: inline-block; background: var(--bg-subtle);
+      border: 1px solid var(--border-color); color: var(--text-heading);
+      padding: 5px 12px; border-radius: 20px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .topics-cloud li a:hover { background: var(--brand-blue); color: #ffffff; border-color: var(--brand-blue); }
+
+    /* Load More Button */
+    .smart-load-wrap { text-align: center; margin: 20px 0; }
+    .smart-load-btn {
+      background: var(--brand-blue); color: #ffffff; border: none;
+      padding: 11px 22px; border-radius: 8px; font-size: 14px; font-weight: 700;
+      cursor: pointer; box-shadow: var(--card-shadow);
+    }
+
+    /* 3-Column Professional Footer */
+    .site-footer {
+      background: var(--navy-dark); color: #cbd5e1; margin-top: 40px;
+      padding: 40px 16px 24px; border-top: 4px solid var(--brand-gold); font-size: 14px;
+    }
+    .footer-grid {
+      max-width: 1240px; margin: 0 auto;
+      display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 28px;
+      padding-bottom: 26px; border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .footer-brand-row { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .footer-brand-row img { width: 42px; height: 42px; border-radius: 10px; border: 2px solid #facc15; object-fit: cover; }
+    .footer-col h3 { color: #ffffff; font-size: 16px; font-weight: 800; margin-bottom: 12px; }
+    .footer-col p { color: #94a3b8; line-height: 1.7; font-size: 13.5px; margin-bottom: 14px; }
+    .footer-wa-btn {
+      display: inline-flex; align-items: center; gap: 8px; background: #25d366;
+      color: #052e16 !important; font-weight: 800; font-size: 13.5px;
+      padding: 9px 16px; border-radius: 8px;
+    }
+    .footer-list { list-style: none; }
+    .footer-list li { margin-bottom: 8px; }
+    .footer-list a { color: #cbd5e1 !important; font-weight: 500; cursor: pointer; }
+    .footer-list a:hover { color: #10b981 !important; }
+    .footer-bottom {
+      max-width: 1240px; margin: 18px auto 0;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 10px; font-size: 13px; color: #94a3b8;
+    }
+
+    /* Fixed Bottom WhatsApp Strip */
+    .sticky-wa-bar {
+      position: fixed; bottom: 0; left: 0; right: 0;
+      background: linear-gradient(90deg, #06152d 0%, #064e3b 100%);
+      color: #ffffff; border-top: 2px solid #25d366; padding: 9px 14px;
+      z-index: 998; box-shadow: 0 -4px 16px rgba(0,0,0,0.28);
+    }
+    .sticky-wa-inner {
+      max-width: 1240px; margin: 0 auto;
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    }
+    .sticky-wa-text { display: flex; align-items: center; gap: 9px; font-size: 13px; font-weight: 600; }
+    .sticky-wa-actions { display: flex; align-items: center; gap: 8px; }
+    .sticky-wa-cta {
+      background: #25d366; color: #052e16 !important; font-weight: 800;
+      font-size: 12.5px; padding: 7px 14px; border-radius: 6px; white-space: nowrap;
+    }
+    .sticky-wa-close {
+      background: rgba(255,255,255,0.14); border: none; color: #ffffff;
+      width: 26px; height: 26px; border-radius: 50%; font-size: 15px; cursor: pointer;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .main-wrapper { grid-template-columns: 1fr; }
+      .sidebar-col { position: static; }
+      .footer-grid { grid-template-columns: 1fr; gap: 22px; }
+    }
+    @media (max-width: 820px) {
+      .brand-title { font-size: 22px; }
+      .header-actions { width: 100%; }
+      .search-box { flex: 1; }
+      .search-box input { width: 100%; }
+      .nav-container { flex-direction: column; align-items: stretch; padding: 8px 12px; }
+      .mobile-menu-btn { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+      #nav-labels ul.cat-nav-list {
+        display: none !important; flex-direction: column; align-items: flex-start;
+        gap: 0; width: 100%; margin-top: 8px; border-top: 1px solid var(--border-color);
+      }
+      #nav-labels ul.cat-nav-list.open { display: flex !important; }
+      #nav-labels li { width: 100%; }
+      #nav-labels li a { padding: 11px 6px; border-bottom: 1px solid var(--border-color); }
+      #nav-labels li a.nav-tools-highlight { margin: 8px 0; text-align: center; }
+      .breaking-wrap { padding: 0 8px; margin-top: 10px; }
+      .main-wrapper { padding: 0 8px; margin: 12px auto; gap: 14px; }
+      .editorial-grid { grid-template-columns: 1fr; }
+      .editorial-grid .mag-card:first-child { flex-direction: column; }
+      .editorial-grid .mag-card:first-child .mag-thumb img,
+      .editorial-grid .mag-card:first-child .thumb-fallback { min-height: 205px; }
+      .topic-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
-  <header>
-    <div class="nav-wrap">
-      <a class="brand" href="/">MARKET <span>MUNAFA</span></a>
-      <nav>
-        <a href="/">Home</a>
-        <a href="#results" onclick="filterCat('STOCKS RESULT')">Stocks Result</a>
-        <a href="#news" onclick="filterCat('MARKET NEWS')">Market News</a>
-        <a href="#intraday" onclick="filterCat('INTRADAY')">Intraday</a>
-        <a href="#debtfree" onclick="filterCat('DEBT FREE 10 STOCKS')">Debt Free</a>
-        <a class="tools-cta" href="/tools.html">Free Tools</a>
-      </nav>
+  <!-- Top Utility Bar -->
+  <div class="top-strip">
+    <div class="top-strip-inner">
+      <div class="date-pill"><span id="live-date"></span></div>
+      <ul class="top-pages-nav">
+        <li><a href="/tools.html">Free Stock Tools</a></li>
+        <li><a href="/about.html">About Us</a></li>
+        <li><a href="/privacy.html">Privacy Policy</a></li>
+        <li><a href="/disclaimer.html">Disclaimer</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Masthead Header -->
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand-link" href="/" onclick="resetHome(event)">
+        <img class="brand-logo-img" alt="Market Munafa" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXG-GojgyTIZWy4ftRRsgpLsDMxrAEKCRb_BnZsfVTKT0_T9IELdKQYKgACOQkhus69xfx_xg-iVyLvP2-RAki8voVBwja88Dfsg_tQRQR7JvgegMGFfEQfm73oO00WeTo1vPUHghTXmXd_by6k0C-m3Y_5JhoYEjUF8Y8V3KKTbGnUn53dUY-6AN32_A/s1254/1001173067.png" />
+        <div class="brand-text-wrap">
+          <h1 class="brand-title">Market Munafa</h1>
+          <div class="brand-tagline">Indian Stock Market Results, NSE/BSE Filings, Debt-Free Picks &amp; Free Calculators</div>
+        </div>
+      </a>
+      <div class="header-actions">
+        <div class="search-box">
+          <form onsubmit="handleSearch(event)">
+            <input id="search-input" type="text" placeholder="Search stocks, IPO, news..." />
+            <button type="submit">Search</button>
+          </form>
+        </div>
+        <button class="theme-toggle-btn" id="dark-mode-btn" type="button">Dark Mode</button>
+      </div>
     </div>
   </header>
 
-  <main class="container">
-    <div class="cat-bar">
-      <button class="cat-btn active" onclick="filterCat('ALL', this)">બધી પોસ્ટ (All)</button>
-      <button class="cat-btn" onclick="filterCat('STOCKS RESULT', this)">Stocks Result</button>
-      <button class="cat-btn" onclick="filterCat('MARKET NEWS', this)">Market News</button>
-      <button class="cat-btn" onclick="filterCat('INTRADAY', this)">Intraday</button>
-      <button class="cat-btn" onclick="filterCat('DEBT FREE 10 STOCKS', this)">Debt Free</button>
+  <!-- Sticky Category Navigation (Fixed 8 Categories + Free Tools) -->
+  <nav class="sticky-nav">
+    <div class="nav-container">
+      <button class="mobile-menu-btn" id="menu-btn" type="button">
+        <span>&#9776; Menu &amp; Categories</span>
+        <span id="menu-arrow">&#9662;</span>
+      </button>
+      <div id="nav-labels">
+        <ul class="cat-nav-list" id="nav-list">
+          <li><a class="active-cat" data-cat="ALL" onclick="selectCategory('ALL', this)">Home</a></li>
+          <li><a data-cat="STOCKS RESULT" onclick="selectCategory('STOCKS RESULT', this)">STOCKS RESULT</a></li>
+          <li><a data-cat="MARKET NEWS" onclick="selectCategory('MARKET NEWS', this)">MARKET NEWS</a></li>
+          <li><a data-cat="IPO" onclick="selectCategory('IPO', this)">IPO</a></li>
+          <li><a data-cat="INTRADAY" onclick="selectCategory('INTRADAY', this)">INTRADAY</a></li>
+          <li><a data-cat="TOP 10 STOCKS" onclick="selectCategory('TOP 10 STOCKS', this)">TOP 10 STOCKS</a></li>
+          <li><a data-cat="DEBT FREE 10 STOCKS" onclick="selectCategory('DEBT FREE 10 STOCKS', this)">DEBT FREE 10 STOCKS</a></li>
+          <li><a data-cat="GOLD" onclick="selectCategory('GOLD', this)">GOLD</a></li>
+          <li><a data-cat="SILVER" onclick="selectCategory('SILVER', this)">SILVER</a></li>
+          <li><a class="nav-tools-highlight" href="/tools.html">FREE TOOLS</a></li>
+        </ul>
+      </div>
     </div>
+  </nav>
 
-    <div id="posts-grid" class="grid">
-      <div class="empty-box">તાજા અહેવાલો લોડ થઈ રહ્યા છે...</div>
+  <!-- Breaking News Ticker -->
+  <div class="breaking-wrap">
+    <div class="breaking-bar">
+      <span class="breaking-tag">Market Flash</span>
+      <div class="breaking-items" id="auto-ticker">
+        <a href="/tools.html">&#9679; 6 Free Stock Market Calculators Live Now (Gujarati, Hindi &amp; English)</a>
+      </div>
     </div>
-  </main>
+  </div>
 
-  <footer>
-    <div>
-      <a href="/">Home</a>
-      <a href="/tools.html">Free Stock Market Tools</a>
-      <a href="/about.html">About Us</a>
-      <a href="/privacy.html">Privacy Policy</a>
-      <a href="/disclaimer.html">Disclaimer</a>
+  <!-- Main Content + Sticky Sidebar -->
+  <div class="main-wrapper">
+    <main>
+      <!-- Stocks Research Tools Strip -->
+      <div class="tools-strip">
+        <h2>Stocks Research Tools</h2>
+        <div class="tools-btn-group">
+          <a href="/tools.html">All-in-One Free Calculators</a>
+          <a class="tools-green" href="/tools.html#score">Fundamental Scorecard</a>
+        </div>
+      </div>
+
+      <!-- Category / Search Header -->
+      <div class="archive-header" id="archive-header">
+        <h1 id="archive-title">Category</h1>
+        <span class="smart-status-pill" id="smart-cat-status"></span>
+      </div>
+
+      <!-- Magazine Editorial Grid -->
+      <div class="editorial-grid" id="main-posts-grid">
+        <div class="empty-state">તાજા અહેવાલો લોડ થઈ રહ્યા છે...</div>
+      </div>
+
+      <div class="smart-load-wrap" id="load-more-wrap"></div>
+
+      <!-- Auto Category Blocks on Homepage -->
+      <div id="auto-label-sections"></div>
+    </main>
+
+    <!-- Sticky Sidebar -->
+    <aside class="sidebar-col">
+      <div class="widget">
+        <h2>Trending News</h2>
+        <ul class="popular-list" id="trending-list">
+          <li><a href="/tools.html">Free Stock Average, Pivot, Brokerage, IPO &amp; SIP Calculators</a></li>
+        </ul>
+      </div>
+
+      <div class="widget">
+        <h2>Market Topics</h2>
+        <ul class="topics-cloud">
+          <li><a onclick="selectCategory('STOCKS RESULT')">STOCKS RESULT</a></li>
+          <li><a onclick="selectCategory('MARKET NEWS')">MARKET NEWS</a></li>
+          <li><a onclick="selectCategory('IPO')">IPO</a></li>
+          <li><a onclick="selectCategory('INTRADAY')">INTRADAY</a></li>
+          <li><a onclick="selectCategory('TOP 10 STOCKS')">TOP 10 STOCKS</a></li>
+          <li><a onclick="selectCategory('DEBT FREE 10 STOCKS')">DEBT FREE 10 STOCKS</a></li>
+          <li><a onclick="selectCategory('GOLD')">GOLD</a></li>
+          <li><a onclick="selectCategory('SILVER')">SILVER</a></li>
+          <li><a href="/tools.html" style="background:#facc15; color:#0f172a; border-color:#f59e0b;">FREE TOOLS</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 3-Column Professional Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand-row">
+          <img alt="Market Munafa" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXG-GojgyTIZWy4ftRRsgpLsDMxrAEKCRb_BnZsfVTKT0_T9IELdKQYKgACOQkhus69xfx_xg-iVyLvP2-RAki8voVBwja88Dfsg_tQRQR7JvgegMGFfEQfm73oO00WeTo1vPUHghTXmXd_by6k0C-m3Y_5JhoYEjUF8Y8V3KKTbGnUn53dUY-6AN32_A/s1254/1001173067.png" />
+          <h3 style="margin-bottom:0; font-size:20px;">Market Munafa</h3>
+        </div>
+        <p>Your trusted destination for Indian stock market updates, quarterly earnings analysis, upcoming IPO reviews, debt-free fundamental stock research, and free investor calculators.</p>
+        <a class="footer-wa-btn" href="https://whatsapp.com/channel/0029VbDO2ieL2ATpYUYuPN2T" rel="noopener" target="_blank">Follow Official WhatsApp Channel</a>
+      </div>
+      <div class="footer-col">
+        <h3>Important Pages</h3>
+        <ul class="footer-list">
+          <li><a href="/tools.html">Free Stock Market Tools</a></li>
+          <li><a href="/about.html">About Us</a></li>
+          <li><a href="/privacy.html">Privacy Policy</a></li>
+          <li><a href="/disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Market Categories</h3>
+        <ul class="footer-list">
+          <li><a onclick="selectCategory('STOCKS RESULT')">STOCKS RESULT</a></li>
+          <li><a onclick="selectCategory('MARKET NEWS')">MARKET NEWS</a></li>
+          <li><a onclick="selectCategory('IPO')">IPO</a></li>
+          <li><a onclick="selectCategory('INTRADAY')">INTRADAY</a></li>
+          <li><a onclick="selectCategory('TOP 10 STOCKS')">TOP 10 STOCKS</a></li>
+          <li><a onclick="selectCategory('DEBT FREE 10 STOCKS')">DEBT FREE 10 STOCKS</a></li>
+          <li><a onclick="selectCategory('GOLD')">GOLD</a></li>
+          <li><a onclick="selectCategory('SILVER')">SILVER</a></li>
+        </ul>
+      </div>
     </div>
-    <p><strong>Disclaimer:</strong> Market Munafa પરની તમામ માહિતી, પરિણામો અને કેલ્ક્યુલેટર માત્ર શૈક્ષણિક અને માહિતીના હેતુ માટે છે. આ કોઈ રોકાણની સલાહ નથી; કોઈ પણ નાણાકીય નિર્ણય લેતા પહેલા SEBI રજિસ્ટર્ડ સલાહકારની સલાહ લો.</p>
-    <p style="margin-top:8px;">&copy; 2026 Market Munafa. All rights reserved.</p>
+    <div class="footer-bottom">
+      <div>&#169; 2026 Market Munafa. All Rights Reserved.</div>
+      <div>Educational Purpose Only | Not SEBI Registered</div>
+    </div>
   </footer>
 
+  <!-- Fixed Bottom WhatsApp Strip -->
+  <div class="sticky-wa-bar" id="sticky-wa-bar">
+    <div class="sticky-wa-inner">
+      <div class="sticky-wa-text">
+        <svg fill="#25d366" height="22" style="flex-shrink:0;" viewBox="0 0 24 24" width="22"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span>Join Market Munafa WhatsApp Channel for Daily Stock &amp; IPO Alerts</span>
+      </div>
+      <div class="sticky-wa-actions">
+        <a class="sticky-wa-cta" href="https://whatsapp.com/channel/0029VbDO2ieL2ATpYUYuPN2T" rel="noopener" target="_blank">Join Now</a>
+        <button aria-label="Close" class="sticky-wa-close" id="close-wa-bar" type="button">&#215;</button>
+      </div>
+    </div>
+  </div>
+
   <script>
+    var SMART_ORDER = ["STOCKS RESULT", "MARKET NEWS", "IPO", "INTRADAY", "TOP 10 STOCKS", "DEBT FREE 10 STOCKS", "GOLD", "SILVER"];
     var ALL_POSTS = [];
-    function renderPosts(list) {
-      var grid = document.getElementById("posts-grid");
+    var ACTIVE_LIST = [];
+    var SHOWN_COUNT = 9;
+
+    function esc(str) {
+      return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function cardHtml(p) {
+      var labels = (p.labels && p.labels.length) ? p.labels.slice(0, 2) : ["MARKET NEWS"];
+      var badges = labels.map(function(lb) {
+        return '<a class="pill-badge" onclick="selectCategory(\'' + esc(lb).replace(/'/g, "") + '\')">' + esc(lb) + '</a>';
+      }).join("");
+      var thumb = p.thumb
+        ? '<img loading="lazy" src="' + esc(p.thumb) + '" alt="' + esc(p.title) + '" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\';" /><div class="thumb-fallback" style="display:none;">Market Munafa</div>'
+        : '<div class="thumb-fallback">Market Munafa</div>';
+      return '<article class="mag-card">' +
+        '<div class="mag-thumb"><a href="' + esc(p.url) + '">' + thumb + '</a></div>' +
+        '<div class="mag-body"><div>' +
+          '<div class="badges-row">' + badges + '</div>' +
+          '<h2 class="mag-title"><a href="' + esc(p.url) + '">' + esc(p.title) + '</a></h2>' +
+          '<p class="mag-excerpt">' + esc(p.excerpt || p.description || "") + '</p>' +
+        '</div>' +
+        '<div class="mag-footer-meta"><span>' + esc(p.date || "") + '</span><a href="' + esc(p.url) + '">Read More &#8594;</a></div>' +
+        '</div></article>';
+    }
+
+    function renderGrid(list) {
+      ACTIVE_LIST = list;
+      var grid = document.getElementById("main-posts-grid");
+      var moreWrap = document.getElementById("load-more-wrap");
       if (!list.length) {
-        grid.innerHTML = '<div class="empty-box"><h3>નવી વેબસાઈટ તૈયાર છે!</h3><p style="margin-top:8px;">તમારા Python બોટ્સમાંથી પહેલી પોસ્ટ આવતા જ અહીં દેખાવા લાગશે. ત્યાં સુધી ઉપરના <strong>Free Tools</strong> બટન પર ક્લિક કરીને બધા 6 ફ્રી કેલ્ક્યુલેટર ચેક કરી લો.</p></div>';
+        grid.innerHTML = '<div class="empty-state"><h3 style="margin-bottom:8px; color:var(--text-heading);">Market Munafa હવે નવી વેબસાઈટ પર લાઈવ છે!</h3><p style="color:var(--text-muted); margin-bottom:14px;">તમારા Python બોટ્સમાંથી પહેલી પોસ્ટ આવતા જ અહીં દેખાવા લાગશે. ત્યાં સુધી અમારા 6 ફ્રી સ્ટોક માર્કેટ કેલ્ક્યુલેટર અજમાવી લો.</p><a href="/tools.html" style="display:inline-block; background:#059669; color:#fff; padding:10px 20px; border-radius:8px; font-weight:700;">Open Free Stock Market Tools &#8594;</a></div>';
+        moreWrap.innerHTML = "";
         return;
       }
-      grid.innerHTML = list.map(function(p) {
-        var tag = (p.labels && p.labels[0]) ? p.labels[0] : "MARKET NEWS";
-        var img = p.thumb ? '<img src="' + p.thumb + '" alt="' + p.title.replace(/"/g, '') + '" loading="lazy" />' : '';
-        return '<a class="card" href="' + p.url + '">' + img +
-          '<div class="card-body">' +
-            '<span class="card-tag">' + tag + '</span>' +
-            '<div class="card-title">' + p.title + '</div>' +
-            '<div class="card-meta">' + (p.date || '') + '</div>' +
-          '</div></a>';
-      }).join("");
-    }
-    window.filterCat = function(cat, btn) {
-      if (btn) {
-        document.querySelectorAll(".cat-btn").forEach(function(b) { b.classList.remove("active"); });
-        btn.classList.add("active");
+      var slice = list.slice(0, SHOWN_COUNT);
+      grid.innerHTML = slice.map(cardHtml).join("");
+      if (list.length > SHOWN_COUNT) {
+        moreWrap.innerHTML = '<button class="smart-load-btn" onclick="loadMorePosts()">Load More Articles</button>';
+      } else {
+        moreWrap.innerHTML = "";
       }
-      if (cat === "ALL") { renderPosts(ALL_POSTS); return; }
-      var filtered = ALL_POSTS.filter(function(p) { return (p.labels || []).indexOf(cat) !== -1; });
-      renderPosts(filtered);
+    }
+
+    window.loadMorePosts = function() {
+      SHOWN_COUNT += 8;
+      renderGrid(ACTIVE_LIST);
     };
-    fetch("/posts/index.json?v=" + Date.now())
-      .then(function(r) { return r.ok ? r.json() : []; })
-      .then(function(data) { ALL_POSTS = Array.isArray(data) ? data : []; renderPosts(ALL_POSTS); })
-      .catch(function() { renderPosts([]); });
+
+    function renderCategoryBlocks() {
+      var box = document.getElementById("auto-label-sections");
+      if (!box || !ALL_POSTS.length) { if (box) box.innerHTML = ""; return; }
+      var html = "";
+      SMART_ORDER.forEach(function(cat) {
+        var matched = ALL_POSTS.filter(function(p) {
+          return (p.labels || []).map(function(x) { return x.toUpperCase(); }).indexOf(cat) !== -1;
+        }).slice(0, 4);
+        if (!matched.length) return;
+        var items = matched.map(function(p) {
+          var img = p.thumb ? '<a href="' + esc(p.url) + '"><img loading="lazy" src="' + esc(p.thumb) + '" alt="' + esc(p.title) + '"/></a>' : '';
+          return '<div class="topic-item">' + img + '<div><div class="topic-item-title"><a href="' + esc(p.url) + '">' + esc(p.title) + '</a></div><div class="topic-item-date">' + esc(p.date || "") + '</div></div></div>';
+        }).join("");
+        html += '<section class="topic-block"><div class="topic-header"><h2 class="topic-title">' + esc(cat) + '</h2><a class="topic-more" onclick="selectCategory(\'' + esc(cat) + '\')">View All &#8594;</a></div><div class="topic-grid">' + items + '</div></section>';
+      });
+      box.innerHTML = html;
+    }
+
+    function renderTickerAndTrending() {
+      if (!ALL_POSTS.length) return;
+      var ticker = document.getElementById("auto-ticker");
+      if (ticker) {
+        ticker.innerHTML = ALL_POSTS.slice(0, 6).map(function(p) {
+          return '<a href="' + esc(p.url) + '">&#9679; ' + esc(p.title) + '</a>';
+        }).join("");
+      }
+      var trend = document.getElementById("trending-list");
+      if (trend) {
+        trend.innerHTML = ALL_POSTS.slice(0, 10).map(function(p) {
+          return '<li><a href="' + esc(p.url) + '">' + esc(p.title) + '</a></li>';
+        }).join("");
+      }
+    }
+
+    window.selectCategory = function(cat, el) {
+      SHOWN_COUNT = 9;
+      var navList = document.getElementById("nav-list");
+      if (navList) navList.classList.remove("open");
+      document.querySelectorAll("#nav-list a[data-cat]").forEach(function(a) {
+        a.classList.toggle("active-cat", a.getAttribute("data-cat") === cat);
+      });
+      var hdr = document.getElementById("archive-header");
+      var blocks = document.getElementById("auto-label-sections");
+      if (cat === "ALL") {
+        hdr.style.display = "none";
+        renderGrid(ALL_POSTS);
+        renderCategoryBlocks();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+      var filtered = ALL_POSTS.filter(function(p) {
+        return (p.labels || []).map(function(x) { return x.toUpperCase(); }).indexOf(cat.toUpperCase()) !== -1;
+      });
+      hdr.style.display = "flex";
+      document.getElementById("archive-title").textContent = "Category: " + cat;
+      document.getElementById("smart-cat-status").textContent = filtered.length + " Articles";
+      if (blocks) blocks.innerHTML = "";
+      renderGrid(filtered);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+
+    window.resetHome = function(e) {
+      if (e) e.preventDefault();
+      document.getElementById("search-input").value = "";
+      selectCategory("ALL");
+    };
+
+    window.handleSearch = function(e) {
+      e.preventDefault();
+      var q = (document.getElementById("search-input").value || "").trim().toLowerCase();
+      if (!q) { selectCategory("ALL"); return; }
+      SHOWN_COUNT = 12;
+      var filtered = ALL_POSTS.filter(function(p) {
+        var hay = ((p.title || "") + " " + (p.excerpt || "") + " " + (p.labels || []).join(" ")).toLowerCase();
+        return hay.indexOf(q) !== -1;
+      });
+      var hdr = document.getElementById("archive-header");
+      hdr.style.display = "flex";
+      document.getElementById("archive-title").textContent = "Search Results: " + q;
+      document.getElementById("smart-cat-status").textContent = filtered.length + " Matching";
+      document.getElementById("auto-label-sections").innerHTML = "";
+      renderGrid(filtered);
+    };
+
+    document.addEventListener("DOMContentLoaded", function() {
+      var dateEl = document.getElementById("live-date");
+      if (dateEl) dateEl.textContent = new Date().toLocaleDateString("en-IN", { weekday: "long", year: "numeric", month: "short", day: "numeric" });
+
+      var darkBtn = document.getElementById("dark-mode-btn");
+      if (localStorage.getItem("mm_dark") === "1") {
+        document.body.classList.add("dark-mode");
+        if (darkBtn) darkBtn.textContent = "Light Mode";
+      }
+      if (darkBtn) {
+        darkBtn.addEventListener("click", function() {
+          document.body.classList.toggle("dark-mode");
+          var isDark = document.body.classList.contains("dark-mode");
+          localStorage.setItem("mm_dark", isDark ? "1" : "0");
+          darkBtn.textContent = isDark ? "Light Mode" : "Dark Mode";
+        });
+      }
+
+      var menuBtn = document.getElementById("menu-btn");
+      var menuArrow = document.getElementById("menu-arrow");
+      var navList = document.getElementById("nav-list");
+      if (menuBtn && navList) {
+        menuBtn.addEventListener("click", function() {
+          var opened = navList.classList.toggle("open");
+          if (menuArrow) menuArrow.innerHTML = opened ? "&#9652;" : "&#9662;";
+        });
+      }
+
+      var closeWa = document.getElementById("close-wa-bar");
+      var waBar = document.getElementById("sticky-wa-bar");
+      if (closeWa && waBar) {
+        closeWa.addEventListener("click", function() {
+          waBar.style.display = "none";
+          document.body.style.paddingBottom = "0px";
+        });
+      }
+
+      fetch("/posts/index.json?v=" + Date.now())
+        .then(function(r) { return r.ok ? r.json() : []; })
+        .then(function(data) {
+          ALL_POSTS = Array.isArray(data) ? data : [];
+          renderTickerAndTrending();
+          var urlCat = new URLSearchParams(window.location.search).get("cat");
+          if (urlCat) {
+            selectCategory(urlCat.toUpperCase());
+          } else {
+            renderGrid(ALL_POSTS);
+            renderCategoryBlocks();
+          }
+        })
+        .catch(function() { renderGrid([]); });
+    });
   </script>
 </body>
 </html>
