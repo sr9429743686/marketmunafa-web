@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://marketmunafa.com/sitemap.xml
+Sitemap: https://marketmunafa.com/news-sitemap.xml
