@@ -3,99 +3,228 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Us | Market Munafa</title>
-  <meta name="description" content="Learn about Market Munafa — an independent Indian stock market educational platform publishing NSE/BSE quarterly results, debt-free fundamental screens, IPO updates, and free calculators." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <title>About Us &amp; Editorial Policy | Market Munafa</title>
+  <meta name="description" content="Learn about Market Munafa, founded by Sachin Patel in Modasa, Gujarat. Independent Indian stock market news, NSE/BSE corporate filings, quarterly results, and free investor calculators." />
+  <link rel="canonical" href="https://marketmunafa.com/about.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Gujarati:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Market Munafa",
+    "url": "https://marketmunafa.com/about.html",
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "Market Munafa",
+      "url": "https://marketmunafa.com",
+      "logo": "https://marketmunafa.com/assets/logo.png",
+      "founder": {
+        "@type": "Person",
+        "name": "Sachin Patel",
+        "jobTitle": "Founder & Financial Editor",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Modasa",
+          "addressRegion": "Gujarat",
+          "addressCountry": "IN"
+        }
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "sr9429743686@gmail.com",
+        "contactType": "Editorial & Reader Support"
+      }
+    }
+  }
+  </script>
+
   <style>
-    :root {
-      --navy-dark: #060f1e; --navy-main: #0b1b34; --brand-blue: #1d4ed8;
-      --brand-gold: #f59e0b; --bg-page: #f0f4f8; --bg-surface: #ffffff;
-      --text-heading: #0f172a; --text-body: #1e293b; --text-muted: #64748b;
-      --border-color: #cbd5e1;
-    }
-    body.dark-mode {
-      --bg-page: #0a101d; --bg-surface: #121b2e; --text-heading: #f8fafc;
-      --text-body: #cbd5e1; --text-muted: #94a3b8; --border-color: #25324b;
-    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Inter', 'Noto Sans Gujarati', sans-serif; background: var(--bg-page); color: var(--text-body); line-height: 1.75; }
-    a { color: var(--brand-blue); text-decoration: none; }
-    body.dark-mode a { color: #60a5fa; }
-    .site-header { background: linear-gradient(135deg, var(--navy-dark), var(--navy-main)); border-bottom: 3px solid var(--brand-gold); padding: 12px 16px; }
-    .header-inner { max-width: 920px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
-    .brand-link { display: flex; align-items: center; gap: 10px; color: #ffffff !important; font-size: 20px; font-weight: 800; }
-    .brand-link img { width: 40px; height: 40px; border-radius: 10px; border: 2px solid #facc15; object-fit: cover; }
-    .hdr-btns { display: flex; gap: 8px; }
-    .hdr-btn { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22); color: #ffffff !important; padding: 7px 13px; border-radius: 8px; font-size: 13px; font-weight: 700; cursor: pointer; }
-    .wrap { max-width: 900px; margin: 24px auto 40px; padding: 0 14px; }
-    .card { background: var(--bg-surface); border: 1px solid var(--border-color); border-radius: 14px; padding: 28px 24px; }
-    h1 { font-size: 26px; color: var(--text-heading); margin-bottom: 14px; border-left: 4px solid var(--brand-blue); padding-left: 12px; }
-    h2 { font-size: 19px; color: var(--text-heading); margin: 22px 0 10px; }
-    p, li { font-size: 15.5px; margin-bottom: 12px; }
-    ul { padding-left: 22px; margin-bottom: 14px; }
-    .site-footer { background: var(--navy-dark); color: #94a3b8; border-top: 4px solid var(--brand-gold); padding: 24px 16px; text-align: center; font-size: 13px; }
-    .site-footer a { color: #e2e8f0; margin: 0 10px; font-weight: 600; }
+    body {
+      font-family: 'Inter', 'Noto Sans Gujarati', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #f0f4f8;
+      color: #1e293b;
+      line-height: 1.75;
+    }
+    a { color: #1d4ed8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .masthead {
+      background: linear-gradient(135deg, #060f1e 0%, #0b1b34 100%);
+      color: #ffffff;
+      padding: 16px 14px;
+      border-bottom: 3px solid #f59e0b;
+    }
+    .masthead-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #ffffff !important;
+      text-decoration: none !important;
+    }
+    .brand-logo-img {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      border: 2px solid #facc15;
+      object-fit: cover;
+      background: #0f172a;
+    }
+    .brand-title { font-size: 22px; font-weight: 800; color: #ffffff; }
+    .top-nav { display: flex; gap: 16px; flex-wrap: wrap; font-size: 14px; font-weight: 600; }
+    .top-nav a { color: #cbd5e1; }
+    .top-nav a:hover, .top-nav a.active { color: #facc15; text-decoration: none; }
+
+    .container { max-width: 920px; margin: 28px auto; padding: 0 14px; }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 28px;
+      margin-bottom: 22px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    }
+    .badge {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+    h1 { font-size: 28px; color: #0f172a; line-height: 1.3; margin-bottom: 14px; }
+    h2 {
+      font-size: 20px;
+      color: #0f172a;
+      margin: 24px 0 10px;
+      padding-left: 12px;
+      border-left: 4px solid #059669;
+    }
+    p { margin-bottom: 14px; font-size: 15.5px; color: #334155; }
+    ul { margin: 10px 0 16px 22px; }
+    li { margin-bottom: 8px; font-size: 15.5px; color: #334155; }
+
+    .founder-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #1d4ed8;
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin: 18px 0;
+    }
+    .disclaimer-box {
+      background: #fefce8;
+      border: 1px solid #fde047;
+      border-left: 4px solid #eab308;
+      border-radius: 8px;
+      padding: 16px 18px;
+      font-size: 14.5px;
+      color: #713f12;
+    }
+    .site-footer {
+      background: #060f1e;
+      color: #cbd5e1;
+      padding: 28px 16px;
+      margin-top: 40px;
+      border-top: 4px solid #f59e0b;
+      text-align: center;
+      font-size: 13.5px;
+    }
+    .footer-links { margin-bottom: 10px; display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+    .footer-links a { color: #cbd5e1; }
+    .footer-links a:hover { color: #facc15; }
+    @media (max-width: 600px) {
+      .card { padding: 18px; }
+      h1 { font-size: 23px; }
+    }
   </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="header-inner">
+  <header class="masthead">
+    <div class="masthead-inner">
       <a class="brand-link" href="/">
-        <img alt="Market Munafa" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXG-GojgyTIZWy4ftRRsgpLsDMxrAEKCRb_BnZsfVTKT0_T9IELdKQYKgACOQkhus69xfx_xg-iVyLvP2-RAki8voVBwja88Dfsg_tQRQR7JvgegMGFfEQfm73oO00WeTo1vPUHghTXmXd_by6k0C-m3Y_5JhoYEjUF8Y8V3KKTbGnUn53dUY-6AN32_A/s1254/1001173067.png" />
-        <span>Market Munafa</span>
+        <img class="brand-logo-img" src="https://marketmunafa.com/assets/logo.png" onerror="this.style.display='none'" alt="Market Munafa" />
+        <span class="brand-title">Market Munafa</span>
       </a>
-      <div class="hdr-btns">
-        <a class="hdr-btn" href="/">← Home</a>
-        <a class="hdr-btn" href="/tools.html">Free Tools</a>
-        <button class="hdr-btn" id="dark-mode-btn" type="button">Dark Mode</button>
-      </div>
+      <nav class="top-nav">
+        <a href="/">Home</a>
+        <a href="/tools.html">Free Tools</a>
+        <a href="/about.html" class="active">About Us</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/disclaimer.html">Disclaimer</a>
+      </nav>
     </div>
   </header>
 
-  <main class="wrap">
-    <article class="card">
+  <main class="container">
+    <div class="card">
+      <span class="badge">Independent Financial Data &amp; News</span>
       <h1>About Market Munafa</h1>
-      <p><strong>Market Munafa</strong> is an independent Indian stock market information and financial education platform designed to simplify corporate financial data for everyday retail investors across India.</p>
-      <p>We publish structured, data-backed updates in <strong>Gujarati, Hindi, and English</strong> so readers can track company earnings, balance sheet ratios, and market developments in the language they are most comfortable with.</p>
+      <p>
+        <strong>Market Munafa</strong> (<a href="https://marketmunafa.com">marketmunafa.com</a>) is an independent Indian equity news, corporate disclosure tracking, and financial education platform. Our mission is to make official stock exchange filings, quarterly earnings data, and fundamental screening accessible to retail investors in clear, easy-to-understand <strong>English, Gujarati (ગુજરાતી), and Hindi (हिन्दी)</strong>.
+      </p>
+
+      <div class="founder-box">
+        <h2 style="margin-top:0; border-left-color:#1d4ed8;">Founder &amp; Editorial Desk</h2>
+        <p style="margin-bottom:8px;">
+          <strong>Founder &amp; Editor:</strong> Sachin Patel (Modasa, Aravalli District, Gujarat, India)
+        </p>
+        <p style="margin-bottom:0;">
+          With years of active tracking of Indian equity markets, corporate earnings, IPO filings, and fundamental ratios, Sachin Patel established Market Munafa to bridge the language and data gap for everyday Indian investors who rely on verified exchange numbers rather than market rumors.
+        </p>
+      </div>
 
       <h2>What We Cover</h2>
       <ul>
-        <li><strong>Quarterly &amp; Annual Results:</strong> Objective breakdowns of revenue, operating profit (EBITDA), net profit (PAT), and margins from official NSE and BSE corporate disclosures.</li>
-        <li><strong>Debt-Free &amp; Fundamental Screens:</strong> Educational screening of low-debt, high-ROE Indian companies using transparent financial ratios.</li>
-        <li><strong>IPO &amp; Market Updates:</strong> Key dates, issue structure, financial summaries, and major corporate announcements.</li>
-        <li><strong>Free Stock Market Calculators:</strong> 100% free interactive tools including Stock Average, Pivot Points, Brokerage &amp; Tax, IPO Listing Gain, Step-Up SIP, and a 100-Point Fundamental Scorecard.</li>
+        <li><strong>Official Exchange Filings (NSE / BSE / SEBI):</strong> Factual breakdowns of quarterly financial results, major order wins, dividends, bonus issues, buybacks, and regulatory circulars.</li>
+        <li><strong>Fundamental &amp; Low-Debt Screens:</strong> Data-driven compilations of companies with strong Return on Equity (ROE), low Debt-to-Equity ratios, and consistent profit growth.</li>
+        <li><strong>Intraday Technical Reference Data:</strong> Mathematical Standard Pivot levels (S2, S1, PP, R1, R2) and OHLC data for educational market study.</li>
+        <li><strong>Free Investor Calculators:</strong> Practical web tools including Stock Average Calculator, Fundamental Scorecard, Pivot Point Calculator, Brokerage Calculator, and SIP Planner.</li>
       </ul>
 
-      <h2>Editorial Independence</h2>
-      <p>Market Munafa is strictly an educational and informational website. We are <strong>not SEBI-registered investment advisors</strong>, brokers, or research analysts, and we do not offer paid stock tips, buy/sell calls, or guaranteed return schemes.</p>
+      <h2>Editorial Standards &amp; Fact-Checking Policy</h2>
+      <p>
+        Every report published on Market Munafa follows a strict data-verification workflow:
+      </p>
+      <ul>
+        <li><strong>Primary Official Sources Only:</strong> Financial figures are sourced directly from official BSE India, NSE India, and SEBI announcements and public balance sheet filings.</li>
+        <li><strong>No Rumors or Clickbait:</strong> We do not publish unverified stock tips, speculative price targets, or guaranteed return claims.</li>
+        <li><strong>Corrections Policy:</strong> If a reader spots a typographical or data discrepancy in any report, our editorial desk reviews and updates the article promptly upon notification at <a href="mailto:sr9429743686@gmail.com">sr9429743686@gmail.com</a>.</li>
+      </ul>
 
-      <h2>Contact Us</h2>
-      <p>For corrections, editorial feedback, or general inquiries, you can connect with us via our official <a href="https://whatsapp.com/channel/0029VbDO2ieL2ATpYUYuPN2T" target="_blank" rel="noopener">WhatsApp Channel</a> or email us at <a href="mailto:sharemarketgyan2106@gmail.com"><strong>sharemarketgyan2106@gmail.com</strong></a>.</p>
-    </article>
+      <h2>Regulatory Disclosure</h2>
+      <div class="disclaimer-box">
+        <strong>Important Notice:</strong> Market Munafa is strictly an informational and educational financial publication. Neither Market Munafa nor its founder is a SEBI-registered Investment Adviser (IA) or Research Analyst (RA). None of the articles, tables, or tools on this website constitute buy, sell, or hold recommendations. Readers should consult a SEBI-registered financial advisor before making any investment decision.
+      </div>
+    </div>
   </main>
 
   <footer class="site-footer">
-    <div>
+    <div class="footer-links">
       <a href="/">Home</a>
       <a href="/tools.html">Free Tools</a>
       <a href="/about.html">About Us</a>
+      <a href="/contact.html">Contact Us</a>
       <a href="/privacy.html">Privacy Policy</a>
       <a href="/disclaimer.html">Disclaimer</a>
     </div>
-    <p style="margin-top:10px; font-size:12px;">&copy; 2026 Market Munafa. Educational Purpose Only | Not SEBI Registered.</p>
+    <div>&copy; 2026 Market Munafa. All Rights Reserved. | Educational Purpose Only</div>
   </footer>
-
-  <script>
-    var btn = document.getElementById("dark-mode-btn");
-    if (localStorage.getItem("mm_dark") === "1") { document.body.classList.add("dark-mode"); btn.textContent = "Light Mode"; }
-    btn.addEventListener("click", function() {
-      document.body.classList.toggle("dark-mode");
-      var d = document.body.classList.contains("dark-mode");
-      localStorage.setItem("mm_dark", d ? "1" : "0");
-      btn.textContent = d ? "Light Mode" : "Dark Mode";
-    });
-  </script>
 </body>
 </html>
