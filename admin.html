@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Market Munafa — Admin Login & Post Editor</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; background: #f1f5f9; color: #0f172a; line-height: 1.6; padding-bottom: 40px; }
+
+    /* Login Lock Screen */
+    #loginOverlay {
+      position: fixed; inset: 0; background: #0f172a; z-index: 9999;
+      display: flex; align-items: center; justify-content: center; padding: 16px;
+    }
+    .login-box {
+      background: #ffffff; width: 100%; max-width: 380px; border-radius: 14px;
+      padding: 28px 24px; box-shadow: 0 12px 32px rgba(0,0,0,0.35); text-align: center;
+    }
+    .login-box h2 { color: #0f172a; font-size: 20px; margin-bottom: 6px; }
+    .login-box p { color: #64748b; font-size: 13.5px; margin-bottom: 18px; }
+    .login-box input {
+      width: 100%; padding: 12px 14px; border: 1.5px solid #cbd5e1; border-radius: 8px;
+      font-size: 16px; outline: none; margin-bottom: 12px; text-align: center;
+    }
+    .login-box input:focus { border-color: #0f766e; }
+    .login-box button {
+      width: 100%; background: #0f766e; color: #fff; border: none; padding: 12px;
+      border-radius: 8px; font-size: 15px; font-weight: 800; cursor: pointer;
+    }
+    #loginErr { color: #dc2626; font-size: 13px; font-weight: 700; margin-top: 10px; display: none; }
+
+    /* Main Editor (Hidden until unlocked) */
+    #appWrap { display: none; }
+    header { background: #0f172a; color: #fff; padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    header h1 { font-size: 18px; color: #facc15; }
+    .header-links { display: flex; align-items: center; gap: 12px; }
+    header a { color: #cbd5e1; text-decoration: none; font-size: 13px; font-weight: 600; }
+    .logout-btn { background: #dc2626; color: #fff; border: none; padding: 6px 12px; border-radius: 6px; font-size: 12.5px; font-weight: 700; cursor: pointer; }
+    .container { max-width: 860px; margin: 18px auto; padding: 0 12px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(15,23,42,0.04); }
+    label { display: block; font-size: 13.5px; font-weight: 700; color: #334155; margin-bottom: 6px; margin-top: 12px; }
+    label:first-child { margin-top: 0; }
+    input[type="text"], input[type="password"], select, textarea {
+      width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px;
+      font-size: 15px; font-family: inherit; outline: none; background: #f8fafc;
+    }
+    input:focus, select:focus, textarea:focus { border-color: #0f766e; background: #fff; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 600px) { .row { grid-template-columns: 1fr; } }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; padding: 8px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }
+    .toolbar button {
+      background: #fff; border: 1px solid #cbd5e1; padding: 6px 10px; border-radius: 6px;
+      font-size: 13px; font-weight: 700; cursor: pointer; color: #0f172a;
+    }
+    .toolbar button:hover { background: #0f172a; color: #fff; }
+    .btn-primary {
+      width: 100%; background: #0f766e; color: #fff; border: none; padding: 14px;
+      border-radius: 10px; font-size: 16px; font-weight: 800; cursor: pointer; margin-top: 14px;
+    }
+    .btn-primary:disabled { opacity: 0.6; cursor: wait; }
+    .btn-secondary {
+      background: #1e293b; color: #fff; border: none; padding: 8px 14px;
+      border-radius: 8px; font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    #status { margin-top: 14px; padding: 12px; border-radius: 8px; font-size: 14px; font-weight: 600; display: none; }
+    .status-ok { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+    .status-err { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+    .status-info { background: #e0f2fe; color: #075985; border: 1px solid #7dd3fc; }
+    .preview-box { border: 1px dashed #94a3b8; border-radius: 8px; padding: 14px; margin-top: 10px; background: #fff; display: none; }
+    .thumb-preview { max-width: 260px; border-radius: 8px; margin-top: 8px; display: none; border: 1px solid #cbd5e1; }
+  </style>
+</head>
+<body>
+
+  <!-- Password Lock Screen -->
+  <div id="loginOverlay">
+    <div class="login-box">
+      <h2>🔒 Market Munafa Admin</h2>
+      <p>એડિટર ખોલવા માટે તમારો પાસવર્ડ નાખો</p>
+      <input type="password" id="adminPassInput" placeholder="Password" onkeydown="if(event.key==='Enter') checkLogin()" />
+      <button type="button" onclick="checkLogin()">Unlock Editor</button>
+      <div id="loginErr">❌ ખોટો પાસવર્ડ! ફરી પ્રયાસ કરો.</div>
+    </div>
+  </div>
+
+  <!-- Main Editor App -->
+  <div id="appWrap">
+    <header>
+      <h1>Market Munafa — Post Editor</h1>
+      <div class="header-links">
+        <a href="https://marketmunafa.com/" target="_blank">View Site ↗</a>
+        <button class="logout-btn" type="button" onclick="logoutAdmin()">Logout</button>
+      </div>
+    </header>
+
+    <div class="container">
+      <!-- GitHub Settings -->
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <strong style="font-size:14px; color:#0f766e;">🔐 GitHub Connection (માત્ર ૧ વાર સેવ કરો)</strong>
+          <button class="btn-secondary" type="button" onclick="saveSettings()">Save Token</button>
+        </div>
+        <div class="row" style="margin-top:8px;">
+          <div>
+            <label>GitHub Token (WEB_GH_TOKEN)</label>
+            <input type="password" id="ghToken" placeholder="ghp_xxxxxxxxxxxx" />
+          </div>
+          <div>
+            <label>Repository (Owner/Repo)</label>
+            <input type="text" id="ghRepo" value="sr9429743686/marketmunafa-web" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Post Editor -->
+      <div class="card">
+        <label>પોસ્ટનું ટાઇટલ (SEO Title)</label>
+        <input type="text" id="postTitle" placeholder="દા.ત. Tata Motors Q3 Results: Net Profit Jumps 22%..." />
+
+        <div class="row">
+          <div>
+            <label>મુખ્ય કેટેગરી (Category)</label>
+            <select id="postCategory">
+              <option value="MARKET NEWS">MARKET NEWS</option>
+              <option value="STOCKS RESULT">STOCKS RESULT</option>
+              <option value="IPO">IPO</option>
+              <option value="INTRADAY">INTRADAY</option>
+              <option value="TOP 10 STOCKS">TOP 10 STOCKS</option>
+              <option value="DEBT FREE 10 STOCKS">DEBT FREE 10 STOCKS</option>
+              <option value="GOLD">GOLD</option>
+              <option value="SILVER">SILVER</option>
+            </select>
+          </div>
+          <div>
+            <label>વધારાના લેબલ્સ (કોમાથી અલગ કરો)</label>
+            <input type="text" id="postLabels" placeholder="NSE, Large Cap, Dividend" />
+          </div>
+        </div>
+
+        <label>મેટા ડિસ્ક્રિપ્શન (Google Search માટે ૧૫૦ અક્ષર)</label>
+        <input type="text" id="postDesc" placeholder="ટૂંકી માહિતી જે ગૂગલ સર્ચમાં દેખાશે..." />
+
+        <label>થમ્બનેલ ફોટો અપલોડ કરો (JPG / PNG / WebP)</label>
+        <input type="file" id="thumbFile" accept="image/*" onchange="previewThumb(event)" />
+        <img id="thumbPreview" class="thumb-preview" alt="Preview" />
+
+        <label>આર્ટિકલ લખાણ (HTML અથવા સાદું લખાણ)</label>
+        <div class="toolbar">
+          <button type="button" onclick="wrapTag('h2')">H2 Heading</button>
+          <button type="button" onclick="wrapTag('p')">Paragraph</button>
+          <button type="button" onclick="wrapTag('strong')">Bold</button>
+          <button type="button" onclick="insertList()">Bullet List</button>
+          <button type="button" onclick="insertTable()">2-Col Table</button>
+          <button type="button" onclick="insertLink()">Link</button>
+          <button type="button" onclick="togglePreview()">👁️ Preview</button>
+        </div>
+        <textarea id="postBody" rows="13" placeholder="અહીં તમારો આર્ટિકલ લખો..."></textarea>
+
+        <div id="previewBox" class="preview-box"></div>
+
+        <button class="btn-primary" id="publishBtn" type="button" onclick="publishPost()">🚀 Publish Post on MarketMunafa.com</button>
+        <div id="status"></div>
+      </div>
+    </div>
+  </div>
+
+<script>
+const ADMIN_PASS = "S@@chin8481";
+const SITE_BASE = "https://marketmunafa.com";
+const BRANCH = "main";
+
+function unlockApp() {
+  document.getElementById("loginOverlay").style.display = "none";
+  document.getElementById("appWrap").style.display = "block";
+  document.getElementById("ghToken").value = localStorage.getItem("mm_gh_token") || "";
+  document.getElementById("ghRepo").value = localStorage.getItem("mm_gh_repo") || "sr9429743686/marketmunafa-web";
+}
+
+function checkLogin() {
+  const val = document.getElementById("adminPassInput").value;
+  if (val === ADMIN_PASS) {
+    sessionStorage.setItem("mm_admin_auth", "1");
+    document.getElementById("loginErr").style.display = "none";
+    unlockApp();
+  } else {
+    document.getElementById("loginErr").style.display = "block";
+  }
+}
+
+function logoutAdmin() {
+  sessionStorage.removeItem("mm_admin_auth");
+  location.reload();
+}
+
+window.onload = function() {
+  if (sessionStorage.getItem("mm_admin_auth") === "1") {
+    unlockApp();
+  } else {
+    document.getElementById("adminPassInput").focus();
+  }
+};
+
+function saveSettings() {
+  localStorage.setItem("mm_gh_token", document.getElementById("ghToken").value.trim());
+  localStorage.setItem("mm_gh_repo", document.getElementById("ghRepo").value.trim());
+  showStatus("✅ Token અને Repo તમારા ડિવાઇસમાં સેવ થઈ ગયા છે.", "status-ok");
+}
+
+function showStatus(msg, cls) {
+  const el = document.getElementById("status");
+  el.className = cls;
+  el.innerHTML = msg;
+  el.style.display = "block";
+}
+
+function previewThumb(e) {
+  const file = e.target.files[0];
+  const img = document.getElementById("thumbPreview");
+  if (!file) { img.style.display = "none"; return; }
+  const reader = new FileReader();
+  reader.onload = () => { img.src = reader.result; img.style.display = "block"; };
+  reader.readAsDataURL(file);
+}
+
+function wrapTag(tag) {
+  const ta = document.getElementById("postBody");
+  const start = ta.selectionStart, end = ta.selectionEnd;
+  const sel = ta.value.substring(start, end) || "અહીં લખો";
+  ta.value = ta.value.substring(0, start) + `<${tag}>${sel}</${tag}>\n` + ta.value.substring(end);
+  ta.focus();
+}
+
+function insertList() {
+  document.getElementById("postBody").value += `\n<ul>\n  <li>મુદ્દો 1</li>\n  <li>મુદ્દો 2</li>\n</ul>\n`;
+}
+
+function insertTable() {
+  document.getElementById("postBody").value += `\n<div style="overflow-x:auto;margin:14px 0;"><table style="width:100%;border-collapse:collapse;">\n  <thead><tr><th style="background:#0f172a;color:#fff;padding:9px;border:1px solid #cbd5e1;text-align:left;">વિગત</th><th style="background:#0f172a;color:#fff;padding:9px;border:1px solid #cbd5e1;text-align:left;">માહિતી</th></tr></thead>\n  <tbody>\n    <tr><td style="padding:9px;border:1px solid #cbd5e1;">કંપનીનું નામ</td><td style="padding:9px;border:1px solid #cbd5e1;">-</td></tr>\n    <tr><td style="padding:9px;border:1px solid #cbd5e1;">કિંમત / રકમ</td><td style="padding:9px;border:1px solid #cbd5e1;">-</td></tr>\n  </tbody>\n</table></div>\n`;
+}
+
+function insertLink() {
+  const url = prompt("લિંક URL નાખો (https://...):");
+  if (!url) return;
+  const text = prompt("લિંકનું નામ:", "અહીં ક્લિક કરો");
+  document.getElementById("postBody").value += `<a href="${url}" target="_blank" rel="noopener">${text || url}</a>`;
+}
+
+function togglePreview() {
+  const box = document.getElementById("previewBox");
+  if (box.style.display === "block") {
+    box.style.display = "none";
+  } else {
+    box.innerHTML = document.getElementById("postBody").value;
+    box.style.display = "block";
+  }
+}
+
+function slugify(text) {
+  return (text || "").toLowerCase().replace(/[^a-z0-9\s-]/g, "").trim().replace(/[\s_-]+/g, "-").slice(0, 65) || "custom-post";
+}
+
+function utf8ToBase64(str) {
+  return btoa(unescape(encodeURIComponent(str)));
+}
+
+function base64ToUtf8(b64) {
+  return decodeURIComponent(escape(atob(b64.replace(/\n/g, ""))));
+}
+
+function getISTNow() {
+  const now = new Date();
+  const ist = new Date(now.getTime() + (5.5 * 60 * 60 * 1000) + (now.getTimezoneOffset() * 60 * 1000));
+  const pad = n => String(n).padStart(2, "0");
+  return {
+    year: ist.getFullYear(),
+    month: pad(ist.getMonth() + 1),
+    day: pad(ist.getDate()),
+    hms: pad(ist.getHours()) + pad(ist.getMinutes()) + pad(ist.getSeconds()),
+    dateStr: `${ist.getFullYear()}-${pad(ist.getMonth() + 1)}-${pad(ist.getDate())}`,
+    iso: `${ist.getFullYear()}-${pad(ist.getMonth() + 1)}-${pad(ist.getDate())}T${pad(ist.getHours())}:${pad(ist.getMinutes())}:${pad(ist.getSeconds())}+05:30`,
+    display: ist.toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric" })
+  };
+}
+
+async function ghGet(repo, token, path) {
+  const res = await fetch(`https://api.github.com/repos/${repo}/contents/${path}?ref=${BRANCH}`, {
+    headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" }
+  });
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`GitHub GET failed (${path}): ${res.status}`);
+  return res.json();
+}
+
+async function ghPut(repo, token, path, base64Content, message) {
+  const existing = await ghGet(repo, token, path);
+  const payload = { message, content: base64Content, branch: BRANCH };
+  if (existing && existing.sha) payload.sha = existing.sha;
+  const res = await fetch(`https://api.github.com/repos/${repo}/contents/${path}`, {
+    method: "PUT",
+    headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+    body: JSON.stringify(payload)
+  });
+  if (!res.ok) {
+    const errTxt = await res.text();
+    throw new Error(`GitHub PUT failed (${path}): ${errTxt}`);
+  }
+  return res.json();
+}
+
+function fileToBase64(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(reader.result.split(",")[1]);
+    reader.onerror = reject;
+    reader.readAsDataURL(file);
+  });
+}
+
+async function publishPost() {
+  const token = document.getElementById("ghToken").value.trim();
+  const repo = document.getElementById("ghRepo").value.trim();
+  const title = document.getElementById("postTitle").value.trim();
+  const category = document.getElementById("postCategory").value;
+  const extraLabels = document.getElementById("postLabels").value.split(",").map(s => s.trim()).filter(Boolean);
+  const desc = document.getElementById("postDesc").value.trim() || title;
+  let bodyHtml = document.getElementById("postBody").value.trim();
+  const file = document.getElementById("thumbFile").files[0];
+
+  if (!token || !repo) return showStatus("❌ પહેલા GitHub Token અને Repo નાખીને Save કરો.", "status-err");
+  if (!title || !bodyHtml) return showStatus("❌ ટાઇટલ અને આર્ટિકલનું લખાણ ફરજિયાત છે.", "status-err");
+
+  if (!/<[a-z][\s\S]*>/i.test(bodyHtml)) {
+    bodyHtml = bodyHtml.split(/\n+/).map(p => `<p style="margin-bottom:14px;">${p}</p>`).join("\n");
+  }
+
+  const btn = document.getElementById("publishBtn");
+  btn.disabled = true;
+  showStatus("⏳ પોસ્ટ પબ્લિશ થઈ રહી છે... કૃપા કરીને રાહ જુઓ.", "status-info");
+
+  try {
+    const ist = getISTNow();
+    const slug = `${slugify(title)}-${ist.hms}`;
+    const postPath = `posts/${ist.year}/${ist.month}/${slug}.html`;
+    const postUrl = `${SITE_BASE}/${postPath}`;
+    const labels = [category, ...extraLabels.filter(l => l !== category)].slice(0, 4);
+
+    let thumbUrl = `${SITE_BASE}/assets/logo.png`;
+    if (file) {
+      showStatus("⏳ 1/3: થમ્બનેલ ફોટો અપલોડ થાય છે...", "status-info");
+      const ext = (file.name.split(".").pop() || "jpg").toLowerCase();
+      const thumbPath = `assets/thumbs/${ist.year}/${ist.month}/${slug}.${ext}`;
+      const b64Img = await fileToBase64(file);
+      await ghPut(repo, token, thumbPath, b64Img, `Add custom thumbnail: ${slug}`);
+      thumbUrl = `${SITE_BASE}/${thumbPath}`;
+    }
+
+    showStatus("⏳ 2/3: પોસ્ટ HTML પેજ બને છે...", "status-info");
+    const safeTitle = title.replace(/"/g, "&quot;");
+    const safeDesc = desc.replace(/"/g, "&quot;").slice(0, 158);
+    const fullHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>${safeTitle} | Market Munafa</title>
+  <meta name="description" content="${safeDesc}" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="${postUrl}" />
+  <meta property="og:site_name" content="Market Munafa" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="${safeTitle}" />
+  <meta property="og:description" content="${safeDesc}" />
+  <meta property="og:url" content="${postUrl}" />
+  <meta property="og:image" content="${thumbUrl}" />
+  <meta property="article:published_time" content="${ist.iso}" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Noto Sans Gujarati', 'Segoe UI', Roboto, Arial, sans-serif; background: #f1f5f9; color: #0f172a; line-height: 1.8; }
+    header { background: #0f172a; color: #fff; padding: 14px 20px; text-align: center; }
+    header a.brand { color: #facc15; text-decoration: none; font-weight: 800; font-size: 21px; }
+    nav { margin-top: 8px; display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; font-size: 14px; }
+    nav a { color: #cbd5e1; text-decoration: none; font-weight: 600; }
+    .wrap { max-width: 880px; margin: 22px auto; padding: 0 14px; }
+    .post-shell { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; }
+    .badge { display: inline-block; background: #e0f2fe; color: #0369a1; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 20px; margin-bottom: 10px; }
+    h1 { font-size: 25px; line-height: 1.35; margin-bottom: 10px; }
+    .meta { font-size: 13px; color: #64748b; margin-bottom: 16px; }
+    .content h2 { font-size: 20px; margin: 20px 0 10px; border-left: 4px solid #0f766e; padding-left: 10px; }
+    .content p { margin-bottom: 14px; }
+    footer { text-align: center; padding: 24px 14px; color: #64748b; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="${SITE_BASE}/">MARKET MUNAFA</a>
+    <nav>
+      <a href="${SITE_BASE}/">Home</a>
+      <a href="${SITE_BASE}/tools.html">Free Tools</a>
+      <a href="${SITE_BASE}/about.html">About</a>
+      <a href="${SITE_BASE}/contact.html">Contact</a>
+      <a href="${SITE_BASE}/disclaimer.html">Disclaimer</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="post-shell">
+      <span class="badge">${category}</span>
+      <h1>${title}</h1>
+      <div class="meta">Published: ${ist.dateStr} | By Market Munafa Editorial Desk</div>
+      <img src="${thumbUrl}" alt="${safeTitle}" style="width:100%;height:auto;border-radius:10px;margin:0 0 18px 0;" />
+      <div class="content">${bodyHtml}</div>
+    </div>
+  </main>
+  <footer>&copy; 2026 Market Munafa | Independent Indian Equity News</footer>
+</body>
+</html>`;
+
+    await ghPut(repo, token, postPath, utf8ToBase64(fullHtml), `Publish custom post: ${title.slice(0, 55)}`);
+
+    showStatus("⏳ 3/3: Homepage Index અને Sitemap અપડેટ થાય છે...", "status-info");
+    const newEntry = {
+      title, slug, url: postUrl, labels, category,
+      excerpt: desc.slice(0, 160), description: desc.slice(0, 160),
+      thumb: thumbUrl, thumbnail: thumbUrl,
+      date: ist.display, iso_date: ist.iso
+    };
+
+    const idxFile = await ghGet(repo, token, "posts/index.json");
+    let items = idxFile ? JSON.parse(base64ToUtf8(idxFile.content)) : [];
+    items = [newEntry, ...items.filter(x => x.url !== postUrl)].slice(0, 200);
+    const idxB64 = utf8ToBase64(JSON.stringify(items, null, 2));
+    await ghPut(repo, token, "posts/index.json", idxB64, `Update index: ${slug}`);
+    await ghPut(repo, token, "posts.json", idxB64, `Sync posts.json: ${slug}`);
+
+    const smFile = await ghGet(repo, token, "sitemap.xml");
+    if (smFile) {
+      let smXml = base64ToUtf8(smFile.content);
+      if (!smXml.includes(postUrl) && smXml.includes("</urlset>")) {
+        const block = `  <url>\n    <loc>${postUrl}</loc>\n    <lastmod>${ist.dateStr}</lastmod>\n    <priority>0.8</priority>\n  </url>\n</urlset>`;
+        smXml = smXml.replace("</urlset>", block);
+        await ghPut(repo, token, "sitemap.xml", utf8ToBase64(smXml), `Update sitemap: ${slug}`);
+      }
+    }
+
+    showStatus(`✅ પોસ્ટ સફળતાપૂર્વક પબ્લિશ થઈ ગઈ!<br><a href="${postUrl}" target="_blank" style="color:#166534;text-decoration:underline;">${postUrl}</a>`, "status-ok");
+    document.getElementById("postTitle").value = "";
+    document.getElementById("postBody").value = "";
+    document.getElementById("postDesc").value = "";
+    document.getElementById("thumbFile").value = "";
+    document.getElementById("thumbPreview").style.display = "none";
+  } catch (err) {
+    showStatus(`❌ ભૂલ આવી: ${err.message}`, "status-err");
+  } finally {
+    btn.disabled = false;
+  }
+}
+</script>
+</body>
+</html>
