@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Quarterly Results Dashboard | Market Munafa</title>
-  <meta name="description" content="Track latest Indian stock market quarterly results, YoY & QoQ growth, debt-free performers, and fundamental ratings on Market Munafa." />
+  <meta name="description" content="Track latest Indian stock market quarterly results, Revenue, Gross Profit, Net Profit, YoY & QoQ growth, debt-free performers, and fundamental ratings on Market Munafa." />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; background: #f4f6f9; color: #0f172a; line-height: 1.5; padding-bottom: 40px; }
@@ -116,7 +116,7 @@
     <nav>
       <a href="https://marketmunafa.com/">Home</a>
       <a href="https://marketmunafa.com/results.html" style="color:#facc15;">Quarterly Results</a>
-      <a href="https://marketmunafa.com/tools.html">Stock Research Tools</a>
+      <a href="https://marketmunafa.com/tools">Stock Research Tools</a>
       <a href="https://marketmunafa.com/about.html">About</a>
     </nav>
   </header>
@@ -177,6 +177,13 @@ function fmtGrowth(v) {
     text: `${n > 0 ? "+" : ""}${n.toFixed(1)}%`,
     cls: n > 0 ? "pos" : (n < 0 ? "neg" : "neu")
   };
+}
+
+function calcFallbackGrowth(curr, prev) {
+  if (curr === null || curr === undefined || prev === null || prev === undefined || isNaN(curr) || isNaN(prev) || Number(prev) === 0) {
+    return null;
+  }
+  return ((Number(curr) - Number(prev)) / Math.abs(Number(prev))) * 100;
 }
 
 function getCompareMode() {
@@ -245,12 +252,20 @@ function renderCards() {
     const prevLbl = mode === "yoy" ? (item.prev_yoy_label || "Prev Yr") : (item.prev_qoq_label || "Prev Qtr");
     const revPrev = mode === "yoy" ? item.rev_yoy_prev : item.rev_qoq_prev;
     const revG = fmtGrowth(mode === "yoy" ? item.rev_yoy : item.rev_qoq);
-    const opPrev = mode === "yoy" ? item.op_yoy_prev : item.op_qoq_prev;
-    const opG = fmtGrowth(mode === "yoy" ? item.op_yoy : item.op_qoq);
+
+    const gpCurr = (item.gp_curr !== undefined && item.gp_curr !== null) ? item.gp_curr : item.op_curr;
+    const gpPrev = mode === "yoy"
+      ? ((item.gp_yoy_prev !== undefined && item.gp_yoy_prev !== null) ? item.gp_yoy_prev : item.op_yoy_prev)
+      : ((item.gp_qoq_prev !== undefined && item.gp_qoq_prev !== null) ? item.gp_qoq_prev : item.op_qoq_prev);
+    const rawGpGrowth = mode === "yoy"
+      ? ((item.gp_yoy !== undefined && item.gp_yoy !== null) ? item.gp_yoy : item.op_yoy)
+      : ((item.gp_qoq !== undefined && item.gp_qoq !== null) ? item.gp_qoq : item.op_qoq);
+    const gpG = fmtGrowth(rawGpGrowth !== null && rawGpGrowth !== undefined ? rawGpGrowth : calcFallbackGrowth(gpCurr, gpPrev));
+
     const npPrev = mode === "yoy" ? item.np_yoy_prev : item.np_qoq_prev;
     const npG = fmtGrowth(mode === "yoy" ? item.net_profit_yoy : item.net_profit_qoq);
 
-    const postHref = item.post_url || `https://marketmunafa.com/tools.html`;
+    const postHref = item.post_url || `https://marketmunafa.com/tools`;
     const dfBadge = item.is_debt_free ? `<span class="pill pill-df">Debt Free</span>` : "";
 
     return `
@@ -282,10 +297,10 @@ function renderCards() {
                 <td class="${revG.cls}">${revG.text}</td>
               </tr>
               <tr>
-                <td>Operating Profit</td>
-                <td>${fmtNum(item.op_curr)}</td>
-                <td>${fmtNum(opPrev)}</td>
-                <td class="${opG.cls}">${opG.text}</td>
+                <td>Gross Profit</td>
+                <td>${fmtNum(gpCurr)}</td>
+                <td>${fmtNum(gpPrev)}</td>
+                <td class="${gpG.cls}">${gpG.text}</td>
               </tr>
               <tr>
                 <td>Net Profit</td>
@@ -327,7 +342,6 @@ document.querySelectorAll("#filterTabs .tab-btn").forEach(btn => {
     document.querySelectorAll("#filterTabs .tab-btn").forEach(b => b.classList.remove("active"));
     btn.classList.add("active");
     ACTIVE_FILTER = btn.dataset.filter;
-    // Auto-select YoY/QoQ based on tab
     if (ACTIVE_FILTER.includes("qoq")) {
       document.querySelector('input[value="qoq"]').checked = true;
     } else if (ACTIVE_FILTER.includes("yoy")) {
