@@ -3,363 +3,169 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Quarterly Results Dashboard | Market Munafa</title>
-  <meta name="description" content="Track latest Indian stock market quarterly results, Revenue, Gross Profit, Net Profit, YoY & QoQ growth, debt-free performers, and fundamental ratings on Market Munafa." />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Results Data Editor | Market Munafa Admin</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; background: #f4f6f9; color: #0f172a; line-height: 1.5; padding-bottom: 40px; }
-    header { background: #0f172a; color: #fff; padding: 14px 18px; text-align: center; border-bottom: 3px solid #f59e0b; }
-    header a.brand { color: #facc15; text-decoration: none; font-weight: 800; font-size: 20px; }
-    nav { margin-top: 8px; display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; font-size: 13.5px; }
-    nav a { color: #cbd5e1; text-decoration: none; font-weight: 600; }
-    nav a:hover { color: #fff; }
+    body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; background: #f1f5f9; color: #0f172a; padding-bottom: 40px; }
+    #loginOverlay { position: fixed; inset: 0; background: #0f172a; z-index: 9999; display: flex; align-items: center; justify-content: center; padding: 16px; }
+    .login-box { background: #fff; width: 100%; max-width: 380px; border-radius: 12px; padding: 26px; text-align: center; }
+    .login-box h2 { font-size: 20px; margin-bottom: 10px; }
+    .login-box input { width: 100%; padding: 12px; border: 1.5px solid #cbd5e1; border-radius: 8px; margin-bottom: 12px; text-align: center; font-size: 15px; }
+    .login-box button { width: 100%; background: #0f766e; color: #fff; border: none; padding: 12px; border-radius: 8px; font-weight: 800; cursor: pointer; }
+    #loginErr { color: #dc2626; font-size: 13px; margin-top: 8px; display: none; font-weight: 700; }
 
-    .wrap { max-width: 1180px; margin: 20px auto; padding: 0 14px; }
-    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
-    .page-title h1 { font-size: 22px; font-weight: 800; color: #0f172a; }
-    .page-title span { font-size: 12.5px; color: #64748b; font-weight: 600; }
-
-    /* Filter Tabs */
-    .tabs-bar {
-      display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px;
-      border-bottom: 2px solid #e2e8f0; margin-bottom: 14px; scrollbar-width: none;
-    }
-    .tabs-bar::-webkit-scrollbar { display: none; }
-    .tab-btn {
-      background: #fff; border: 1px solid #cbd5e1; color: #334155;
-      padding: 8px 14px; border-radius: 8px; font-size: 13px; font-weight: 700;
-      cursor: pointer; white-space: nowrap; transition: all 0.15s;
-    }
-    .tab-btn.active { background: #0f172a; color: #fff; border-color: #0f172a; }
-
-    /* Controls Row */
-    .controls-row {
-      display: flex; justify-content: space-between; align-items: center;
-      flex-wrap: wrap; gap: 10px; margin-bottom: 16px;
-    }
-    .search-input {
-      padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 8px;
-      font-size: 13.5px; width: 240px; max-width: 100%; background: #fff;
-    }
-    .toggle-group { display: flex; align-items: center; gap: 14px; font-size: 13.5px; font-weight: 700; color: #1e293b; }
-    .toggle-group label { display: flex; align-items: center; gap: 5px; cursor: pointer; }
-
-    /* Cards Grid */
-    .cards-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    @media (max-width: 980px) { .cards-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 640px) { .cards-grid { grid-template-columns: 1fr; } }
-
-    .res-card {
-      background: #fff; border: 1px solid #e2e8f0; border-radius: 10px;
-      padding: 16px; box-shadow: 0 2px 8px rgba(15,23,42,0.04);
-      display: flex; flex-direction: column; justify-content: space-between;
-    }
-    .card-meta { display: flex; justify-content: space-between; font-size: 11.5px; color: #64748b; margin-bottom: 4px; }
-    .card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 12px; }
-    .comp-name { font-size: 16px; font-weight: 800; color: #0f172a; text-decoration: none; }
-    .comp-name:hover { color: #1d4ed8; }
-    .cmp-val { font-size: 14px; font-weight: 700; color: #0f172a; white-space: nowrap; }
-
-    /* Metrics Table */
-    .m-table { width: 100%; border-collapse: collapse; font-size: 13px; margin-bottom: 12px; }
-    .m-table th {
-      font-size: 11.5px; color: #64748b; font-weight: 600; text-align: right;
-      padding: 4px 2px 6px; border-bottom: 1px solid #e2e8f0;
-    }
-    .m-table th:first-child { text-align: left; }
-    .m-table td { padding: 6px 2px; text-align: right; font-weight: 600; color: #1e293b; border-bottom: 1px solid #f1f5f9; }
-    .m-table td:first-child { text-align: left; color: #475569; font-weight: 600; }
-    .pos { color: #16a34a !important; font-weight: 700; }
-    .neg { color: #dc2626 !important; font-weight: 700; }
-    .neu { color: #64748b !important; }
-
-    /* Mini Bar Chart inside Card */
-    .chart-box {
-      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;
-      padding: 10px 8px 6px; margin-bottom: 12px;
-    }
-    .chart-title { font-size: 11px; font-weight: 700; color: #475569; margin-bottom: 8px; display: flex; justify-content: space-between; }
-    .bars-wrap {
-      display: flex; align-items: flex-end; justify-content: space-around;
-      height: 82px; gap: 4px; padding-top: 16px;
-    }
-    .bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; }
-    .bar-num { font-size: 10px; font-weight: 700; color: #0f172a; margin-bottom: 2px; }
-    .bar-fill { width: 70%; max-width: 28px; border-radius: 3px 3px 0 0; min-height: 4px; transition: height 0.2s; }
-    .bar-pos { background: #0f766e; }
-    .bar-neg { background: #dc2626; }
-    .bar-lbl { font-size: 9.5px; color: #64748b; margin-top: 4px; white-space: nowrap; }
-
-    /* Card Footer */
-    .card-foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; padding-top: 6px; }
-    .badge-row { display: flex; gap: 5px; flex-wrap: wrap; }
-    .pill { font-size: 10.5px; font-weight: 700; padding: 3px 7px; border-radius: 4px; border: 1px solid #cbd5e1; color: #475569; background: #f8fafc; }
-    .pill-df { background: #dcfce7; color: #166534; border-color: #86efac; }
-    .fund-link {
-      font-size: 11.5px; font-weight: 700; color: #1d4ed8; text-decoration: none;
-      padding: 4px 8px; border-radius: 5px; background: #eff6ff; border: 1px solid #bfdbfe;
-    }
-    .fund-link:hover { background: #1d4ed8; color: #fff; }
-
-    .see-more-wrap { text-align: center; margin-top: 22px; }
-    .see-more-btn {
-      background: #fff; border: 1.5px solid #0f172a; color: #0f172a;
-      padding: 10px 26px; border-radius: 8px; font-size: 14px; font-weight: 800; cursor: pointer;
-    }
-    .see-more-btn:hover { background: #0f172a; color: #fff; }
-    .empty-msg { grid-column: 1 / -1; text-align: center; padding: 40px; color: #64748b; font-weight: 600; background: #fff; border-radius: 10px; border: 1px solid #e2e8f0; }
+    #appWrap { display: none; }
+    header { background: #0f172a; color: #fff; padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { font-size: 17px; color: #facc15; }
+    .wrap { max-width: 960px; margin: 18px auto; padding: 0 12px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; margin-bottom: 14px; }
+    .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-top: 8px; }
+    label { display: block; font-size: 12px; font-weight: 700; color: #475569; margin-bottom: 4px; }
+    input { width: 100%; padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 14px; }
+    .btn { border: none; padding: 9px 14px; border-radius: 6px; font-weight: 700; cursor: pointer; font-size: 13px; }
+    .btn-save { background: #0f766e; color: #fff; }
+    .btn-del { background: #dc2626; color: #fff; }
+    .btn-dark { background: #1e293b; color: #fff; }
+    #status { padding: 10px 14px; border-radius: 8px; font-size: 13.5px; font-weight: 700; margin-bottom: 14px; display: none; }
+    .ok { background: #dcfce7; color: #166534; }
+    .err { background: #fee2e2; color: #991b1b; }
   </style>
 </head>
 <body>
-  <header>
-    <a class="brand" href="https://marketmunafa.com/">MARKET MUNAFA</a>
-    <nav>
-      <a href="https://marketmunafa.com/">Home</a>
-      <a href="https://marketmunafa.com/results.html" style="color:#facc15;">Quarterly Results</a>
-      <a href="https://marketmunafa.com/tools">Stock Research Tools</a>
-      <a href="https://marketmunafa.com/about.html">About</a>
-    </nav>
-  </header>
+  <div id="loginOverlay">
+    <div class="login-box">
+      <h2>🔒 Results Admin Editor</h2>
+      <input type="password" id="passIn" placeholder="Enter Password" onkeydown="if(event.key==='Enter') doLogin()" />
+      <button onclick="doLogin()">Unlock</button>
+      <div id="loginErr">Invalid Password</div>
+    </div>
+  </div>
 
-  <main class="wrap">
-    <div class="top-bar">
-      <div class="page-title">
-        <h1>Quarterly Financial Results</h1>
-        <span id="quarterBanner">Loading active quarter data...</span>
+  <div id="appWrap">
+    <header>
+      <h1>Quarterly Results — Error Fixer</h1>
+      <div>
+        <a href="/results.html" target="_blank" style="color:#cbd5e1;margin-right:12px;text-decoration:none;font-size:13px;">View Results ↗</a>
+        <button class="btn btn-del" onclick="sessionStorage.removeItem('mm_res_auth');location.reload();">Logout</button>
       </div>
-    </div>
+    </header>
 
-    <!-- 6 Filter Tabs -->
-    <div class="tabs-bar" id="filterTabs">
-      <button class="tab-btn active" data-filter="latest">Latest Results</button>
-      <button class="tab-btn" data-filter="best_qoq">Best of Quarter</button>
-      <button class="tab-btn" data-filter="best_yoy">Best of Yearly</button>
-      <button class="tab-btn" data-filter="best_fund">Best of Fundamental</button>
-      <button class="tab-btn" data-filter="df_qoq">Best of Debt Free Quarter</button>
-      <button class="tab-btn" data-filter="df_yoy">Best of Debt Free Yearly</button>
-    </div>
-
-    <!-- Search + QoQ/YoY Toggle -->
-    <div class="controls-row">
-      <input type="text" id="searchBox" class="search-input" placeholder="Search company name..." oninput="resetAndRender()" />
-      <div class="toggle-group">
-        <label><input type="radio" name="compareMode" value="qoq" onchange="renderCards()" /> QoQ</label>
-        <label><input type="radio" name="compareMode" value="yoy" checked onchange="renderCards()" /> YoY</label>
+    <div class="wrap">
+      <div id="status"></div>
+      <div class="card">
+        <div class="row">
+          <div><label>GitHub Token (WEB_GH_TOKEN)</label><input type="password" id="ghToken" /></div>
+          <div><label>Repo</label><input type="text" id="ghRepo" value="sr9429743686/marketmunafa-web" /></div>
+        </div>
+        <div style="margin-top:10px; display:flex; gap:8px;">
+          <button class="btn btn-dark" onclick="saveToken()">Save Token & Load Data</button>
+          <button class="btn btn-save" onclick="pushAllChanges()">💾 Save All Changes to GitHub</button>
+        </div>
       </div>
-    </div>
 
-    <!-- Cards Container -->
-    <div class="cards-grid" id="cardsGrid">
-      <div class="empty-msg">Loading verified quarterly results...</div>
+      <div id="itemsList"></div>
     </div>
-
-    <!-- See More Button (5 cards per batch) -->
-    <div class="see-more-wrap" id="seeMoreWrap" style="display:none;">
-      <button class="see-more-btn" type="button" onclick="loadMore()">See More Results</button>
-    </div>
-  </main>
+  </div>
 
 <script>
-const PAGE_SIZE = 5;
-let ALL_RESULTS = [];
-let ACTIVE_FILTER = "latest";
-let VISIBLE_COUNT = PAGE_SIZE;
+const ADMIN_PASS = "S@@chin8481";
+const DATA_PATH = "data/quarterly_results.json";
+let PAYLOAD = { active_quarter: "", updated_at: "", results: [] };
+let FILE_SHA = null;
 
-function fmtNum(v) {
-  if (v === null || v === undefined || isNaN(v)) return "--";
-  return Number(v).toLocaleString("en-IN", { maximumFractionDigits: 2 });
+function showMsg(txt, isErr=false) {
+  const s = document.getElementById("status");
+  s.textContent = txt;
+  s.className = isErr ? "err" : "ok";
+  s.style.display = "block";
 }
 
-function fmtGrowth(v) {
-  if (v === null || v === undefined || isNaN(v)) return { text: "--", cls: "neu" };
-  const n = Number(v);
-  return {
-    text: `${n > 0 ? "+" : ""}${n.toFixed(1)}%`,
-    cls: n > 0 ? "pos" : (n < 0 ? "neg" : "neu")
-  };
-}
-
-function getCompareMode() {
-  const checked = document.querySelector('input[name="compareMode"]:checked');
-  return checked ? checked.value : "yoy";
-}
-
-function getFilteredList() {
-  const q = (document.getElementById("searchBox").value || "").trim().toLowerCase();
-  let list = ALL_RESULTS.filter(item => !q || (item.company || "").toLowerCase().includes(q));
-
-  if (ACTIVE_FILTER === "latest") {
-    list.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-  } else if (ACTIVE_FILTER === "best_qoq") {
-    list = list.filter(x => x.net_profit_qoq !== null).sort((a, b) => (b.net_profit_qoq || -9999) - (a.net_profit_qoq || -9999));
-  } else if (ACTIVE_FILTER === "best_yoy") {
-    list = list.filter(x => x.net_profit_yoy !== null).sort((a, b) => (b.net_profit_yoy || -9999) - (a.net_profit_yoy || -9999));
-  } else if (ACTIVE_FILTER === "best_fund") {
-    list.sort((a, b) => (b.fundamental_score || 0) - (a.fundamental_score || 0));
-  } else if (ACTIVE_FILTER === "df_qoq") {
-    list = list.filter(x => x.is_debt_free).sort((a, b) => (b.net_profit_qoq || -9999) - (a.net_profit_qoq || -9999));
-  } else if (ACTIVE_FILTER === "df_yoy") {
-    list = list.filter(x => x.is_debt_free).sort((a, b) => (b.net_profit_yoy || -9999) - (a.net_profit_yoy || -9999));
+function doLogin() {
+  if (document.getElementById("passIn").value === ADMIN_PASS) {
+    sessionStorage.setItem("mm_res_auth", "1");
+    document.getElementById("loginOverlay").style.display = "none";
+    document.getElementById("appWrap").style.display = "block";
+    document.getElementById("ghToken").value = localStorage.getItem("mm_gh_token") || "";
+    loadData();
+  } else {
+    document.getElementById("loginErr").style.display = "block";
   }
-  return list;
 }
 
-function buildBarChartHtml(history) {
-  if (!history || !history.length) return "";
-  const recent = history.slice(-6);
-  const maxAbs = Math.max(...recent.map(h => Math.abs(Number(h.net_profit || 0))), 1);
-
-  const cols = recent.map(h => {
-    const val = Number(h.net_profit || 0);
-    const pct = Math.max(8, Math.round((Math.abs(val) / maxAbs) * 100));
-    const cls = val >= 0 ? "bar-pos" : "bar-neg";
-    return `
-      <div class="bar-col">
-        <div class="bar-num">${fmtNum(val)}</div>
-        <div class="bar-fill ${cls}" style="height:${pct}%;"></div>
-        <div class="bar-lbl">${h.q}</div>
-      </div>`;
-  }).join("");
-
-  return `
-    <div class="chart-box">
-      <div class="chart-title"><span>Quarterly Net Profit Trend (Rs. Cr)</span><span>Last ${recent.length} Qtrs</span></div>
-      <div class="bars-wrap">${cols}</div>
-    </div>`;
-}
-
-function renderCards() {
-  const grid = document.getElementById("cardsGrid");
-  const seeMoreWrap = document.getElementById("seeMoreWrap");
-  const mode = getCompareMode();
-  const list = getFilteredList();
-
-  if (!list.length) {
-    grid.innerHTML = `<div class="empty-msg">No matching results found for this filter yet.</div>`;
-    seeMoreWrap.style.display = "none";
-    return;
+window.onload = () => {
+  if (sessionStorage.getItem("mm_res_auth") === "1") {
+    document.getElementById("loginOverlay").style.display = "none";
+    document.getElementById("appWrap").style.display = "block";
+    document.getElementById("ghToken").value = localStorage.getItem("mm_gh_token") || "";
+    loadData();
   }
+};
 
-  const slice = list.slice(0, VISIBLE_COUNT);
-  grid.innerHTML = slice.map(item => {
-    const prevLbl = mode === "yoy" ? (item.prev_yoy_label || "Prev Yr") : (item.prev_qoq_label || "Prev Qtr");
-    const revPrev = mode === "yoy" ? item.rev_yoy_prev : item.rev_qoq_prev;
-    const revG = fmtGrowth(mode === "yoy" ? item.rev_yoy : item.rev_qoq);
-
-    const gpCurr = (item.gp_curr !== undefined) ? item.gp_curr : item.op_curr;
-    const gpPrev = mode === "yoy"
-      ? ((item.gp_yoy_prev !== undefined) ? item.gp_yoy_prev : item.op_yoy_prev)
-      : ((item.gp_qoq_prev !== undefined) ? item.gp_qoq_prev : item.op_qoq_prev);
-    const gpG = fmtGrowth(
-      mode === "yoy"
-        ? ((item.gp_yoy !== undefined) ? item.gp_yoy : item.op_yoy)
-        : ((item.gp_qoq !== undefined) ? item.gp_qoq : item.op_qoq)
-    );
-
-    const npPrev = mode === "yoy" ? item.np_yoy_prev : item.np_qoq_prev;
-    const npG = fmtGrowth(mode === "yoy" ? item.net_profit_yoy : item.net_profit_qoq);
-
-    const postHref = item.post_url || `https://marketmunafa.com/tools`;
-    const dfBadge = item.is_debt_free ? `<span class="pill pill-df">Debt Free</span>` : "";
-
-    return `
-      <article class="res-card">
-        <div>
-          <div class="card-meta">
-            <span>${item.date_display || item.date}</span>
-            <span>Rs. Cr</span>
-          </div>
-          <div class="card-head">
-            <a class="comp-name" href="${postHref}" target="_blank">${item.company}</a>
-            <span class="cmp-val">${item.cmp ? "₹" + fmtNum(item.cmp) : ""}</span>
-          </div>
-
-          <table class="m-table">
-            <thead>
-              <tr>
-                <th>${item.quarter_tag || ""}</th>
-                <th>${item.curr_q_label || "Curr"}</th>
-                <th>${prevLbl}</th>
-                <th>Growth</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Revenue</td>
-                <td>${fmtNum(item.rev_curr)}</td>
-                <td>${fmtNum(revPrev)}</td>
-                <td class="${revG.cls}">${revG.text}</td>
-              </tr>
-              <tr>
-                <td>Gross Profit</td>
-                <td>${fmtNum(gpCurr)}</td>
-                <td>${fmtNum(gpPrev)}</td>
-                <td class="${gpG.cls}">${gpG.text}</td>
-              </tr>
-              <tr>
-                <td>Net Profit</td>
-                <td>${fmtNum(item.np_curr)}</td>
-                <td>${fmtNum(npPrev)}</td>
-                <td class="${npG.cls}">${npG.text}</td>
-              </tr>
-            </tbody>
-          </table>
-
-          ${buildBarChartHtml(item.quarterly_history)}
-        </div>
-
-        <div class="card-foot">
-          <div class="badge-row">
-            <span class="pill">${item.basis || "Consolidated"}</span>
-            ${dfBadge}
-          </div>
-          <a class="fund-link" href="https://marketmunafa.com/tools" target="_blank">Check Fundamentals ↗</a>
-        </div>
-      </article>`;
-  }).join("");
-
-  seeMoreWrap.style.display = (list.length > VISIBLE_COUNT) ? "block" : "none";
+function saveToken() {
+  localStorage.setItem("mm_gh_token", document.getElementById("ghToken").value.trim());
+  loadData();
 }
 
-function loadMore() {
-  VISIBLE_COUNT += PAGE_SIZE;
-  renderCards();
-}
-
-function resetAndRender() {
-  VISIBLE_COUNT = PAGE_SIZE;
-  renderCards();
-}
-
-document.querySelectorAll("#filterTabs .tab-btn").forEach(btn => {
-  btn.addEventListener("click", () => {
-    document.querySelectorAll("#filterTabs .tab-btn").forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-    ACTIVE_FILTER = btn.dataset.filter;
-    if (ACTIVE_FILTER.includes("qoq")) {
-      document.querySelector('input[value="qoq"]').checked = true;
-    } else if (ACTIVE_FILTER.includes("yoy")) {
-      document.querySelector('input[value="yoy"]').checked = true;
-    }
-    resetAndRender();
-  });
-});
-
-async function init() {
+async function loadData() {
+  const token = document.getElementById("ghToken").value.trim();
+  const repo = document.getElementById("ghRepo").value.trim();
+  if (!token) return showMsg("Please enter GitHub Token first.", true);
   try {
-    const res = await fetch("/data/quarterly_results.json?v=" + Date.now());
-    if (!res.ok) throw new Error("Data file not found yet");
-    const payload = await res.json();
-    ALL_RESULTS = Array.isArray(payload.results) ? payload.results : [];
-    document.getElementById("quarterBanner").textContent =
-      `Active Season: ${payload.active_quarter || "Latest"}  •  ${ALL_RESULTS.length} Verified Companies  •  Updated: ${payload.updated_at || ""}`;
-    renderCards();
-  } catch (e) {
-    document.getElementById("cardsGrid").innerHTML =
-      `<div class="empty-msg">Results database is initializing. Please run the Results Tracker Bot once.</div>`;
-  }
+    const res = await fetch(`https://api.github.com/repos/${repo}/contents/${DATA_PATH}?ref=main`, {
+      headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" }
+    });
+    if (!res.ok) throw new Error("Could not load quarterly_results.json");
+    const json = await res.json();
+    FILE_SHA = json.sha;
+    PAYLOAD = JSON.parse(decodeURIComponent(escape(atob(json.content.replace(/\n/g, "")))));
+    renderEditor();
+    showMsg(`Loaded ${PAYLOAD.results.length} companies for ${PAYLOAD.active_quarter}.`);
+  } catch (e) { showMsg(e.message, true); }
 }
-init();
+
+function renderEditor() {
+  const box = document.getElementById("itemsList");
+  box.innerHTML = PAYLOAD.results.map((r, i) => `
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <strong>#${i+1} ${r.company} (${r.quarter_tag || ""})</strong>
+        <button class="btn btn-del" onclick="deleteRow(${i})">Delete</button>
+      </div>
+      <div class="row">
+        <div><label>CMP (₹)</label><input type="number" step="0.01" value="${r.cmp ?? ''}" onchange="PAYLOAD.results[${i}].cmp=parseFloat(this.value)" /></div>
+        <div><label>Rev Curr (Cr)</label><input type="number" step="0.01" value="${r.rev_curr ?? ''}" onchange="PAYLOAD.results[${i}].rev_curr=parseFloat(this.value)" /></div>
+        <div><label>Net Profit Curr (Cr)</label><input type="number" step="0.01" value="${r.np_curr ?? ''}" onchange="PAYLOAD.results[${i}].np_curr=parseFloat(this.value)" /></div>
+        <div><label>NP YoY %</label><input type="number" step="0.1" value="${r.net_profit_yoy ?? ''}" onchange="PAYLOAD.results[${i}].net_profit_yoy=parseFloat(this.value)" /></div>
+        <div><label>NP QoQ %</label><input type="number" step="0.1" value="${r.net_profit_qoq ?? ''}" onchange="PAYLOAD.results[${i}].net_profit_qoq=parseFloat(this.value)" /></div>
+        <div><label>Debt Free (true/false)</label><input type="text" value="${r.is_debt_free}" onchange="PAYLOAD.results[${i}].is_debt_free=(this.value.trim()==='true')" /></div>
+      </div>
+    </div>
+  `).join("");
+}
+
+function deleteRow(idx) {
+  if (!confirm("Delete this company result?")) return;
+  PAYLOAD.results.splice(idx, 1);
+  renderEditor();
+}
+
+async function pushAllChanges() {
+  const token = document.getElementById("ghToken").value.trim();
+  const repo = document.getElementById("ghRepo").value.trim();
+  try {
+    const content = btoa(unescape(encodeURIComponent(JSON.stringify(PAYLOAD, null, 2))));
+    const res = await fetch(`https://api.github.com/repos/${repo}/contents/${DATA_PATH}`, {
+      method: "PUT",
+      headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+      body: JSON.stringify({ message: "Admin manual fix to quarterly_results.json", content, sha: FILE_SHA, branch: "main" })
+    });
+    if (!res.ok) throw new Error("Failed to save to GitHub");
+    const out = await res.json();
+    FILE_SHA = out.content.sha;
+    showMsg("✅ Saved successfully to GitHub! Results page updated.");
+  } catch (e) { showMsg(e.message, true); }
+}
 </script>
 </body>
 </html>
