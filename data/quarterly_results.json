@@ -6,8 +6,8 @@
       "company": "India Cements Ltd",
       "screener_slug": "/company/indiacem/consolidated/",
       "basis": "Consolidated",
-      "cmp": 315.0,
-      "market_cap": 9723.0,
+      "cmp": 315,
+      "market_cap": 9723,
       "roe": 0.37,
       "roce": 1.24,
       "debt_to_equity": 0.16,
@@ -17,39 +17,39 @@
       "quarter_tag": "Q2 FY27",
       "prev_qoq_label": "Jun 2026",
       "prev_yoy_label": "Sep 2025",
-      "rev_curr": 1142.0,
-      "rev_qoq_prev": 1019.0,
-      "rev_yoy_prev": 1117.0,
-      "gp_curr": 144.0,
-      "gp_qoq_prev": 156.0,
-      "gp_yoy_prev": 81.0,
-      "np_curr": 39.0,
-      "np_qoq_prev": 27.0,
-      "np_yoy_prev": 9.0,
+      "rev_curr": 1142,
+      "rev_qoq_prev": 1019,
+      "rev_yoy_prev": 1117,
+      "gp_curr": 144,
+      "gp_qoq_prev": 156,
+      "gp_yoy_prev": 81,
+      "np_curr": 39,
+      "np_qoq_prev": 27,
+      "np_yoy_prev": 9,
       "quarterly_history": [
         {
           "q": "Jun 25",
-          "net_profit": -133.0
+          "net_profit": -133
         },
         {
           "q": "Sep 25",
-          "net_profit": 9.0
+          "net_profit": 9
         },
         {
           "q": "Dec 25",
-          "net_profit": -3.0
+          "net_profit": -3
         },
         {
           "q": "Mar 26",
-          "net_profit": 60.0
+          "net_profit": 60
         },
         {
           "q": "Jun 26",
-          "net_profit": 27.0
+          "net_profit": 27
         },
         {
           "q": "Sep 26",
-          "net_profit": 39.0
+          "net_profit": 39
         }
       ],
       "rev_qoq": 12.1,
@@ -66,9 +66,9 @@
       "company": "Timex Group India Ltd",
       "screener_slug": "/company/timex/",
       "basis": "Standalone",
-      "cmp": 790.0,
-      "market_cap": 7966.0,
-      "roe": 158.0,
+      "cmp": 790,
+      "market_cap": 7966,
+      "roe": 158,
       "roce": 82.8,
       "debt_to_equity": 0.04,
       "fundamental_score": 120.4,
@@ -77,46 +77,46 @@
       "quarter_tag": "Q2 FY27",
       "prev_qoq_label": "Jun 2026",
       "prev_yoy_label": "Sep 2025",
-      "rev_curr": 358.0,
-      "rev_qoq_prev": 219.0,
-      "rev_yoy_prev": 244.0,
-      "gp_curr": 64.0,
-      "gp_qoq_prev": 35.0,
-      "gp_yoy_prev": 43.0,
-      "np_curr": 47.0,
-      "np_qoq_prev": 25.0,
-      "np_yoy_prev": 30.0,
+      "rev_curr": 358,
+      "rev_qoq_prev": 219,
+      "rev_yoy_prev": 244,
+      "gp_curr": 64,
+      "gp_qoq_prev": 35,
+      "gp_yoy_prev": 43,
+      "np_curr": 47,
+      "np_qoq_prev": 25,
+      "np_yoy_prev": 30,
       "quarterly_history": [
         {
           "q": "Jun 25",
-          "net_profit": 15.0
+          "net_profit": 15
         },
         {
           "q": "Sep 25",
-          "net_profit": 30.0
+          "net_profit": 30
         },
         {
           "q": "Dec 25",
-          "net_profit": 3.0
+          "net_profit": 3
         },
         {
           "q": "Mar 26",
-          "net_profit": 27.0
+          "net_profit": 27
         },
         {
           "q": "Jun 26",
-          "net_profit": 25.0
+          "net_profit": 25
         },
         {
           "q": "Sep 26",
-          "net_profit": 47.0
+          "net_profit": 47
         }
       ],
       "rev_qoq": 63.5,
       "rev_yoy": 46.7,
       "gp_qoq": 82.9,
       "gp_yoy": 48.8,
-      "net_profit_qoq": 88.0,
+      "net_profit_qoq": 88,
       "net_profit_yoy": 56.7,
       "post_url": "https://marketmunafa-web.sr9429743686.workers.dev/posts/2026/12/timex-group-hindustan-zinc-lead-low-debt-earnings-screen-dec-2026-101847.html",
       "date": "2026-12-01",
@@ -126,8 +126,8 @@
       "company": "Hindustan Zinc Ltd",
       "screener_slug": "/company/hindzinc/",
       "basis": "Standalone",
-      "cmp": 544.0,
-      "market_cap": 229518.0,
+      "cmp": 544,
+      "market_cap": 229518,
       "roe": 76.5,
       "roce": 69.2,
       "debt_to_equity": 0.22,
@@ -137,39 +137,39 @@
       "quarter_tag": "Q2 FY27",
       "prev_qoq_label": "Jun 2026",
       "prev_yoy_label": "Sep 2025",
-      "rev_curr": 14961.0,
-      "rev_qoq_prev": 13687.0,
-      "rev_yoy_prev": 8525.0,
-      "gp_curr": 9134.0,
-      "gp_qoq_prev": 7994.0,
-      "gp_yoy_prev": 4426.0,
-      "np_curr": 6317.0,
-      "np_qoq_prev": 5425.0,
-      "np_yoy_prev": 2632.0,
+      "rev_curr": 14961,
+      "rev_qoq_prev": 13687,
+      "rev_yoy_prev": 8525,
+      "gp_curr": 9134,
+      "gp_qoq_prev": 7994,
+      "gp_yoy_prev": 4426,
+      "np_curr": 6317,
+      "np_qoq_prev": 5425,
+      "np_yoy_prev": 2632,
       "quarterly_history": [
         {
           "q": "Jun 25",
-          "net_profit": 2204.0
+          "net_profit": 2204
         },
         {
           "q": "Sep 25",
-          "net_profit": 2632.0
+          "net_profit": 2632
         },
         {
           "q": "Dec 25",
-          "net_profit": 3879.0
+          "net_profit": 3879
         },
         {
           "q": "Mar 26",
-          "net_profit": 4997.0
+          "net_profit": 4997
         },
         {
           "q": "Jun 26",
-          "net_profit": 5425.0
+          "net_profit": 5425
         },
         {
           "q": "Sep 26",
-          "net_profit": 6317.0
+          "net_profit": 6317
         }
       ],
       "rev_qoq": 9.3,
@@ -177,7 +177,7 @@
       "gp_qoq": 14.3,
       "gp_yoy": 106.4,
       "net_profit_qoq": 16.4,
-      "net_profit_yoy": 140.0,
+      "net_profit_yoy": 140,
       "post_url": "https://marketmunafa-web.sr9429743686.workers.dev/posts/2026/12/timex-group-hindustan-zinc-lead-low-debt-earnings-screen-dec-2026-101847.html",
       "date": "2026-12-01",
       "date_display": "01 Dec 2026"
@@ -186,8 +186,8 @@
       "company": "Mobavenue AI Tech Ltd",
       "screener_slug": "/company/539682/consolidated/",
       "basis": "Consolidated",
-      "cmp": 263.0,
-      "market_cap": 2031.0,
+      "cmp": 263,
+      "market_cap": 2031,
       "roe": 57.7,
       "roce": 71.6,
       "debt_to_equity": 0.05,
@@ -197,39 +197,39 @@
       "quarter_tag": "Q2 FY27",
       "prev_qoq_label": "Jun 2026",
       "prev_yoy_label": "Sep 2025",
-      "rev_curr": 77.0,
-      "rev_qoq_prev": 73.0,
-      "rev_yoy_prev": 54.0,
-      "gp_curr": 16.0,
-      "gp_qoq_prev": 15.0,
-      "gp_yoy_prev": 11.0,
-      "np_curr": 11.0,
-      "np_qoq_prev": 12.0,
-      "np_yoy_prev": 7.0,
+      "rev_curr": 77,
+      "rev_qoq_prev": 73,
+      "rev_yoy_prev": 54,
+      "gp_curr": 16,
+      "gp_qoq_prev": 15,
+      "gp_yoy_prev": 11,
+      "np_curr": 11,
+      "np_qoq_prev": 12,
+      "np_yoy_prev": 7,
       "quarterly_history": [
         {
           "q": "Jun 25",
-          "net_profit": 6.0
+          "net_profit": 6
         },
         {
           "q": "Sep 25",
-          "net_profit": 7.0
+          "net_profit": 7
         },
         {
           "q": "Dec 25",
-          "net_profit": 8.0
+          "net_profit": 8
         },
         {
           "q": "Mar 26",
-          "net_profit": 8.0
+          "net_profit": 8
         },
         {
           "q": "Jun 26",
-          "net_profit": 12.0
+          "net_profit": 12
         },
         {
           "q": "Sep 26",
-          "net_profit": 11.0
+          "net_profit": 11
         }
       ],
       "rev_qoq": 5.5,
