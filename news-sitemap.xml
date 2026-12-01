@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/tbz-open-offer-grt-jewellers-dispatches-letter-of-offer-at-24961-per-230559.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T23:05:59+05:30</news:publication_date>
+      <news:title>TBZ Open Offer: GRT Jewellers Dispatches Letter of Offer at ₹249.61 Per Share</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/cesc-ltd-subsidiary-secures-215-mw-renewable-power-supply-order-200022.html</loc>
     <news:news>
       <news:publication>
@@ -450,39 +461,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T23:54:52+05:30</news:publication_date>
       <news:title>APL Apollo Tubes Board to Review Stakeholder Feedback on Tata Steel Deal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/11/hal-share-price-intraday-technical-pivot-data-for-29-nov-2026-204112.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T20:41:12+05:30</news:publication_date>
-      <news:title>HAL Share Price Intraday Technical Pivot Data for 29 Nov 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/11/tata-steel-intraday-pivots-29-nov-2026-s1-16283-r1-16583-204021.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T20:40:21+05:30</news:publication_date>
-      <news:title>Tata Steel Intraday Pivots 29 Nov 2026: S1 ₹162.83, R1 ₹165.83</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/11/hfcl-technical-data-29-nov-2026-s1-16321-and-r1-17712-pivots-203933.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T20:39:33+05:30</news:publication_date>
-      <news:title>HFCL Technical Data 29 Nov 2026: S1 ₹163.21 and R1 ₹177.12 Pivots</news:title>
     </news:news>
   </url>
 </urlset>
