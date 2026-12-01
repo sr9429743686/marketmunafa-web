@@ -1,5 +1,246 @@
 {
   "active_quarter": "Q2 FY27",
-  "updated_at": "01 Dec 2026, 11:35 PM IST",
-  "results": []
+  "updated_at": "01 Dec 2026, 11:37 PM IST",
+  "results": [
+    {
+      "company": "India Cements Ltd",
+      "screener_slug": "/company/indiacem/consolidated/",
+      "basis": "Consolidated",
+      "cmp": 315.0,
+      "market_cap": 9723.0,
+      "roe": 0.37,
+      "roce": 1.24,
+      "debt_to_equity": 0.16,
+      "fundamental_score": 0.8,
+      "is_debt_free": false,
+      "curr_q_label": "Sep 2026",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026",
+      "prev_yoy_label": "Sep 2025",
+      "rev_curr": 1142.0,
+      "rev_qoq_prev": 1019.0,
+      "rev_yoy_prev": 1117.0,
+      "gp_curr": 144.0,
+      "gp_qoq_prev": 156.0,
+      "gp_yoy_prev": 81.0,
+      "np_curr": 39.0,
+      "np_qoq_prev": 27.0,
+      "np_yoy_prev": 9.0,
+      "quarterly_history": [
+        {
+          "q": "Jun 25",
+          "net_profit": -133.0
+        },
+        {
+          "q": "Sep 25",
+          "net_profit": 9.0
+        },
+        {
+          "q": "Dec 25",
+          "net_profit": -3.0
+        },
+        {
+          "q": "Mar 26",
+          "net_profit": 60.0
+        },
+        {
+          "q": "Jun 26",
+          "net_profit": 27.0
+        },
+        {
+          "q": "Sep 26",
+          "net_profit": 39.0
+        }
+      ],
+      "rev_qoq": 12.1,
+      "rev_yoy": 2.2,
+      "gp_qoq": -7.7,
+      "gp_yoy": 77.8,
+      "net_profit_qoq": 44.4,
+      "net_profit_yoy": 333.3,
+      "post_url": "https://marketmunafa.com/posts/2026/12/india-cements-board-meets-on-jan-16-2027-for-q3-financial-results-144935.html",
+      "date": "2026-12-01",
+      "date_display": "01 Dec 2026"
+    },
+    {
+      "company": "Timex Group India Ltd",
+      "screener_slug": "/company/timex/",
+      "basis": "Standalone",
+      "cmp": 790.0,
+      "market_cap": 7966.0,
+      "roe": 158.0,
+      "roce": 82.8,
+      "debt_to_equity": 0.04,
+      "fundamental_score": 120.4,
+      "is_debt_free": true,
+      "curr_q_label": "Sep 2026",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026",
+      "prev_yoy_label": "Sep 2025",
+      "rev_curr": 358.0,
+      "rev_qoq_prev": 219.0,
+      "rev_yoy_prev": 244.0,
+      "gp_curr": 64.0,
+      "gp_qoq_prev": 35.0,
+      "gp_yoy_prev": 43.0,
+      "np_curr": 47.0,
+      "np_qoq_prev": 25.0,
+      "np_yoy_prev": 30.0,
+      "quarterly_history": [
+        {
+          "q": "Jun 25",
+          "net_profit": 15.0
+        },
+        {
+          "q": "Sep 25",
+          "net_profit": 30.0
+        },
+        {
+          "q": "Dec 25",
+          "net_profit": 3.0
+        },
+        {
+          "q": "Mar 26",
+          "net_profit": 27.0
+        },
+        {
+          "q": "Jun 26",
+          "net_profit": 25.0
+        },
+        {
+          "q": "Sep 26",
+          "net_profit": 47.0
+        }
+      ],
+      "rev_qoq": 63.5,
+      "rev_yoy": 46.7,
+      "gp_qoq": 82.9,
+      "gp_yoy": 48.8,
+      "net_profit_qoq": 88.0,
+      "net_profit_yoy": 56.7,
+      "post_url": "https://marketmunafa-web.sr9429743686.workers.dev/posts/2026/12/timex-group-hindustan-zinc-lead-low-debt-earnings-screen-dec-2026-101847.html",
+      "date": "2026-12-01",
+      "date_display": "01 Dec 2026"
+    },
+    {
+      "company": "Hindustan Zinc Ltd",
+      "screener_slug": "/company/hindzinc/",
+      "basis": "Standalone",
+      "cmp": 544.0,
+      "market_cap": 229518.0,
+      "roe": 76.5,
+      "roce": 69.2,
+      "debt_to_equity": 0.22,
+      "fundamental_score": 72.8,
+      "is_debt_free": false,
+      "curr_q_label": "Sep 2026",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026",
+      "prev_yoy_label": "Sep 2025",
+      "rev_curr": 14961.0,
+      "rev_qoq_prev": 13687.0,
+      "rev_yoy_prev": 8525.0,
+      "gp_curr": 9134.0,
+      "gp_qoq_prev": 7994.0,
+      "gp_yoy_prev": 4426.0,
+      "np_curr": 6317.0,
+      "np_qoq_prev": 5425.0,
+      "np_yoy_prev": 2632.0,
+      "quarterly_history": [
+        {
+          "q": "Jun 25",
+          "net_profit": 2204.0
+        },
+        {
+          "q": "Sep 25",
+          "net_profit": 2632.0
+        },
+        {
+          "q": "Dec 25",
+          "net_profit": 3879.0
+        },
+        {
+          "q": "Mar 26",
+          "net_profit": 4997.0
+        },
+        {
+          "q": "Jun 26",
+          "net_profit": 5425.0
+        },
+        {
+          "q": "Sep 26",
+          "net_profit": 6317.0
+        }
+      ],
+      "rev_qoq": 9.3,
+      "rev_yoy": 75.5,
+      "gp_qoq": 14.3,
+      "gp_yoy": 106.4,
+      "net_profit_qoq": 16.4,
+      "net_profit_yoy": 140.0,
+      "post_url": "https://marketmunafa-web.sr9429743686.workers.dev/posts/2026/12/timex-group-hindustan-zinc-lead-low-debt-earnings-screen-dec-2026-101847.html",
+      "date": "2026-12-01",
+      "date_display": "01 Dec 2026"
+    },
+    {
+      "company": "Mobavenue AI Tech Ltd",
+      "screener_slug": "/company/539682/consolidated/",
+      "basis": "Consolidated",
+      "cmp": 263.0,
+      "market_cap": 2031.0,
+      "roe": 57.7,
+      "roce": 71.6,
+      "debt_to_equity": 0.05,
+      "fundamental_score": 64.7,
+      "is_debt_free": true,
+      "curr_q_label": "Sep 2026",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026",
+      "prev_yoy_label": "Sep 2025",
+      "rev_curr": 77.0,
+      "rev_qoq_prev": 73.0,
+      "rev_yoy_prev": 54.0,
+      "gp_curr": 16.0,
+      "gp_qoq_prev": 15.0,
+      "gp_yoy_prev": 11.0,
+      "np_curr": 11.0,
+      "np_qoq_prev": 12.0,
+      "np_yoy_prev": 7.0,
+      "quarterly_history": [
+        {
+          "q": "Jun 25",
+          "net_profit": 6.0
+        },
+        {
+          "q": "Sep 25",
+          "net_profit": 7.0
+        },
+        {
+          "q": "Dec 25",
+          "net_profit": 8.0
+        },
+        {
+          "q": "Mar 26",
+          "net_profit": 8.0
+        },
+        {
+          "q": "Jun 26",
+          "net_profit": 12.0
+        },
+        {
+          "q": "Sep 26",
+          "net_profit": 11.0
+        }
+      ],
+      "rev_qoq": 5.5,
+      "rev_yoy": 42.6,
+      "gp_qoq": 6.7,
+      "gp_yoy": 45.5,
+      "net_profit_qoq": -8.3,
+      "net_profit_yoy": 57.1,
+      "post_url": "https://marketmunafa-web.sr9429743686.workers.dev/posts/2026/11/timex-group-hindustan-zinc-mobavenue-ai-tech-financial-performance-d-111235.html",
+      "date": "2026-11-30",
+      "date_display": "30 Nov 2026"
+    }
+  ]
 }
