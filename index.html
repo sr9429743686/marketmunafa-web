@@ -164,6 +164,11 @@
     #nav-labels li a:hover, #nav-labels li a.active-cat {
       color: var(--brand-blue); border-bottom-color: var(--brand-blue); background: var(--bg-subtle);
     }
+    #nav-labels li a.nav-results-highlight {
+      background: #059669; color: #ffffff !important; border-radius: 6px;
+      padding: 7px 13px; margin: 6px 4px; border-bottom: none;
+    }
+    #nav-labels li a.nav-results-highlight:hover { background: #047857; }
     #nav-labels li a.nav-tools-highlight {
       background: #facc15; color: #0f172a !important; border-radius: 6px;
       padding: 7px 13px; margin: 6px 4px; border-bottom: none;
@@ -215,6 +220,7 @@
       padding: 6px 13px; border-radius: 6px; font-size: 13px; font-weight: 700;
     }
     .tools-btn-group a.tools-green { background: var(--brand-emerald); }
+    .tools-btn-group a.tools-dark { background: #0f172a; }
 
     /* Archive / Category Header */
     .archive-header {
@@ -421,6 +427,7 @@
       #nav-labels ul.cat-nav-list.open { display: flex !important; }
       #nav-labels li { width: 100%; }
       #nav-labels li a { padding: 11px 6px; border-bottom: 1px solid var(--border-color); }
+      #nav-labels li a.nav-results-highlight,
       #nav-labels li a.nav-tools-highlight { margin: 8px 0; text-align: center; }
       .breaking-wrap { padding: 0 8px; margin-top: 10px; }
       .main-wrapper { padding: 0 8px; margin: 12px auto; gap: 14px; }
@@ -438,6 +445,7 @@
     <div class="top-strip-inner">
       <div class="date-pill"><span id="live-date"></span></div>
       <ul class="top-pages-nav">
+        <li><a href="/results.html">Quarterly Results</a></li>
         <li><a href="/tools.html">Free Stock Tools</a></li>
         <li><a href="/about.html">About Us</a></li>
         <li><a href="/privacy.html">Privacy Policy</a></li>
@@ -468,7 +476,7 @@
     </div>
   </header>
 
-  <!-- Sticky Category Navigation (Fixed 8 Categories + Free Tools) -->
+  <!-- Sticky Category Navigation (Fixed 8 Categories + Results Dashboard + Free Tools) -->
   <nav class="sticky-nav">
     <div class="nav-container">
       <button class="mobile-menu-btn" id="menu-btn" type="button">
@@ -478,6 +486,7 @@
       <div id="nav-labels">
         <ul class="cat-nav-list" id="nav-list">
           <li><a class="active-cat" data-cat="ALL" onclick="selectCategory('ALL', this)">Home</a></li>
+          <li><a class="nav-results-highlight" href="/results.html">QUARTERLY RESULTS</a></li>
           <li><a data-cat="STOCKS RESULT" onclick="selectCategory('STOCKS RESULT', this)">STOCKS RESULT</a></li>
           <li><a data-cat="MARKET NEWS" onclick="selectCategory('MARKET NEWS', this)">MARKET NEWS</a></li>
           <li><a data-cat="IPO" onclick="selectCategory('IPO', this)">IPO</a></li>
@@ -497,6 +506,7 @@
     <div class="breaking-bar">
       <span class="breaking-tag">Market Flash</span>
       <div class="breaking-items" id="auto-ticker">
+        <a href="/results.html">&#9679; Quarterly Financial Results Dashboard Live Now — Check YoY, QoQ &amp; Debt-Free Performers</a>
         <a href="/tools.html">&#9679; 6 Free Stock Market Calculators Live Now (Gujarati, Hindi &amp; English)</a>
       </div>
     </div>
@@ -509,6 +519,7 @@
       <div class="tools-strip">
         <h2>Stocks Research Tools</h2>
         <div class="tools-btn-group">
+          <a class="tools-dark" href="/results.html">Quarterly Results Dashboard</a>
           <a href="/tools.html">All-in-One Free Calculators</a>
           <a class="tools-green" href="/tools.html#score">Fundamental Scorecard</a>
         </div>
@@ -536,6 +547,7 @@
       <div class="widget">
         <h2>Trending News</h2>
         <ul class="popular-list" id="trending-list">
+          <li><a href="/results.html">Quarterly Results Dashboard: YoY, QoQ &amp; Debt-Free Stocks</a></li>
           <li><a href="/tools.html">Free Stock Average, Pivot, Brokerage, IPO &amp; SIP Calculators</a></li>
         </ul>
       </div>
@@ -543,6 +555,7 @@
       <div class="widget">
         <h2>Market Topics</h2>
         <ul class="topics-cloud">
+          <li><a href="/results.html" style="background:#059669; color:#ffffff; border-color:#059669;">QUARTERLY RESULTS</a></li>
           <li><a onclick="selectCategory('STOCKS RESULT')">STOCKS RESULT</a></li>
           <li><a onclick="selectCategory('MARKET NEWS')">MARKET NEWS</a></li>
           <li><a onclick="selectCategory('IPO')">IPO</a></li>
@@ -571,6 +584,7 @@
       <div class="footer-col">
         <h3>Important Pages</h3>
         <ul class="footer-list">
+          <li><a href="/results.html">Quarterly Results Dashboard</a></li>
           <li><a href="/tools.html">Free Stock Market Tools</a></li>
           <li><a href="/about.html">About Us</a></li>
           <li><a href="/privacy.html">Privacy Policy</a></li>
