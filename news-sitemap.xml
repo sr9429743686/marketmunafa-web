@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/devyani-international-denies-talks-to-acquire-malaysias-qsr-brands-211155.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T21:11:55+05:30</news:publication_date>
+      <news:title>Devyani International Denies Talks to Acquire Malaysia's QSR Brands</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/nse-revises-underlying-exposure-limits-for-currency-derivatives-contracts-191925.html</loc>
     <news:news>
       <news:publication>
@@ -538,50 +549,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T23:14:02+05:30</news:publication_date>
       <news:title>ACME Solar Subsidiary Commissions New BESS Capacity in Rajasthan Project</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/11/zota-health-care-discloses-new-corporate-acquisition-to-the-stock-ex-201644.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T20:16:44+05:30</news:publication_date>
-      <news:title>Zota Health Care Discloses New Corporate Acquisition to the Stock Exchange</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/11/ugro-capital-announces-securities-allotment-and-capital-alteration-201443.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T20:14:43+05:30</news:publication_date>
-      <news:title>Ugro Capital Announces Securities Allotment and Capital Alteration</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/11/ram-ratna-wires-discloses-joint-venture-agreements-with-nse-filing-201350.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T20:13:50+05:30</news:publication_date>
-      <news:title>Ram Ratna Wires Discloses Joint Venture Agreements with NSE Filing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/11/basf-india-nclt-sanctions-agricultural-solutions-demerger-scheme-201259.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T20:12:59+05:30</news:publication_date>
-      <news:title>BASF India NCLT Sanctions Agricultural Solutions Demerger Scheme</news:title>
     </news:news>
   </url>
 </urlset>
