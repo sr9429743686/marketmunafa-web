@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/nifty-50-bank-nifty-pivot-levels-02-dec-2026-pre-open-data-155111.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T15:51:11+05:30</news:publication_date>
+      <news:title>Nifty 50 &amp; Bank Nifty Pivot Levels 02 Dec 2026: Pre-Open Data</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/foodlink-fb-holdings-set-for-nse-debut-following-ipo-announcement-145518.html</loc>
     <news:news>
       <news:publication>
@@ -505,50 +516,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T18:24:26+05:30</news:publication_date>
       <news:title>H.G. Infra Engineering Files Notice on Subsidiary Divestment with NSE</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/11/navi-finserv-board-approves-raising-up-to-inr-400-crore-via-ncds-and-154004.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:40:04+05:30</news:publication_date>
-      <news:title>Navi Finserv Board Approves Raising Up To INR 400 Crore Via NCDs and CPs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/11/hdfc-mutual-fund-increases-stake-in-hexaware-technologies-to-720-153923.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:39:23+05:30</news:publication_date>
-      <news:title>HDFC Mutual Fund Increases Stake in Hexaware Technologies to 7.20%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/11/itc-hotels-ltd-insider-shareholding-disclosure-filed-on-bse-153809.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:38:09+05:30</news:publication_date>
-      <news:title>ITC Hotels Ltd Insider Shareholding Disclosure Filed on BSE</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/11/kotak-mahindra-mutual-fund-acquires-502-stake-in-indo-mim-153715.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:37:15+05:30</news:publication_date>
-      <news:title>Kotak Mahindra Mutual Fund Acquires 5.02% Stake in Indo-MIM</news:title>
     </news:news>
   </url>
 </urlset>
