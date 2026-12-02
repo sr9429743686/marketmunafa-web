@@ -1,7 +1,127 @@
 {
   "active_quarter": "Q2 FY27",
-  "updated_at": "01 Dec 2026, 11:39 PM IST",
+  "updated_at": "02 Dec 2026, 03:30 PM IST",
   "results": [
+    {
+      "company": "Multi Commodity Exchange of India Ltd",
+      "screener_slug": "/company/mcx/consolidated/",
+      "basis": "Consolidated",
+      "cmp": 3926.0,
+      "market_cap": 100101.0,
+      "roe": 56.3,
+      "roce": 71.4,
+      "debt_to_equity": 0.0,
+      "fundamental_score": 63.9,
+      "is_debt_free": true,
+      "curr_q_label": "Sep 2026",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026",
+      "prev_yoy_label": "Sep 2025",
+      "rev_curr": 800.0,
+      "rev_qoq_prev": 702.0,
+      "rev_yoy_prev": 374.0,
+      "gp_curr": 611.0,
+      "gp_qoq_prev": 494.0,
+      "gp_yoy_prev": 242.0,
+      "np_curr": 455.0,
+      "np_qoq_prev": 413.0,
+      "np_yoy_prev": 197.0,
+      "quarterly_history": [
+        {
+          "q": "Jun 25",
+          "net_profit": 203.0
+        },
+        {
+          "q": "Sep 25",
+          "net_profit": 197.0
+        },
+        {
+          "q": "Dec 25",
+          "net_profit": 401.0
+        },
+        {
+          "q": "Mar 26",
+          "net_profit": 530.0
+        },
+        {
+          "q": "Jun 26",
+          "net_profit": 413.0
+        },
+        {
+          "q": "Sep 26",
+          "net_profit": 455.0
+        }
+      ],
+      "rev_qoq": 14.0,
+      "rev_yoy": 113.9,
+      "gp_qoq": 23.7,
+      "gp_yoy": 152.5,
+      "net_profit_qoq": 10.2,
+      "net_profit_yoy": 131.0,
+      "post_url": "https://marketmunafa-web.sr9429743686.workers.dev/posts/2026/12/timex-group-multi-comm-exc-and-ge-vernova-td-lead-low-debt-equity-sc-035045.html",
+      "date": "2026-12-02",
+      "date_display": "02 Dec 2026"
+    },
+    {
+      "company": "GE Vernova T&D India Ltd",
+      "screener_slug": "/company/gvt&d/consolidated/",
+      "basis": "Consolidated",
+      "cmp": 4328.0,
+      "market_cap": 110825.0,
+      "roe": 18.6,
+      "roce": null,
+      "debt_to_equity": 0.89,
+      "fundamental_score": 9.3,
+      "is_debt_free": false,
+      "curr_q_label": "Sep 2026\n            \n            (S)",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026\n            \n            (S)",
+      "prev_yoy_label": "Sep 2025\n            \n            (S)",
+      "rev_curr": 2027.0,
+      "rev_qoq_prev": 1836.0,
+      "rev_yoy_prev": 1538.0,
+      "gp_curr": 550.0,
+      "gp_qoq_prev": 461.0,
+      "gp_yoy_prev": 396.0,
+      "np_curr": 431.0,
+      "np_qoq_prev": 363.0,
+      "np_yoy_prev": 299.0,
+      "quarterly_history": [
+        {
+          "q": "Jun 25\n            \n            (S)",
+          "net_profit": 291.0
+        },
+        {
+          "q": "Sep 25\n            \n            (S)",
+          "net_profit": 299.0
+        },
+        {
+          "q": "Dec 25\n            \n            (S)",
+          "net_profit": 291.0
+        },
+        {
+          "q": "Mar 26\n            \n            (S)",
+          "net_profit": 352.0
+        },
+        {
+          "q": "Jun 26\n            \n            (S)",
+          "net_profit": 363.0
+        },
+        {
+          "q": "Sep 26\n            \n            (S)",
+          "net_profit": 431.0
+        }
+      ],
+      "rev_qoq": 10.4,
+      "rev_yoy": 31.8,
+      "gp_qoq": 19.3,
+      "gp_yoy": 38.9,
+      "net_profit_qoq": 18.7,
+      "net_profit_yoy": 44.1,
+      "post_url": "https://marketmunafa-web.sr9429743686.workers.dev/posts/2026/12/timex-group-multi-comm-exc-and-ge-vernova-td-lead-low-debt-equity-sc-035045.html",
+      "date": "2026-12-02",
+      "date_display": "02 Dec 2026"
+    },
     {
       "company": "India Cements Ltd",
       "screener_slug": "/company/indiacem/consolidated/",
