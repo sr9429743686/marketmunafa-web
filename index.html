@@ -9,10 +9,10 @@
   <link rel="canonical" href="https://marketmunafa.com/" />
 
   <!-- Website Favicon & Google News Logo -->
-  <link rel="icon" type="image/png" sizes="48x48" href="https://marketmunafa.com/logo.png" />
-  <link rel="icon" type="image/png" sizes="192x192" href="https://marketmunafa.com/logo.png" />
-  <link rel="shortcut icon" type="image/png" href="https://marketmunafa.com/logo.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="https://marketmunafa.com/logo.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="https://marketmunafa.com/logo.png?v=2" />
+  <link rel="icon" type="image/png" sizes="192x192" href="https://marketmunafa.com/logo.png?v=2" />
+  <link rel="shortcut icon" type="image/png" href="https://marketmunafa.com/logo.png?v=2" />
+  <link rel="apple-touch-icon" sizes="180x180" href="https://marketmunafa.com/logo.png?v=2" />
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
@@ -38,7 +38,7 @@
   }
   </script>
 
-  <!-- Google Reader Revenue Manager (Single Clean Instance) -->
+  <!-- Google Reader Revenue Manager -->
   <script async type="application/javascript" src="https://news.google.com/swg/js/v1/swg-basic.js"></script>
   <script>
     (self.SWG_BASIC = self.SWG_BASIC || []).push( basicSubscriptions => {
@@ -251,7 +251,7 @@
       padding: 14px 18px; margin-bottom: 16px; box-shadow: var(--card-shadow);
       display: none; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
     }
-    .archive-header h1 { font-size: 20px; font-weight: 800; color: var(--text-heading); }
+    .archive-header h2 { font-size: 20px; font-weight: 800; color: var(--text-heading); }
     .smart-status-pill {
       font-size: 12.5px; font-weight: 700; color: var(--brand-emerald);
       background: rgba(5, 150, 105, 0.1); padding: 4px 10px; border-radius: 20px;
@@ -480,7 +480,7 @@
   <header class="masthead">
     <div class="masthead-inner">
       <a class="brand-link" href="/" onclick="resetHome(event)">
-        <img class="brand-logo-img" alt="Market Munafa" src="https://marketmunafa.com/logo.png" />
+        <img class="brand-logo-img" alt="Market Munafa" src="https://marketmunafa.com/logo.png?v=2" />
         <div class="brand-text-wrap">
           <h1 class="brand-title">Market Munafa</h1>
           <div class="brand-tagline">Indian Stock Market Results, NSE/BSE Filings, Debt-Free Picks &amp; Free Calculators</div>
@@ -549,7 +549,7 @@
 
       <!-- Category / Search Header -->
       <div class="archive-header" id="archive-header">
-        <h1 id="archive-title">Category</h1>
+        <h2 id="archive-title">Category</h2>
         <span class="smart-status-pill" id="smart-cat-status"></span>
       </div>
 
@@ -597,7 +597,7 @@
     <div class="footer-grid">
       <div class="footer-col">
         <div class="footer-brand-row">
-          <img alt="Market Munafa" src="https://marketmunafa.com/logo.png" />
+          <img alt="Market Munafa" src="https://marketmunafa.com/logo.png?v=2" />
           <h3 style="margin-bottom:0; font-size:20px;">Market Munafa</h3>
         </div>
         <p>Your trusted destination for Indian stock market updates, quarterly earnings analysis, upcoming IPO reviews, debt-free fundamental stock research, and free investor calculators.</p>
@@ -681,7 +681,7 @@
       var grid = document.getElementById("main-posts-grid");
       var moreWrap = document.getElementById("load-more-wrap");
       if (!list.length) {
-        grid.innerHTML = '<div class="empty-state"><h3 style="margin-bottom:8px; color:var(--text-heading);">Market Munafa હવે નવી વેબસાઈટ પર લાઈવ છે!</h3><p style="color:var(--text-muted); margin-bottom:14px;">તમારા Python બોટ્સમાંથી પહેલી પોસ્ટ આવતા જ અહીં દેખાવા લાગશે. ત્યાં સુધી અમારા 6 ફ્રી સ્ટોક માર્કેટ કેલ્ક્યુલેટર અજમાવી લો.</p><a href="/tools.html" style="display:inline-block; background:#059669; color:#fff; padding:10px 20px; border-radius:8px; font-weight:700;">Open Free Stock Market Tools &#8594;</a></div>';
+        grid.innerHTML = '<div class="empty-state"><h3 style="margin-bottom:8px; color:var(--text-heading);">હમણાં કોઈ અહેવાલ ઉપલબ્ધ નથી</h3><p style="color:var(--text-muted); margin-bottom:14px;">અહીં ટૂંક સમયમાં તાજા માર્કેટ અપડેટ્સ અને વિશ્લેષણ પ્રકાશિત કરવામાં આવશે. ત્યાં સુધી તમે અમારું ક્વાર્ટરલી રિઝલ્ટ ડેશબોર્ડ અને ફ્રી કેલ્ક્યુલેટર જોઈ શકો છો.</p><div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;"><a href="/results.html" style="display:inline-block; background:#0f172a; color:#fff; padding:10px 18px; border-radius:8px; font-weight:700;">Quarterly Results &#8594;</a><a href="/tools.html" style="display:inline-block; background:#059669; color:#fff; padding:10px 18px; border-radius:8px; font-weight:700;">Free Stock Tools &#8594;</a></div></div>';
         moreWrap.innerHTML = "";
         return;
       }
@@ -735,14 +735,17 @@
 
     window.selectCategory = function(cat, el) {
       SHOWN_COUNT = 9;
+      var targetCat = String(cat || "ALL").toUpperCase();
       var navList = document.getElementById("nav-list");
+      var menuArrow = document.getElementById("menu-arrow");
       if (navList) navList.classList.remove("open");
+      if (menuArrow) menuArrow.innerHTML = "&#9662;";
       document.querySelectorAll("#nav-list a[data-cat]").forEach(function(a) {
-        a.classList.toggle("active-cat", a.getAttribute("data-cat") === cat);
+        a.classList.toggle("active-cat", (a.getAttribute("data-cat") || "").toUpperCase() === targetCat);
       });
       var hdr = document.getElementById("archive-header");
       var blocks = document.getElementById("auto-label-sections");
-      if (cat === "ALL") {
+      if (targetCat === "ALL") {
         hdr.style.display = "none";
         renderGrid(ALL_POSTS);
         renderCategoryBlocks();
@@ -750,10 +753,10 @@
         return;
       }
       var filtered = ALL_POSTS.filter(function(p) {
-        return (p.labels || []).map(function(x) { return x.toUpperCase(); }).indexOf(cat.toUpperCase()) !== -1;
+        return (p.labels || []).map(function(x) { return x.toUpperCase(); }).indexOf(targetCat) !== -1;
       });
       hdr.style.display = "flex";
-      document.getElementById("archive-title").textContent = "Category: " + cat;
+      document.getElementById("archive-title").textContent = "Category: " + targetCat;
       document.getElementById("smart-cat-status").textContent = filtered.length + " Articles";
       if (blocks) blocks.innerHTML = "";
       renderGrid(filtered);
@@ -771,6 +774,9 @@
       var q = (document.getElementById("search-input").value || "").trim().toLowerCase();
       if (!q) { selectCategory("ALL"); return; }
       SHOWN_COUNT = 12;
+      document.querySelectorAll("#nav-list a[data-cat]").forEach(function(a) {
+        a.classList.remove("active-cat");
+      });
       var filtered = ALL_POSTS.filter(function(p) {
         var hay = ((p.title || "") + " " + (p.excerpt || "") + " " + (p.labels || []).join(" ")).toLowerCase();
         return hay.indexOf(q) !== -1;
