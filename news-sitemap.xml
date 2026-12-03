@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/blue-cloud-softech-solutions-ltd-bags-state-agency-ai-platform-order-093511.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T09:35:11+05:30</news:publication_date>
+      <news:title>Blue Cloud Softech Solutions Ltd Bags State Agency AI Platform Order</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/nifty-50-bank-nifty-live-levels-pivot-data-pre-open-trends-03-dec-2026-091805.html</loc>
     <news:news>
       <news:publication>
@@ -559,17 +570,6 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-01T10:06:23+05:30</news:publication_date>
-      <news:title>Nifty 50, Bank Nifty &amp; 15 Active Stocks Intraday Pivot Data (01 Dec 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/nifty-50-bank-nifty-15-active-stocks-intraday-pivot-data-01-dec-2026-093106.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T09:31:06+05:30</news:publication_date>
       <news:title>Nifty 50, Bank Nifty &amp; 15 Active Stocks Intraday Pivot Data (01 Dec 2026)</news:title>
     </news:news>
   </url>
