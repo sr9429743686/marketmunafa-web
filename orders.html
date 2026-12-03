@@ -108,11 +108,12 @@
       font-weight: 500;
     }
 
+    /* Summary KPI Strip */
     .kpi-strip {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 10px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
     .kpi-card {
       background: var(--bg-surface);
@@ -138,26 +139,148 @@
     }
     .kpi-val.green { color: var(--brand-emerald); }
 
-    .filter-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin-bottom: 12px;
+    /* One-Click Expandable Filter Menu Bar */
+    .filter-shell {
+      position: relative;
+      margin-bottom: 16px;
       width: 100%;
     }
-    .tab-btn {
+    .filter-top-row {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      width: 100%;
+    }
+    .filter-trigger {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      background: var(--navy-main);
+      color: #ffffff;
+      border: 1.5px solid var(--navy-main);
+      border-radius: 10px;
+      padding: 11px 15px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 3px 10px rgba(11, 27, 52, 0.16);
+      text-align: left;
+      transition: background 0.18s ease;
+    }
+    .filter-trigger:hover { background: #132a4f; }
+    .trigger-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      flex-wrap: wrap;
+    }
+    .trigger-icon {
+      font-size: 16px;
+      color: var(--brand-gold);
+      line-height: 1;
+    }
+    .trigger-label {
+      color: #cbd5e1;
+      font-weight: 600;
+      font-size: 12.5px;
+    }
+    .trigger-current {
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 13.5px;
+    }
+    .trigger-badge {
+      background: rgba(250, 204, 21, 0.2);
+      color: #fde047;
+      border: 1px solid rgba(250, 204, 21, 0.45);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 20px;
+      white-space: nowrap;
+    }
+    .trigger-arrow {
+      font-size: 15px;
+      color: var(--brand-gold);
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+    .filter-trigger.open .trigger-arrow {
+      transform: rotate(180deg);
+    }
+
+    .search-input {
       background: var(--bg-surface);
-      color: var(--text-body);
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 13.5px;
+      width: 280px;
+      max-width: 100%;
+      outline: none;
+      color: var(--text-heading);
+      flex-shrink: 0;
+    }
+    .search-input:focus { border-color: var(--brand-blue); }
+
+    /* Collapsible Filter Panel */
+    .filter-panel {
+      display: none;
+      margin-top: 10px;
+      background: var(--bg-surface);
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+      width: 100%;
+    }
+    .filter-panel.open { display: block; }
+
+    .filter-section {
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .filter-section:last-of-type {
+      margin-bottom: 10px;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+    .filter-sec-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-bottom: 8px;
+    }
+    .filter-btn-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .filter-btn-grid.two-col {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tab-btn {
+      background: var(--bg-subtle);
+      color: var(--text-heading);
       border: 1px solid #cbd5e1;
       border-radius: 8px;
-      padding: 8px 12px;
+      padding: 9px 10px;
       font-size: 12.5px;
       font-weight: 700;
       cursor: pointer;
-      transition: all 0.18s ease;
-      white-space: nowrap;
+      transition: all 0.16s ease;
+      text-align: center;
+      width: 100%;
     }
-    .tab-btn:hover { border-color: var(--navy-main); background: #f8fafc; }
+    .tab-btn:hover { border-color: var(--navy-main); background: #eff6ff; }
     .tab-btn.active {
       background: var(--navy-main);
       color: #ffffff;
@@ -169,37 +292,14 @@
     .tab-btn.lg-tab { border-color: #fde68a; color: #92400e; background: #fffbeb; }
     .tab-btn.lg-tab.active { background: #d97706; color: #ffffff; border-color: #d97706; }
 
-    .controls-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
+    .refine-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 10px;
-      margin-bottom: 18px;
-      width: 100%;
+      margin-bottom: 10px;
     }
-    .controls-left {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-      flex: 1;
-      min-width: 0;
-    }
-    .search-input {
-      background: var(--bg-surface);
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-      padding: 9px 12px;
-      font-size: 13.5px;
-      width: 250px;
-      max-width: 100%;
-      outline: none;
-      color: var(--text-heading);
-    }
-    .search-input:focus { border-color: var(--brand-blue); }
     .select-filter {
-      background: var(--bg-surface);
+      background: var(--bg-subtle);
       border: 1px solid #cbd5e1;
       border-radius: 8px;
       padding: 9px 10px;
@@ -207,34 +307,62 @@
       font-weight: 600;
       color: var(--text-heading);
       cursor: pointer;
-      max-width: 100%;
+      width: 100%;
     }
+
     .sort-toggle {
       display: flex;
       align-items: center;
       flex-wrap: wrap;
-      gap: 10px 14px;
+      gap: 10px 16px;
       font-size: 12.5px;
       font-weight: 600;
       color: var(--text-heading);
-      background: var(--bg-surface);
+      background: #f8fafc;
       border: 1px solid var(--border-color);
-      padding: 8px 12px;
+      padding: 9px 12px;
       border-radius: 8px;
-      max-width: 100%;
+      margin-bottom: 10px;
     }
     .sort-toggle label {
       display: flex;
       align-items: center;
-      gap: 5px;
+      gap: 6px;
       cursor: pointer;
       white-space: nowrap;
     }
     .multi-check-lbl {
       color: #0f766e;
       font-weight: 700;
-      border-left: 1px solid #e2e8f0;
-      padding-left: 10px;
+    }
+
+    .panel-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px solid #e2e8f0;
+    }
+    .reset-btn {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid #cbd5e1;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .done-btn {
+      background: var(--brand-emerald);
+      color: #ffffff;
+      border: none;
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
     }
 
     /* Strict Mobile-Safe Grid & Cards */
@@ -406,7 +534,6 @@
       white-space: nowrap;
     }
 
-    /* FIX: મોબાઈલમાં લાંબી લિંક કાર્ડને બહાર ન ખેંચે તે માટે strict min-width: 0 અને flex wrapping */
     .recent-mini-list {
       list-style: none;
       margin-bottom: 12px;
@@ -536,14 +663,12 @@
       .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
       .kpi-card { padding: 10px 12px; }
       .kpi-val { font-size: 16.5px; }
-      .tab-btn { font-size: 12px; padding: 7px 10px; }
+      .filter-top-row { flex-direction: column; align-items: stretch; gap: 8px; }
+      .search-input { width: 100%; }
+      .filter-btn-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .refine-row { grid-template-columns: 1fr; gap: 8px; }
       .cards-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
       .order-card { padding: 14px; }
-      .search-input { width: 100%; }
-      .controls-left { width: 100%; }
-      .select-filter { flex: 1 1 46%; }
-      .sort-toggle { width: 100%; }
-      .multi-check-lbl { border-left: none; padding-left: 0; }
     }
   </style>
 </head>
@@ -584,39 +709,77 @@
       </div>
     </div>
 
-    <!-- Latest Orders always First & Default Active -->
-    <div class="filter-tabs" id="main-tabs">
-      <button type="button" class="tab-btn active" data-tab="latest">Latest Orders</button>
-      <button type="button" class="tab-btn" data-tab="top_1m">Top 1M (Most Orders)</button>
-      <button type="button" class="tab-btn" data-tab="top_3m">Top 3M (Most Orders)</button>
-      <button type="button" class="tab-btn" data-tab="top_6m">Top 6M (Most Orders)</button>
-      <button type="button" class="tab-btn" data-tab="top_1y">Top 1Y (Most Orders)</button>
-      <button type="button" class="tab-btn df-tab" data-tab="df_1m">Debt-Free 1M</button>
-      <button type="button" class="tab-btn df-tab" data-tab="df_3m">Debt-Free 3M</button>
-      <button type="button" class="tab-btn df-tab" data-tab="df_6m">Debt-Free 6M</button>
-      <button type="button" class="tab-btn df-tab" data-tab="df_1y">Debt-Free 1Y</button>
-      <button type="button" class="tab-btn lg-tab" data-tab="largest">Largest Single Order</button>
-    </div>
-
-    <div class="controls-bar">
-      <div class="controls-left">
+    <!-- One-Click Menu-Style Filter Bar -->
+    <div class="filter-shell" id="filter-shell">
+      <div class="filter-top-row">
+        <button type="button" class="filter-trigger" id="filter-toggle-btn" aria-expanded="false">
+          <span class="trigger-left">
+            <span class="trigger-icon">&#9776;</span>
+            <span class="trigger-label">Filter:</span>
+            <span class="trigger-current" id="active-filter-name">Latest Orders</span>
+            <span class="trigger-badge" id="active-sub-badge" style="display:none;"></span>
+          </span>
+          <span class="trigger-arrow">&#9662;</span>
+        </button>
         <input id="search-box" class="search-input" type="text" placeholder="Search company, client, or project..." />
-        <select id="cap-filter" class="select-filter">
-          <option value="ALL">All Market Caps</option>
-          <option value="Large Cap">Large Cap</option>
-          <option value="Mid Cap">Mid Cap</option>
-          <option value="Small Cap">Small Cap</option>
-        </select>
-        <select id="nature-filter" class="select-filter">
-          <option value="ALL">Domestic &amp; International</option>
-          <option value="Domestic">Domestic Only</option>
-          <option value="International">International / Export</option>
-        </select>
       </div>
-      <div class="sort-toggle" id="agg-sort-box" style="display:none;">
-        <label><input type="radio" name="aggSort" value="count" checked /> Most Orders First</label>
-        <label><input type="radio" name="aggSort" value="value" /> Highest Value (₹ Cr)</label>
-        <label class="multi-check-lbl"><input type="checkbox" id="multi-only-chk" checked /> 2+ Orders Only</label>
+
+      <!-- Expandable All-in-One Filter Menu -->
+      <div class="filter-panel" id="filter-panel">
+        <div class="filter-section">
+          <div class="filter-sec-title">Quick Views</div>
+          <div class="filter-btn-grid two-col" id="quick-tabs">
+            <button type="button" class="tab-btn active" data-tab="latest">Latest Orders</button>
+            <button type="button" class="tab-btn lg-tab" data-tab="largest">Largest Single Order</button>
+          </div>
+        </div>
+
+        <div class="filter-section">
+          <div class="filter-sec-title">Most Orders Won (Repeat Winners)</div>
+          <div class="filter-btn-grid">
+            <button type="button" class="tab-btn" data-tab="top_1m">Top 1 Month</button>
+            <button type="button" class="tab-btn" data-tab="top_3m">Top 3 Months</button>
+            <button type="button" class="tab-btn" data-tab="top_6m">Top 6 Months</button>
+            <button type="button" class="tab-btn" data-tab="top_1y">Top 1 Year</button>
+          </div>
+        </div>
+
+        <div class="filter-section">
+          <div class="filter-sec-title">Debt-Free Companies Winning Orders</div>
+          <div class="filter-btn-grid">
+            <button type="button" class="tab-btn df-tab" data-tab="df_1m">Debt-Free 1M</button>
+            <button type="button" class="tab-btn df-tab" data-tab="df_3m">Debt-Free 3M</button>
+            <button type="button" class="tab-btn df-tab" data-tab="df_6m">Debt-Free 6M</button>
+            <button type="button" class="tab-btn df-tab" data-tab="df_1y">Debt-Free 1Y</button>
+          </div>
+        </div>
+
+        <div class="filter-section">
+          <div class="filter-sec-title">Refine by Cap, Region &amp; Sort</div>
+          <div class="refine-row">
+            <select id="cap-filter" class="select-filter">
+              <option value="ALL">All Market Caps</option>
+              <option value="Large Cap">Large Cap</option>
+              <option value="Mid Cap">Mid Cap</option>
+              <option value="Small Cap">Small Cap</option>
+            </select>
+            <select id="nature-filter" class="select-filter">
+              <option value="ALL">Domestic &amp; International</option>
+              <option value="Domestic">Domestic Only</option>
+              <option value="International">International / Export</option>
+            </select>
+          </div>
+          <div class="sort-toggle" id="agg-sort-box" style="display:none;">
+            <label><input type="radio" name="aggSort" value="count" checked /> Most Orders First</label>
+            <label><input type="radio" name="aggSort" value="value" /> Highest Value (₹ Cr)</label>
+            <label class="multi-check-lbl"><input type="checkbox" id="multi-only-chk" checked /> 2+ Orders Only</label>
+          </div>
+        </div>
+
+        <div class="panel-footer">
+          <button type="button" class="reset-btn" onclick="resetAllFilters()">Reset All</button>
+          <button type="button" class="done-btn" onclick="closeFilterPanel()">Apply &amp; Close</button>
+        </div>
       </div>
     </div>
 
@@ -646,6 +809,19 @@
     var AGG_SORT = "count";
     var ONLY_MULTI_ORDERS = true;
     var SHOWN_LIMIT = 12;
+
+    var TAB_NAMES = {
+      latest: "Latest Orders",
+      largest: "Largest Single Order",
+      top_1m: "Top 1 Month (Most Orders)",
+      top_3m: "Top 3 Months (Most Orders)",
+      top_6m: "Top 6 Months (Most Orders)",
+      top_1y: "Top 1 Year (Most Orders)",
+      df_1m: "Debt-Free 1 Month",
+      df_3m: "Debt-Free 3 Months",
+      df_6m: "Debt-Free 6 Months",
+      df_1y: "Debt-Free 1 Year"
+    };
 
     var PERIOD_DAYS = {
       top_1m: 30, df_1m: 30,
@@ -713,6 +889,58 @@
       return new Date(t).toLocaleDateString("en-IN", { day: "2-digit", month: "short" });
     }
 
+    function toggleFilterPanel() {
+      var panel = document.getElementById("filter-panel");
+      var btn = document.getElementById("filter-toggle-btn");
+      var isOpen = panel.classList.toggle("open");
+      btn.classList.toggle("open", isOpen);
+      btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    }
+
+    window.closeFilterPanel = function() {
+      var panel = document.getElementById("filter-panel");
+      var btn = document.getElementById("filter-toggle-btn");
+      panel.classList.remove("open");
+      btn.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+    };
+
+    function updateFilterTriggerUI() {
+      document.getElementById("active-filter-name").textContent = TAB_NAMES[ACTIVE_TAB] || "Latest Orders";
+      var cap = document.getElementById("cap-filter").value;
+      var nat = document.getElementById("nature-filter").value;
+      var parts = [];
+      if (cap !== "ALL") parts.push(cap);
+      if (nat !== "ALL") parts.push(nat);
+      if (PERIOD_DAYS[ACTIVE_TAB] && ONLY_MULTI_ORDERS) parts.push("2+ Orders");
+
+      var badge = document.getElementById("active-sub-badge");
+      if (parts.length) {
+        badge.textContent = parts.join(" • ");
+        badge.style.display = "inline-block";
+      } else {
+        badge.style.display = "none";
+      }
+    }
+
+    window.resetAllFilters = function() {
+      ACTIVE_TAB = "latest";
+      AGG_SORT = "count";
+      ONLY_MULTI_ORDERS = true;
+      SHOWN_LIMIT = 12;
+      document.getElementById("search-box").value = "";
+      document.getElementById("cap-filter").value = "ALL";
+      document.getElementById("nature-filter").value = "ALL";
+      document.getElementById("multi-only-chk").checked = true;
+      document.querySelectorAll('input[name="aggSort"]').forEach(function(r) { r.checked = (r.value === "count"); });
+      document.querySelectorAll("#filter-panel .tab-btn").forEach(function(b) {
+        b.classList.toggle("active", b.getAttribute("data-tab") === "latest");
+      });
+      updateFilterTriggerUI();
+      renderView();
+      closeFilterPanel();
+    };
+
     function extractOrderFromPost(p) {
       var title = String(p.title || "");
       var excerpt = String(p.excerpt || p.description || "");
@@ -729,7 +957,6 @@
         if (mLakh) valCr = Math.round(((parseFloat(mLakh[1].replace(/,/g, "")) || 0) / 100) * 100) / 100;
       }
 
-      // રકમ વગરના ખાલી XBRL/sub-para 4 ટેસ્ટ ફાઈલિંગ્સ ઓટો-સ્કિપ કરો
       if (valCr <= 0 && /fresh exchange disclosure|sub-para 4|informed the nse about bagging a fresh order/i.test(searchBlob)) return null;
 
       var comp = title.split(/\b(?:bags?|bagged|wins?|won|secures?|secured|receives?|received|gets?)\b/i)[0].trim();
@@ -1014,12 +1241,14 @@
       ONLY_MULTI_ORDERS = false;
       var chk = document.getElementById("multi-only-chk");
       if (chk) chk.checked = false;
+      updateFilterTriggerUI();
       renderView();
     };
 
     function renderView() {
       var isAggMode = Boolean(PERIOD_DAYS[ACTIVE_TAB]);
       document.getElementById("agg-sort-box").style.display = isAggMode ? "flex" : "none";
+      updateFilterTriggerUI();
 
       var filtered = filterBaseOrders();
       var grid = document.getElementById("orders-grid");
@@ -1027,7 +1256,7 @@
 
       if (!filtered.length) {
         updateKPIs([]);
-        grid.innerHTML = '<div class="empty-box"><strong>No matching corporate order wins found for this filter.</strong><br/>Try switching to Latest Orders or widening your time period.</div>';
+        grid.innerHTML = '<div class="empty-box"><strong>No matching corporate order wins found for this filter.</strong><br/>Try switching to Latest Orders or resetting your filters.<br/><button type="button" class="empty-action-btn" onclick="resetAllFilters()">Reset to Latest Orders</button></div>';
         moreWrap.innerHTML = "";
         return;
       }
@@ -1075,13 +1304,26 @@
     };
 
     document.addEventListener("DOMContentLoaded", function() {
-      document.querySelectorAll("#main-tabs .tab-btn").forEach(function(btn) {
+      document.getElementById("filter-toggle-btn").addEventListener("click", function(e) {
+        e.stopPropagation();
+        toggleFilterPanel();
+      });
+
+      document.addEventListener("click", function(e) {
+        var shell = document.getElementById("filter-shell");
+        if (shell && !shell.contains(e.target)) {
+          closeFilterPanel();
+        }
+      });
+
+      document.querySelectorAll("#filter-panel .tab-btn").forEach(function(btn) {
         btn.addEventListener("click", function() {
-          document.querySelectorAll("#main-tabs .tab-btn").forEach(function(b) { b.classList.remove("active"); });
+          document.querySelectorAll("#filter-panel .tab-btn").forEach(function(b) { b.classList.remove("active"); });
           btn.classList.add("active");
           ACTIVE_TAB = btn.getAttribute("data-tab");
           SHOWN_LIMIT = 12;
           renderView();
+          closeFilterPanel();
         });
       });
 
