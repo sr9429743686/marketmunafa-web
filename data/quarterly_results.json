@@ -1,7 +1,115 @@
 {
   "active_quarter": "Q2 FY27",
-  "updated_at": "02 Dec 2026, 08:46 PM IST",
+  "updated_at": "03 Dec 2026, 10:50 PM IST",
   "results": [
+    {
+      "company": "Prostarm Info Systems Ltd",
+      "screener_slug": "/company/prostarm/consolidated/",
+      "basis": "Consolidated",
+      "cmp": 139.0,
+      "market_cap": 812.0,
+      "roe": 16.9,
+      "roce": 18.0,
+      "debt_to_equity": 0.38,
+      "fundamental_score": 17.4,
+      "is_debt_free": false,
+      "curr_q_label": "Sep 2026",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026",
+      "prev_yoy_label": "Sep 2025",
+      "rev_curr": 120.01,
+      "rev_qoq_prev": 76.05,
+      "rev_yoy_prev": 65.92,
+      "gp_curr": 9.35,
+      "gp_qoq_prev": 6.49,
+      "gp_yoy_prev": 11.21,
+      "np_curr": 6.07,
+      "np_qoq_prev": 4.58,
+      "np_yoy_prev": 8.27,
+      "quarterly_history": [
+        {
+          "q": "Jun 25",
+          "net_profit": 1.83
+        },
+        {
+          "q": "Sep 25",
+          "net_profit": 8.27
+        },
+        {
+          "q": "Dec 25",
+          "net_profit": 14.91
+        },
+        {
+          "q": "Mar 26",
+          "net_profit": 7.95
+        },
+        {
+          "q": "Jun 26",
+          "net_profit": 4.58
+        },
+        {
+          "q": "Sep 26",
+          "net_profit": 6.07
+        }
+      ],
+      "rev_qoq": 57.8,
+      "rev_yoy": 82.1,
+      "gp_qoq": 44.1,
+      "gp_yoy": -16.6,
+      "net_profit_qoq": 32.5,
+      "net_profit_yoy": -26.6,
+      "post_url": "https://marketmunafa.com/posts/2026/12/prostarm-info-systems-ltd-reports-sep-2026-revenue-of-rs-12001-cr-223706.html",
+      "date": "2026-12-03",
+      "date_display": "03 Dec 2026"
+    },
+    {
+      "company": "J.K. Shah Commerce Education Ltd",
+      "screener_slug": "/company/jkshah/consolidated/",
+      "basis": "Consolidated",
+      "cmp": 194.0,
+      "market_cap": 1847.0,
+      "roe": null,
+      "roce": null,
+      "debt_to_equity": 0.28,
+      "fundamental_score": 0.0,
+      "is_debt_free": false,
+      "curr_q_label": "Sep 2026",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026",
+      "prev_yoy_label": "Prev Yr",
+      "rev_curr": 30.93,
+      "rev_qoq_prev": 0.0,
+      "rev_yoy_prev": null,
+      "gp_curr": 13.07,
+      "gp_qoq_prev": 0.0,
+      "gp_yoy_prev": null,
+      "np_curr": 4.29,
+      "np_qoq_prev": 0.0,
+      "np_yoy_prev": null,
+      "quarterly_history": [
+        {
+          "q": "Sep 25",
+          "net_profit": 0.0
+        },
+        {
+          "q": "Jun 26",
+          "net_profit": 0.0
+        },
+        {
+          "q": "Sep 26",
+          "net_profit": 4.29
+        }
+      ],
+      "rev_qoq": null,
+      "rev_yoy": null,
+      "gp_qoq": null,
+      "gp_yoy": null,
+      "net_profit_qoq": null,
+      "net_profit_yoy": null,
+      "post_url": "https://marketmunafa.com/posts/2026/12/jk-shah-commerce-education-ltd-reports-q2-revenue-at-3093-cr-223547.html",
+      "date": "2026-12-03",
+      "date_display": "03 Dec 2026"
+    },
     {
       "company": "Multi Commodity Exchange of India Ltd",
       "screener_slug": "/company/mcx/consolidated/",
