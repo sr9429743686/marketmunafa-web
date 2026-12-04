@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_440d1ab653",
+    "company_name": "Cyient Limited",
+    "order_value_cr": 1348.09,
+    "order_value_display": "₹1,348.09 Cr",
+    "client_name": "Major telecommunications services provider in Europe",
+    "execution_timeline": "5 years Plus 2 years extendable",
+    "order_nature": "International",
+    "scope_summary": "Cyient Limited has secured a multi-year international contract valued at over USD 145 million from a major European telecommunications provider for mobile network transformation.",
+    "cap_category": "Mid Cap",
+    "market_cap_cr": 14796.0,
+    "cmp": 1332.0,
+    "debt_to_equity": 0.55,
+    "is_debt_free": false,
+    "date": "04 Dec 2026",
+    "iso_date": "2026-12-04T20:10:21+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/cyient-bags-major-european-telecom-deal-worth-over-usd-145-million-201008.html",
+    "filing_url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_1702_WebXMLFile_20261204_192656352.xml",
+    "verified": true
+  },
+  {
     "id": "ord_d9117a1345",
     "company_name": "Saatvik Green Energy Limited",
     "order_value_cr": 236.0,
