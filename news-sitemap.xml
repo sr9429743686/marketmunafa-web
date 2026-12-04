@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/brg-infra-bags-nhai-toll-plaza-contract-worth-925-crore-in-chhattisgarh-182316.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T18:23:16+05:30</news:publication_date>
+      <news:title>BRG Infra Bags NHAI Toll Plaza Contract Worth ₹9.25 Crore in Chhattisgarh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/obsc-perfection-bags-708-crore-machined-parts-order-from-auto-oem-150355.html</loc>
     <news:news>
       <news:publication>
@@ -307,61 +318,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T18:59:53+05:30</news:publication_date>
       <news:title>TBZ Updates Exchange on Open Offer Pre-Tendering Stage Developments</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/jagran-prakashan-promoters-reach-rs-39256-cr-family-settlement-180939.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:09:39+05:30</news:publication_date>
-      <news:title>Jagran Prakashan Promoters Reach Rs 392.56 Cr Family Settlement</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/websol-energy-promoter-pledges-shares-worth-tata-capital-loan-repayment-180638.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:06:38+05:30</news:publication_date>
-      <news:title>Websol Energy Promoter Pledges Shares Worth Tata Capital Loan Repayment</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/bse-gets-sebi-nod-to-launch-derivative-contracts-on-msci-bse-india-index-180450.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:04:50+05:30</news:publication_date>
-      <news:title>BSE Gets SEBI Nod to Launch Derivative Contracts on MSCI BSE India Index</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/aia-engineering-hit-with-tega-industries-injunction-over-mill-liners-180333.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:03:33+05:30</news:publication_date>
-      <news:title>AIA Engineering Hit With Tega Industries Injunction Over Mill Liners</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/nifty-50-bank-nifty-pivot-levels-02-dec-2026-pre-open-data-155111.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T15:51:11+05:30</news:publication_date>
-      <news:title>Nifty 50 &amp; Bank Nifty Pivot Levels 02 Dec 2026: Pre-Open Data</news:title>
     </news:news>
   </url>
 </urlset>
