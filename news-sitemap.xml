@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/park-hotels-secures-meghalaya-tourism-concession-for-5-star-hotel-project-191706.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T19:17:06+05:30</news:publication_date>
+      <news:title>Park Hotels Secures Meghalaya Tourism Concession for 5-Star Hotel Project</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/oswal-pumps-bags-23356-crore-order-from-msedcl-for-solar-water-pumps-182706.html</loc>
     <news:news>
       <news:publication>
@@ -285,50 +296,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T19:18:39+05:30</news:publication_date>
       <news:title>Paytm Allots 1.91 Lakh ESOP Shares as Resilient Completes Block Trade</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/nse-excludes-lic-blue-star-irfc-from-t0-settlement-on-dec-31-190439.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T19:04:39+05:30</news:publication_date>
-      <news:title>NSE Excludes LIC, Blue Star, IRFC From T+0 Settlement on Dec 31</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/maharashtra-scooters-officially-changes-name-to-bajaj-nivesh-on-nse-190341.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T19:03:41+05:30</news:publication_date>
-      <news:title>Maharashtra Scooters Officially Changes Name to Bajaj Nivesh on NSE</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/nse-announces-major-nifty-india-fpi-150-index-shake-up-lic-mcx-included-190300.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T19:03:00+05:30</news:publication_date>
-      <news:title>NSE Announces Major Nifty India FPI 150 Index Shake-Up: LIC &amp; MCX Included</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/tbz-updates-exchange-on-open-offer-pre-tendering-stage-developments-185953.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:59:53+05:30</news:publication_date>
-      <news:title>TBZ Updates Exchange on Open Offer Pre-Tendering Stage Developments</news:title>
     </news:news>
   </url>
 </urlset>
