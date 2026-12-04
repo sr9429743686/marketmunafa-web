@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_61c83054f6",
+    "company_name": "GK Energy Limited",
+    "order_value_cr": 117.96,
+    "order_value_display": "₹117.96 Cr",
+    "client_name": "Maharashtra State Electricity Distribution Company Limited",
+    "execution_timeline": "60 days",
+    "order_nature": "Domestic",
+    "scope_summary": "GK Energy Limited has secured a domestic contract worth Rs 117.96 crore from MSEDCL for supplying 5,000 off-grid solar photovoltaic water pumping systems.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 1957.0,
+    "cmp": 96.5,
+    "debt_to_equity": 0.37,
+    "is_debt_free": false,
+    "date": "04 Dec 2026",
+    "iso_date": "2026-12-04T09:30:47+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/gk-energy-bags-rs-11796-crore-solar-pumping-order-from-msedcl-093038.html",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5c1fdc56-f304-4525-9de8-11d90f187985.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_271e08b5d6",
     "company_name": "Refex Industries Limited",
     "order_value_cr": 372.25,
