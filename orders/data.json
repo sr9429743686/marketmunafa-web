@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_e5ef9ed42f",
+    "company_name": "Oriana Power Limited",
+    "order_value_cr": 1941.0,
+    "order_value_display": "₹1,941.00 Cr",
+    "client_name": "Bangalore Electricity Supply Company Limited (BESCOM)",
+    "execution_timeline": "25 Years from Commercial Operation Date",
+    "order_nature": "Domestic",
+    "scope_summary": "Oriana Power has secured a 10 MW solar power contract from BESCOM under a long-term Power Purchase Agreement featuring a levelised tariff of ₹3.19 per unit.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 1941.0,
+    "cmp": 191.0,
+    "debt_to_equity": 0.82,
+    "is_debt_free": false,
+    "date": "04 Dec 2026",
+    "iso_date": "2026-12-04T09:31:32+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/oriana-power-bags-10-mw-solar-project-from-bescom-under-cm-sky-scheme-093124.html",
+    "filing_url": "https://nsearchives.nseindia.com/corporate/ORIANA_04122026085953_Oriana_UPDATE_PPA_04122026.pdf",
+    "verified": false
+  },
+  {
     "id": "ord_61c83054f6",
     "company_name": "GK Energy Limited",
     "order_value_cr": 117.96,
