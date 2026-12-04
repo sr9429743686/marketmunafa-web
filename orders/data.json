@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_1b77455bbb",
+    "company_name": "Oswal Pumps Limited",
+    "order_value_cr": 233.56,
+    "order_value_display": "₹233.56 Cr",
+    "client_name": "Maharashtra State Electricity Distribution Company Limited",
+    "execution_timeline": "Empanelment valid up to 1 year; Installation within 60 days of NTP",
+    "order_nature": "Domestic",
+    "scope_summary": "Oswal Pumps Limited has secured a domestic contract worth approximately ₹233.56 crore from the Maharashtra State Electricity Distribution Company Limited for executing off-grid solar photovoltaic water pumping systems un",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 2499.0,
+    "cmp": 219.0,
+    "debt_to_equity": 0.31,
+    "is_debt_free": false,
+    "date": "04 Dec 2026",
+    "iso_date": "2026-12-04T18:27:17+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/oswal-pumps-bags-23356-crore-order-from-msedcl-for-solar-water-pumps-182706.html",
+    "filing_url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_24509_WebXMLFile_20261204_160844418.xml",
+    "verified": true
+  },
+  {
     "id": "ord_8b010b122a",
     "company_name": "B.R.Goyal Infrastructure Limited",
     "order_value_cr": 9.25,
