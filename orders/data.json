@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_8b010b122a",
+    "company_name": "B.R.Goyal Infrastructure Limited",
+    "order_value_cr": 9.25,
+    "order_value_display": "₹9.25 Cr",
+    "client_name": "National Highways Authority of India",
+    "execution_timeline": "90 Days",
+    "order_nature": "Domestic",
+    "scope_summary": "B.R.Goyal Infrastructure has secured a domestic user fee collection contract from NHAI for the Paraghat Toll Plaza in Chhattisgarh valued at approximately ₹9.25 crore.",
+    "cap_category": "Large Cap",
+    "market_cap_cr": 118114.0,
+    "cmp": 4898.0,
+    "debt_to_equity": 0.62,
+    "is_debt_free": false,
+    "date": "04 Dec 2026",
+    "iso_date": "2026-12-04T18:23:25+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/brg-infra-bags-nhai-toll-plaza-contract-worth-925-crore-in-chhattisgarh-182316.html",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/80a135e7-9423-4ba2-b27d-57af2c3b1a21.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_c3504e7b7a",
     "company_name": "OBSC Perfection Limited",
     "order_value_cr": 70.8,
