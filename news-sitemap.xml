@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/cyient-bags-major-european-telecom-deal-worth-over-usd-145-million-201008.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T20:10:08+05:30</news:publication_date>
+      <news:title>Cyient Bags Major European Telecom Deal Worth Over USD 145 Million</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/saatvik-green-energy-bags-rs-236-cr-order-for-solar-pv-modules-191757.html</loc>
     <news:news>
       <news:publication>
@@ -285,28 +296,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T21:11:55+05:30</news:publication_date>
       <news:title>Devyani International Denies Talks to Acquire Malaysia's QSR Brands</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/nse-revises-underlying-exposure-limits-for-currency-derivatives-contracts-191925.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T19:19:25+05:30</news:publication_date>
-      <news:title>NSE Revises Underlying Exposure Limits for Currency Derivatives Contracts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/paytm-allots-191-lakh-esop-shares-as-resilient-completes-block-trade-191839.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T19:18:39+05:30</news:publication_date>
-      <news:title>Paytm Allots 1.91 Lakh ESOP Shares as Resilient Completes Block Trade</news:title>
     </news:news>
   </url>
 </urlset>
