@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_e6fef73caa",
+    "company_name": "Apeejay Surrendra Park Hotels Limited",
+    "order_value_cr": 7.0,
+    "order_value_display": "₹7.00 Cr",
+    "client_name": "Directorate of Tourism, Government of Meghalaya",
+    "execution_timeline": "60 years concession period including 3 years construction",
+    "order_nature": "Domestic",
+    "scope_summary": "Apeejay Surrendra Park Hotels has secured a long-term domestic concession contract from the Directorate of Tourism, Government of Meghalaya, to develop, operate, and maintain a 5-star business hotel under a public-privat",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 2146.0,
+    "cmp": 101.0,
+    "debt_to_equity": 0.34,
+    "is_debt_free": false,
+    "date": "04 Dec 2026",
+    "iso_date": "2026-12-04T19:17:16+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/park-hotels-secures-meghalaya-tourism-concession-for-5-star-hotel-project-191706.html",
+    "filing_url": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_PARA_B_17673_WebXMLFile_20261204_191351333.xml",
+    "verified": true
+  },
+  {
     "id": "ord_1b77455bbb",
     "company_name": "Oswal Pumps Limited",
     "order_value_cr": 233.56,
