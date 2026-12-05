@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_eb9271f8a6",
+    "company_name": "Vans Electroengineerings Limited",
+    "order_value_cr": 0.08,
+    "order_value_display": "₹0.08 Cr",
+    "client_name": "Delhi Metro Rail Corporation Limited",
+    "execution_timeline": "Within 120 Days",
+    "order_nature": "Domestic",
+    "scope_summary": "Vans Electroengineerings has secured a domestic contract worth Rs 7,54,52,740 from Delhi Metro Rail Corporation Limited for testing and supply of 25KV Vacuum Circuit Breakers and Vacuum Interrupters.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 711.0,
+    "cmp": 654.0,
+    "debt_to_equity": 0.08,
+    "is_debt_free": true,
+    "date": "05 Dec 2026",
+    "iso_date": "2026-12-05T17:36:47+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/vans-electroengineerings-bags-754-crore-order-from-dmrc-173638.html",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a0c8d5ac-cb83-4552-aaa6-cc69a54b736a.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_440d1ab653",
     "company_name": "Cyient Limited",
     "order_value_cr": 1348.09,
