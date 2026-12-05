@@ -2,7 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://marketmunafa-web.sr9429743686.workers.dev/posts/2026/12/timex-group-multi-comm-exc-and-ge-vernova-td-fundamental-earnings-re-183154.html</loc>
+    <loc>https://marketmunafa.com/posts/2026/12/crompton-greaves-secures-3678-cr-solar-water-pumping-order-from-msedcl-194705.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T19:47:05+05:30</news:publication_date>
+      <news:title>Crompton Greaves Secures ₹36.78 Cr Solar Water Pumping Order From MSEDCL</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/posts/2026/12/timex-group-multi-comm-exc-and-ge-vernova-td-fundamental-earnings-re-183154.html</loc>
     <news:news>
       <news:publication>
         <news:name>Market Munafa</news:name>
@@ -186,17 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T22:35:47+05:30</news:publication_date>
       <news:title>J.K. Shah Commerce Education Ltd Reports Q2 Revenue at ₹30.93 Cr</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/refex-industries-bags-2788-cr-pond-ash-transport-order-from-vikas-coal-185300.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:53:00+05:30</news:publication_date>
-      <news:title>Refex Industries Bags ₹27.88 Cr Pond Ash Transport Order From Vikas Coal</news:title>
     </news:news>
   </url>
 </urlset>
