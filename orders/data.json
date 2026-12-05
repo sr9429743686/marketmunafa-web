@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_5f82f82973",
+    "company_name": "CROMPTON GREAVES CONSUMER ELECTRICALS LIMITED",
+    "order_value_cr": 36.78,
+    "order_value_display": "₹36.78 Cr",
+    "client_name": "Maharashtra State Electricity Distribution Company Limited (MSEDCL)",
+    "execution_timeline": "Within 60 days from Notice to Proceed",
+    "order_nature": "Domestic",
+    "scope_summary": "Crompton Greaves Consumer Electricals has secured a domestic contract worth approximately ₹36.78 crore from MSEDCL to deliver 1,710 solar photovoltaic water pumping systems.",
+    "cap_category": "Mid Cap",
+    "market_cap_cr": 12363.0,
+    "cmp": 192.0,
+    "debt_to_equity": 0.06,
+    "is_debt_free": true,
+    "date": "05 Dec 2026",
+    "iso_date": "2026-12-05T19:47:15+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/crompton-greaves-secures-3678-cr-solar-water-pumping-order-from-msedcl-194705.html",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_13786_WebXMLFile_20261205_190708680.xml",
+    "verified": true
+  },
+  {
     "id": "ord_66131d2825",
     "company_name": "H.G. INFRA ENGINEERING LIMITED",
     "order_value_cr": 154.69,
