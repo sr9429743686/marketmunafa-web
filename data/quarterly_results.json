@@ -1,7 +1,67 @@
 {
   "active_quarter": "Q2 FY27",
-  "updated_at": "06 Dec 2026, 05:56 PM IST",
+  "updated_at": "07 Dec 2026, 02:21 AM IST",
   "results": [
+    {
+      "company": "ICICI Prudential Asset Management Co Ltd",
+      "screener_slug": "/company/iciciamc/consolidated/",
+      "basis": "Consolidated",
+      "cmp": 2857.0,
+      "market_cap": 141220.0,
+      "roe": null,
+      "roce": null,
+      "debt_to_equity": 0.05,
+      "fundamental_score": 0.0,
+      "is_debt_free": true,
+      "curr_q_label": "Sep 2026\n            \n            (S)",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026\n            \n            (S)",
+      "prev_yoy_label": "Sep 2025\n            \n            (S)",
+      "rev_curr": 1674.0,
+      "rev_qoq_prev": 1564.0,
+      "rev_yoy_prev": 1439.0,
+      "gp_curr": 1215.0,
+      "gp_qoq_prev": 1133.0,
+      "gp_yoy_prev": 1051.0,
+      "np_curr": 889.0,
+      "np_qoq_prev": 965.0,
+      "np_yoy_prev": 838.0,
+      "quarterly_history": [
+        {
+          "q": "Jun 25\n            \n            (S)",
+          "net_profit": 784.0
+        },
+        {
+          "q": "Sep 25\n            \n            (S)",
+          "net_profit": 838.0
+        },
+        {
+          "q": "Dec 25\n            \n            (S)",
+          "net_profit": 917.0
+        },
+        {
+          "q": "Mar 26\n            \n            (S)",
+          "net_profit": 769.0
+        },
+        {
+          "q": "Jun 26\n            \n            (S)",
+          "net_profit": 965.0
+        },
+        {
+          "q": "Sep 26\n            \n            (S)",
+          "net_profit": 889.0
+        }
+      ],
+      "rev_qoq": 7.0,
+      "rev_yoy": 16.3,
+      "gp_qoq": 7.2,
+      "gp_yoy": 15.6,
+      "net_profit_qoq": -7.9,
+      "net_profit_yoy": 6.1,
+      "post_url": "https://marketmunafa.com/posts/2026/12/hindustan-zinc-mcx-icici-prudential-amc-fundamental-report-203849.html",
+      "date": "2026-12-06",
+      "date_display": "06 Dec 2026"
+    },
     {
       "company": "Prostarm Info Systems Ltd",
       "screener_slug": "/company/prostarm/consolidated/",
