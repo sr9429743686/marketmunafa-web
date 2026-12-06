@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/hindustan-zinc-mcx-icici-prudential-amc-fundamental-report-203849.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T20:38:49+05:30</news:publication_date>
+      <news:title>Hindustan Zinc, MCX, ICICI Prudential AMC Fundamental Report</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/crompton-greaves-secures-3678-cr-solar-water-pumping-order-from-msedcl-194705.html</loc>
     <news:news>
       <news:publication>
@@ -43,39 +54,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T17:36:38+05:30</news:publication_date>
       <news:title>Vans Electroengineerings Bags ₹7.54 Crore Order From DMRC</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/cyient-bags-major-european-telecom-deal-worth-over-usd-145-million-201008.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T20:10:08+05:30</news:publication_date>
-      <news:title>Cyient Bags Major European Telecom Deal Worth Over USD 145 Million</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/saatvik-green-energy-bags-rs-236-cr-order-for-solar-pv-modules-191757.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T19:17:57+05:30</news:publication_date>
-      <news:title>Saatvik Green Energy Bags Rs 236 Cr Order for Solar PV Modules</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/park-hotels-secures-meghalaya-tourism-concession-for-5-star-hotel-project-191706.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T19:17:06+05:30</news:publication_date>
-      <news:title>Park Hotels Secures Meghalaya Tourism Concession for 5-Star Hotel Project</news:title>
     </news:news>
   </url>
 </urlset>
