@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_6059bd2f49",
+    "company_name": "Apollo Micro Systems Ltd",
+    "order_value_cr": 439.77,
+    "order_value_display": "₹439.77 Cr",
+    "client_name": "DRDO, Defence PSUs and Private Companies",
+    "execution_timeline": "-",
+    "order_nature": "Domestic",
+    "scope_summary": "Apollo Micro Systems has secured a significant domestic contract worth Rs 439.77 crore from DRDO, defence PSUs, and private sector clients, bolstering its order book in the defence electronics segment.",
+    "cap_category": "Mid Cap",
+    "market_cap_cr": 16631.0,
+    "cmp": 448.0,
+    "debt_to_equity": 0.45,
+    "is_debt_free": false,
+    "date": "07 Dec 2026",
+    "iso_date": "2026-12-07T09:10:00+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/apollo-micro-systems-bags-orders-worth-rs-43977-cr-from-drdo-and-psus-090946.html",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0d274a69-80e9-46e3-b8a5-671fb249785a.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_5f82f82973",
     "company_name": "CROMPTON GREAVES CONSUMER ELECTRICALS LIMITED",
     "order_value_cr": 36.78,
