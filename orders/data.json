@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_5a1bae14ef",
+    "company_name": "Vascon Engineers Limited",
+    "order_value_cr": 159.0,
+    "order_value_display": "₹159.00 Cr",
+    "client_name": "HDFC Bank Ltd",
+    "execution_timeline": "36 months",
+    "order_nature": "Domestic",
+    "scope_summary": "Vascon Engineers has secured a major ₹159 crore domestic contract from HDFC Bank for the redevelopment and construction of a residential training centre in Lonavala.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 812.0,
+    "cmp": 35.0,
+    "debt_to_equity": 0.37,
+    "is_debt_free": false,
+    "date": "07 Dec 2026",
+    "iso_date": "2026-12-07T12:17:24+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/vascon-engineers-bags-159-cr-order-from-hdfc-bank-for-lonavala-project-121713.html",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_3064_WebXMLFile_20261207_120856187.xml",
+    "verified": true
+  },
+  {
     "id": "ord_67672e5daa",
     "company_name": "Refex Industries Limited",
     "order_value_cr": 28.16,
