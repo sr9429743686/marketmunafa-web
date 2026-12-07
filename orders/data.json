@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_9119c609e0",
+    "company_name": "BGR Energy Systems Limited",
+    "order_value_cr": 48.96,
+    "order_value_display": "₹48.96 Cr",
+    "client_name": "MEIL and NTPC",
+    "execution_timeline": "10 to 12 Months",
+    "order_nature": "Domestic",
+    "scope_summary": "BGR Energy Systems has secured two domestic contracts worth ₹48.96 crore from MEIL and NTPC for manufacturing and engineering works.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 2372.0,
+    "cmp": 328.0,
+    "debt_to_equity": null,
+    "is_debt_free": false,
+    "date": "07 Dec 2026",
+    "iso_date": "2026-12-07T17:49:48+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/bgr-energy-bags-orders-worth-48-96-crore-from-meil-and-ntpc-174936",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/BGRENERGY_07122026163707_BGREnergyIntimationofOrderSigned.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_02d7711f26",
     "company_name": "Ahluwalia Contracts (India) Limited",
     "order_value_cr": 251.84,
