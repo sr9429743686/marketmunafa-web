@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/bgr-energy-bags-orders-worth-48-96-crore-from-meil-and-ntpc-174936</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:49:36+05:30</news:publication_date>
+      <news:title>BGR Energy Bags Orders Worth ₹48.96 Crore From MEIL And NTPC</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/ahluwalia-contracts-bags-251-84-crore-thane-mall-project-order-142652</loc>
     <news:news>
       <news:publication>
@@ -98,28 +109,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T18:31:54+05:30</news:publication_date>
       <news:title>Timex Group, Multi Comm. Exc. and GE Vernova T&amp;D: Fundamental Earnings Report</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/hg-infra-bags-rs-15469-cr-transmission-order-from-rec-power-173728.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T17:37:28+05:30</news:publication_date>
-      <news:title>H.G. Infra Bags Rs 154.69 Cr Transmission Order From REC Power</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/vans-electroengineerings-bags-754-crore-order-from-dmrc-173638.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T17:36:38+05:30</news:publication_date>
-      <news:title>Vans Electroengineerings Bags ₹7.54 Crore Order From DMRC</news:title>
     </news:news>
   </url>
 </urlset>
