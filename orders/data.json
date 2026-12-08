@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_985faa3089",
+    "company_name": "Danish Power Limited",
+    "order_value_cr": 41.94,
+    "order_value_display": "₹41.94 Cr",
+    "client_name": "Leading EPC Companies",
+    "execution_timeline": "6-8 Months",
+    "order_nature": "Domestic",
+    "scope_summary": "Danish Power bagged a ₹41.94 crore domestic contract from leading EPC companies to design, manufacture, and supply inverter duty transformers for solar and BESS applications.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 1831.0,
+    "cmp": 930.0,
+    "debt_to_equity": 0.03,
+    "is_debt_free": true,
+    "date": "08 Dec 2026",
+    "iso_date": "2026-12-08T12:03:24+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/danish-power-bags-41-94-crore-domestic-order-for-inverter-transformers-120324",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/DANISH_08122026112247_Order_Intimation_to_Exchange.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_85d651983c",
     "company_name": "Larsen & Toubro Limited",
     "order_value_cr": 1750.0,
