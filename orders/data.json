@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_504bbe9073",
+    "company_name": "ITI Limited",
+    "order_value_cr": 284.93,
+    "order_value_display": "₹284.93 Cr",
+    "client_name": "KPTCL",
+    "execution_timeline": "78 Months",
+    "order_nature": "Domestic",
+    "scope_summary": "ITI Ltd has bagged a domestic contract worth ₹284.93 crore from KPTCL to install secure infrastructure solutions across 1,474 substations.",
+    "cap_category": "Large Cap",
+    "market_cap_cr": 25220.0,
+    "cmp": 262.0,
+    "debt_to_equity": 1.32,
+    "is_debt_free": false,
+    "date": "08 Dec 2026",
+    "iso_date": "2026-12-08T15:30:23+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/iti-ltd-bags-284-93-crore-ot-security-order-from-kptcl-for-substations-153023",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_474_WebXMLFile_20261208_131529059.xml",
+    "verified": true
+  },
+  {
     "id": "ord_e732e9025a",
     "company_name": "Solarworld Energy Solutions Limited",
     "order_value_cr": 650.0,
