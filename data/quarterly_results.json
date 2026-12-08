@@ -1,7 +1,111 @@
 {
   "active_quarter": "Q2 FY27",
-  "updated_at": "08 Dec 2026, 10:03 AM IST",
+  "updated_at": "09 Dec 2026, 12:27 AM IST",
   "results": [
+    {
+      "company": "ESDS Software Solution Ltd",
+      "screener_slug": "/company/esds/consolidated/",
+      "basis": "Consolidated",
+      "cmp": 1079.0,
+      "market_cap": 12645.0,
+      "roe": 24.9,
+      "roce": 30.2,
+      "debt_to_equity": 0.09,
+      "fundamental_score": 27.5,
+      "is_debt_free": true,
+      "curr_q_label": "Sep 2026",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026",
+      "prev_yoy_label": "Jun 2025",
+      "rev_curr": 138.0,
+      "rev_qoq_prev": 134.0,
+      "rev_yoy_prev": 125.0,
+      "gp_curr": 58.0,
+      "gp_qoq_prev": 56.0,
+      "gp_yoy_prev": 52.0,
+      "np_curr": 31.0,
+      "np_qoq_prev": 29.0,
+      "np_yoy_prev": 26.0,
+      "quarterly_history": [
+        {
+          "q": "Jun 25",
+          "net_profit": 26.0
+        },
+        {
+          "q": "Sep 25",
+          "net_profit": 22.0
+        },
+        {
+          "q": "Mar 26",
+          "net_profit": 68.0
+        },
+        {
+          "q": "Jun 26",
+          "net_profit": 29.0
+        },
+        {
+          "q": "Sep 26",
+          "net_profit": 31.0
+        }
+      ],
+      "rev_qoq": 3.0,
+      "rev_yoy": 10.4,
+      "gp_qoq": 3.6,
+      "gp_yoy": 11.5,
+      "net_profit_qoq": 6.9,
+      "net_profit_yoy": 19.2,
+      "post_url": "https://marketmunafa.com/posts/2026/12/esds-software-solution-ltd-reports-net-profit-of-31-cr-in-q2-fy27-214404",
+      "date": "2026-12-08",
+      "date_display": "08 Dec 2026"
+    },
+    {
+      "company": "Crystal Crop Protection Ltd",
+      "screener_slug": "/company/crystalcp/consolidated/",
+      "basis": "Consolidated",
+      "cmp": 257.0,
+      "market_cap": 4194.0,
+      "roe": 8.75,
+      "roce": 10.8,
+      "debt_to_equity": 0.53,
+      "fundamental_score": 9.8,
+      "is_debt_free": false,
+      "curr_q_label": "Sep 2026",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026",
+      "prev_yoy_label": "Prev Yr",
+      "rev_curr": 977.0,
+      "rev_qoq_prev": 1197.0,
+      "rev_yoy_prev": null,
+      "gp_curr": 144.0,
+      "gp_qoq_prev": 242.0,
+      "gp_yoy_prev": null,
+      "np_curr": 56.0,
+      "np_qoq_prev": 136.0,
+      "np_yoy_prev": null,
+      "quarterly_history": [
+        {
+          "q": "Sep 25",
+          "net_profit": 36.0
+        },
+        {
+          "q": "Jun 26",
+          "net_profit": 136.0
+        },
+        {
+          "q": "Sep 26",
+          "net_profit": 56.0
+        }
+      ],
+      "rev_qoq": -18.4,
+      "rev_yoy": null,
+      "gp_qoq": -40.5,
+      "gp_yoy": null,
+      "net_profit_qoq": -58.8,
+      "net_profit_yoy": null,
+      "post_url": "https://marketmunafa.com/posts/2026/12/crystal-crop-protection-q2-revenue-976-7-cr-and-pat-56-4-cr-214150",
+      "date": "2026-12-08",
+      "date_display": "08 Dec 2026"
+    },
     {
       "company": "ICICI Prudential Asset Management Co Ltd",
       "screener_slug": "/company/iciciamc/consolidated/",
