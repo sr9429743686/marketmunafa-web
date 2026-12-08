@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/crystal-crop-protection-q2-revenue-976-7-cr-and-pat-56-4-cr-214150</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T21:41:50+05:30</news:publication_date>
+      <news:title>Crystal Crop Protection Q2: Revenue ₹976.7 Cr and PAT ₹56.4 Cr</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/crystal-crop-protection-q2-revenue-976-7-cr-and-pat-56-4-cr-214150</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T21:41:50+05:30</news:publication_date>
+      <news:title>Crystal Crop Protection Q2 Result: આવક ₹976.7 Cr અને ચોખ્ખો નફો ₹56.4 Cr</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/crystal-crop-protection-q2-revenue-976-7-cr-and-pat-56-4-cr-214150</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T21:41:50+05:30</news:publication_date>
+      <news:title>Crystal Crop Protection Q2: आय ₹976.7 करोड़ और शुद्ध मुनाफा ₹56.4 करोड़</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/crystal-crop-protection-q2-revenue-976-7-cr-and-pat-56-4-cr-214150</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T21:41:50+05:30</news:publication_date>
+      <news:title>Crystal Crop Protection Q2: வருவாய் ₹976.74 Cr மற்றும் லாபம் ₹56.43 Cr</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/crystal-crop-protection-q2-revenue-976-7-cr-and-pat-56-4-cr-214150</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T21:41:50+05:30</news:publication_date>
+      <news:title>Crystal Crop Protection Q2: ఆదాయం ₹976.7 కోట్లు, నికర లాభం ₹56.4 కోట్లు</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/iti-ltd-bags-284-93-crore-ot-security-order-from-kptcl-for-substations-153023</loc>
     <news:news>
       <news:publication>
@@ -428,17 +483,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T09:09:46+05:30</news:publication_date>
       <news:title>Apollo Micro Systems Bags Orders Worth Rs 439.77 Cr From DRDO And PSUs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/hindustan-zinc-mcx-icici-prudential-amc-fundamental-report-203849.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T20:38:49+05:30</news:publication_date>
-      <news:title>Hindustan Zinc, MCX, ICICI Prudential AMC Fundamental Report</news:title>
     </news:news>
   </url>
 </urlset>
