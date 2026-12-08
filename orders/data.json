@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_85d651983c",
+    "company_name": "Larsen & Toubro Limited",
+    "order_value_cr": 1750.0,
+    "order_value_display": "₹1,750.00 Cr",
+    "client_name": "Reputed private developers",
+    "execution_timeline": "-",
+    "order_nature": "Domestic",
+    "scope_summary": "L&T's Residential, Commercial Buildings & Factories business has won two major residential construction contracts in Thane and Mumbai's eastern suburbs.",
+    "cap_category": "Large Cap",
+    "market_cap_cr": 576124.0,
+    "cmp": 4187.0,
+    "debt_to_equity": 1.24,
+    "is_debt_free": false,
+    "date": "08 Dec 2026",
+    "iso_date": "2026-12-08T11:06:10+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/l-t-bags-significant-residential-construction-contracts-in-mumbai-110610",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/562c1c30-eb18-4f03-b867-3dfe8d7b463a.pdf",
+    "verified": false
+  },
+  {
     "id": "ord_f235b6dafb",
     "company_name": "GK Energy Limited",
     "order_value_cr": 38.84,
