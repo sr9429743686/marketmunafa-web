@@ -36,6 +36,16 @@
       outline: none;
     }
     input:focus { border-color: #1d4ed8; }
+    .search-wrap {
+      display: flex;
+      gap: 8px;
+      align-items: stretch;
+      margin-bottom: 12px;
+    }
+    .search-wrap input[type="text"] {
+      flex: 1;
+      margin-bottom: 0;
+    }
     .btn {
       display: inline-block;
       padding: 10px 18px;
@@ -85,6 +95,14 @@
       margin-bottom: 10px;
       background: #f8fafc;
     }
+    .direct-url-card {
+      padding: 16px;
+      border: 1.5px dashed #f59e0b;
+      border-radius: 10px;
+      background: #fffbeb;
+      color: #78350f;
+      font-size: 13.5px;
+    }
     .post-info { flex: 1; min-width: 0; }
     .post-title {
       font-size: 14.5px;
@@ -92,6 +110,12 @@
       color: #0f172a;
       margin-bottom: 5px;
       word-break: break-word;
+    }
+    .post-url-line {
+      font-size: 11.5px;
+      color: #64748b;
+      margin-top: 4px;
+      word-break: break-all;
     }
     .post-meta { font-size: 12px; color: #64748b; }
     .post-meta a { color: #1d4ed8; text-decoration: none; font-weight: 600; }
@@ -158,7 +182,10 @@
 
       <div id="status-msg" class="status-box"></div>
 
-      <input type="text" id="search-input" placeholder="🔍 પોસ્ટ શોધો (ટાઇટલ, તારીખ અથવા કેટેગરી લખો)..." oninput="renderPosts()" />
+      <div class="search-wrap">
+        <input type="text" id="search-input" placeholder="🔍 ટાઇટલ, URL (કોઈપણ ભાષા), slug અથવા તારીખ લખો/પેસ્ટ કરો..." oninput="renderPosts()" />
+        <button class="btn btn-ghost" type="button" onclick="clearSearch()" title="Clear">✖</button>
+      </div>
 
       <div id="post-count" style="font-size:13px; font-weight:700; color:#475569; margin-bottom:10px;"></div>
       <div id="posts-list"></div>
@@ -193,11 +220,22 @@
       return new TextDecoder("utf-8").decode(bytes);
     }
 
+    function safeEncodeParam(str) {
+      return encodeURIComponent(String(str || "")).replace(/'/g, "%27");
+    }
+
     function showStatus(msg, type = "info") {
       const box = document.getElementById("status-msg");
       box.className = "status-box status-" + type;
       box.textContent = msg;
       box.style.display = "block";
+    }
+
+    function clearSearch() {
+      const inp = document.getElementById("search-input");
+      inp.value = "";
+      inp.focus();
+      renderPosts();
     }
 
     function checkLogin() {
@@ -325,7 +363,6 @@
 
       const treeItems = [];
 
-      // 1. Delete existing files using sha: null
       for (const delPath of deletePaths) {
         treeItems.push({
           path: delPath.replace(/^\/+/, ""),
@@ -335,7 +372,6 @@
         });
       }
 
-      // 2. Upload updated text files as blobs
       for (const [relPath, textContent] of Object.entries(updateMap)) {
         const blobResp = await fetch(`${REPO_API}/git/blobs`, {
           method: "POST",
@@ -419,33 +455,53 @@
         .replace(/"/g, "&quot;");
     }
 
+    function sanitizeRawUrl(raw) {
+      let s = String(raw || "").trim();
+      if (!s) return "";
+      if (/^(?:www\.)?marketmunafa\.com\//i.test(s)) {
+        s = "https://" + s;
+      }
+      return s;
+    }
+
     function normalizeUrlKey(urlStr) {
-      if (!urlStr) return "";
+      const s0 = sanitizeRawUrl(urlStr);
+      if (!s0) return "";
       try {
-        const u = new URL(String(urlStr).trim(), SITE_BASE);
-        let p = u.pathname.toLowerCase().replace(/\/+$/, "");
+        const u = new URL(s0, SITE_BASE);
+        let p = decodeURIComponent(u.pathname).toLowerCase().replace(/\/+$/, "");
         if (p.endsWith(".html")) p = p.slice(0, -5);
         return p;
       } catch {
-        let s = String(urlStr).trim().toLowerCase().replace(/^https?:\/\/[^/]+/, "").replace(/\/+$/, "");
+        let s = s0.toLowerCase().replace(/^https?:\/\/[^/]+/, "").split(/[?#]/)[0].replace(/\/+$/, "");
         if (s.endsWith(".html")) s = s.slice(0, -5);
         return s.startsWith("/") ? s : "/" + s;
       }
     }
 
+    function stripLangPrefixFromKey(urlKey) {
+      return String(urlKey || "").replace(/^\/(?:gu|hi|ta|te)(?=\/posts\/)/i, "");
+    }
+
     function urlToRepoPath(urlStr, ensureHtmlExt = false) {
-      if (!urlStr) return "";
+      const s0 = sanitizeRawUrl(urlStr);
+      if (!s0) return "";
       let p = "";
       try {
-        const u = new URL(String(urlStr).trim(), SITE_BASE);
+        const u = new URL(s0, SITE_BASE);
         p = u.pathname.replace(/^\/+/, "").replace(/\/+$/, "");
       } catch {
-        p = String(urlStr).trim().replace(/^\/+/, "").replace(/\/+$/, "");
+        p = s0.replace(/^https?:\/\/[^/]+/i, "").split(/[?#]/)[0].replace(/^\/+/, "").replace(/\/+$/, "");
       }
       if (ensureHtmlExt && p && !p.toLowerCase().endsWith(".html")) {
         p += ".html";
       }
       return p;
+    }
+
+    function isDirectPostUrlInput(rawInput) {
+      const key = normalizeUrlKey(rawInput);
+      return /^\/(?:(?:gu|hi|ta|te)\/)?posts\/\d{4}\/\d{2}\/[a-z0-9][a-z0-9-]*$/i.test(key);
     }
 
     // કોઈપણ પોસ્ટના બધી 5 ભાષાના HTML ફાઈલ પાથ અને URL કી ભેગા કરે છે (Clean URL અને .html બંને માટે)
@@ -459,7 +515,6 @@
         const repoPath = urlToRepoPath(rawUrl, true);
         if (/^(?:(?:gu|hi|ta|te)\/)?posts\/.+\.html$/i.test(repoPath)) {
           htmlPaths.add(repoPath);
-          // એ જ slug માટે પાંચેય ભાષાની સંભવિત ફાઈલો અને URL કી ઉમેરો
           const baseNoLang = repoPath.replace(/^(?:gu|hi|ta|te)\//i, "");
           const baseClean = baseNoLang.slice(0, -5);
           for (const lc of LANG_CODES) {
@@ -494,19 +549,75 @@
       });
     }
 
+    function matchesSearch(postObj, rawQuery) {
+      const q = String(rawQuery || "").toLowerCase().trim();
+      if (!q) return true;
+
+      // 1. ટાઇટલ, તારીખ, કેટેગરી, સ્લગ અને પ્રાદેશિક ભાષાના ટાઇટલમાં શોધ
+      const parts = [
+        postObj.title || "",
+        postObj.slug || "",
+        postObj.url || "",
+        postObj.date || "",
+        postObj.iso_date || "",
+        postObj.category || "",
+        (postObj.labels && postObj.labels.join(" ")) || "",
+      ];
+
+      if (postObj.langs && typeof postObj.langs === "object") {
+        for (const lc of Object.keys(postObj.langs)) {
+          const lObj = postObj.langs[lc];
+          if (lObj) {
+            if (lObj.title) parts.push(lObj.title);
+            if (lObj.url) parts.push(lObj.url);
+          }
+        }
+      }
+
+      const combined = parts.join(" ").toLowerCase();
+      if (combined.includes(q)) return true;
+
+      // 2. URL / Path સ્માર્ટ મેચ (કોઈપણ ભાષાનો URL, .html સાથે કે વગર, http/https કે query params સાથે)
+      const qKey = normalizeUrlKey(rawQuery);
+      const qBaseKey = stripLangPrefixFromKey(qKey);
+      if (qBaseKey && qBaseKey.length > 2) {
+        const postKey = normalizeUrlKey(postObj.url || "");
+        const postBaseKey = stripLangPrefixFromKey(postKey);
+        if (
+          postKey === qKey ||
+          postBaseKey === qBaseKey ||
+          postKey.includes(qBaseKey) ||
+          (postObj.slug && qBaseKey.includes(String(postObj.slug).toLowerCase()))
+        ) {
+          return true;
+        }
+      }
+
+      return false;
+    }
+
     function renderPosts() {
-      const q = (document.getElementById("search-input").value || "").toLowerCase().trim();
-      const filtered = allPosts.filter((p) => {
-        const t = (p.title || "").toLowerCase();
-        const d = (p.date || p.iso_date || "").toLowerCase();
-        const c = (p.category || (p.labels && p.labels.join(" ")) || "").toLowerCase();
-        return !q || t.includes(q) || d.includes(q) || c.includes(q);
-      });
+      const rawQ = (document.getElementById("search-input").value || "").trim();
+      const filtered = allPosts.filter((p) => matchesSearch(p, rawQ));
 
       document.getElementById("post-count").textContent = `દેખાતી પોસ્ટ્સ: ${filtered.length} / ${allPosts.length}`;
       const listEl = document.getElementById("posts-list");
+
       if (!filtered.length) {
-        listEl.innerHTML = `<div style="text-align:center; padding:24px; color:#64748b;">કોઈ પોસ્ટ મળી નથી.</div>`;
+        if (isDirectPostUrlInput(rawQ)) {
+          const cleanKey = normalizeUrlKey(rawQ);
+          const directFullUrl = `${SITE_BASE}${cleanKey}`;
+          listEl.innerHTML = `
+            <div class="direct-url-card">
+              <div style="font-weight:800; font-size:14.5px; margin-bottom:6px;">🔗 આ URL હાલના Index લિસ્ટમાં નથી, પણ સીધું ડિલિટ કરી શકાય છે</div>
+              <div style="word-break:break-all; margin-bottom:10px; color:#92400e;"><strong>URL:</strong> ${escapeHtml(directFullUrl)}</div>
+              <div style="font-size:12.5px; margin-bottom:12px;">જો આ જૂની અથવા અલગ ભાષાની પોસ્ટ GitHub પર કે Sitemap માં પડી હોય, તો નીચેના બટનથી તેની બધી 5 ભાષાની HTML ફાઈલો, Thumbnail, Sitemaps અને Order Tracker સીધા સાફ થઈ જશે.</div>
+              <button class="btn btn-danger" onclick="deleteByDirectUrl('${safeEncodeParam(directFullUrl)}', this)">🗑️ આ URL સીધું ડિલિટ કરો (All 5 Langs)</button>
+            </div>
+          `;
+        } else {
+          listEl.innerHTML = `<div style="text-align:center; padding:24px; color:#64748b;">કોઈ પોસ્ટ મળી નથી.</div>`;
+        }
         return;
       }
 
@@ -533,31 +644,29 @@
                   📅 ${escapeHtml(dt)} &nbsp;|&nbsp; 🏷️ ${escapeHtml(cat)} &nbsp;|&nbsp;
                   <a href="${escapeHtml(url)}" target="_blank">View Post ↗</a>
                 </div>
+                <div class="post-url-line">${escapeHtml(url)}</div>
                 ${langHtml}
               </div>
-              <button class="btn btn-danger" onclick="deletePost('${encodeURIComponent(url)}', this)">🗑️ Delete All Langs</button>
+              <button class="btn btn-danger" onclick="deletePost('${safeEncodeParam(url)}', this)">🗑️ Delete All Langs</button>
             </div>
           `;
         })
         .join("");
     }
 
-    async function deletePost(encodedUrl, btnEl) {
-      const targetUrl = decodeURIComponent(encodedUrl);
-      const targetKey = normalizeUrlKey(targetUrl);
-      const postObj = allPosts.find((p) => normalizeUrlKey(p.url) === targetKey);
-      if (!postObj) return;
-
-      const langCount = (postObj.langs && Object.keys(postObj.langs).length) || 1;
+    async function executePostDeletion(postObj, btnEl, isDirectMode = false) {
+      const targetKey = normalizeUrlKey(postObj.url);
+      const langCount = (postObj.langs && Object.keys(postObj.langs).length) || 0;
       const ok = confirm(
-        `શું તમે ખરેખર આ પોસ્ટ કાયમ માટે ડિલિટ કરવા માંગો છો?\n\n"${postObj.title}"\n\n` +
-        `• બધી ઉપલબ્ધ ભાષાઓ (${langCount > 1 ? langCount + " ભાષાઓ" : "EN + અન્ય કોઈ ભાષા હોય તો તે પણ"})\n` +
+        `શું તમે ખરેખર આ પોસ્ટ કાયમ માટે ડિલિટ કરવા માંગો છો?\n\n"${postObj.title}"\n${postObj.url}\n\n` +
+        `• બધી ઉપલબ્ધ ભાષાઓ (${langCount > 1 ? langCount + " ભાષાઓ" : "EN, GU, HI, TA, TE જે પણ હાજર હોય તે બધી"})\n` +
         `• Thumbnail, posts/index.json, posts.json\n` +
         `• sitemap.xml, news-sitemap.xml અને orders/data.json\n` +
         `બધું એક જ કમિટમાં સાફ થઈ જશે.`
       );
       if (!ok) return;
 
+      const origBtnText = btnEl.textContent;
       btnEl.disabled = true;
       btnEl.textContent = "Scanning & Deleting...";
       showStatus("⏳ બધી ભાષાની ફાઈલો, Sitemaps અને Order Tracker તપાસીને 1 કમિટમાં ડિલિટ કરી રહ્યું છે...", "info");
@@ -575,16 +684,28 @@
         );
         const existingDeleteFiles = htmlCheckResults.filter(Boolean);
 
-        // 2. Check thumbnail (only delete if no other remaining post uses the exact same thumb)
+        // 2. Check thumbnail (from postObj or derived path YYYY/MM/slug.jpg in direct URL mode)
+        const thumbCandidates = new Set();
         const thumbUrl = postObj.thumb || postObj.thumbnail || "";
         const thumbPath = urlToRepoPath(thumbUrl, false);
-        const thumbUsedElsewhere = allPosts.some(
-          (p) => normalizeUrlKey(p.url) !== targetKey && urlToRepoPath(p.thumb || p.thumbnail || "", false) === thumbPath
-        );
-        if (thumbPath && thumbPath.startsWith("assets/thumbs/") && !thumbUsedElsewhere) {
-          const tInfo = await ghGetFile(thumbPath);
-          if (tInfo && tInfo.sha) {
-            existingDeleteFiles.push({ path: thumbPath, sha: tInfo.sha });
+        if (thumbPath && thumbPath.startsWith("assets/thumbs/")) {
+          thumbCandidates.add(thumbPath);
+        } else if (isDirectMode) {
+          const m = stripLangPrefixFromKey(targetKey).match(/^\/posts\/(\d{4})\/(\d{2})\/([a-z0-9-]+)$/i);
+          if (m) {
+            thumbCandidates.add(`assets/thumbs/${m[1]}/${m[2]}/${m[3]}.jpg`);
+          }
+        }
+
+        for (const tp of thumbCandidates) {
+          const thumbUsedElsewhere = allPosts.some(
+            (p) => !urlKeySet.has(normalizeUrlKey(p.url)) && urlToRepoPath(p.thumb || p.thumbnail || "", false) === tp
+          );
+          if (!thumbUsedElsewhere) {
+            const tInfo = await ghGetFile(tp);
+            if (tInfo && tInfo.sha) {
+              existingDeleteFiles.push({ path: tp, sha: tInfo.sha });
+            }
           }
         }
 
@@ -601,7 +722,6 @@
         const updateMap = {};
         const fallbackPutQueue = [];
 
-        // 3a. Clean posts/index.json & posts.json
         for (const [path, fileObj] of [["posts/index.json", idxMain], ["posts.json", idxBak]]) {
           if (!fileObj || !fileObj.text) continue;
           const arr = JSON.parse(fileObj.text);
@@ -615,7 +735,6 @@
           }
         }
 
-        // 3b. Clean sitemap.xml & news-sitemap.xml (all 5 languages + clean/.html variants)
         for (const [path, fileObj] of [["sitemap.xml", smMain], ["news-sitemap.xml", smNews]]) {
           if (!fileObj || !fileObj.text) continue;
           const newXml = removeUrlsFromXml(fileObj.text, urlKeySet);
@@ -626,7 +745,6 @@
           }
         }
 
-        // 3c. Clean orders/data.json & results/data.json
         for (const [path, fileObj] of [["orders/data.json", ordData], ["results/data.json", resData]]) {
           if (!fileObj || !fileObj.text) continue;
           try {
@@ -647,9 +765,15 @@
         }
 
         const deletePaths = existingDeleteFiles.map((f) => f.path);
+        if (!deletePaths.length && !Object.keys(updateMap).length) {
+          btnEl.disabled = false;
+          btnEl.textContent = origBtnText;
+          showStatus("ℹ️ આ URL ની કોઈ HTML ફાઈલ કે Sitemap એન્ટ્રી GitHub પર મળી નથી (કદાચ પહેલેથી ડિલિટ થઈ ગઈ છે).", "info");
+          return;
+        }
+
         const commitMsg = `Delete post (all languages & sitemaps): ${(postObj.title || "").slice(0, 50)}`;
 
-        // 4. Commit all deletions + updates in 1 Atomic Commit (with Contents API fallback)
         try {
           await ghCommitAtomic(deletePaths, updateMap, commitMsg);
           logs.unshift(`🚀 1 Atomic Commit માં કુલ ${deletePaths.length} ફાઈલો ડિલિટ અને ${Object.keys(updateMap).length} ફાઈલો અપડેટ થઈ!`);
@@ -666,13 +790,34 @@
         }
 
         allPosts = allPosts.filter((p) => !urlKeySet.has(normalizeUrlKey(p.url)));
+        if (isDirectMode) {
+          document.getElementById("search-input").value = "";
+        }
         renderPosts();
         showStatus("🎉 પોસ્ટ બધી ભાષાઓ અને Sitemaps માંથી સંપૂર્ણ ડિલિટ થઈ ગઈ!\n\n" + logs.join("\n"), "ok");
       } catch (e) {
         btnEl.disabled = false;
-        btnEl.textContent = "🗑️ Delete All Langs";
+        btnEl.textContent = origBtnText;
         showStatus("❌ ડિલિટ કરવામાં ભૂલ આવી:\n" + e.message + (logs.length ? "\n" + logs.join("\n") : ""), "err");
       }
+    }
+
+    async function deletePost(encodedUrl, btnEl) {
+      const targetUrl = decodeURIComponent(encodedUrl);
+      const targetKey = normalizeUrlKey(targetUrl);
+      const postObj = allPosts.find((p) => normalizeUrlKey(p.url) === targetKey);
+      if (!postObj) return;
+      await executePostDeletion(postObj, btnEl, false);
+    }
+
+    async function deleteByDirectUrl(encodedUrl, btnEl) {
+      const targetUrl = decodeURIComponent(encodedUrl);
+      const slugTitle = stripLangPrefixFromKey(normalizeUrlKey(targetUrl)).split("/").pop() || targetUrl;
+      const syntheticPost = {
+        title: slugTitle,
+        url: targetUrl,
+      };
+      await executePostDeletion(syntheticPost, btnEl, true);
     }
 
     // Auto-unlock if already logged in this session
