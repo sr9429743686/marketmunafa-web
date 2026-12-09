@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_21236518a3",
+    "company_name": "Aurionpro Solutions Limited",
+    "order_value_cr": 150.0,
+    "order_value_display": "₹150.00 Cr",
+    "client_name": "Maharashtra Metro Rail Corporation Limited (MMRCL)",
+    "execution_timeline": "Four Years",
+    "order_nature": "Domestic",
+    "scope_summary": "Aurionpro Solutions has secured a domestic contract worth Rs 150 crore from Maharashtra Metro Rail Corporation to supply an automatic fare collection system for Nagpur Metro Phase-2.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 3874.0,
+    "cmp": 701.0,
+    "debt_to_equity": 0.09,
+    "is_debt_free": true,
+    "date": "09 Dec 2026",
+    "iso_date": "2026-12-09T21:24:01+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/aurionpro-bags-rs-150-cr-nagpur-metro-order-for-automatic-fare-collection-212401",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/AURIONPRO_09122026195457_Bagging_of_Order_Nagpur_Metro_7760_SD.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_eaba697206",
     "company_name": "Coal India Limited",
     "order_value_cr": 8000.0,
