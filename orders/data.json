@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_88d693da08",
+    "company_name": "Network People Services Technologies Limited",
+    "order_value_cr": 109.26,
+    "order_value_display": "₹109.26 Cr",
+    "client_name": "Sahakar Sarathi Private Limited (SSPL)",
+    "execution_timeline": "5 years",
+    "order_nature": "Domestic",
+    "scope_summary": "NPST bagged a ₹109.26 crore domestic contract from Sahakar Sarathi Private Limited to build and run a centralized payment switching platform.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 3788.0,
+    "cmp": 1833.0,
+    "debt_to_equity": 0.02,
+    "is_debt_free": true,
+    "date": "09 Dec 2026",
+    "iso_date": "2026-12-09T18:02:43+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/npst-wins-109-26-crore-payment-switching-contract-from-sahakar-sarathi-180243",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/18dfd662-77d6-4957-a34a-773cc57408bc.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_32b1701e3b",
     "company_name": "Hindustan Aeronautics Limited",
     "order_value_cr": 650.0,
