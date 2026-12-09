@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_32b1701e3b",
+    "company_name": "Hindustan Aeronautics Limited",
+    "order_value_cr": 650.0,
+    "order_value_display": "₹650.00 Cr",
+    "client_name": "Ministry of Defence",
+    "execution_timeline": "-",
+    "order_nature": "Domestic",
+    "scope_summary": "HAL has secured a domestic ₹650 crore contract from the Ministry of Defence to supply and assemble advanced optical tracking units on 32 Indian Coast Guard planes.",
+    "cap_category": "Large Cap",
+    "market_cap_cr": 362877.0,
+    "cmp": 5426.0,
+    "debt_to_equity": 0.0,
+    "is_debt_free": true,
+    "date": "09 Dec 2026",
+    "iso_date": "2026-12-09T15:56:44+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/hal-bags-650-cr-ministry-of-defence-contract-for-32-dornier-aircraft-155644",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3643dd5a-443f-411f-b70b-f6b52f2cc72d.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_eaa6cc33ad",
     "company_name": "Bondada Engineering Limited",
     "order_value_cr": 1.21,
