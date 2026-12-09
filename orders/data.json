@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_b872af1429",
+    "company_name": "Tata Power Company Limited",
+    "order_value_cr": 384.0,
+    "order_value_display": "₹384.00 Cr",
+    "client_name": "SJVN Limited",
+    "execution_timeline": "42 Months",
+    "order_nature": "Domestic",
+    "scope_summary": "Tata Power secured a Rs 384 crore annual fixed charge contract from SJVN for a 330MW pumped storage plant service running for 40 years.",
+    "cap_category": "Large Cap",
+    "market_cap_cr": 103896.0,
+    "cmp": 325.0,
+    "debt_to_equity": 1.92,
+    "is_debt_free": false,
+    "date": "09 Dec 2026",
+    "iso_date": "2026-12-09T12:38:05+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/tata-power-bags-rs-384-cr-pumped-storage-order-from-sjvn-for-40-years-123805",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_590_WebXMLFile_20261209_120607323.xml",
+    "verified": true
+  },
+  {
     "id": "ord_285b4cbc05",
     "company_name": "Magellanic Cloud Limited",
     "order_value_cr": 3.39,
