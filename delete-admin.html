@@ -15,7 +15,7 @@
       padding: 16px;
     }
     .container {
-      max-width: 820px;
+      max-width: 860px;
       margin: 20px auto;
       background: #ffffff;
       border: 1px solid #e2e8f0;
@@ -48,7 +48,7 @@
     }
     .btn-primary { background: #0f172a; color: #ffffff; }
     .btn-primary:hover { background: #1e293b; }
-    .btn-danger { background: #dc2626; color: #ffffff; padding: 8px 14px; font-size: 13px; }
+    .btn-danger { background: #dc2626; color: #ffffff; padding: 9px 15px; font-size: 13px; white-space: nowrap; }
     .btn-danger:hover { background: #b91c1c; }
     .btn-danger:disabled { background: #94a3b8; cursor: not-allowed; }
     .btn-ghost { background: #e2e8f0; color: #0f172a; font-size: 13px; padding: 8px 14px; }
@@ -69,6 +69,7 @@
       margin-bottom: 16px;
       display: none;
       white-space: pre-line;
+      word-break: break-word;
     }
     .status-ok { background: #ecfdf5; border: 1px solid #10b981; color: #065f46; }
     .status-err { background: #fef2f2; border: 1px solid #ef4444; color: #991b1b; }
@@ -78,7 +79,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      padding: 13px;
+      padding: 14px;
       border: 1px solid #e2e8f0;
       border-radius: 10px;
       margin-bottom: 10px;
@@ -89,11 +90,29 @@
       font-size: 14.5px;
       font-weight: 700;
       color: #0f172a;
-      margin-bottom: 4px;
+      margin-bottom: 5px;
       word-break: break-word;
     }
     .post-meta { font-size: 12px; color: #64748b; }
     .post-meta a { color: #1d4ed8; text-decoration: none; font-weight: 600; }
+    .lang-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 7px;
+    }
+    .lang-pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #e0f2fe;
+      color: #0369a1;
+      text-decoration: none;
+      border: 1px solid #bae6fd;
+    }
+    .lang-pill:hover { background: #0369a1; color: #ffffff; }
     .hidden { display: none !important; }
     @media (max-width: 560px) {
       .post-card { flex-direction: column; align-items: flex-start; }
@@ -107,7 +126,7 @@
     <!-- 1. LOGIN SCREEN -->
     <div id="login-box">
       <h1>🔒 Market Munafa — Post Manager</h1>
-      <p class="sub">કોઈપણ પોસ્ટ કાયમ માટે ડિલિટ કરવા માટે પાસવર્ડ નાખો.</p>
+      <p class="sub">કોઈપણ પોસ્ટ (બધી 5 ભાષાઓ, Sitemap અને Tracker સહિત) કાયમ માટે ડિલિટ કરવા પાસવર્ડ નાખો.</p>
       <div id="login-err" class="status-box status-err"></div>
       <label for="admin-pass">Admin Password</label>
       <input type="password" id="admin-pass" placeholder="પાસવર્ડ નાખો..." autocomplete="current-password" />
@@ -118,8 +137,8 @@
     <div id="admin-panel" class="hidden">
       <div class="topbar">
         <div>
-          <h1>🗑️ Post Delete Manager</h1>
-          <div class="sub" style="margin-bottom:0;">Repo: <strong>sr9429743686/marketmunafa-web</strong> (main)</div>
+          <h1>🗑️ 5-Language Post Delete Manager</h1>
+          <div class="sub" style="margin-bottom:0;">Repo: <strong>sr9429743686/marketmunafa-web</strong> (main) • 1 Atomic Commit</div>
         </div>
         <div style="display:flex; gap:8px;">
           <button class="btn btn-ghost" onclick="loadPosts()">🔄 Refresh</button>
@@ -139,7 +158,7 @@
 
       <div id="status-msg" class="status-box"></div>
 
-      <input type="text" id="search-input" placeholder="🔍 પોસ્ટ શોધો (ટાઇટલ અથવા તારીખ લખો)..." oninput="renderPosts()" />
+      <input type="text" id="search-input" placeholder="🔍 પોસ્ટ શોધો (ટાઇટલ, તારીખ અથવા કેટેગરી લખો)..." oninput="renderPosts()" />
 
       <div id="post-count" style="font-size:13px; font-weight:700; color:#475569; margin-bottom:10px;"></div>
       <div id="posts-list"></div>
@@ -151,7 +170,9 @@
     const REPO = "sr9429743686/marketmunafa-web";
     const BRANCH = "main";
     const SITE_BASE = "https://marketmunafa.com";
-    const API_BASE = `https://api.github.com/repos/${REPO}/contents`;
+    const REPO_API = `https://api.github.com/repos/${REPO}`;
+    const API_BASE = `${REPO_API}/contents`;
+    const LANG_CODES = ["en", "gu", "hi", "ta", "te"];
 
     let allPosts = [];
 
@@ -159,12 +180,15 @@
     function utf8ToBase64(str) {
       const bytes = new TextEncoder().encode(str);
       let bin = "";
-      bytes.forEach((b) => (bin += String.fromCharCode(b)));
+      const chunk = 0x8000;
+      for (let i = 0; i < bytes.length; i += chunk) {
+        bin += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
+      }
       return btoa(bin);
     }
 
     function base64ToUtf8(b64) {
-      const bin = atob(b64.replace(/\n/g, ""));
+      const bin = atob(String(b64 || "").replace(/\s+/g, ""));
       const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
       return new TextDecoder("utf-8").decode(bytes);
     }
@@ -217,57 +241,149 @@
       loadPosts();
     }
 
+    function ghHeaders(extra = {}) {
+      return {
+        Authorization: `Bearer ${getToken()}`,
+        Accept: "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        ...extra,
+      };
+    }
+
     async function ghGetFile(path) {
-      const tok = getToken();
-      const resp = await fetch(`${API_BASE}/${path}?ref=${BRANCH}&t=${Date.now()}`, {
-        headers: {
-          Authorization: `Bearer ${tok}`,
-          Accept: "application/vnd.github+json",
-        },
+      const cleanPath = path.replace(/^\/+/, "");
+      const resp = await fetch(`${API_BASE}/${cleanPath}?ref=${BRANCH}&t=${Date.now()}`, {
+        headers: ghHeaders(),
       });
       if (resp.status === 404) return null;
-      if (!resp.ok) throw new Error(`GitHub GET error (${resp.status}) on ${path}`);
+      if (!resp.ok) throw new Error(`GitHub GET error (${resp.status}) on ${cleanPath}`);
       return await resp.json();
     }
 
+    // 1MB થી મોટી JSON/XML ફાઈલો માટે પણ Git Blob API થી સુરક્ષિત વાંચન
+    async function ghReadText(path) {
+      const info = await ghGetFile(path);
+      if (!info) return null;
+      if (info.content) {
+        return { sha: info.sha, text: base64ToUtf8(info.content) };
+      }
+      if (info.sha) {
+        const blobResp = await fetch(`${REPO_API}/git/blobs/${info.sha}`, {
+          headers: ghHeaders(),
+        });
+        if (blobResp.ok) {
+          const blobData = await blobResp.json();
+          if (blobData.content) {
+            return { sha: info.sha, text: base64ToUtf8(blobData.content) };
+          }
+        }
+      }
+      return null;
+    }
+
     async function ghPutFile(path, textContent, sha, message) {
-      const tok = getToken();
+      const cleanPath = path.replace(/^\/+/, "");
       const body = {
         message: message,
         content: utf8ToBase64(textContent),
         branch: BRANCH,
       };
       if (sha) body.sha = sha;
-      const resp = await fetch(`${API_BASE}/${path}`, {
+      const resp = await fetch(`${API_BASE}/${cleanPath}`, {
         method: "PUT",
-        headers: {
-          Authorization: `Bearer ${tok}`,
-          Accept: "application/vnd.github+json",
-          "Content-Type": "application/json",
-        },
+        headers: ghHeaders({ "Content-Type": "application/json" }),
         body: JSON.stringify(body),
       });
-      if (!resp.ok) throw new Error(`GitHub PUT error (${resp.status}) on ${path}`);
+      if (!resp.ok) throw new Error(`GitHub PUT error (${resp.status}) on ${cleanPath}`);
       return await resp.json();
     }
 
     async function ghDeleteFile(path, sha, message) {
-      const tok = getToken();
-      const resp = await fetch(`${API_BASE}/${path}`, {
+      const cleanPath = path.replace(/^\/+/, "");
+      const resp = await fetch(`${API_BASE}/${cleanPath}`, {
         method: "DELETE",
-        headers: {
-          Authorization: `Bearer ${tok}`,
-          Accept: "application/vnd.github+json",
-          "Content-Type": "application/json",
-        },
+        headers: ghHeaders({ "Content-Type": "application/json" }),
         body: JSON.stringify({
           message: message,
           sha: sha,
           branch: BRANCH,
         }),
       });
-      if (!resp.ok) throw new Error(`GitHub DELETE error (${resp.status}) on ${path}`);
+      if (!resp.ok) throw new Error(`GitHub DELETE error (${resp.status}) on ${cleanPath}`);
       return await resp.json();
+    }
+
+    // બધી ડિલિટ + અપડેટ ફાઈલો માત્ર 1 જ GitHub કમિટ (= 1 Cloudflare Build) માં પૂર્ણ કરે છે
+    async function ghCommitAtomic(deletePaths, updateMap, message) {
+      const brResp = await fetch(`${REPO_API}/branches/${BRANCH}?t=${Date.now()}`, {
+        headers: ghHeaders(),
+      });
+      if (!brResp.ok) throw new Error(`Branch read failed (${brResp.status})`);
+      const brData = await brResp.json();
+      const headSha = brData.commit.sha;
+      const baseTreeSha = brData.commit.commit.tree.sha;
+
+      const treeItems = [];
+
+      // 1. Delete existing files using sha: null
+      for (const delPath of deletePaths) {
+        treeItems.push({
+          path: delPath.replace(/^\/+/, ""),
+          mode: "100644",
+          type: "blob",
+          sha: null,
+        });
+      }
+
+      // 2. Upload updated text files as blobs
+      for (const [relPath, textContent] of Object.entries(updateMap)) {
+        const blobResp = await fetch(`${REPO_API}/git/blobs`, {
+          method: "POST",
+          headers: ghHeaders({ "Content-Type": "application/json" }),
+          body: JSON.stringify({
+            content: utf8ToBase64(textContent),
+            encoding: "base64",
+          }),
+        });
+        if (!blobResp.ok) throw new Error(`Blob upload failed (${blobResp.status}) on ${relPath}`);
+        const blobData = await blobResp.json();
+        treeItems.push({
+          path: relPath.replace(/^\/+/, ""),
+          mode: "100644",
+          type: "blob",
+          sha: blobData.sha,
+        });
+      }
+
+      if (!treeItems.length) return "no-changes";
+
+      const treeResp = await fetch(`${REPO_API}/git/trees`, {
+        method: "POST",
+        headers: ghHeaders({ "Content-Type": "application/json" }),
+        body: JSON.stringify({ base_tree: baseTreeSha, tree: treeItems }),
+      });
+      if (!treeResp.ok) throw new Error(`Tree creation failed (${treeResp.status})`);
+      const newTreeSha = (await treeResp.json()).sha;
+
+      const commitResp = await fetch(`${REPO_API}/git/commits`, {
+        method: "POST",
+        headers: ghHeaders({ "Content-Type": "application/json" }),
+        body: JSON.stringify({
+          message: message,
+          tree: newTreeSha,
+          parents: [headSha],
+        }),
+      });
+      if (!commitResp.ok) throw new Error(`Commit creation failed (${commitResp.status})`);
+      const newCommitSha = (await commitResp.json()).sha;
+
+      const patchResp = await fetch(`${REPO_API}/git/refs/heads/${BRANCH}`, {
+        method: "PATCH",
+        headers: ghHeaders({ "Content-Type": "application/json" }),
+        body: JSON.stringify({ sha: newCommitSha, force: false }),
+      });
+      if (!patchResp.ok) throw new Error(`Ref update failed (${patchResp.status})`);
+      return newCommitSha;
     }
 
     async function loadPosts() {
@@ -278,15 +394,15 @@
       }
       showStatus("⏳ પોસ્ટ્સ લોડ થઈ રહી છે...", "info");
       try {
-        let file = await ghGetFile("posts/index.json");
-        if (!file) file = await ghGetFile("posts.json");
-        if (!file || !file.content) {
+        let file = await ghReadText("posts/index.json");
+        if (!file) file = await ghReadText("posts.json");
+        if (!file || !file.text) {
           allPosts = [];
           renderPosts();
           showStatus("કોઈ પોસ્ટ મળી નથી.", "err");
           return;
         }
-        allPosts = JSON.parse(base64ToUtf8(file.content));
+        allPosts = JSON.parse(file.text);
         if (!Array.isArray(allPosts)) allPosts = [];
         renderPosts();
         showStatus(`✅ કુલ ${allPosts.length} પોસ્ટ્સ લોડ થઈ ગઈ છે.`, "ok");
@@ -303,12 +419,88 @@
         .replace(/"/g, "&quot;");
     }
 
+    function normalizeUrlKey(urlStr) {
+      if (!urlStr) return "";
+      try {
+        const u = new URL(String(urlStr).trim(), SITE_BASE);
+        let p = u.pathname.toLowerCase().replace(/\/+$/, "");
+        if (p.endsWith(".html")) p = p.slice(0, -5);
+        return p;
+      } catch {
+        let s = String(urlStr).trim().toLowerCase().replace(/^https?:\/\/[^/]+/, "").replace(/\/+$/, "");
+        if (s.endsWith(".html")) s = s.slice(0, -5);
+        return s.startsWith("/") ? s : "/" + s;
+      }
+    }
+
+    function urlToRepoPath(urlStr, ensureHtmlExt = false) {
+      if (!urlStr) return "";
+      let p = "";
+      try {
+        const u = new URL(String(urlStr).trim(), SITE_BASE);
+        p = u.pathname.replace(/^\/+/, "").replace(/\/+$/, "");
+      } catch {
+        p = String(urlStr).trim().replace(/^\/+/, "").replace(/\/+$/, "");
+      }
+      if (ensureHtmlExt && p && !p.toLowerCase().endsWith(".html")) {
+        p += ".html";
+      }
+      return p;
+    }
+
+    // કોઈપણ પોસ્ટના બધી 5 ભાષાના HTML ફાઈલ પાથ અને URL કી ભેગા કરે છે (Clean URL અને .html બંને માટે)
+    function collectAllTargets(postObj) {
+      const htmlPaths = new Set();
+      const urlKeySet = new Set();
+
+      const addCandidate = (rawUrl) => {
+        if (!rawUrl) return;
+        urlKeySet.add(normalizeUrlKey(rawUrl));
+        const repoPath = urlToRepoPath(rawUrl, true);
+        if (/^(?:(?:gu|hi|ta|te)\/)?posts\/.+\.html$/i.test(repoPath)) {
+          htmlPaths.add(repoPath);
+          // એ જ slug માટે પાંચેય ભાષાની સંભવિત ફાઈલો અને URL કી ઉમેરો
+          const baseNoLang = repoPath.replace(/^(?:gu|hi|ta|te)\//i, "");
+          const baseClean = baseNoLang.slice(0, -5);
+          for (const lc of LANG_CODES) {
+            const pref = lc === "en" ? "" : `${lc}/`;
+            htmlPaths.add(`${pref}${baseNoLang}`);
+            urlKeySet.add(`/${pref}${baseClean}`.toLowerCase());
+          }
+        }
+      };
+
+      addCandidate(postObj.url);
+      if (postObj.langs && typeof postObj.langs === "object") {
+        for (const lc of Object.keys(postObj.langs)) {
+          const item = postObj.langs[lc];
+          if (item && item.url) addCandidate(item.url);
+        }
+      }
+
+      return {
+        htmlPaths: Array.from(htmlPaths),
+        urlKeySet,
+      };
+    }
+
+    function removeUrlsFromXml(xmlText, urlKeySet) {
+      return xmlText.replace(/\s*<url>[\s\S]*?<\/url>/gi, (block) => {
+        const m = block.match(/<loc>\s*([\s\S]*?)\s*<\/loc>/i);
+        if (!m) return block;
+        const locRaw = m[1].replace(/&amp;/g, "&").trim();
+        const key = normalizeUrlKey(locRaw);
+        return urlKeySet.has(key) ? "" : block;
+      });
+    }
+
     function renderPosts() {
       const q = (document.getElementById("search-input").value || "").toLowerCase().trim();
       const filtered = allPosts.filter((p) => {
         const t = (p.title || "").toLowerCase();
         const d = (p.date || p.iso_date || "").toLowerCase();
-        return !q || t.includes(q) || d.includes(q);
+        const c = (p.category || (p.labels && p.labels.join(" ")) || "").toLowerCase();
+        return !q || t.includes(q) || d.includes(q) || c.includes(q);
       });
 
       document.getElementById("post-count").textContent = `દેખાતી પોસ્ટ્સ: ${filtered.length} / ${allPosts.length}`;
@@ -319,10 +511,20 @@
       }
 
       listEl.innerHTML = filtered
-        .map((p, idx) => {
+        .map((p) => {
           const url = p.url || "";
           const dt = p.date || (p.iso_date || "").slice(0, 10);
           const cat = p.category || (p.labels && p.labels[0]) || "MARKET NEWS";
+
+          let langHtml = "";
+          if (p.langs && typeof p.langs === "object") {
+            const pills = LANG_CODES
+              .filter((lc) => p.langs[lc] && p.langs[lc].url)
+              .map((lc) => `<a class="lang-pill" href="${escapeHtml(p.langs[lc].url)}" target="_blank">${lc.toUpperCase()} ↗</a>`)
+              .join("");
+            if (pills) langHtml = `<div class="lang-pills">${pills}</div>`;
+          }
+
           return `
             <div class="post-card">
               <div class="post-info">
@@ -331,99 +533,145 @@
                   📅 ${escapeHtml(dt)} &nbsp;|&nbsp; 🏷️ ${escapeHtml(cat)} &nbsp;|&nbsp;
                   <a href="${escapeHtml(url)}" target="_blank">View Post ↗</a>
                 </div>
+                ${langHtml}
               </div>
-              <button class="btn btn-danger" onclick="deletePost('${encodeURIComponent(url)}', this)">🗑️ Delete</button>
+              <button class="btn btn-danger" onclick="deletePost('${encodeURIComponent(url)}', this)">🗑️ Delete All Langs</button>
             </div>
           `;
         })
         .join("");
     }
 
-    function urlToRepoPath(urlStr) {
-      if (!urlStr) return "";
-      try {
-        const u = new URL(urlStr, SITE_BASE);
-        return u.pathname.replace(/^\/+/, "");
-      } catch {
-        return urlStr.replace(/^\/+/, "");
-      }
-    }
-
-    function removeUrlFromXml(xmlText, targetUrl) {
-      const escaped = targetUrl.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-      const regex = new RegExp(`\\s*<url>\\s*<loc>${escaped}<\\/loc>[\\s\\S]*?<\\/url>`, "g");
-      return xmlText.replace(regex, "");
-    }
-
     async function deletePost(encodedUrl, btnEl) {
       const targetUrl = decodeURIComponent(encodedUrl);
-      const postObj = allPosts.find((p) => p.url === targetUrl);
+      const targetKey = normalizeUrlKey(targetUrl);
+      const postObj = allPosts.find((p) => normalizeUrlKey(p.url) === targetKey);
       if (!postObj) return;
 
-      const ok = confirm(`શું તમે ખરેખર આ પોસ્ટ કાયમ માટે ડિલિટ કરવા માંગો છો?\n\n"${postObj.title}"`);
+      const langCount = (postObj.langs && Object.keys(postObj.langs).length) || 1;
+      const ok = confirm(
+        `શું તમે ખરેખર આ પોસ્ટ કાયમ માટે ડિલિટ કરવા માંગો છો?\n\n"${postObj.title}"\n\n` +
+        `• બધી ઉપલબ્ધ ભાષાઓ (${langCount > 1 ? langCount + " ભાષાઓ" : "EN + અન્ય કોઈ ભાષા હોય તો તે પણ"})\n` +
+        `• Thumbnail, posts/index.json, posts.json\n` +
+        `• sitemap.xml, news-sitemap.xml અને orders/data.json\n` +
+        `બધું એક જ કમિટમાં સાફ થઈ જશે.`
+      );
       if (!ok) return;
 
       btnEl.disabled = true;
-      btnEl.textContent = "Deleting...";
+      btnEl.textContent = "Scanning & Deleting...";
+      showStatus("⏳ બધી ભાષાની ફાઈલો, Sitemaps અને Order Tracker તપાસીને 1 કમિટમાં ડિલિટ કરી રહ્યું છે...", "info");
+
       const logs = [];
-
       try {
-        // 1. Delete Post HTML File
-        const postPath = urlToRepoPath(targetUrl);
-        if (postPath && postPath.startsWith("posts/")) {
-          const fInfo = await ghGetFile(postPath);
-          if (fInfo && fInfo.sha) {
-            await ghDeleteFile(postPath, fInfo.sha, `Delete post: ${postPath}`);
-            logs.push(`✅ HTML ડિલિટ થઈ: ${postPath}`);
-          } else {
-            logs.push(`ℹ️ HTML ફાઇલ પહેલાથી નહોતી: ${postPath}`);
-          }
-        }
+        const { htmlPaths, urlKeySet } = collectAllTargets(postObj);
 
-        // 2. Delete Thumbnail if hosted on marketmunafa.com/assets/thumbs/
+        // 1. Check which HTML files exist across all 5 languages in parallel
+        const htmlCheckResults = await Promise.all(
+          htmlPaths.map(async (path) => {
+            const info = await ghGetFile(path);
+            return info && info.sha ? { path, sha: info.sha } : null;
+          })
+        );
+        const existingDeleteFiles = htmlCheckResults.filter(Boolean);
+
+        // 2. Check thumbnail (only delete if no other remaining post uses the exact same thumb)
         const thumbUrl = postObj.thumb || postObj.thumbnail || "";
-        const thumbPath = urlToRepoPath(thumbUrl);
-        if (thumbPath && thumbPath.startsWith("assets/thumbs/")) {
+        const thumbPath = urlToRepoPath(thumbUrl, false);
+        const thumbUsedElsewhere = allPosts.some(
+          (p) => normalizeUrlKey(p.url) !== targetKey && urlToRepoPath(p.thumb || p.thumbnail || "", false) === thumbPath
+        );
+        if (thumbPath && thumbPath.startsWith("assets/thumbs/") && !thumbUsedElsewhere) {
           const tInfo = await ghGetFile(thumbPath);
           if (tInfo && tInfo.sha) {
-            await ghDeleteFile(thumbPath, tInfo.sha, `Delete thumb: ${thumbPath}`);
-            logs.push(`✅ Thumbnail ડિલિટ થયું`);
+            existingDeleteFiles.push({ path: thumbPath, sha: tInfo.sha });
           }
         }
 
-        // 3. Update posts/index.json & posts.json
-        for (const idxPath of ["posts/index.json", "posts.json"]) {
-          const idxInfo = await ghGetFile(idxPath);
-          if (idxInfo && idxInfo.content) {
-            const arr = JSON.parse(base64ToUtf8(idxInfo.content));
-            const updated = arr.filter((item) => (item.url || "").trim() !== targetUrl);
+        // 3. Read index, sitemaps, and tracker JSON files in parallel
+        const [idxMain, idxBak, smMain, smNews, ordData, resData] = await Promise.all([
+          ghReadText("posts/index.json"),
+          ghReadText("posts.json"),
+          ghReadText("sitemap.xml"),
+          ghReadText("news-sitemap.xml"),
+          ghReadText("orders/data.json"),
+          ghReadText("results/data.json"),
+        ]);
+
+        const updateMap = {};
+        const fallbackPutQueue = [];
+
+        // 3a. Clean posts/index.json & posts.json
+        for (const [path, fileObj] of [["posts/index.json", idxMain], ["posts.json", idxBak]]) {
+          if (!fileObj || !fileObj.text) continue;
+          const arr = JSON.parse(fileObj.text);
+          if (!Array.isArray(arr)) continue;
+          const updated = arr.filter((item) => !urlKeySet.has(normalizeUrlKey(item.url)));
+          if (updated.length !== arr.length) {
+            const newText = JSON.stringify(updated, null, 2);
+            updateMap[path] = newText;
+            fallbackPutQueue.push({ path, text: newText, sha: fileObj.sha });
+            logs.push(`✅ ${path} માંથી એન્ટ્રી દૂર કરી`);
+          }
+        }
+
+        // 3b. Clean sitemap.xml & news-sitemap.xml (all 5 languages + clean/.html variants)
+        for (const [path, fileObj] of [["sitemap.xml", smMain], ["news-sitemap.xml", smNews]]) {
+          if (!fileObj || !fileObj.text) continue;
+          const newXml = removeUrlsFromXml(fileObj.text, urlKeySet);
+          if (newXml !== fileObj.text) {
+            updateMap[path] = newXml;
+            fallbackPutQueue.push({ path, text: newXml, sha: fileObj.sha });
+            logs.push(`✅ ${path} માંથી બધી ભાષાના URL દૂર કર્યા`);
+          }
+        }
+
+        // 3c. Clean orders/data.json & results/data.json
+        for (const [path, fileObj] of [["orders/data.json", ordData], ["results/data.json", resData]]) {
+          if (!fileObj || !fileObj.text) continue;
+          try {
+            const arr = JSON.parse(fileObj.text);
+            if (!Array.isArray(arr)) continue;
+            const updated = arr.filter((item) => {
+              const k1 = normalizeUrlKey(item.article_url);
+              const k2 = normalizeUrlKey(item.url);
+              return !urlKeySet.has(k1) && !urlKeySet.has(k2);
+            });
             if (updated.length !== arr.length) {
-              await ghPutFile(idxPath, JSON.stringify(updated, null, 2), idxInfo.sha, `Remove deleted post from ${idxPath}`);
-              logs.push(`✅ ${idxPath} અપડેટ થઈ`);
+              const newText = JSON.stringify(updated, null, 2);
+              updateMap[path] = newText;
+              fallbackPutQueue.push({ path, text: newText, sha: fileObj.sha });
+              logs.push(`✅ ${path} માંથી ટ્રેકર રેકોર્ડ દૂર કર્યો`);
             }
+          } catch {}
+        }
+
+        const deletePaths = existingDeleteFiles.map((f) => f.path);
+        const commitMsg = `Delete post (all languages & sitemaps): ${(postObj.title || "").slice(0, 50)}`;
+
+        // 4. Commit all deletions + updates in 1 Atomic Commit (with Contents API fallback)
+        try {
+          await ghCommitAtomic(deletePaths, updateMap, commitMsg);
+          logs.unshift(`🚀 1 Atomic Commit માં કુલ ${deletePaths.length} ફાઈલો ડિલિટ અને ${Object.keys(updateMap).length} ફાઈલો અપડેટ થઈ!`);
+          deletePaths.forEach((dp) => logs.push(`🗑️ ડિલિટ: ${dp}`));
+        } catch (atomicErr) {
+          logs.push(`ℹ️ Atomic fallback (${atomicErr.message}) — sequential delete ચાલુ...`);
+          for (const df of existingDeleteFiles) {
+            await ghDeleteFile(df.path, df.sha, `Delete ${df.path}`);
+            logs.push(`🗑️ ડિલિટ: ${df.path}`);
+          }
+          for (const uf of fallbackPutQueue) {
+            await ghPutFile(uf.path, uf.text, uf.sha, `Update ${uf.path}`);
           }
         }
 
-        // 4. Update sitemap.xml & news-sitemap.xml
-        for (const mapPath of ["sitemap.xml", "news-sitemap.xml"]) {
-          const mInfo = await ghGetFile(mapPath);
-          if (mInfo && mInfo.content) {
-            const oldXml = base64ToUtf8(mInfo.content);
-            const newXml = removeUrlFromXml(oldXml, targetUrl);
-            if (newXml !== oldXml) {
-              await ghPutFile(mapPath, newXml, mInfo.sha, `Remove deleted post from ${mapPath}`);
-              logs.push(`✅ ${mapPath} અપડેટ થઈ`);
-            }
-          }
-        }
-
-        allPosts = allPosts.filter((p) => p.url !== targetUrl);
+        allPosts = allPosts.filter((p) => !urlKeySet.has(normalizeUrlKey(p.url)));
         renderPosts();
-        showStatus("🎉 પોસ્ટ સફળતાપૂર્વક ડિલિટ થઈ ગઈ!\n" + logs.join("\n"), "ok");
+        showStatus("🎉 પોસ્ટ બધી ભાષાઓ અને Sitemaps માંથી સંપૂર્ણ ડિલિટ થઈ ગઈ!\n\n" + logs.join("\n"), "ok");
       } catch (e) {
         btnEl.disabled = false;
-        btnEl.textContent = "🗑️ Delete";
-        showStatus("❌ ડિલિટ કરવામાં ભૂલ આવી:\n" + e.message + "\n" + logs.join("\n"), "err");
+        btnEl.textContent = "🗑️ Delete All Langs";
+        showStatus("❌ ડિલિટ કરવામાં ભૂલ આવી:\n" + e.message + (logs.length ? "\n" + logs.join("\n") : ""), "err");
       }
     }
 
