@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_285b4cbc05",
+    "company_name": "Magellanic Cloud Limited",
+    "order_value_cr": 3.39,
+    "order_value_display": "₹3.39 Cr",
+    "client_name": "Webfil Limited",
+    "execution_timeline": "Not specified in filing",
+    "order_nature": "Domestic",
+    "scope_summary": "Magellanic Cloud secured a ₹3.39 crore domestic purchase order from Webfil Limited for CCTV surveillance and video management infrastructure at Metro Railway Kolkata.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 1367.0,
+    "cmp": 23.2,
+    "debt_to_equity": 0.61,
+    "is_debt_free": false,
+    "date": "09 Dec 2026",
+    "iso_date": "2026-12-09T09:11:05+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/magellanic-cloud-wins-3-39-crore-webfil-cctv-contract-for-kolkata-metro-091105",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/777a41b1-54d1-4e4f-b5f4-346b77d3b1ec.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_504bbe9073",
     "company_name": "ITI Limited",
     "order_value_cr": 284.93,
