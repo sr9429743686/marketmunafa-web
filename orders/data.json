@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_957ebab10d",
+    "company_name": "JSW Infrastructure Limited",
+    "order_value_cr": 1500.0,
+    "order_value_display": "₹1,500.00 Cr",
+    "client_name": "Andhra Pradesh Maritime Board",
+    "execution_timeline": "Concession agreement within 60 days; commercial operations by FY2029",
+    "order_nature": "Domestic",
+    "scope_summary": "JSW Infrastructure secured a DBFOT port contract from the Andhra Pradesh Maritime Board for an upfront premium of ₹1,500 crore.",
+    "cap_category": "Large Cap",
+    "market_cap_cr": 79197.0,
+    "cmp": 340.0,
+    "debt_to_equity": 0.48,
+    "is_debt_free": false,
+    "date": "09 Dec 2026",
+    "iso_date": "2026-12-09T12:46:10+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/jsw-infrastructure-wins-ramayapatnam-port-contract-at-1500-crore-124610",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/JSWINFRA_09122026123916_SE_intimation.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_b872af1429",
     "company_name": "Tata Power Company Limited",
     "order_value_cr": 384.0,
