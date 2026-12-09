@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/coal-india-bags-rs-8000-crore-solar-and-bess-contract-in-rajasthan-212234</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:22:34+05:30</news:publication_date>
+      <news:title>Coal India Bags Rs 8,000 Crore Solar and BESS Contract in Rajasthan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/coal-india-bags-rs-8000-crore-solar-and-bess-contract-in-rajasthan-212234</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:22:34+05:30</news:publication_date>
+      <news:title>Coal India ને મળ્યો ₹8,000 કરોડનો સોલાર અને BESS પ્રોજેક્ટ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/coal-india-bags-rs-8000-crore-solar-and-bess-contract-in-rajasthan-212234</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:22:34+05:30</news:publication_date>
+      <news:title>Coal India को राजस्थान में मिला ₹8,000 करोड़ का सोलर और BESS प्रोजेक्ट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/coal-india-bags-rs-8000-crore-solar-and-bess-contract-in-rajasthan-212234</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:22:34+05:30</news:publication_date>
+      <news:title>கோல் இந்தியா நிறுவனத்திற்கு ரூ.8,000 கோடி சோலார் மற்றும் BESS ஆர்டர்</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/coal-india-bags-rs-8000-crore-solar-and-bess-contract-in-rajasthan-212234</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:22:34+05:30</news:publication_date>
+      <news:title>కోల్ ఇండియా: రాజస్థాన్‌లో రూ. 8,000 కోట్ల సోలార్, BESS ప్రాజెక్ట్ దక్కించుకున్న కోల్</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/om-power-bags-rs-73-18-crore-transmission-line-contract-from-hild-projects-192940</loc>
     <news:news>
       <news:publication>
@@ -934,28 +989,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T09:42:58+05:30</news:publication_date>
       <news:title>Nifty 50, Bank Nifty పివట్ జోన్లు మరియు NSE ప్రీ-ఓపెన్ స్టాక్ అప్‌డేట్స్</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/mstc-bags-35-62-crore-e-auction-contract-from-coal-india-193115</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:31:15+05:30</news:publication_date>
-      <news:title>MSTC Bags ₹35.62 Crore E-Auction Contract From Coal India</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/dilip-buildcon-bags-578-60-crore-srinagar-housing-order-from-nbcc-193028</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:30:28+05:30</news:publication_date>
-      <news:title>Dilip Buildcon Bags ₹578.60 Crore Srinagar Housing Order From NBCC</news:title>
     </news:news>
   </url>
 </urlset>
