@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T21:27:30+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T21:27:51+05:30</news:publication_date>
       <news:title>Rossell Techsys Wins Over USD 6.7M Semiconductor Order</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T21:27:30+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T21:27:51+05:30</news:publication_date>
       <news:title>Rossell Techsys ને મળ્યો ₹55.61 કરોડનો સેમિકન્ડક્ટર ઓર્ડર</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T21:27:30+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T21:27:51+05:30</news:publication_date>
       <news:title>Rossell Techsys को मिला ₹55.61 करोड़ का बड़ा सेमीकंडक्टर ऑर्डर</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T21:27:30+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T21:27:51+05:30</news:publication_date>
       <news:title>Rossell Techsys: ₹55.61 கோடிக்கு செமிகண்டக்டர் ஆர்டர் பெற்றது!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/rossell-techsys-wins-over-usd-6-7m-semiconductor-order-30cf8d</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:27:51+05:30</news:publication_date>
+      <news:title>Rossell Techsys: రూ.55.61 కోట్ల భారీ అంతర్జాతీయ ఆర్డర్ దక్కించుకున్న Rossell Techsys</news:title>
     </news:news>
   </url>
   <url>
