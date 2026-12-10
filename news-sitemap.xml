@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T21:29:00+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T21:29:16+05:30</news:publication_date>
       <news:title>Highway Infrastructure Bags ₹108 Crore Toll Collection Contract from AUDA</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T21:29:00+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T21:29:16+05:30</news:publication_date>
       <news:title>Highway Infrastructure ને AUDA તરફથી ₹108.08 કરોડનો ટોલ કરાર મળ્યો</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T21:29:00+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T21:29:16+05:30</news:publication_date>
       <news:title>Highway Infrastructure को AUDA से मिला ₹108 करोड़ का टोल कलेक्शन कॉन्ट्रैक्ट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/highway-infrastructure-bags-108-crore-toll-collection-contract-169a7e</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:29:16+05:30</news:publication_date>
+      <news:title>ஹைவே இன்ஃப்ராஸ்ட்ரக்சர் நிறுவனத்திற்கு ₹108 கோடி சுங்க வசூல் ஒப்பந்தம்!</news:title>
     </news:news>
   </url>
   <url>
