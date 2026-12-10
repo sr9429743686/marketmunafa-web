@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T11:51:21+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T11:51:43+05:30</news:publication_date>
       <news:title>Jash Engineering Wins ₹14 Crore International Order from Fullink and NEORSD</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T11:51:21+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T11:51:43+05:30</news:publication_date>
       <news:title>Jash Engineering મેળવ્યો ₹14 કરોડનો આંતરરાષ્ટ્રીય ઓર્ડર, શેરબજારમાં ચર્ચા</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T11:51:21+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T11:51:43+05:30</news:publication_date>
       <news:title>Jash Engineering ने Fullink और NEORSD से जीता ₹14 करोड़ का अंतरराष्ट्रीय ऑर्डर</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T11:51:21+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T11:51:43+05:30</news:publication_date>
       <news:title>Jash Engineering நிறுவனத்திற்கு ₹14 கோடி சர்வதேச ஆர்டர் கிடைத்துள்ளது</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/jash-engineering-wins-14-crore-international-order-from-fullin-6c9bd7</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:51:43+05:30</news:publication_date>
+      <news:title>Jash Engineering: రూ. 14 కోట్ల అంతర్జాతీయ ఆర్డర్ దక్కించుకున్న Jash Engineering</news:title>
     </news:news>
   </url>
   <url>
