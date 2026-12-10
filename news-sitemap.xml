@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T15:18:49+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T15:19:12+05:30</news:publication_date>
       <news:title>Om Power Bags NTPC Renewable Energy Wind Project Contract in Gujarat</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T15:18:49+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T15:19:12+05:30</news:publication_date>
       <news:title>Om Power ને ગુજરાતમાં NTPC Renewable Energy તરફથી મળ્યો વિન્ડ પ્રોજેક્ટ ઓર્ડર</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T15:18:49+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T15:19:12+05:30</news:publication_date>
       <news:title>Om Power Transmission को NTPC Renewable Energy से मिला 110 MW विंड प्रोजेक्ट कॉन्ट्रैक्ट</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T15:18:49+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T15:19:12+05:30</news:publication_date>
       <news:title>Om Power: குஜராத் காற்று மின் திட்டத்துக்காக NTPC ரெனியூவபிளிடமிருந்து புதிய ஆர்டர்!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/om-power-bags-ntpc-renewable-energy-wind-project-contract-in-g-1afc9f</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:19:12+05:30</news:publication_date>
+      <news:title>గుజరాత్‌లో ఎన్టీపీసీ రెన్యూవబుల్ ఎనర్జీ విండ్ ప్రాజెక్ట్ దక్కించుకున్న ఓమ్ పవర్</news:title>
     </news:news>
   </url>
   <url>
