@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T15:16:57+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T15:17:13+05:30</news:publication_date>
       <news:title>Bharat Electronics Wins Rs 755 Crore Defence Orders for EW and Avionics</news:title>
     </news:news>
   </url>
@@ -19,8 +19,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T15:16:57+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T15:17:13+05:30</news:publication_date>
       <news:title>Bharat Electronics को मिला ₹755 करोड़ का रक्षा ऑर्डर, EW और एवियोनिक्स की होगी आपूर्ति</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/bharat-electronics-wins-rs-755-crore-defence-orders-for-ew-and-3e0c5b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:17:13+05:30</news:publication_date>
+      <news:title>ரூ. 755 கோடி ராணுவ ஆர்டர்களைப் பெற்ற Bharat Electronics நிறுவனம்!</news:title>
     </news:news>
   </url>
   <url>
