@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_3e0c5b43a1",
+    "company_name": "Bharat Electronics Limited",
+    "order_value_cr": 755.0,
+    "order_value_display": "₹755.00 Cr",
+    "client_name": "Ministry of Defence / Various Defence Clients",
+    "execution_timeline": "-",
+    "order_nature": "Domestic",
+    "scope_summary": "BEL secured new domestic defence contracts worth Rs 755 crore covering electronic warfare, avionics, communication gear, and tank sub-systems since November 2026.",
+    "cap_category": "Large Cap",
+    "market_cap_cr": 306243.0,
+    "cmp": 419.0,
+    "debt_to_equity": 0.0,
+    "is_debt_free": true,
+    "date": "10 Dec 2026",
+    "iso_date": "2026-12-10T15:16:10+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/bharat-electronics-wins-rs-755-crore-defence-orders-for-ew-and-3e0c5b",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/BEL_10122026151429_Lettersigned.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_3414f8c9d9",
     "company_name": "PTC Industries Limited",
     "order_value_cr": 0.0,
