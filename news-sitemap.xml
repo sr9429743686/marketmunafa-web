@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T00:28:40+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T00:28:57+05:30</news:publication_date>
       <news:title>Nifty 50, Bank Nifty Intraday Levels: Support Zones and Order Wins</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T00:28:40+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T00:28:57+05:30</news:publication_date>
       <news:title>Nifty 50 અને Bank Nifty લેવલ્સ: 11 Dec 2026 ના ટ્રેડિંગ અપડેટ્સ</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T00:28:40+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T00:28:57+05:30</news:publication_date>
       <news:title>Nifty 50 Levels Today 11 Dec 2026: S1 सपोर्ट और Bank Nifty पिवट अपडेट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-11</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T00:28:57+05:30</news:publication_date>
+      <news:title>பங்குச்சந்தை நிலவரம்: Nifty 50 மற்றும் Bank Nifty முக்கிய ஆதரவு நிலைகள்</news:title>
     </news:news>
   </url>
   <url>
