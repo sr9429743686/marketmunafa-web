@@ -984,56 +984,98 @@ async function autoTranslateMissing() {
   }
 }
 
-// ================= GITHUB ATOMIC COMMIT ENGINE =================
-async function ghApi(repo, token, endpoint, method = "GET", body = null) {
-  const res = await fetch(`https://api.github.com/repos/${repo}/${endpoint}`, {
-    method,
-    headers: {
-      Authorization: `Bearer ${token}`,
-      Accept: "application/vnd.github+json",
-      "Content-Type": "application/json"
-    },
-    body: body ? JSON.stringify(body) : null
-  });
-  if (method === "GET" && res.status === 404) return null;
-  if (!res.ok) {
-    const t = await res.text();
-    throw new Error(`GitHub API (${method} ${endpoint}) failed: ${res.status} ${t.slice(0, 200)}`);
+// ================= GITHUB ATOMIC COMMIT ENGINE (FAST PARALLEL + TIMEOUT SAFE) =================
+async function ghApi(repo, token, endpoint, method = "GET", body = null, timeoutMs = 15000) {
+  let lastErr = null;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      const res = await fetch(`https://api.github.com/repos/${repo}/${endpoint}`, {
+        method,
+        cache: "no-store",
+        signal: controller.signal,
+        headers: {
+          Authorization: `Bearer ${token}`,
+          Accept: "application/vnd.github+json",
+          "Content-Type": "application/json"
+        },
+        body: body ? JSON.stringify(body) : null
+      });
+      clearTimeout(timer);
+      if (method === "GET" && res.status === 404) return null;
+      if (!res.ok) {
+        const t = await res.text();
+        throw new Error(`GitHub API (${method} ${endpoint}) ${res.status}: ${t.slice(0, 180)}`);
+      }
+      return await res.json();
+    } catch (err) {
+      clearTimeout(timer);
+      lastErr = (err && err.name === "AbortError")
+        ? new Error(`નેટવર્ક ધીમું હોવાથી ${endpoint} ટાઈમઆઉટ થયું (15s)`)
+        : err;
+      if (attempt < 2) await new Promise(r => setTimeout(r, 700));
+    }
   }
-  return res.json();
+  throw lastErr;
 }
 
-async function ghCommitAtomic(repo, token, filesMap, message) {
-  const refData = await ghApi(repo, token, `git/ref/heads/${BRANCH}`);
-  const headSha = refData.object.sha;
-  const commitData = await ghApi(repo, token, `git/commits/${headSha}`);
-  const baseTreeSha = commitData.tree.sha;
+async function ghCommitAtomic(repo, token, filesMap, message, onProgress = null) {
+  const entries = Object.entries(filesMap);
+  const totalFiles = entries.length;
+  let uploadedCount = 0;
 
-  const treeItems = [];
-  for (const [path, fileObj] of Object.entries(filesMap)) {
-    const blob = await ghApi(repo, token, "git/blobs", "POST", {
-      content: fileObj.content,
-      encoding: "base64"
+  // 1. બધી ફાઈલોના Blobs એકસાથે Parallel માં બનાવો (સમાન content હોય તો SHA રીયુઝ કરો)
+  const shaByContent = new Map();
+  const blobPromises = entries.map(async ([path, fileObj]) => {
+    const b64 = fileObj.content;
+    if (!shaByContent.has(b64)) {
+      const p = ghApi(repo, token, "git/blobs", "POST", {
+        content: b64,
+        encoding: "base64"
+      }, 20000).then(res => res.sha);
+      shaByContent.set(b64, p);
+    }
+    const sha = await shaByContent.get(b64);
+    uploadedCount++;
+    if (onProgress) onProgress(`⏳ 3/3: ફાઈલો અપલોડ થઈ રહી છે (${uploadedCount}/${totalFiles})...`);
+    return { path, mode: "100644", type: "blob", sha };
+  });
+
+  const treeItems = await Promise.all(blobPromises);
+
+  // 2. Branch head લઈને Tree + Commit + Ref અપડેટ કરો (422 conflict આવે તો 1 વાર auto-retry)
+  for (let tryCommit = 1; tryCommit <= 2; tryCommit++) {
+    if (onProgress) onProgress("⏳ 3/3: GitHub Commit તૈયાર થઈ રહ્યું છે...");
+    const refData = await ghApi(repo, token, `git/ref/heads/${BRANCH}`);
+    const headSha = refData.object.sha;
+    const commitData = await ghApi(repo, token, `git/commits/${headSha}`);
+    const baseTreeSha = commitData.tree.sha;
+
+    const newTree = await ghApi(repo, token, "git/trees", "POST", {
+      base_tree: baseTreeSha,
+      tree: treeItems
     });
-    treeItems.push({ path, mode: "100644", type: "blob", sha: blob.sha });
+
+    const newCommit = await ghApi(repo, token, "git/commits", "POST", {
+      message,
+      tree: newTree.sha,
+      parents: [headSha]
+    });
+
+    try {
+      await ghApi(repo, token, `git/refs/heads/${BRANCH}`, "PATCH", {
+        sha: newCommit.sha,
+        force: false
+      });
+      return newCommit.sha;
+    } catch (patchErr) {
+      if (tryCommit < 2 && String(patchErr.message || "").includes("422")) {
+        continue;
+      }
+      throw patchErr;
+    }
   }
-
-  const newTree = await ghApi(repo, token, "git/trees", "POST", {
-    base_tree: baseTreeSha,
-    tree: treeItems
-  });
-
-  const newCommit = await ghApi(repo, token, "git/commits", "POST", {
-    message,
-    tree: newTree.sha,
-    parents: [headSha]
-  });
-
-  await ghApi(repo, token, `git/refs/heads/${BRANCH}`, "PATCH", {
-    sha: newCommit.sha,
-    force: false
-  });
-  return newCommit.sha;
 }
 
 // ================= FULL MULTILINGUAL HTML PAGE BUILDER =================
@@ -1376,10 +1418,10 @@ async function publishPost() {
       }
     }
 
-    showStatus("⏳ 3/3: GitHub પર 1 Atomic Commit થઈ રહ્યું છે...", "status-info");
+    showStatus("⏳ 3/3: GitHub પર ફાઈલો અપલોડ થઈ રહી છે...", "status-info");
     const langTag = activeLangs.map(x => x.toUpperCase()).join("/");
     const commitMsg = `${isEdit ? "Update" : "Publish"} [${langTag}] post: ${payloads.en.title.slice(0, 50)}`;
-    await ghCommitAtomic(repo, token, filesMap, commitMsg);
+    await ghCommitAtomic(repo, token, filesMap, commitMsg, (msg) => showStatus(msg, "status-info"));
 
     const linksHtml = activeLangs
       .map(lc => `<div>🔗 <strong>${LANG_META[lc].btn}:</strong> <a href="${publicUrls[lc]}" target="_blank" style="color:#166534;text-decoration:underline;">${publicUrls[lc]}</a></div>`)
