@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T21:26:39+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T21:26:58+05:30</news:publication_date>
       <news:title>Rossell Techsys Wins Over USD 6.7M Semiconductor Order</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/rossell-techsys-wins-over-usd-6-7m-semiconductor-order-30cf8d</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:26:58+05:30</news:publication_date>
+      <news:title>Rossell Techsys ને મળ્યો ₹55.61 કરોડનો સેમિકન્ડક્ટર ઓર્ડર</news:title>
     </news:news>
   </url>
   <url>
