@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T11:52:48+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T11:53:05+05:30</news:publication_date>
       <news:title>Marine Electricals Bags Rs 25.93 Crore Orders from Adaniconnex and Peers</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T11:52:48+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T11:53:05+05:30</news:publication_date>
       <news:title>Marine Electricals: Adaniconnex અને Cochin Shipyard પાસેથી ₹25.93 કરોડના ઓર્ડર મેળવ્યા</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-10T11:52:48+05:30</news:publication_date>
+      <news:publication_date>2026-12-10T11:53:05+05:30</news:publication_date>
       <news:title>Marine Electricals को Adaniconnex और Cochin Shipyard से मिले ₹25.93 करोड़ के नए ऑर्डर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/marine-electricals-bags-rs-25-93-crore-orders-from-adaniconnex-6ae7d9</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:53:05+05:30</news:publication_date>
+      <news:title>₹25.93 கோடி புதிய ஆர்டர்களைப் பெற்ற Marine Electricals - அதானி கானெக்ஸ் மற்றும் கொச்சி கப்பல் தளம் ஒப்பந்தம்</news:title>
     </news:news>
   </url>
   <url>
