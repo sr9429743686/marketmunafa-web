@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_30cf8da5ad",
+    "company_name": "Rossell Techsys Limited",
+    "order_value_cr": 55.61,
+    "order_value_display": "₹55.61 Cr",
+    "client_name": "Overseas customer in the semiconductor segment",
+    "execution_timeline": "3-12 months",
+    "order_nature": "International",
+    "scope_summary": "Rossell Techsys secured an international contract valued at over USD 6.7 million, approximately ₹55.61 crore, from a newly onboarded overseas customer in the semiconductor segment.",
+    "cap_category": "Mid Cap",
+    "market_cap_cr": 6715.0,
+    "cmp": 1667.0,
+    "debt_to_equity": 3.06,
+    "is_debt_free": false,
+    "date": "10 Dec 2026",
+    "iso_date": "2026-12-10T21:26:39+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/rossell-techsys-wins-over-usd-6-7m-semiconductor-order-30cf8d",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/9886945009_10122026194443_Receipt_of_Order_SE_Intimation.pdf",
+    "verified": false
+  },
+  {
     "id": "ord_7e49e1727e",
     "company_name": "Ceinsys Tech Limited",
     "order_value_cr": 11.91,
