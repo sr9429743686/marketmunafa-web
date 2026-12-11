@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T11:36:28+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T11:36:47+05:30</news:publication_date>
       <news:title>RailTel Secures Rs 525 Cr Indian Navy Contract for Communication Network</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T11:36:28+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T11:36:47+05:30</news:publication_date>
       <news:title>RailTel ને ભારતીય નૌકાદળ તરફથી મળ્યો ₹ 525.31 કરોડનો મોટો સંચાર કરાર</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T11:36:28+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T11:36:47+05:30</news:publication_date>
       <news:title>RailTel को भारतीय नौसेना से मिला ₹525 करोड़ का बड़ा डिफेंस कॉन्ट्रैक्ट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/railtel-secures-rs-525-cr-indian-navy-contract-for-communicati-f51314</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T11:36:47+05:30</news:publication_date>
+      <news:title>இந்திய கடற்படையிடம் இருந்து ரூ.525.31 கோடி ஆர்டரை வென்ற RailTel நிறுவனம்!</news:title>
     </news:news>
   </url>
   <url>
