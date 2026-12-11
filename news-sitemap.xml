@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T09:49:32+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T09:49:52+05:30</news:publication_date>
       <news:title>Nifty 50, Bank Nifty Levels Today &amp; Pre-Open Buying Stock Data</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T09:49:32+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T09:49:52+05:30</news:publication_date>
       <news:title>Share Market Today: Nifty 50 અને Bank Nifty ના લેવલ્સ અને પ્રી-ઓપન અપડેટ્સ (11 Dec 2026)</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T09:49:32+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T09:49:52+05:30</news:publication_date>
       <news:title>Nifty 50 और Bank Nifty के लेवल्स, प्री-ओपन खरीदारी और स्टॉक अपडेट</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T09:49:32+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T09:49:52+05:30</news:publication_date>
       <news:title>பங்குச்சந்தை நேரலை 11 Dec 2026: Nifty 50, Bank Nifty விலைகள் மற்றும் பிவட் நிலைகள்</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-11</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T09:49:52+05:30</news:publication_date>
+      <news:title>స్టాక్ మార్కెట్ లైవ్: నిఫ్టీ 50, బ్యాంక్ నిఫ్టీ పివట్ లెవెల్స్ మరియు నేటి అప్‌డేట్స్</news:title>
     </news:news>
   </url>
   <url>
