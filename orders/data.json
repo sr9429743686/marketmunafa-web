@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_f51314600a",
+    "company_name": "RailTel Corporation of India Limited",
+    "order_value_cr": 525.31,
+    "order_value_display": "₹525.31 Cr",
+    "client_name": "Indian Navy",
+    "execution_timeline": "17-Dec-2029",
+    "order_nature": "Domestic",
+    "scope_summary": "RailTel has secured a domestic order worth Rs 525.31 crore from the Indian Navy to provide annual maintenance for its IP MPLS and Captive SATCOM network over three years.",
+    "cap_category": "Mid Cap",
+    "market_cap_cr": 7911.0,
+    "cmp": 246.0,
+    "debt_to_equity": 0.03,
+    "is_debt_free": true,
+    "date": "11 Dec 2026",
+    "iso_date": "2026-12-11T11:35:56+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/railtel-secures-rs-525-cr-indian-navy-contract-for-communicati-f51314",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_18826_WebXMLFile_20261211_111906284.xml",
+    "verified": true
+  },
+  {
     "id": "ord_e1399f110d",
     "company_name": "Patel Engineering Limited",
     "order_value_cr": 4534.0,
