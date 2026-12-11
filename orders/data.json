@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_c399ed5335",
+    "company_name": "Cupid Limited",
+    "order_value_cr": 0.0,
+    "order_value_display": "Undisclosed",
+    "client_name": "West Bengal Industrial Development Corporation Limited (WBIDC)",
+    "execution_timeline": "-",
+    "order_nature": "Domestic",
+    "scope_summary": "Cupid Limited received a provisional LOI from WBIDC for a 9.287-acre land parcel in Naihati to set up an integrated healthcare manufacturing unit and logistics hub.",
+    "cap_category": "Large Cap",
+    "market_cap_cr": 62554.0,
+    "cmp": 465.0,
+    "debt_to_equity": 0.27,
+    "is_debt_free": false,
+    "date": "11 Dec 2026",
+    "iso_date": "2026-12-11T19:51:28+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/cupid-bags-wbidc-land-order-for-new-healthcare-unit-in-west-be-c399ed",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/CUPID_11122026193031_Disclosure_under_Reg_30_Letter_of_Intent_WB.pdf",
+    "verified": false
+  },
+  {
     "id": "ord_025cc1170e",
     "company_name": "Vinyas Innovative Technologies Limited",
     "order_value_cr": 0.06,
