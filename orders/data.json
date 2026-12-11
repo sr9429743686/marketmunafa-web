@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_6ca38fc6f2",
+    "company_name": "Crompton Greaves Consumer Electricals Ltd",
+    "order_value_cr": 53.2,
+    "order_value_display": "₹53.20 Cr",
+    "client_name": "Eastern Power Distribution Company of AP Limited (APEPDCL)",
+    "execution_timeline": "3 months",
+    "order_nature": "Domestic",
+    "scope_summary": "Crompton Greaves Consumer Electricals secured a domestic solar rooftop contract worth Rs 53.2 crore from APEPDCL in Andhra Pradesh to supply 5,000 units within three months.",
+    "cap_category": "Mid Cap",
+    "market_cap_cr": 13053.0,
+    "cmp": 203.0,
+    "debt_to_equity": 0.06,
+    "is_debt_free": true,
+    "date": "11 Dec 2026",
+    "iso_date": "2026-12-11T19:52:58+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/crompton-bags-rs-53-2-cr-solar-rooftop-order-from-nredcap-in-a-6ca38f",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cd7d644d-8030-40a9-89f2-19394a0df409.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_c399ed5335",
     "company_name": "Cupid Limited",
     "order_value_cr": 0.0,
