@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_e1399f110d",
+    "company_name": "Patel Engineering Limited",
+    "order_value_cr": 4534.0,
+    "order_value_display": "₹4,534.00 Cr",
+    "client_name": "Dorjilung Hydro Power Limited (DHPL)",
+    "execution_timeline": "1,502 to 1,792 days across packages",
+    "order_nature": "International",
+    "scope_summary": "Patel Engineering has been declared the lowest bidder by Dorjilung Hydro Power Limited for three civil and hydro-mechanical packages of the 1,125 MW Dorjilung Hydroelectric Power Project in Bhutan worth ₹4,534 crore.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 2596.0,
+    "cmp": 26.2,
+    "debt_to_equity": 0.3,
+    "is_debt_free": false,
+    "date": "11 Dec 2026",
+    "iso_date": "2026-12-11T10:37:23+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/patel-engineering-bags-4-534-cr-bhutan-hydro-order-from-dhpl-e1399f",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/PATELENG_11122026092917_nsesigned.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_169a7ef995",
     "company_name": "Highway Infrastructure Limited",
     "order_value_cr": 108.08,
