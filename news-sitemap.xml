@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T19:53:55+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T19:54:13+05:30</news:publication_date>
       <news:title>Crompton Bags Rs 53.2 Cr Solar Rooftop Order From NREDCAP in Andhra Pradesh</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T19:53:55+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T19:54:13+05:30</news:publication_date>
       <news:title>Crompton Greaves ને આંધ્રપ્રદેશમાં રૂ. 53.2 કરોડનો સોલાર રૂફટોપ ઓર્ડર મળ્યો</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T19:53:55+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T19:54:13+05:30</news:publication_date>
       <news:title>Crompton Greaves को आंध्र प्रदेश में मिला ₹53.2 करोड़ का सोलर रूफटॉप ऑर्डर</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T19:53:55+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T19:54:13+05:30</news:publication_date>
       <news:title>ஆந்திராவில் சோலார் ரூப்டாப் ஆர்டர் வென்ற Crompton: ₹53.2 கோடி திட்டம்</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/crompton-bags-rs-53-2-cr-solar-rooftop-order-from-nredcap-in-a-6ca38f</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:54:13+05:30</news:publication_date>
+      <news:title>Crompton: ఏపీలో రూ. 53.2 కోట్ల సోలార్ రూఫ్‌టాప్ ఆర్డర్ దక్కించుకున్న క్రోమ్టన్</news:title>
     </news:news>
   </url>
   <url>
