@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T14:12:24+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T14:12:38+05:30</news:publication_date>
       <news:title>Vinyas Innovative Wins Rs 6.07 Crore PCBA Order From Larsen and Toubro</news:title>
     </news:news>
   </url>
@@ -19,8 +19,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T14:12:24+05:30</news:publication_date>
+      <news:publication_date>2026-12-11T14:12:38+05:30</news:publication_date>
       <news:title>Vinyas Innovative ને Larsen and Toubro પાસેથી મળ્યો ₹6.07 કરોડનો ઓર્ડર</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/vinyas-innovative-wins-rs-6-07-crore-pcba-order-from-larsen-an-025cc1</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T14:12:38+05:30</news:publication_date>
+      <news:title>Vinyas Innovative को Larsen and Toubro से मिला ₹6.07 करोड़ का पीसीबीए ऑर्डर</news:title>
     </news:news>
   </url>
   <url>
