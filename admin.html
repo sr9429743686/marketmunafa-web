@@ -1623,7 +1623,7 @@ function renderFaqsHtml(lc, faqs) {
   }).join("");
   return `
       <div class="mm-auto-faqs" style="margin:24px 0;">
-        <h2 style="margin:0 0 12px 0;font-size:19px;border-left:4px solid var(--accent-green,#047857);padding-left:10px;">${escHtml(m.faq_lbl)}</h2>
+        <h2 style="margin:0 0 12px 0;font-size:19px;border-left:4px solid var(--accent,#b91c1c);padding-left:10px;">${escHtml(m.faq_lbl)}</h2>
         ${cards}
       </div>`;
 }
@@ -1872,12 +1872,13 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
     .lead-fig img { width: 100%; height: auto; border-radius: 4px; display: block; }
     .content h2 { font-family: var(--serif); font-size: 20px; margin: 24px 0 10px; border-left: 4px solid var(--accent); padding-left: 10px; color: var(--ink); }
     .content p { margin-bottom: 15px; color: var(--ink-soft); font-size: 15.5px; }
-    .content ul, .content ol { margin: 0 0 18px 22px; }
+    .content ul, .content ol { margin: 0 0 18px 0; padding-left: 28px; }
     .content li { margin-bottom: 8px; font-size: 15.5px; color: var(--ink-soft); }
-    .mm-table-wrap { width: 100%; overflow-x: auto; margin: 16px 0 20px; border-radius: 6px; border: 1px solid var(--rule); }
-    .content table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
-    .content th { background: #111827; color: #fff; padding: 10px 12px; text-align: left; }
-    .content td { padding: 10px 12px; border-top: 1px solid var(--rule); }
+    .mm-table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 16px 0 20px; border-radius: 8px; border: 1px solid #cbd5e1; }
+    .content table { width: 100%; min-width: 460px; border-collapse: collapse; font-size: 14px; }
+    .content th { background: #111827; color: #fff; padding: 10px 12px; border: 1px solid #334155; text-align: left; font-weight: 700; }
+    .content td { padding: 10px 12px; border: 1px solid #e2e8f0; background: var(--paper); }
+    .content tr:nth-child(even) td { background: var(--paper-alt); }
     .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #fff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
