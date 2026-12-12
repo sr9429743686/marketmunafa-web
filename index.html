@@ -345,6 +345,14 @@
       margin: 6px 3px;
       border-bottom: none;
     }
+    #nav-labels li a.nav-score-highlight {
+      background: #1d4ed8;
+      color: #ffffff !important;
+      border-radius: 6px;
+      padding: 7px 12px;
+      margin: 6px 3px;
+      border-bottom: none;
+    }
     .mobile-menu-btn {
       display: none;
       background: var(--bg-subtle);
@@ -559,36 +567,6 @@
       align-items: start;
     }
     .main-wrapper > main, .main-wrapper > aside { min-width: 0; width: 100%; }
-
-    /* Stocks Research Tools Strip */
-    .tools-strip {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-color);
-      border-left: 5px solid var(--brand-teal);
-      border-radius: 10px;
-      padding: 13px 16px;
-      margin-bottom: 18px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      box-shadow: var(--card-shadow);
-    }
-    .tools-strip h2 { font-size: 14px; font-weight: 800; color: var(--text-heading); text-transform: uppercase; }
-    .tools-btn-group { display: flex; gap: 8px; flex-wrap: wrap; }
-    .tools-btn-group a {
-      display: inline-block;
-      background: var(--brand-blue);
-      color: #ffffff !important;
-      padding: 7px 13px;
-      border-radius: 6px;
-      font-size: 12.8px;
-      font-weight: 700;
-    }
-    .tools-btn-group a.tools-green { background: var(--brand-emerald); }
-    .tools-btn-group a.tools-dark { background: #0f172a; }
-    .tools-btn-group a.tools-teal { background: var(--brand-teal); }
 
     /* Archive / Category Header */
     .archive-header {
@@ -1004,7 +982,8 @@
       #nav-labels li a { padding: 11px 6px; border-bottom: 1px solid var(--border-color); }
       #nav-labels li a.nav-results-highlight,
       #nav-labels li a.nav-orders-highlight,
-      #nav-labels li a.nav-tools-highlight { margin: 8px 0; text-align: center; }
+      #nav-labels li a.nav-tools-highlight,
+      #nav-labels li a.nav-score-highlight { margin: 8px 0; text-align: center; }
       .breaking-wrap, .hero-band, .main-wrapper { padding: 0 10px; }
       .editorial-grid, .topic-grid { grid-template-columns: 1fr; }
       .hero-lead-title { font-size: 19.5px; }
@@ -1034,6 +1013,7 @@
           <li><a href="/results">Quarterly Results</a></li>
           <li><a href="/orders">Order Tracker</a></li>
           <li><a href="/tools">Free Tools</a></li>
+          <li><a href="/tools#score">Scorecard</a></li>
           <li><a href="/about">About</a></li>
           <li><a href="/privacy">Privacy</a></li>
           <li><a href="/disclaimer">Disclaimer</a></li>
@@ -1085,6 +1065,7 @@
           <li><a data-cat="GOLD" onclick="selectCategory('GOLD', this)">GOLD</a></li>
           <li><a data-cat="SILVER" onclick="selectCategory('SILVER', this)">SILVER</a></li>
           <li><a class="nav-tools-highlight" href="/tools">FREE TOOLS</a></li>
+          <li><a class="nav-score-highlight" href="/tools#score">FUNDAMENTAL SCORECARD</a></li>
         </ul>
       </div>
     </div>
@@ -1111,7 +1092,7 @@
   <section class="hero-band" id="hero-band">
     <div class="mc-hero-grid">
       <article class="hero-lead-card" id="hero-lead-card">
-        <div class="hero-lead-body"><p style="color:var(--text-muted);">તાજા અહેવાલો લોડ થઈ રહ્યા છે...</p></div>
+        <div class="hero-lead-body"><p style="color:var(--text-muted);">Loading latest market updates...</p></div>
       </article>
       <aside class="hero-side-desk">
         <div class="desk-title-row">
@@ -1126,16 +1107,6 @@
   <!-- Main Content + Sticky Sidebar -->
   <div class="main-wrapper">
     <main>
-      <!-- Stocks Research Tools Strip -->
-      <div class="tools-strip">
-        <h2>Stocks Research Tools</h2>
-        <div class="tools-btn-group">
-          <a class="tools-dark" href="/results">Quarterly Results Dashboard</a>
-          <a class="tools-teal" href="/orders">Corporate Order Tracker</a>
-          <a href="/tools">All-in-One Free Calculators</a>
-          <a class="tools-green" href="/tools#score">Fundamental Scorecard</a>
-        </div>
-      </div>
 
       <!-- Category / Search Header -->
       <div class="archive-header" id="archive-header">
@@ -1150,7 +1121,7 @@
 
       <!-- Magazine Editorial Grid -->
       <div class="editorial-grid" id="main-posts-grid">
-        <div class="empty-state">તાજા અહેવાલો લોડ થઈ રહ્યા છે...</div>
+        <div class="empty-state">Loading latest market updates...</div>
       </div>
       <div class="smart-load-wrap" id="load-more-wrap"></div>
 
@@ -1211,6 +1182,7 @@
           <li><a href="/results">Quarterly Results Dashboard</a></li>
           <li><a href="/orders">Corporate Order Tracker</a></li>
           <li><a href="/tools">Free Stock Market Tools</a></li>
+          <li><a href="/tools#score">Fundamental Scorecard</a></li>
           <li><a href="/about">About Us</a></li>
           <li><a href="/contact">Contact Us</a></li>
           <li><a href="/privacy">Privacy Policy</a></li>
@@ -1254,11 +1226,11 @@
   <script>
     var SMART_ORDER = ["STOCKS RESULT", "MARKET NEWS", "IPO", "INTRADAY", "TOP 10 STOCKS", "DEBT FREE 10 STOCKS", "GOLD", "SILVER"];
     var UI_LABELS = {
-      en: { top: "Top Headlines", latest: "Latest Market Desk Stories", trending: "Trending News", loadMore: "Load More Articles", loading: "Loading older archive...", readMore: "Read More" },
-      gu: { top: "મુખ્ય સમાચાર", latest: "તાજા માર્કેટ અહેવાલો", trending: "ટ્રેન્ડિંગ ન્યૂઝ", loadMore: "વધુ સમાચાર લોડ કરો", loading: "જૂનો આર્કાઇવ લોડ થાય છે...", readMore: "વધુ વાંચો" },
-      hi: { top: "प्रमुख खबरें", latest: "ताज़ा मार्केट डेस्क खबरें", trending: "ट्रेंडिंग न्यूज़", loadMore: "और खबरें लोड करें", loading: "पुराना आर्काइव लोड हो रहा है...", readMore: "पूरा पढ़ें" },
-      ta: { top: "முக்கிய செய்திகள்", latest: "சமீபத்திய சந்தை செய்திகள்", trending: "டிரெண்டிங் செய்திகள்", loadMore: "மேலும் செய்திகள்", loading: "ஏற்றுகிறது...", readMore: "மேலும் படிக்க" },
-      te: { top: "ప్రధాన వార్తలు", latest: "తాజా మార్కెట్ వార్తలు", trending: "ట్రెండింగ్ వార్తలు", loadMore: "మరిన్ని వార్తలు లోడ్ చేయండి", loading: "లోడ్ అవుతోంది...", readMore: "పూర్తిగా చదవండి" }
+      en: { top: "Top Headlines", latest: "Latest Market Desk Stories", trending: "Trending News", loadMore: "Load More Articles", loading: "Loading older archive...", readMore: "Read More", emptyTitle: "No reports available right now", emptyDesc: "Fresh NSE/BSE market updates and analysis will be published here shortly. Meanwhile, explore our Quarterly Results Dashboard, Corporate Order Tracker, and Free Calculators." },
+      gu: { top: "મુખ્ય સમાચાર", latest: "તાજા માર્કેટ અહેવાલો", trending: "ટ્રેન્ડિંગ ન્યૂઝ", loadMore: "વધુ સમાચાર લોડ કરો", loading: "જૂનો આર્કાઇવ લોડ થાય છે...", readMore: "વધુ વાંચો", emptyTitle: "હમણાં કોઈ અહેવાલ ઉપલબ્ધ નથી", emptyDesc: "અહીં ટૂંક સમયમાં તાજા માર્કેટ અપડેટ્સ અને વિશ્લેષણ પ્રકાશિત કરવામાં આવશે. ત્યાં સુધી તમે અમારું ક્વાર્ટરલી રિઝલ્ટ ડેશબોર્ડ, કોર્પોરેટ ઓર્ડર ટ્રેકર અને ફ્રી કેલ્ક્યુલેટર જોઈ શકો છો." },
+      hi: { top: "प्रमुख खबरें", latest: "ताज़ा मार्केट डेस्क खबरें", trending: "ट्रेंडिंग न्यूज़", loadMore: "और खबरें लोड करें", loading: "पुराना आर्काइव लोड हो रहा है...", readMore: "पूरा पढ़ें", emptyTitle: "अभी कोई रिपोर्ट उपलब्ध नहीं है", emptyDesc: "यहाँ जल्द ही ताज़ा NSE/BSE मार्केट अपडेट्स और विश्लेषण प्रकाशित किए जाएंगे। तब तक आप हमारे क्वार्टरली रिजल्ट्स डैशबोर्ड, ऑर्डर ट्रैकर और फ्री कैलकुलेटर देख सकते हैं।" },
+      ta: { top: "முக்கிய செய்திகள்", latest: "சமீபத்திய சந்தை செய்திகள்", trending: "டிரெண்டிங் செய்திகள்", loadMore: "மேலும் செய்திகள்", loading: "ஏற்றுகிறது...", readMore: "மேலும் படிக்க", emptyTitle: "தற்போது அறிக்கைகள் எதுவும் இல்லை", emptyDesc: "புதிய NSE/BSE சந்தை செய்திகள் விரைவில் வெளியிடப்படும். அதுவரை காலாண்டு முடிவுகள் மற்றும் ஆர்டர் டிராக்கரைப் பார்க்கவும்." },
+      te: { top: "ప్రధాన వార్తలు", latest: "తాజా మార్కెట్ వార్తలు", trending: "ట్రెండింగ్ వార్తలు", loadMore: "మరిన్ని వార్తలు లోడ్ చేయండి", loading: "లోడ్ అవుతోంది...", readMore: "పూర్తిగా చదవండి", emptyTitle: "ప్రస్తుతం నివేదికలు అందుబాటులో లేవు", emptyDesc: "తాజా NSE/BSE మార్కెట్ అప్‌డేట్‌లు త్వరలో ఇక్కడ ప్రచురించబడతాయి. ఈలోగా మా త్రైమాసిక ఫలితాలు మరియు ఆర్డర్ ట్రాకర్‌ను చూడండి." }
     };
 
     var ALL_POSTS = [];
@@ -1420,7 +1392,7 @@
       if (latestHead) latestHead.style.display = (ACTIVE_CAT === "ALL" && !SEARCH_QUERY) ? "flex" : "none";
 
       if (!list.length) {
-        grid.innerHTML = '<div class="empty-state"><h3 style="margin-bottom:8px; color:var(--text-heading);">હમણાં કોઈ અહેવાલ ઉપલબ્ધ નથી</h3><p style="color:var(--text-muted); margin-bottom:14px;">અહીં ટૂંક સમયમાં તાજા માર્કેટ અપડેટ્સ અને વિશ્લેષણ પ્રકાશિત કરવામાં આવશે. ત્યાં સુધી તમે અમારું ક્વાર્ટરલી રિઝલ્ટ ડેશબોર્ડ, કોર્પોરેટ ઓર્ડર ટ્રેકર અને ફ્રી કેલ્ક્યુલેટર જોઈ શકો છો.</p><div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;"><a href="/results" style="display:inline-block; background:#0f172a; color:#fff; padding:10px 18px; border-radius:8px; font-weight:700;">Quarterly Results &#8594;</a><a href="/orders" style="display:inline-block; background:#0f766e; color:#fff; padding:10px 18px; border-radius:8px; font-weight:700;">Corporate Order Tracker &#8594;</a><a href="/tools" style="display:inline-block; background:#059669; color:#fff; padding:10px 18px; border-radius:8px; font-weight:700;">Free Stock Tools &#8594;</a></div></div>';
+        grid.innerHTML = '<div class="empty-state"><h3 style="margin-bottom:8px; color:var(--text-heading);">' + esc(ui.emptyTitle) + '</h3><p style="color:var(--text-muted); margin-bottom:14px;">' + esc(ui.emptyDesc) + '</p><div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;"><a href="/results" style="display:inline-block; background:#0f172a; color:#fff; padding:10px 18px; border-radius:8px; font-weight:700;">Quarterly Results &#8594;</a><a href="/orders" style="display:inline-block; background:#0f766e; color:#fff; padding:10px 18px; border-radius:8px; font-weight:700;">Corporate Order Tracker &#8594;</a><a href="/tools" style="display:inline-block; background:#059669; color:#fff; padding:10px 18px; border-radius:8px; font-weight:700;">Free Stock Tools &#8594;</a></div></div>';
       } else {
         grid.innerHTML = list.slice(0, SHOWN_COUNT).map(cardHtml).join("");
       }
