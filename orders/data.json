@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_2011f33950",
+    "company_name": "Paras Healthcare Limited",
+    "order_value_cr": 0.0,
+    "order_value_display": "Undisclosed",
+    "client_name": "Rail Land Development Authority (RLDA)",
+    "execution_timeline": "60 years lease term",
+    "order_nature": "Domestic",
+    "scope_summary": "Paras Healthcare received a Letter of Acceptance from the Rail Land Development Authority to develop a 500-bed super-speciality hospital on a 21,237 square meter land parcel in Varanasi.",
+    "cap_category": "Mid Cap",
+    "market_cap_cr": 10091.0,
+    "cmp": 933.0,
+    "debt_to_equity": 3.2,
+    "is_debt_free": false,
+    "date": "12 Dec 2026",
+    "iso_date": "2026-12-12T15:33:59+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/paras-healthcare-wins-varanasi-hospital-contract-from-rlda-2011f3",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/PARASHEALTH_12122026153106_Disclosure_-_Reg_30_-_Varanasi_Bid_Allotment.pdf",
+    "verified": false
+  },
+  {
     "id": "ord_6ca38fc6f2",
     "company_name": "Crompton Greaves Consumer Electricals Ltd",
     "order_value_cr": 53.2,
