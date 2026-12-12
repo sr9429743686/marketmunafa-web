@@ -153,24 +153,158 @@
       h1 { font-size: 23px; }
     }
   </style>
+<!-- MM_UNIFIED_CHROME_CSS_START -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&display=swap" rel="stylesheet" />
+  <style id="mm-unified-chrome-style">
+    :root {
+      --mm-paper: #ffffff; --mm-paper-alt: #f7f8fa; --mm-ink: #111827; --mm-ink-soft: #374151;
+      --mm-muted: #6b7280; --mm-rule: #e5e7eb; --mm-rule-strong: #111827;
+      --mm-accent: #b91c1c; --mm-accent-blue: #1d4ed8; --mm-accent-green: #047857;
+      --mm-up: #15803d; --mm-dn: #b91c1c;
+      --mm-serif: 'Merriweather', Georgia, serif;
+      --mm-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+    body.dark-mode {
+      --mm-paper: #0f141c; --mm-paper-alt: #161d28; --mm-ink: #f3f4f6; --mm-ink-soft: #d1d5db;
+      --mm-muted: #9ca3af; --mm-rule: #253041; --mm-rule-strong: #f3f4f6;
+      --mm-accent: #ef4444; --mm-accent-blue: #60a5fa; --mm-accent-green: #34d399;
+      --mm-up: #4ade80; --mm-dn: #f87171;
+      background: #0f141c !important; color: #f3f4f6 !important;
+    }
+    body.dark-mode .card, body.dark-mode .stat-card, body.dark-mode .box, body.dark-mode .panel,
+    body.dark-mode .order-card, body.dark-mode .result-card, body.dark-mode .tool-card,
+    body.dark-mode .contact-card, body.dark-mode .info-card {
+      background: #161d28 !important; border-color: #253041 !important; color: #f3f4f6 !important;
+    }
+    body.dark-mode input, body.dark-mode select, body.dark-mode textarea {
+      background: #0f141c !important; color: #f3f4f6 !important; border-color: #334155 !important;
+    }
+    .mm-ed-wrap, .mm-ed-wrap * { box-sizing: border-box; }
+    .mm-ed-wrap { font-family: var(--mm-sans); color: var(--mm-ink); }
+    .mm-ed-wrap a { color: inherit; text-decoration: none; }
+    .mm-ed-bar { background: var(--mm-paper-alt); border-bottom: 1px solid var(--mm-rule); font-size: 12px; color: var(--mm-muted); }
+    .mm-ed-bar-in { max-width: 1240px; margin: 0 auto; padding: 6px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .mm-ed-left { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+    .mm-dot-live { width: 7px; height: 7px; border-radius: 50%; background: #9ca3af; display: inline-block; }
+    .mm-dot-live.open { background: #16a34a; box-shadow: 0 0 6px #16a34a; }
+    .mm-ed-mast { background: var(--mm-paper); border-bottom: 2px solid var(--mm-rule-strong); position: sticky; top: 0; z-index: 95; }
+    .mm-ed-mast-in { max-width: 1240px; margin: 0 auto; padding: 10px 16px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; }
+    .mm-icon-btn { background: transparent; border: 1px solid var(--mm-rule); color: var(--mm-ink); width: 36px; height: 36px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; font-size: 17px; font-weight: 700; padding: 0; line-height: 1; }
+    .mm-mast-brand { display: inline-flex; align-items: center; justify-content: center; gap: 9px; }
+    .mm-mast-brand img { width: 30px; height: 30px; border-radius: 6px; object-fit: cover; display: block; }
+    .mm-mast-name { font-family: var(--mm-serif); font-size: 24px; font-weight: 900; letter-spacing: -0.5px; color: var(--mm-ink); line-height: 1; }
+    .mm-mast-name span { color: var(--mm-accent); }
+    .mm-mast-right { display: flex; align-items: center; gap: 6px; }
+    .mm-sec-strip { background: var(--mm-paper); border-bottom: 1px solid var(--mm-rule); }
+    .mm-sec-in { max-width: 1240px; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+    .mm-sec-in::-webkit-scrollbar { display: none; }
+    .mm-sec-in a { padding: 10px 11px; font-size: 13px; font-weight: 700; color: var(--mm-ink-soft); white-space: nowrap; border-bottom: 2.5px solid transparent; }
+    .mm-sec-in a:hover { color: var(--mm-accent); }
+    .mm-sec-in a.mm-active { color: var(--mm-accent); border-bottom-color: var(--mm-accent); }
+    .mm-sec-in a.mm-tool-link { color: var(--mm-accent-green); }
+    .mm-sec-in a.mm-tool-link.mm-active { color: var(--mm-accent-green); border-bottom-color: var(--mm-accent-green); }
+    .mm-ticker-bar { background: var(--mm-paper-alt); border-bottom: 1px solid var(--mm-rule); font-variant-numeric: tabular-nums; }
+    .mm-ticker-in { max-width: 1240px; margin: 0 auto; padding: 7px 16px; display: flex; align-items: center; gap: 16px; overflow-x: auto; scrollbar-width: none; font-size: 12.5px; }
+    .mm-ticker-in::-webkit-scrollbar { display: none; }
+    .mm-idx-item { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; padding-right: 16px; border-right: 1px solid var(--mm-rule); }
+    .mm-idx-item:last-child { border-right: none; }
+    .mm-idx-name { font-weight: 800; color: var(--mm-ink); }
+    .mm-idx-val { font-weight: 600; color: var(--mm-ink-soft); }
+    .mm-idx-up { color: var(--mm-up); font-weight: 700; }
+    .mm-idx-dn { color: var(--mm-dn); font-weight: 700; }
+    .mm-drawer-bd { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.45); z-index: 900; }
+    .mm-drawer-bd.open { display: block; }
+    .mm-side-drawer { position: fixed; top: 0; left: -305px; width: 285px; height: 100%; background: var(--mm-paper); color: var(--mm-ink); z-index: 910; padding: 18px; overflow-y: auto; transition: left 0.22s ease; border-right: 1px solid var(--mm-rule); font-family: var(--mm-sans); }
+    .mm-side-drawer.open { left: 0; }
+    .mm-drawer-hdr { display: flex; justify-content: space-between; align-items: center; padding-bottom: 12px; margin-bottom: 14px; border-bottom: 2px solid var(--mm-rule-strong); }
+    .mm-drawer-grp { font-size: 11px; font-weight: 800; color: var(--mm-muted); text-transform: uppercase; letter-spacing: 0.7px; margin: 14px 0 6px 0; }
+    .mm-drawer-links { list-style: none; margin: 0; padding: 0; }
+    .mm-drawer-links li { border-bottom: 1px solid var(--mm-rule); }
+    .mm-drawer-links a { display: block; padding: 9px 2px; font-size: 14px; font-weight: 600; color: var(--mm-ink); text-decoration: none; }
+    .mm-drawer-links a:hover { color: var(--mm-accent); }
+    footer.mm-ed-footer { background: var(--mm-paper-alt) !important; color: var(--mm-muted) !important; border-top: 3px solid var(--mm-rule-strong) !important; margin-top: 36px; padding: 26px 16px 24px !important; font-family: var(--mm-sans); font-size: 13px; text-align: center; }
+    footer.mm-ed-footer .mm-ftr-title { font-family: var(--mm-serif); font-size: 19px; font-weight: 900; color: var(--mm-ink); margin-bottom: 6px; }
+    footer.mm-ed-footer .mm-ftr-title span { color: var(--mm-accent); }
+    footer.mm-ed-footer .mm-ftr-links { margin-top: 10px; display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+    footer.mm-ed-footer .mm-ftr-links a { color: var(--mm-ink-soft) !important; font-weight: 600; text-decoration: none; }
+    footer.mm-ed-footer .mm-ftr-links a:hover { color: var(--mm-accent) !important; }
+    @media (max-width: 720px) { .mm-mast-name { font-size: 20px; } }
+  </style>
+<!-- MM_UNIFIED_CHROME_CSS_END -->
 </head>
 <body>
-  <header class="masthead">
-    <div class="masthead-inner">
-      <a class="brand-link" href="/">
-        <img class="brand-logo-img" src="https://marketmunafa.com/logo.png" onerror="this.style.display='none'" alt="Market Munafa" />
-        <span class="brand-title">Market Munafa</span>
-      </a>
-      <nav class="top-nav">
-        <a href="/">Home</a>
-        <a href="/tools">Free Tools</a>
-        <a href="/about" class="active">About Us</a>
-        <a href="/contact">Contact</a>
-        <a href="/privacy">Privacy Policy</a>
-        <a href="/disclaimer">Disclaimer</a>
-      </nav>
+  <!-- MM_UNIFIED_CHROME_HDR_START -->
+<div class="mm-ed-wrap">
+  <div class="mm-drawer-bd" id="mm-drawer-bd"></div>
+  <aside class="mm-side-drawer" id="mm-side-drawer" aria-label="All Sections">
+    <div class="mm-drawer-hdr">
+      <strong style="font-family:var(--mm-serif);font-size:18px;">Market Munafa</strong>
+      <button class="mm-icon-btn" id="mm-drawer-close" type="button" aria-label="Close Menu">&times;</button>
     </div>
-  </header>
+    <div class="mm-drawer-grp">Live Dashboards &amp; Tools</div>
+    <ul class="mm-drawer-links">
+      <li><a href="https://marketmunafa.com/orders">Corporate Order Wins Tracker</a></li>
+      <li><a href="https://marketmunafa.com/results">Quarterly Results Dashboard</a></li>
+      <li><a href="https://marketmunafa.com/tools">Free Stock Market Calculators</a></li>
+    </ul>
+    <div class="mm-drawer-grp">News Sections</div>
+    <ul class="mm-drawer-links">
+      <li><a href="https://marketmunafa.com/">Top Headlines</a></li>
+      <li><a href="https://marketmunafa.com/?cat=ORDER%20WINS">Order Wins</a></li>
+      <li><a href="https://marketmunafa.com/?cat=STOCKS%20RESULT">Quarterly Results</a></li>
+      <li><a href="https://marketmunafa.com/?cat=INTRADAY">Intraday &amp; Nifty Pivots</a></li>
+      <li><a href="https://marketmunafa.com/?cat=IPO">IPO &amp; Listings</a></li>
+      <li><a href="https://marketmunafa.com/?cat=GOLD">Gold &amp; Silver</a></li>
+    </ul>
+    <div class="mm-drawer-grp">Policies &amp; Info</div>
+    <ul class="mm-drawer-links">
+      <li><a href="https://marketmunafa.com/about">About Us</a></li>
+      <li><a href="https://marketmunafa.com/contact">Contact Us</a></li>
+      <li><a href="https://marketmunafa.com/privacy">Privacy Policy</a></li>
+      <li><a href="https://marketmunafa.com/disclaimer">Disclaimer</a></li>
+    </ul>
+  </aside>
+
+  <div class="mm-ed-bar">
+    <div class="mm-ed-bar-in">
+      <div class="mm-ed-left"><span id="mm-mkt-dot" class="mm-dot-live"></span><span id="mm-mkt-status">Markets Desk</span></div>
+      <div style="font-size:12px;font-weight:600;">Independent Indian Equity Desk</div>
+    </div>
+  </div>
+
+  <div class="mm-ed-mast" role="banner">
+    <div class="mm-ed-mast-in">
+      <button class="mm-icon-btn" id="mm-menu-open" type="button" aria-label="Open Menu">&#9776;</button>
+      <a class="mm-mast-brand" href="https://marketmunafa.com/">
+        <img src="https://marketmunafa.com/logo.png?v=2" alt="Market Munafa" />
+        <span class="mm-mast-name">Market <span>Munafa</span></span>
+      </a>
+      <div class="mm-mast-right">
+        <a class="mm-icon-btn" href="https://marketmunafa.com/" aria-label="Search">&#128269;</a>
+        <button class="mm-icon-btn" id="mm-dark-btn" type="button" aria-label="Toggle Dark Mode">&#9790;</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="mm-sec-strip" aria-label="Main Navigation">
+    <div class="mm-sec-in">
+      <a href="https://marketmunafa.com/">Top News</a>
+      <a href="https://marketmunafa.com/?cat=ORDER%20WINS">Order Wins</a>
+      <a href="https://marketmunafa.com/?cat=STOCKS%20RESULT">Results</a>
+      <a href="https://marketmunafa.com/?cat=INTRADAY">Nifty &amp; Intraday</a>
+      <a href="https://marketmunafa.com/?cat=IPO">IPO</a>
+      <a href="https://marketmunafa.com/?cat=GOLD">Gold &amp; Silver</a>
+      <a class="mm-tool-link" href="https://marketmunafa.com/orders">Order Tracker &#8599;</a>
+      <a class="mm-tool-link" href="https://marketmunafa.com/results">Results Hub &#8599;</a>
+      <a class="mm-tool-link" href="https://marketmunafa.com/tools">Calculators &#8599;</a>
+    </div>
+  </nav>
+
+  <div class="mm-ticker-bar" id="mm-live-strip" style="display:none;"><div class="mm-ticker-in" id="mm-live-indices"></div></div>
+</div>
+<!-- MM_UNIFIED_CHROME_HDR_END -->
 
   <main class="container">
     <div class="card">
@@ -215,16 +349,57 @@
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-links">
-      <a href="/">Home</a>
-      <a href="/tools">Free Tools</a>
-      <a href="/about">About Us</a>
-      <a href="/contact">Contact Us</a>
-      <a href="/privacy">Privacy Policy</a>
-      <a href="/disclaimer">Disclaimer</a>
-    </div>
-    <div>&copy; 2026 Market Munafa. All Rights Reserved. | Educational Purpose Only</div>
-  </footer>
+  <!-- MM_UNIFIED_CHROME_FTR_START -->
+<footer class="mm-ed-footer">
+  <div class="mm-ftr-title">Market <span>Munafa</span></div>
+  <p>&copy; 2026 Market Munafa &bull; Independent Indian Equity News &amp; Financial Data</p>
+  <div class="mm-ftr-links">
+    <a href="https://marketmunafa.com/orders">Order Tracker</a>
+    <a href="https://marketmunafa.com/results">Results Hub</a>
+    <a href="https://marketmunafa.com/tools">Calculators</a>
+    <a href="https://marketmunafa.com/about">About Us</a>
+    <a href="https://marketmunafa.com/contact">Contact</a>
+    <a href="https://marketmunafa.com/privacy">Privacy Policy</a>
+    <a href="https://marketmunafa.com/disclaimer">Disclaimer</a>
+  </div>
+</footer>
+<script id="mm-unified-chrome-js">
+  (function () {
+    var dr = document.getElementById("mm-side-drawer"), bd = document.getElementById("mm-drawer-bd");
+    var openBtn = document.getElementById("mm-menu-open"), closeBtn = document.getElementById("mm-drawer-close");
+    function closeDr() { if (dr) dr.classList.remove("open"); if (bd) bd.classList.remove("open"); }
+    if (openBtn) openBtn.addEventListener("click", function () { if (dr) dr.classList.add("open"); if (bd) bd.classList.add("open"); });
+    if (closeBtn) closeBtn.addEventListener("click", closeDr);
+    if (bd) bd.addEventListener("click", closeDr);
+    var darkBtn = document.getElementById("mm-dark-btn");
+    if (localStorage.getItem("mm_dark") === "1") { document.body.classList.add("dark-mode"); if (darkBtn) darkBtn.innerHTML = "&#9728;"; }
+    if (darkBtn) darkBtn.addEventListener("click", function () {
+      document.body.classList.toggle("dark-mode");
+      var isDark = document.body.classList.contains("dark-mode");
+      localStorage.setItem("mm_dark", isDark ? "1" : "0");
+      darkBtn.innerHTML = isDark ? "&#9728;" : "&#9790;";
+    });
+    try {
+      var istNow = new Date(new Date().toLocaleString("en-US", { timeZone: "Asia/Kolkata" }));
+      var day = istNow.getDay(), mins = istNow.getHours() * 60 + istNow.getMinutes();
+      var isOpen = (day >= 1 && day <= 5) && (mins >= 555 && mins <= 930);
+      var dot = document.getElementById("mm-mkt-dot"), st = document.getElementById("mm-mkt-status");
+      if (dot) dot.classList.toggle("open", isOpen);
+      if (st) st.textContent = isOpen ? "Markets Live" : "Markets Desk";
+    } catch (_) {}
+    function esc(s) { return String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+    fetch("https://mm-live-tracker.sr9429743686.workers.dev").then(function (r) { return r.ok ? r.json() : null; }).then(function (data) {
+      if (!data || !Array.isArray(data.indices) || !data.indices.length) return;
+      var box = document.getElementById("mm-live-indices"), strip = document.getElementById("mm-live-strip");
+      if (!box || !strip) return;
+      box.innerHTML = data.indices.map(function (idx) {
+        var cls = idx.isUp ? "mm-idx-up" : "mm-idx-dn", arrow = idx.isUp ? "&#9650;" : "&#9660;";
+        return '<span class="mm-idx-item"><span class="mm-idx-name">' + esc(idx.name) + '</span><span class="mm-idx-val">' + esc(idx.priceStr) + '</span><span class="' + cls + '">' + arrow + ' ' + esc(idx.pctStr) + '</span></span>';
+      }).join("");
+      strip.style.display = "block";
+    }).catch(function () {});
+  })();
+</script>
+<!-- MM_UNIFIED_CHROME_FTR_END -->
 </body>
 </html>
