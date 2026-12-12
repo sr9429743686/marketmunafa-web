@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12T15:34:27+05:30</news:publication_date>
+      <news:publication_date>2026-12-12T15:34:46+05:30</news:publication_date>
       <news:title>Paras Healthcare Wins Varanasi Hospital Contract from RLDA</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12T15:34:27+05:30</news:publication_date>
+      <news:publication_date>2026-12-12T15:34:46+05:30</news:publication_date>
       <news:title>Paras Healthcare ને વારાણસીમાં હોસ્પિટલ માટે RLDA તરફથી મળ્યો કોન્ટ્રાક્ટ</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12T15:34:27+05:30</news:publication_date>
+      <news:publication_date>2026-12-12T15:34:46+05:30</news:publication_date>
       <news:title>Paras Healthcare को Varanasi में 500-बेड के अस्पताल का कॉन्ट्रैक्ट मिला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/paras-healthcare-wins-varanasi-hospital-contract-from-rlda-2011f3</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:34:46+05:30</news:publication_date>
+      <news:title>வாரணாசியில் 500 படுக்கைகள் மருத்துவமனை: Paras Healthcare புதிய ஒப்பந்தம்</news:title>
     </news:news>
   </url>
   <url>
