@@ -1,0 +1,41 @@
+name: Upgrade All Old Posts to Newspaper Theme
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-apply theme even if already updated (0 or 1)"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+
+jobs:
+  migrate-theme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout marketmunafa-web
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Theme Migration Script
+        env:
+          FORCE_MIGRATE: ${{ github.event.inputs.force || '0' }}
+        run: python migrate_old_posts_theme.py
+
+      - name: Commit & Push Updated Posts (Single Commit = 1 Cloudflare Build)
+        run: |
+          git config user.name "Market Munafa Bot"
+          git config user.email "bot@marketmunafa.com"
+          git add posts gu/posts hi/posts ta/posts te/posts 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No posts needed updating."
+          else
+            git commit -m "Upgrade all existing posts to Editorial Newspaper theme"
+            git push
+          fi
