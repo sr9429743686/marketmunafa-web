@@ -1,0 +1,34 @@
+name: Sync Unified Newspaper Theme & Categories (All Pages)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-theme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout marketmunafa-web
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Sync Theme, Nav & Categories Across All Pages
+        run: python sync_site_theme.py
+
+      - name: Commit & Push Updated Site Pages
+        run: |
+          git config user.name "Market Munafa Bot"
+          git config user.email "bot@marketmunafa.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "style: unify newspaper header across all pages, fix Order Wins filter, remove Scorecard link"
+            git push
+          else
+            echo "Everything is already up to date."
+          fi
