@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12T21:21:20+05:30</news:publication_date>
+      <news:publication_date>2026-12-12T21:22:43+05:30</news:publication_date>
       <news:title>Gold and Crude Oil Prices Drop Sharply on 12 Dec 2026</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12T21:21:20+05:30</news:publication_date>
+      <news:publication_date>2026-12-12T21:22:43+05:30</news:publication_date>
       <news:title>માર્કેટ મુનાફા: સોના-ચાંદી અને ક્રૂડ ઓઈલમાં મોટો ઘટાડો, જાણો 12 ડિસેમ્બર 2026ના બજારના આંકડા</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12T21:21:20+05:30</news:publication_date>
+      <news:publication_date>2026-12-12T21:22:43+05:30</news:publication_date>
       <news:title>कमोडिटी मार्केट अपडेट: गोल्ड, सिल्वर और क्रूड ऑयल में बड़ी गिरावट</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12T21:21:20+05:30</news:publication_date>
+      <news:publication_date>2026-12-12T21:22:43+05:30</news:publication_date>
       <news:title>தங்கம் வெள்ளி மற்றும் கச்சா எண்ணெய் விலை நிலவரம்</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/gold-silver-rates-crude-usd-inr-macro-update-2026-12-12</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T21:22:43+05:30</news:publication_date>
+      <news:title>గోల్డ్, సిల్వర్, క్రూడ్ ఆయిల్ ధరలు ఎలా మారాయి?</news:title>
     </news:news>
   </url>
   <url>
