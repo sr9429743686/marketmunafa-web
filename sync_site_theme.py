@@ -424,6 +424,79 @@ def fix_posts_index_categories():
     return updated_files
 
 
+
+POST_POLISH_START = "<!-- MM_POST_POLISH_V1_START -->"
+POST_POLISH_END = "<!-- MM_POST_POLISH_V1_END -->"
+
+POST_POLISH_CSS = f"""{POST_POLISH_START}
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {{
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }}
+    .content table, article table {{
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }}
+    .content th, article th {{
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }}
+    .content td, article td {{
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }}
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {{
+      background: var(--paper-alt, #f8fafc) !important;
+    }}
+    body.dark-mode .content td, body.dark-mode article td {{
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }}
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {{
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }}
+    .content li, article li {{
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }}
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {{
+      border-left-color: #b91c1c !important;
+    }}
+  </style>
+{POST_POLISH_END}"""
+
+
+def _wrap_bare_tables(html_text):
+    # Temporarily protect already-wrapped tables
+    protected = []
+    def _save(m):
+        idx = len(protected)
+        protected.append(m.group(0))
+        return f"__MM_TBL_PROTECTED_{idx}__"
+    tmp = re.sub(
+        r'<div\b[^>]*class=["\'][^"\']*mm-table-wrap[^"\']*["\'][^>]*>\s*<table\b.*?</table>\s*</div>',
+        _save,
+        html_text,
+        flags=re.I | re.S,
+    )
+    tmp = re.sub(
+        r'(<table\b.*?</table>)',
+        r'<div class="mm-table-wrap">\1</div>',
+        tmp,
+        flags=re.I | re.S,
+    )
+    for idx, blk in enumerate(protected):
+        tmp = tmp.replace(f"__MM_TBL_PROTECTED_{idx}__", blk)
+    return tmp
+
+
 def clean_existing_post_pages():
     patterns = [
         "posts/**/*.html",
@@ -438,18 +511,43 @@ def clean_existing_post_pages():
             with open(fp, "r", encoding="utf-8", errors="ignore") as f:
                 text = f.read()
             orig = text
-            # 1. Remove Scorecard links (/tools#score)
+
+            # 1. Remove redundant Scorecard links (/tools#score)
             text = re.sub(r'\s*<li[^>]*>\s*<a[^>]*href="[^"]*tools#score"[^>]*>.*?</a>\s*</li>', "", text, flags=re.I | re.S)
             text = re.sub(r'\s*<a[^>]*href="[^"]*tools#score"[^>]*>.*?</a>', "", text, flags=re.I | re.S)
-            # 2. Point Order Wins nav links to /?cat=ORDER%20WINS
+
+            # 2. Point Order Wins nav links to /?cat=ORDER%20WINS & add Gold & Silver
             text = text.replace(f'{SITE_BASE}/?cat=MARKET%20NEWS">Order Wins</a>', f'{SITE_BASE}/?cat=ORDER%20WINS">Order Wins</a>')
             text = text.replace(f'{SITE_BASE}/?cat=MARKET%20NEWS">Order Wins &amp; Market News</a>', f'{SITE_BASE}/?cat=ORDER%20WINS">Order Wins</a>')
-            # 3. Ensure Gold & Silver link sits next to IPO in top nav strip
             if f'{SITE_BASE}/?cat=IPO">IPO</a>' in text and f'{SITE_BASE}/?cat=GOLD">Gold' not in text:
                 text = text.replace(
                     f'{SITE_BASE}/?cat=IPO">IPO</a>',
                     f'{SITE_BASE}/?cat=IPO">IPO</a>\n      <a href="{SITE_BASE}/?cat=GOLD">Gold &amp; Silver</a>',
                 )
+
+            # 3. Unify ALL green/teal vertical accent bars (border-left) to Editorial Red (#b91c1c)
+            text = re.sub(
+                r'border-left\s*:\s*4px\s+solid\s+(?:#047857|#0f766e|#15803d|#059669|var\(--accent-green[^)]*\))',
+                'border-left:4px solid #b91c1c',
+                text,
+                flags=re.I,
+            )
+
+            # 4. Wrap any bare <table> in .mm-table-wrap for clean mobile horizontal scrolling
+            text = _wrap_bare_tables(text)
+
+            # 5. Inject/update unified post polish CSS (crisp bordered tables + unclipped <ol>/<ul> numbers)
+            if POST_POLISH_START in text and POST_POLISH_END in text:
+                text = re.sub(
+                    re.escape(POST_POLISH_START) + r".*?" + re.escape(POST_POLISH_END),
+                    lambda _: POST_POLISH_CSS,
+                    text,
+                    count=1,
+                    flags=re.S,
+                )
+            elif "</head>" in text:
+                text = text.replace("</head>", f"{POST_POLISH_CSS}\n</head>", 1)
+
             if text != orig:
                 with open(fp, "w", encoding="utf-8") as f:
                     f.write(text)
