@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -306,7 +349,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>Executive Summary:</strong> J.K. Shah Commerce Education Ltd reported consolidated revenue from operations at ₹30.93 crore and a net profit of ₹4.29 crore for the quarter ended September 30, 2026. The company shares trade at ₹194, backed by a total debt of ₹157.27 crore and a debt-to-equity ratio of 0.28, following its recent listing on Indian bourses. This financial reporting marks an important baseline for the group as it consolidates multiple entities under a unified corporate umbrella. The operational performance highlights steady activity across core education segments, supported by prudent capital management and structured financing frameworks established during the recent corporate restructuring exercises. Market observers continue to track the integration of subsidiaries and student enrolment trends across key geographical regions to gauge ongoing operational efficiency.
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <h2 style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">Key Financial Highlights</h2>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Consolidated quarterly revenue stood at ₹30.93 crore with net profit at ₹4.29 crore.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>52-Week share price range spans between ₹225 high and ₹167 low, with current market price at ₹194.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Balance sheet reflects total borrowings of ₹157.27 crore and a manageable debt-to-equity ratio of 0.28.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Valuation multiples such as P/E and ROE remain largely not applicable due to newly restructured corporate setup.</li></ul>
       </div>
@@ -321,7 +364,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>મુખ્ય સારાંશ:</strong> J.K. Shah Commerce Education Ltd એ 30 સપ્ટેમ્બર, 2026 ના રોજ પૂરા થયેલા ત્રિમાસિક ગાળા માટે ₹30.93 કરોડનું કન્સોલિડેટેડ ઓપરેશનલ રેવન્યુ અને ₹4.29 કરોડનો ચોખ્ખો નફો જાહેર કર્યો છે. ભારતીય શેરબજારોમાં લિસ્ટિંગ થયા બાદ કંપનીના શેરનો ભાવ ₹194 ચાલી રહ્યો છે, જેની સામે કુલ દેવું ₹157.27 કરોડ અને ડેટ-ટુ-ઇક્વિટી રેશિયો 0.28 નોંધાયો છે. આ નાણાકીય પરિણામો કંપનીના વ્યાપક કોર્પોરેટ પુનર્ગઠન બાદ જૂથની એકાઉન્ટિંગ પ્રોફાઇલને દર્શાવે છે. મેનેજમેન્ટ દ્વારા શૈક્ષણિક પ્રવૃત્તિઓ અને સંચાલકીય ખર્ચાઓ પર પૂરતું ધ્યાન આપવામાં આવી રહ્યું છે જેથી ભવિષ્યના ત્રિમાસિક ગાળામાં સ્થિરતા જળવાઈ રહે.
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <div style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">રોકાણકારો માટે મહત્વના મુદ્દા</div>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>કન્સોલિડેટેડ ત્રિમાસિક રેવન્યુ ₹30.93 કરોડ અને ચોખ્ખો નફો ₹4.29 કરોડ નોંધાયો.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>52 સપ્તાહની ઊંચી સપાટી ₹225 અને નીચી સપાટી ₹167 વચ્ચે શેરનો વર્તમાન ભાવ ₹194 પર છે.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>બેલેન્સ શીટ મુજબ કુલ દેવું ₹157.27 કરોડ અને ડેટ-ટુ-ઇક્વિટી રેશિયો 0.28 છે.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>નવી કોર્પોરેટ રચનાને કારણે P/E અને ROE જેવા વેલ્યુએશન મલ્ટિપલ્સ હાલમાં લાગુ પડતા નથી.</li></ul>
       </div>
@@ -336,7 +379,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>मुख्य सारांश:</strong> J.K. Shah Commerce Education Ltd ने 30 सितंबर, 2026 को समाप्त तिमाही के लिए अपना समेकित परिचालन राजस्व ₹30.93 करोड़ और शुद्ध लाभ ₹4.29 करोड़ दर्ज किया है। भारतीय एक्सचेंजों पर अपनी हालिया लिस्टिंग के बाद कंपनी के शेयर ₹194 पर ट्रेड कर रहे हैं, जिसके पीछे कुल कर्ज ₹157.27 करोड़ और ऋण-से-इक्विटी अनुपात 0.28 है। यह वित्तीय विवरण कंपनी के व्यापक कॉर्पोरेट पुनर्गठन के बाद समूह की लेखांकन स्थिति को दर्शाता है। प्रबंधन द्वारा शैक्षणिक गतिविधियों और प्रशासनिक खर्चों पर उचित नियंत्रण रखा जा रहा है ताकि आगामी तिमाहियों में स्थिरता बनी रहे। बाजार विश्लेषक विभिन्न सहायक कंपनियों के एकीकरण और छात्र नामांकन के रुझान पर लगातार नजर बनाए हुए हैं।
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <div style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">निवेशकों के लिए प्रमुख बिंदु</div>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>समेकित तिमाही राजस्व ₹30.93 करोड़ रहा और शुद्ध लाभ ₹4.29 करोड़ दर्ज किया गया।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>52-Week शेयर प्राइस रेंज ₹225 के उच्च स्तर और ₹167 के निचले स्तर के बीच है, वर्तमान बाजार मूल्य ₹194 है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>balance sheet में कुल उधार ₹157.27 करोड़ और 0.28 का प्रबंधनीय ऋण-से-इक्विटी अनुपात झलकता है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>हाल ही में पुनर्गठित कॉर्पोरेट सेटअप के कारण P/E और ROE जैसे valuation multiples काफी हद तक लागू नहीं हैं।</li></ul>
       </div>
@@ -349,12 +392,12 @@
 
       
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px; margin-bottom: 24px; box-sizing: border-box;">
-      <h2 style="margin: 0 0 8px 0; font-size: 18px; color: #0f172a; border-left:4px solid #0f766e; padding-left:10px;">J.K. Shah Commerce E Q2 FY27 Official BSE Results (Consolidated)</h2>
+      <h2 style="margin: 0 0 8px 0; font-size: 18px; color: #0f172a; border-left:4px solid #b91c1c; padding-left:10px;">J.K. Shah Commerce E Q2 FY27 Official BSE Results (Consolidated)</h2>
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; color: #64748b; font-size: 12.5px; margin-bottom: 10px;">
         <span>December 03, 2026 | Price: <strong style="color:#0f172a;">₹194</strong></span>
         <span>Figures in ₹ Crore</span>
       </div>
-      <table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12.5px; text-align: right;">
+      <div class="mm-table-wrap"><table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12.5px; text-align: right;">
         <thead>
           <tr style="border-top: 1px solid #cbd5e1; border-bottom: 1px solid #cbd5e1; color: #0f172a; font-weight: 700; background: #f8fafc;">
             <th style="text-align: left; padding: 8px 4px; width: 28%;">Metric</th>
@@ -383,7 +426,7 @@
             <td style="padding: 9px 4px; font-weight: 700; color: #0f766e;">N/A</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
 
     <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; margin-bottom: 22px; text-align: center;">
@@ -398,7 +441,7 @@
       
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 16px; margin-bottom: 24px; box-sizing: border-box;">
       <h2 style="margin: 0 0 12px 0; font-size: 18px; color: #0f172a; border-left:4px solid #1d4ed8; padding-left:10px;">J.K. Shah Commerce E Valuation Ratios &amp; 52-Week Range</h2>
-      <table style="width: 100%; border-collapse: collapse; font-size: 13px;">
+      <div class="mm-table-wrap"><table style="width: 100%; border-collapse: collapse; font-size: 13px;">
         <tbody>
           <tr style="border-bottom: 1px solid #e2e8f0;">
             <td style="padding: 8px 5px; color: #64748b;">Share Price</td><td style="padding: 8px 5px; text-align: right; font-weight: 700; color: #0f172a;">₹194</td>
@@ -425,7 +468,7 @@
             <td style="padding: 8px 5px; color: #64748b; border-left: 1px solid #e2e8f0;">Div Yield / FV</td><td style="padding: 8px 5px; text-align: right; font-weight: 600; color: #0f172a;">N/A (₹10.0)</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
       <p style="margin: 11px 0 0 0; font-size: 14px; color: #334155; line-height:1.65;"><strong>Fundamental Overview:</strong> The stock trades at ₹194, moving within its 52-week range defined by a high of ₹225 and a low of ₹167. The consolidated financial results reflect the integration of the demerged commerce education business from Veranda Learning Solutions, establishing a meaningful baseline for future performance tracking.</p>
     </div>
     
@@ -465,7 +508,7 @@
     
       <h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>J.K. Shah Commerce Education Ltd BSE Filing Breakdown: Revenue, EBITDA &amp; PAT</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>J.K. Shah Commerce Education Ltd has released its financial performance for the second quarter of fiscal 2027, highlighting a consolidated revenue from operations of ₹30.93 crore. The company registered an earnings before finance costs, depreciation, and amortization of ₹14.14 crore for the quarter ended September 30, 2026. After accounting for finance costs of ₹1.81 crore and depreciation charges of ₹3.92 crore, profit before tax stood at ₹8.41 crore. Tax expenses for the period totalled ₹4.12 crore, resulting in a net profit of ₹4.29 crore. These numbers incorporate the operational results of newly acquired subsidiaries following the implementation of the NCLT-sanctioned composite scheme of arrangement. Management notes that administrative and academic overheads remain tightly controlled while expansion initiatives proceed across target markets.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Valuation Check, 52-Week Position &amp; Balance Sheet</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>The company&#x27;s equity shares exchange hands at ₹194, positioning the stock approximately 13.8 percent below its 52-week peak of ₹225 and 16.2 percent above its 52-week trough of ₹167. The total market capitalization stands at ₹1,847 crore. On the balance sheet front, the group carries total debt of ₹157.27 crore, translating to a conservative debt-to-equity ratio of 0.28. Paid-up equity share capital is reported at ₹96.51 crore, supported by other equity reserves of ₹458.94 crore. Standard valuation ratios including price-to-earnings and return on equity are currently unestablished due to the recent corporate restructuring and public listing process. Institutional participants continue to analyze balance sheet strength and reserve adequacy as part of periodic portfolio reviews.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Business Outlook: Key Operational Factors to Track Ahead</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Market participants and analysts tracking J.K. Shah Commerce Education Ltd will monitor the execution capabilities of its consolidated entities, which include Navkar Digital Institute and Tapasya Educational Institutions. Key operational checkpoints include student acquisition efficiency in competitive test preparation segments, optimization of lecturer fees, and maintenance of margin stability. While the debt-to-equity ratio of 0.28 indicates a comfortable leverage profile, sustained cash generation and effective working capital management will remain essential focal points in subsequent reporting periods. Stakeholders evaluate ongoing strategic initiatives to determine long-term operational resilience within the specialized education sector.</p>
       <div style="margin: 24px 0;">
-        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">Frequently Asked Questions (J.K. Shah Commerce E)</h2>
+        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">Frequently Asked Questions (J.K. Shah Commerce E)</h2>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What did J.K. Shah Commerce Education Ltd report in its latest BSE quarterly results?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>J.K. Shah Commerce Education Ltd reported a consolidated quarterly revenue from operations of ₹30.93 crore and a net profit of ₹4.29 crore for the quarter ended September 30, 2026.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the debt-to-equity ratio and total debt of J.K. Shah Commerce Education Ltd?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The company reported a total debt of ₹157.27 crore accompanied by a conservative debt-to-equity ratio of 0.28 on its consolidated balance sheet.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: How is J.K. Shah Commerce Education Ltd valued compared to its industry peers?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Traditional valuation metrics such as stock P/E and industry P/E are currently listed as not applicable following the company&#x27;s recent public listing and demerger execution.</p></div>
       </div>
     </div>
@@ -505,7 +548,7 @@
     
       <div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>J.K. Shah Commerce Education Ltd BSE ફાઇલિંગ વિશ્લેષણ: રેવન્યુ, EBITDA અને PAT</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>J.K. Shah Commerce Education Ltd એ નાણાકીય વર્ષ 2027 ના બીજા ત્રિમાસિક ગાળા માટેના નાણાકીય પરિણામો જાહેર કર્યા છે, જેમાં ₹30.93 કરોડનું કન્સોલિડેટેડ ઓપરેશનલ રેવન્યુ દર્શાવવામાં આવ્યું છે. 30 સપ્ટેમ્બર, 2026 ના રોજ પૂરા થયેલા ક્વાર્ટર માટે કંપનીએ નાણાકીય ખર્ચ, ઘસારો અને અમોર્ટાઈઝેશન પહેલાનો નફો ₹14.14 કરોડ નોંધ્યો છે. ₹1.81 કરોડના નાણાકીય ખર્ચ અને ₹3.92 કરોડના ઘસારાના ખર્ચ બાદ કર પહેલાનો નફો ₹8.41 કરોડ રહ્યો હતો. આ સમયગાળા માટે ટેક્સનો ખર્ચ ₹4.12 કરોડ થયો હતો, જેના પરિણામે ₹4.29 કરોડનો ચોખ્ખો નફો નોંધાયો છે. આ આંકડાઓમાં NCLT ની મંજૂરીવાળી કોમ્પોઝીટ સ્કીમ લાગુ થયા બાદ નવી હસ્તગત કરેલી સબસીડિયરીઓના પરિણામો સામેલ છે.</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>વેલ્યુએશન ચેક, 52-સપ્તાહની સ્થિતિ અને બેલેન્સ શીટ</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>કંપનીના ઇક્વિટી શેર ₹194 પર ટ્રેડ થઈ રહ્યા છે, જે તેના 52 સપ્તાહના ઉચ્ચ સ્તરેથી ₹225 થી આશરે 13.8 ટકા નીચે અને 52 સપ્તાહના નીચા સ્તરેથી ₹167 થી 16.2 ટકા ઉપર છે. કંપનીનું કુલ માર્કેટ કેપિટલાઇઝેશન ₹1,847 કરોડ છે. બેલેન્સ શીટ મોરચે, ગ્રૂપ પર કુલ દેવું ₹157.27 કરોડ છે, જે રૂઢિચુસ્ત ડેટ-ટુ-ઇક્વિટી રેશિયો 0.28 દર્શાવે છે. પેઇડ-અપ ઇક્વિટી શેર કેપિટલ ₹96.51 કરોડ નોંધાઈ છે, જેને ₹458.94 કરોડના અન્ય ઇક્વિટી રિઝર્વ્સનું સમર્થન મળેલું છે. તાજેતરની કોર્પોરેટ રિસ્ટ્રક્ચરિંગ અને પબ્લિક લિસ્ટિંગ પ્રક્રિયાને કારણે પ્રાઇસ-ટુ-એર્નિંગ્સ અને રિટર્ન ઓન ઇક્વિટી જેવા પ્રમાણભૂત વેલ્યુએશન રેશિયો હાલમાં નક્કી થયા નથી.</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>બિઝનેસ આઉટલુક: આગામી સમયમાં ટ્રેક કરવાના મુખ્ય ઓપરેશનલ પરિબળો</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>J.K. Shah Commerce Education Ltd પર નજર રાખતા બજારના સહભાગીઓ અને વિશ્લેષકો નાવકાર ડિજિટલ ઇન્સ્ટિટ્યુટ અને તપસ્યા એજ્યુકેશનલ ઇન્સ્ટિટ્યુશન્સ સહિતની તેની કન્સોલિડેટેડ એન્ટિટીઝની કાર્યક્ષમતાનું મૂલ્યાંકન કરશે. મુખ્ય ઓપરેશનલ બાબતોમાં સ્પર્ધાત્મક ટેસ્ટ પ્રિપરેશન સેગમેન્ટમાં વિદ્યાર્થીઓને આકર્ષવાની કુશળતા, ફેકલ્ટી ફીનું ઓપ્ટિમાઇઝેશન અને માર્જિન સ્થિરતા જાળવવાનો સમાવેશ થાય છે. 0.28 નો ડેટ-ટુ-ઇક્વિટી રેશિયો અનુકૂળ લિવરેજ પ્રોફાઇલ દર્શાવે છે ત્યારે, સતત કેશ જનરેશન અને અસરકારક વર્કિંગ કેપિટલ મેનેજમેન્ટ આગામી ત્રિમાસિક ગાળામાં મહત્વના કેન્દ્રબિંદુઓ રહેશે.</p>
       <div style="margin: 24px 0;">
-        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">J.K. Shah Commerce E શેર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
+        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">J.K. Shah Commerce E શેર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: J.K. Shah Commerce Education Ltd એ તેના તાજેતરના BSE ત્રિમાસિક પરિણામોમાં શું જાહેર કર્યું?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>J.K. Shah Commerce Education Ltd એ 30 સપ્ટેમ્બર, 2026 ના રોજ પૂરા થયેલા ત્રિમાસિક ગાળા માટે ₹30.93 કરોડનું કન્સોલિડેટેડ ઓપરેશનલ રેવન્યુ અને ₹4.29 કરોડનો ચોખ્ખો નફો જાહેર કર્યો છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: J.K. Shah Commerce Education Ltd નો ડેટ-ટુ-ઇક્વિટી રેશિયો અને કુલ દેવું કેટલું છે?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>કંપનીએ તેની કન્સોલિડેટેડ બેલેન્સ શીટ પર કુલ દેવું ₹157.27 કરોડ અને ડેટ-ટુ-ઇક્વિટી રેશિયો 0.28 નોંધાવ્યો છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: J.K. Shah Commerce Education Ltd નું વેલ્યુએશન તેના ઇન્ડસ્ટ્રી પીઅર્સની સરખામણીમાં કેવું છે?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>કંપનીના તાજેતરના પબ્લિક લિસ્ટિંગ અને ડિમર્જર અમલીકરણને કારણે સ્ટૉક P/E અને ઇન્ડસ્ટ્રી P/E જેવા પરંપરાગત વેલ્યુએશન મેટ્રિક્સ હાલમાં લાગુ પડતા નથી તેમ દર્શાવવામાં આવ્યું છે.</p></div>
       </div>
     </div>
@@ -545,7 +588,7 @@
     
       <div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>J.K. Shah Commerce Education Ltd BSE फाइलिंग विवरण: राजस्व, EBITDA और PAT</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>J.K. Shah Commerce Education Ltd ने वित्त वर्ष 2027 की दूसरी तिमाही के लिए अपना वित्तीय प्रदर्शन जारी किया है, जिसमें परिचालन से समेकित राजस्व ₹30.93 करोड़ बताया गया है। कंपनी ने 30 सितंबर, 2026 को समाप्त तिमाही के लिए वित्त लागत, ह्रास और परिशोधन से पहले की कमाई ₹14.14 करोड़ दर्ज की। ₹1.81 करोड़ की वित्त लागत और ₹3.92 करोड़ के ह्रास शुल्कों का हिसाब लगाने के बाद, कर पूर्व लाभ ₹8.41 करोड़ रहा। इस अवधि के लिए कर खर्च कुल ₹4.12 करोड़ रहा, जिसके परिणामस्वरूप शुद्ध लाभ ₹4.29 करोड़ हुआ। इन नंबरों में NCLT द्वारा स्वीकृत कम्पोजिट स्कीम ऑफ अरेंजमेंट के कार्यान्वयन के बाद हाल ही में अधिग्रहित सहायक कंपनियों के परिचालन परिणाम शामिल हैं।</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Valuation Check, 52-Week स्थिति और Balance Sheet</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>कंपनी के इक्विटी शेयर ₹194 पर कारोबार कर रहे हैं, जो स्टॉक को इसके 52-week के उच्चतम स्तर ₹225 से लगभग 13.8 प्रतिशत नीचे और 52-week के निचले स्तर ₹167 से 16.2 प्रतिशत ऊपर रखते हैं। कुल market capitalization ₹1,847 करोड़ है। balance sheet के मोर्चे पर, समूह पर कुल ₹157.27 करोड़ का कर्ज है, जो 0.28 के ऋण-से-इक्विटी अनुपात में तब्दील होता है। प्रदत्त इक्विटी शेयर पूंजी ₹96.51 करोड़ बताई गई है, जिसे ₹458.94 करोड़ के अन्य इक्विटी रिजर्व का समर्थन प्राप्त है। हाल ही में हुई कॉर्पोरेट पुनर्गठन और सार्वजनिक लिस्टिंग प्रक्रिया के कारण price-to-earnings और return on equity सहित मानक मूल्यांकन अनुपात वर्तमान में स्थापित नहीं हैं।</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>बिजनेस आउटलुक: आगे ट्रैक करने योग्य मुख्य परिचालन कारक</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>J.K. Shah Commerce Education Ltd पर नजर रखने वाले बाजार के प्रतिभागी और विश्लेषक इसकी समेकित संस्थाओं की निष्पादन क्षमताओं की निगरानी करेंगे, जिसमें नवकार डिजिटल इंस्टीट्यूट और तपस्या एजुकेशनल इंस्टीट्यूशंस शामिल हैं। मुख्य परिचालन चेकपॉइंट्स में प्रतिस्पर्धी परीक्षा तैयारी खंडों में छात्र अधिग्रहण दक्षता, व्याख्याता शुल्क का अनुकूलन और मार्जिन स्थिरता का रखरखाव शामिल है। हालांकि 0.28 का ऋण-से-इक्विटी अनुपात एक आरामदायक लीवरेज प्रोफाइल का संकेत देता है, लेकिन बाद की रिपोर्टिंग अवधि में निरंतर नकदी सृजन और प्रभावी कार्यशील पूंजी प्रबंधन आवश्यक मुख्य बिंदु बने रहेंगे।</p>
       <div style="margin: 24px 0;">
-        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">J.K. Shah Commerce E शेयर से जुड़े मुख्य प्रश्न (FAQs)</div>
+        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">J.K. Shah Commerce E शेयर से जुड़े मुख्य प्रश्न (FAQs)</div>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: J.K. Shah Commerce Education Ltd ने अपने नवीनतम BSE तिमाही परिणामों में क्या रिपोर्ट किया?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>J.K. Shah Commerce Education Ltd ने 30 सितंबर, 2026 को समाप्त तिमाही के लिए परिचालन से समेकित राजस्व ₹30.93 करोड़ और शुद्ध लाभ ₹4.29 करोड़ दर्ज किया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: J.K. Shah Commerce Education Ltd का ऋण-से-इक्विटी अनुपात और कुल कर्ज कितना है?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>कंपनी ने अपनी समेकित balance sheet पर कुल ₹157.27 करोड़ का कर्ज और ऋण-से-इक्विटी अनुपात 0.28 दर्ज किया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: J.K. Shah Commerce Education Ltd का मूल्यांकन इसके उद्योग के साथियों की तुलना में कैसा है?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>कंपनी की हालिया सार्वजनिक लिस्टिंग और डिमर्जर निष्पादन के बाद स्टॉक P/E और उद्योग P/E जैसे पारंपरिक मूल्यांकन मेट्रिक्स को वर्तमान में लागू नहीं के रूप में सूचीबद्ध किया गया है।</p></div>
       </div>
     </div>

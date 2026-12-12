@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-271e08b5 th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-271e08b5 td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-271e08b5 tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-271e08b5 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-271e08b5 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -305,12 +348,12 @@
 
   <div id="lang-271e08b5-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Order Win Summary:</strong> Refex Industries has secured multiple domestic contracts aggregating ₹372.25 crore from a State Government Power Generation Utility for fly ash and pond ash management.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Order Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Refex Industries Limited announced bagging multiple contracts worth a total of ₹372.25 crore (including GST).</li><li style='margin-bottom:9px; padding-left:4px;'>The client is a State Government Power Generation Utility operating various thermal power plants.</li><li style='margin-bottom:9px; padding-left:4px;'>The project scope encompasses the utilization, management, and disposal of Fly Ash and Pond Ash.</li><li style='margin-bottom:9px; padding-left:4px;'>All contracts are domestic, independent of promoter interest, and carry a one-year execution timeline.</li></ul>
     </div>
@@ -345,7 +388,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Refex Industries Order)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Refex Industries Order)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the total value of the contracts won by Refex Industries?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Refex Industries has secured multiple contracts with a total aggregate value of ₹372.25 crore, inclusive of GST.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Who is the client awarding the fly ash management contract?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The contracts have been awarded by a domestic State Government Power Generation Utility operating various thermal power plants.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the execution timeline and related-party status for the project?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The contracts are valid for a period of one year. The company confirmed that no promoter group entities have any interest in the awarding utility and the deal is executed at arm&#x27;s length.</p></div>
     </div>
     
@@ -353,12 +396,12 @@
 
   <div id="lang-271e08b5-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ઓર્ડરનો મુખ્ય સારાંશ:</strong> Refex Industries Limited ને સ્ટેટ ગવર્મેન્ટ પાવર જનરેશન યુટિલિટી તરફથી ફ્લાય એશ અને પોન્ડ એશ મેનેજમેન્ટ માટે કુલ ₹372.25 કરોડના ઘરેલુ ઓર્ડર મળ્યા છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં ઓર્ડરની મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Refex Industries Limited એ જીએસટી સહિત કુલ ₹372.25 કરોડના બહુવિધ કોન્ટ્રાક્ટ મેળવ્યાની સત્તાવાર જાહેરાત કરી છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ ઓર્ડર આપનાર ગ્રાહક સ્ટેટ ગવર્મેન્ટ પાવર જનરેશન યુટિલિટી છે જે વિવિધ થર્મલ પાવર પ્લાન્ટ્સ ચલાવે છે.</li><li style='margin-bottom:9px; padding-left:4px;'>પ્રોજેક્ટના કામના વ્યાપમાં ફ્લાય એશ અને પોન્ડ એશનો ઉપયોગ, સંચાલન અને નિકાલ કરવાનો સમાવેશ થાય છે.</li><li style='margin-bottom:9px; padding-left:4px;'>બધા જ કોન્ટ્રાક્ટ ઘરેલુ છે, પ્રમોટરના હિત વગરના છે અને એક વર્ષની સમયમર્યાદામાં પૂરા કરવાના છે.</li></ul>
     </div>
@@ -393,7 +436,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Refex Industries ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Refex Industries ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Refex Industries દ્વારા જીતેલા કોન્ટ્રાક્ટ્સનું કુલ મૂલ્ય કેટલું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Refex Industries એ GST સહિત કુલ ₹372.25 કરોડના બહુવિધ કોન્ટ્રાક્ટ મેળવ્યા છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: ફ્લાય એશ મેનેજમેન્ટ કોન્ટ્રાક્ટ આપનાર ગ્રાહક કોણ છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ કોન્ટ્રાક્ટ વિવિધ થર્મલ પાવર પ્લાન્ટ્સ ચલાવતી ઘરેલુ સ્ટેટ ગવર્મેન્ટ પાવર જનરેશન યુટિલિટી દ્વારા આપવામાં આવ્યા છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: પ્રોજેક્ટ માટે અમલીકરણ સમયમર્યાદા અને સંબંધિત પક્ષની સ્થિતિ શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>કોન્ટ્રાક્ટ એક વર્ષના સમયગાળા માટે માન્ય છે. કંપનીએ પુષ્ટિ કરી છે કે ઓર્ડર આપનાર યુટિલિટીમાં પ્રમોટર ગ્રુપની કોઈ જ સંડોવણી નથી અને આ સોદો આર્મ્સ લેન્થ પર કરવામાં આવ્યો છે.</p></div>
     </div>
     
@@ -401,12 +444,12 @@
 
   <div id="lang-271e08b5-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ऑर्डर का मुख्य सारांश:</strong> Refex Industries को राज्य सरकार की एक पावर जनरेशन यूटिलिटी से फ्लाई ऐश और पॉंड ऐश के मैनेजमेंट के लिए कुल ₹372.25 करोड़ के कई घरेलू कॉन्ट्रैक्ट मिले हैं।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में ऑर्डर की मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Refex Industries Limited ने कुल ₹372.25 करोड़ (GST सहित) के कई कॉन्ट्रैक्ट हासिल करने की घोषणा की है।</li><li style='margin-bottom:9px; padding-left:4px;'>इस प्रोजेक्ट के क्लाइंट राज्य सरकार के तहत आने वाले विभिन्न थर्मल पावर प्लांट हैं।</li><li style='margin-bottom:9px; padding-left:4px;'>प्रोजेक्ट के दायरे में फ्लाई ऐश और पॉंड ऐश का उपयोग, मैनेजमेंट और निपटान (disposal) शामिल है।</li><li style='margin-bottom:9px; padding-left:4px;'>ये सभी घरेलू कॉन्ट्रैक्ट हैं, जिनमें प्रमोटर की कोई दिलचस्पी नहीं है और इन्हें पूरा करने की समयसीमा 1 साल है।</li></ul>
     </div>
@@ -441,7 +484,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Refex Industries ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Refex Industries ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Refex Industries द्वारा जीते गए कॉन्ट्रैक्ट्स का कुल मूल्य कितना है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Refex Industries ने GST सहित कुल ₹372.25 करोड़ के कई कॉन्ट्रैक्ट हासिल किए हैं।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: फ्लाई ऐश मैनेजमेंट का यह कॉन्ट्रैक्ट किस क्लाइंट ने दिया है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह कॉन्ट्रैक्ट विभिन्न थर्मल पावर प्लांट चलाने वाली घरेलू राज्य सरकार की पावर जनरेशन यूटिलिटी द्वारा दिया गया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: इस प्रोजेक्ट की निष्पादन समयसीमा और रिलेटेड-पार्टी स्टेटस क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह कॉन्ट्रैक्ट एक साल की अवधि के लिए है। कंपनी ने पुष्टि की है कि ऑर्डर देने वाली यूटिलिटी में प्रमोटर ग्रुप की कोई हिस्सेदारी नहीं है और यह सौदा आर्म्स-लेंथ आधार पर किया गया है।</p></div>
     </div>
     

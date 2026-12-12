@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -306,7 +349,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>Executive Summary:</strong> Blue Cloud Softech Solutions Ltd has announced the receipt of a corporate purchase authorization from a regional governing body through the electronic marketplace for deploying three distinct artificial intelligence software environments. Trading at ₹16.9, the entity holds an operational return on equity of 11.6% with total obligations standing at ₹283 Cr and a leverage ratio of 0.21.
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <h2 style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">Key Financial Highlights</h2>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Secured regional administrative contract for advanced investigative solutions via official procurement channels.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Current market valuation stands at ₹16.9 against a 52-week peak of ₹28.0 and trough of ₹14.5.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Financial records reflect total debt obligations of ₹283 Cr with a leverage proportion of 0.21.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Valuation metrics indicate a price-to-earnings multiple of 26.6 and an equity return rate of 11.6%.</li></ul>
       </div>
@@ -321,7 +364,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>મુખ્ય સારાંશ:</strong> બલૂ ક્લાઉડ સોફ્ટટેક સોલ્યુશન્સ લિમિટેડે સરકારી પ્રોક્યોરમેન્ટ પોર્ટલ દ્વારા પ્રાદેશિક વહીવટી સંસ્થા પાસેથી ત્રણ વિશિષ્ટ સોફ્ટવેર પ્લેટફોર્મ્સ સ્થાપિત કરવા માટેનો કોન્ટ્રાક્ટ મેળવ્યાની જાહેરાત કરી છે. શેર ₹16.9 ના ભાવ પર ટ્રેડ થઈ રહ્યો છે, જેનું ROE 11.6% છે અને કુલ દેવું ₹283 Cr તથા ડેબ્ટ-ટુ-ઇક્વિટી રેશિયો 0.21 છે.
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <div style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">રોકાણકારો માટે મહત્વના મુદ્દા</div>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>ઇલેક્ટ્રોનિક માર્કેટપ્લેસ મારફતે એડવાન્સ્ડ સોફ્ટવેર પ્લેટફોર્મ્સ માટે પ્રાદેશિક એજન્સી પાસેથી કોન્ટ્રાક્ટ મેળવ્યો.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>વર્તમાન શેર ભાવ ₹16.9 છે, જ્યારે 52-વીક હાઇ ₹28.0 અને લો ₹14.5 છે.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>બેલેન્સ શીટ મુજબ કુલ દેવું ₹283 Cr અને ડેબ્ટ-ટુ-ઇક્વિટી રેશિયો 0.21 છે.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>વેલ્યુએશનમાં સ્ટોક P/E 26.6 અને ROE 11.6% નોંધાયો છે.</li></ul>
       </div>
@@ -336,7 +379,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>मुख्य सारांश:</strong> ब्लू क्लाउड सॉफ्टेक सॉल्यूशंस लिमिटेड ने इलेक्ट्रॉनिक प्रोक्युरमेंट पोर्टल के माध्यम से एक प्रादेशिक प्रशासनिक निकाय से तीन विशिष्ट सॉफ्टवेयर प्लेटफॉर्म तैनात करने के लिए सप्लाई ऑर्डर प्राप्त होने की घोषणा की है। वर्तमान में ₹16.9 पर ट्रेड कर रहे इस शेयर का ROE 11.6% है, जबकि कंपनी पर कुल कर्ज ₹283 Cr और डेट-टू-इक्विटी अनुपात 0.21 है।
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <div style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">निवेशकों के लिए प्रमुख बिंदु</div>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>इलेक्ट्रॉनिक मार्केटप्लेस के जरिए एडवांस्ड सॉफ्टवेयर प्लेटफॉर्म के लिए प्रादेशिक एजेंसी से अनुबंध हासिल किया।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>मौजूदा शेयर प्राइस ₹16.9 है, जबकि इसका 52-वीक हाई ₹28.0 और लो ₹14.5 है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>बैलेंस शीट के अनुसार कुल कर्ज ₹283 Cr और डेट-टू-इक्विटी अनुपात 0.21 है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>वैरीएशन के मोर्चे पर स्टॉक का P/E 26.6 और ROE 11.6% दर्ज हुआ है।</li></ul>
       </div>
@@ -349,8 +392,8 @@
 
       
         <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 18px; margin-bottom: 24px;">
-          <h2 style="margin: 0 0 12px 0; font-size: 18.5px; color: #0f172a; border-left:4px solid #0f766e; padding-left:10px;">Blue Cloud Softech S Official BSE Order &amp; Contract Details</h2>
-          <table style="width:100%; border-collapse:collapse; font-size:14px;">
+          <h2 style="margin: 0 0 12px 0; font-size: 18.5px; color: #0f172a; border-left:4px solid #b91c1c; padding-left:10px;">Blue Cloud Softech S Official BSE Order &amp; Contract Details</h2>
+          <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:14px;">
             <tbody>
               <tr style="border-bottom:1px solid #e2e8f0;"><td style="padding:9px 8px; color:#475569; font-weight:600; width:40%;">Company</td><td style="padding:9px 8px; color:#0f172a; font-weight:700;">Blue Cloud Softech S (₹16.9)</td></tr>
               <tr style="border-bottom:1px solid #e2e8f0; background:#f8fafc;"><td style="padding:9px 8px; color:#475569; font-weight:600;">Client / Awarding Entity</td><td style="padding:9px 8px; color:#0f172a;">A State Government agency</td></tr>
@@ -359,12 +402,12 @@
               <tr style="border-bottom:1px solid #e2e8f0;"><td style="padding:9px 8px; color:#475569; font-weight:600;">Scope of Work</td><td style="padding:9px 8px; color:#0f172a;">Supply, installation and commissioning of AI-enabled Social Media Intelligence Platform, Dark Web Search and Threat Intelligence Platform, and Digital Evidence Management Application</td></tr>
               <tr style="background:#f8fafc;"><td style="padding:9px 8px; color:#475569; font-weight:600;">Execution Timeline</td><td style="padding:9px 8px; color:#0f172a;">Installation to be completed within 10 days from the date of supply</td></tr>
             </tbody>
-          </table>
+          </table></div>
         </div>
         
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 16px; margin-bottom: 24px; box-sizing: border-box;">
       <h2 style="margin: 0 0 12px 0; font-size: 18px; color: #0f172a; border-left:4px solid #1d4ed8; padding-left:10px;">Blue Cloud Softech S Valuation Ratios &amp; 52-Week Range</h2>
-      <table style="width: 100%; border-collapse: collapse; font-size: 13.5px;">
+      <div class="mm-table-wrap"><table style="width: 100%; border-collapse: collapse; font-size: 13.5px;">
         <tbody>
           <tr style="border-bottom: 1px solid #e2e8f0;">
             <td style="padding: 8px 6px; color: #64748b;">Share Price</td><td style="padding: 8px 6px; text-align: right; font-weight: 700; color: #0f172a;">₹16.9</td>
@@ -391,7 +434,7 @@
             <td style="padding: 8px 6px; color: #64748b; border-left: 1px solid #e2e8f0;">Div Yield / FV</td><td style="padding: 8px 6px; text-align: right; font-weight: 600; color: #0f172a;">N/A (₹1.00)</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
       <p style="margin: 11px 0 0 0; font-size: 14px; color: #334155; line-height:1.65;"><strong>Fundamental Overview:</strong> The stock trades at ₹16.9, positioned 39.6% below its 52-week high of ₹28.0 and 16.6% above its 52-week low of ₹14.5. The company maintains a total debt of ₹283 Cr with a moderate debt-to-equity ratio of 0.21, alongside an operational ROE of 11.6% based on verified market figures.</p>
     </div>
     
@@ -400,7 +443,7 @@
     <div class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
       <h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Blue Cloud Softech Solutions Ltd Exchange Disclosure: Mandate Scope and Integration</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Blue Cloud Softech Solutions Ltd communicated with stock exchanges regarding a procurement confirmation dated December 1, 2026, issued by a regional authority through the electronic marketplace platform. The enterprise secured the top position for delivering three specialized applications covering online network analysis, threat monitoring, and evidentiary management. While financial monetary amounts remain confidential due to security protocols, agreement terms necessitate physical setup within ten days of delivery alongside performance guarantees and data security commitments.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Valuation Metrics, Yearly Range and Balance Sheet Position</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>The organization&#x27;s equity units exchange hands at ₹16.9, denoting a 39.6% retracement from the yearly peak of ₹28.0 and a 16.6% recovery above the yearly trough of ₹14.5. Market capitalization settles at ₹1,558 Cr alongside a price-to-earnings multiple of 26.6. Regarding the financial statements, aggregate obligations total ₹283 Cr, yielding a controlled leverage proportion of 0.21. Return on equity rests at 11.6%, while capital return is recorded at 14.2% against a book value per share of ₹14.4.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Operational Factors to Monitor Going Forward</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Execution velocity remains a primary observational parameter given the strict post-dispatch setup timeline defined in the public sector agreement. Management ability to execute large-scale digital security initiatives will dictate subsequent pipeline conversions. Observers will monitor subsequent updates concerning realization timelines, client acceptance verifications, and margin resilience against working capital demands.</p>
       <div style="margin: 24px 0;">
-        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">Frequently Asked Questions (Blue Cloud Softech S)</h2>
+        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">Frequently Asked Questions (Blue Cloud Softech S)</h2>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What did Blue Cloud Softech Solutions Ltd disclose in its latest regulatory filing?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The enterprise reported securing an official award from a regional governing body via the procurement portal for deploying specialized intelligence and evidentiary management applications.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the leverage proportion and aggregate borrowing of Blue Cloud Softech Solutions Ltd?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The entity carries cumulative borrowings of ₹283 Cr with a corresponding leverage ratio of 0.21.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: How is Blue Cloud Softech Solutions Ltd valued relative to standard market benchmarks?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The equity trades at a price-to-earnings multiple of 26.6 with an equity return of 11.6% and a book value of ₹14.4 per share.</p></div>
       </div>
     </div>
@@ -409,7 +452,7 @@
     <div class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
       <div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>બલૂ ક્લાઉડ સોફ્ટટેક સોલ્યુશન્સ લિમિટેડ એક્સચેન્જ ફાઇલિંગ વિગતો: ઓર્ડરનો વ્યાપ અને અમલીકરણ</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>બલૂ ક્લાઉડ સોફ્ટટેક સોલ્યુશન્સ લિમિટેડે સ્ટોક એક્સચેન્જને 1 ડિસેમ્બર, 2026 ના રોજ પ્રાદેશિક વહીવટી સંસ્થા દ્વારા ઇલેક્ટ્રોનિક પ્રોક્યોરમેન્ટ પ્લેટફોર્મ મારફતે આપવામાં આવેલા સપ્લાય ઓર્ડર વિશે માહિતી આપી છે. કંપની વિશિષ્ટ સોફ્ટવેર એપ્લિકેશન્સ પૂરી પાડવા માટે અગ્રેસર રહી છે. સંવેદનશીલતાને કારણે નાણાકીય કિંમત ગુપ્ત રાખવામાં આવી છે, પરંતુ કોન્ટ્રાક્ટની શરતો મુજબ સપ્લાય કર્યાના 10 દિવસમાં ઇન્સ્ટોલેશન કરવું પડશે, સાથે જ પરફોર્મન્સ બેંક ગેરંટી અને ડેટા ગોપન્યતાના કડક નિયમોનું પાલન કરવાનું રહેશે.</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>વેલ્યુએશન ચેક, વાર્ષિક સ્થિતિ અને બેલેન્સ શીટ</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>કંપનીના ઇક્વિટી શેર ₹16.9 ના ભાવે ટ્રેડ થઈ રહ્યા છે, જે 52-વીક હાઇ ₹28.0 થી 39.6% ઘટાડો અને 52-વીક લો ₹14.5 થી 16.6% રિકવરી દર્શાવે છે. માર્કેટ કેપિટલાઇઝેશન ₹1,558 Cr છે અને સ્ટોક પ્રાઇસ-ટુ-અર્નિંગ્સ મલ્ટિપલ 26.6 છે. બેલેન્સ શીટ મોરચે, કુલ દેવું ₹283 Cr નોંધાયું છે, જેનો ડેબ્ટ-ટુ-ઇક્વિટી રેશિયો 0.21 છે. ઇક્વિટી પર વળતર 11.6% છે, જ્યારે પ્રતિ શેર બુક વેલ્યુ ₹14.4 સામે ROCE 14.2% નોંધાયો છે.</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>આગામી સમયમાં ધ્યાનમાં રાખવાના મુખ્ય પરિબળો</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>સરકારી કોન્ટ્રાક્ટમાં સપ્લાય પછીના 10 દિવસમાં ઇન્સ્ટોલેશનના આદેશને ધ્યાનમાં રાખીને એક્ઝિક્યુશન સ્પીડ મહત્વપૂર્ણ મોનિટરિંગ ફેક્ટર રહેશે. પબ્લિક સેક્ટર પ્રોજેક્ટ્સમાં મેનેજમેન્ટની એક્ઝિક્યુશન ક્ષમતા ભવિષ્યના ઓર્ડર કન્વર્ઝનને નક્કી કરશે. બજારના નિરીક્ષકો રિયલાઈઝેશન ટાઈમલાઈન, કસ્ટમર સાઈન-ઓફ અને વર્કિંગ કેપિટલ જરૂરિયાતો સામે માર્જિન જાળવી રાખવા અંગેના આગામી ખુલાસાઓ પર નજર રાખશે.</p>
       <div style="margin: 24px 0;">
-        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">Blue Cloud Softech S શેર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
+        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">Blue Cloud Softech S શેર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: બલૂ ક્લાઉડ સોફ્ટટેક સોલ્યુશન્સ લિમિટેડે તેની લેટેસ્ટ એક્સચેન્જ ફાઇલિંગમાં શું રિપોર્ટ કર્યું છે?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>કંપનીએ ઇલેક્ટ્રોનિક પ્રોક્યોરમેન્ટ પોર્ટલ મારફતે પ્રાદેશિક વહીવટી સંસ્થા પાસેથી વિશિષ્ટ સોફ્ટવેર પ્લેટફોર્મ્સ તૈનાત કરવા માટે સપ્લાય ઓર્ડર મળ્યાની માહિતી આપી છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: બલૂ ક્લાઉડ સોફ્ટટેક સોલ્યુશન્સ લિમિટેડ નો ડેબ્ટ-ટુ-ઇક્વિટી રેશિયો અને કુલ દેવું કેટલું છે?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>કંપની પર કુલ દેવું ₹283 Cr છે અને તેનો ડેબ્ટ-ટુ-ઇક્વિટી રેશિયો 0.21 છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: બલૂ ક્લાઉડ સોફ્ટટેક સોલ્યુશન્સ લિમિટેડ નું વેલ્યુએશન તેના પીઅર્સની સરખામણીમાં કેવું છે?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ સ્ટોક 26.6 ના પ્રાઇસ-ટુ-અર્નિંગ્સ મલ્ટિપલ પર ટ્રેડ થાય છે, જેનું ROE 11.6% અને પ્રતિ શેર બુક વેલ્યુ ₹14.4 છે.</p></div>
       </div>
     </div>
@@ -418,7 +461,7 @@
     <div class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
       <div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>ब्लू क्लाउड सॉफ्टेक सॉल्यूशंस लिमिटेड एक्सचेंज फाइलिंग विवरण: ऑर्डर का दायरा और तैनाती</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>ब्लू क्लाउड सॉफ्टेक सॉल्यूशंस लिमिटेड ने स्टॉक एक्सचेंजों को 1 दिसंबर, 2026 के एक सप्लाई ऑर्डर के बारे में जानकारी दी, जो इलेक्ट्रॉनिक प्रोक्युरमेंट प्लेटफॉर्म के माध्यम से एक प्रादेशिक प्रशासनिक निकाय द्वारा जारी किया गया था। कंपनी विशेष सॉफ्टवेयर एप्लिकेशन प्रदान करने के लिए अग्रणी रूप में उभरी है। संवेदनशीलता के कारण वाणिज्यिक वित्तीय मूल्य गोपनीय रखे गए हैं, लेकिन अनुबंध की शर्तों के अनुसार सप्लाई के 10 दिनों के भीतर इंस्टॉलेशन, परफॉर्मेंस बैंक गारंटी और सख्त डेटा गोपनीयता ढांचे का पालन करना अनिवार्य है।</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>वैरीएशन चेक, वार्षिक स्थिति और बैलेंस शीट</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>कंपनी के इक्विटी शेयर ₹16.9 पर ट्रेड कर रहे हैं, जो इसके 52-वीक हाई ₹28.0 से 39.6% की गिरावट और 52-वीक लो ₹14.5 से 16.6% की रिकवरी को दर्शाते हैं। मार्केट कैपिटलाइजेशन ₹1,558 Cr है और स्टॉक का प्राइस-टू-अर्निंग मल्टीपल 26.6 है। बैलेंस शीट के मोर्चे पर, कुल कर्ज ₹283 Cr बताया गया है, जिससे इसका डेट-टू-इक्विटी अनुपात 0.21 पर नियंत्रण में है। रिटर्न ऑन इक्विटी 11.6% है, जबकि ROCE 14.2% दर्ज किया गया है और प्रति शेयर बुक वैल्यू ₹14.4 है।</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>आगे नजर रखने योग्य मुख्य परिचालन कारक</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>सरकारी अनुबंध में उल्लिखित सप्लाई के बाद 10-दिवसीय इंस्टॉलेशन की समय-सीमा को देखते हुए निष्पादन गति एक मुख्य निगरानी योग्य पैमाना बनी हुई है। सार्वजनिक क्षेत्र की पहलों में मैनेजमेंट की निष्पादन क्षमता ही भविष्य के प्रोजेक्ट्स में तब्दील होने की स्थिति तय करेगी। बाजार विश्लेषक रियलाइजेशन टाइमलाइन, ग्राहक स्वीकृति और कार्यशील पूंजी की जरूरतों के मुकाबले मार्जिन को बनाए रखने से जुड़े आगामी खुलासों पर नजर रखेंगे।</p>
       <div style="margin: 24px 0;">
-        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">Blue Cloud Softech S शेयर से जुड़े मुख्य प्रश्न (FAQs)</div>
+        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">Blue Cloud Softech S शेयर से जुड़े मुख्य प्रश्न (FAQs)</div>
         
       </div>
     </div>

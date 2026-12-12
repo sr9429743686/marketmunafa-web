@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -306,7 +349,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>Executive Summary:</strong> CESC Limited informed stock exchanges that its subsidiary, Purvah Green Power Private Limited, accepted a formal contract confirmation from Noida Power Company Limited for supplying 215 MW of continuous green energy. The utility agreement spans 25 years following competitive pricing discovery. The equity currently trades at ₹127, supported by a return on equity of 12.0 percent and a debt-to-equity ratio of 1.80.
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <h2 style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">Key Financial Highlights</h2>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Subsidiary Purvah Green Power secured a 215 MW continuous renewable energy contract spanning 25 years.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Share price trades at ₹127, sitting 37.7 percent below the 52-week peak of ₹204.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Total debt stands at ₹22,458 crore with a leverage ratio of 1.80.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Stock price-to-earnings multiple is recorded at 10.9 with an ROE of 12.0 percent.</li></ul>
       </div>
@@ -321,7 +364,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>મુખ્ય સારાંશ:</strong> CESC Limited દ્વારા જાહેર કરવામાં આવ્યું છે કે તેની પેટાકંપની પૂર્વાહ ગ્રીન પાવર પ્રાઇવેટ લિમિટેડે નોઇડા પાવર કંપની લિમિટેડ પાસેથી 215 MW સતત ગ્રીન પાવરના સપ્લાય માટેનો કોન્ટ્રાક્ટ સ્વીકાર્યો છે. આ કોન્ટ્રાક્ટ 25 વર્ષનો છે. આ શેર હાલમાં ₹127 પર ટ્રેડ થઈ રહ્યો છે, જેનો ROE 12.0 ટકા અને ડેટ-ટુ-ઇક્વિટી રેશિયો 1.80 છે.
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <div style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">રોકાણકારો માટે મહત્વના મુદ્દા</div>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>પેટાકંપની પૂર્વાહ ગ્રીન પાવરે 25 વર્ષ માટે 215 MW ગ્રીન પાવર કોન્ટ્રાક્ટ મેળવ્યો છે.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>શેરનો ભાવ ₹127 છે, જે 52-වීක ઊંચી સપાટી ₹204 થી 37.7 ટકા નીચે છે.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>કંપનીનું કુલ દેવું ₹22,458 કરોડ છે અને ડેટ-ટુ-ઇક્વિટી રેશિયો 1.80 છે.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>સ્ટોક P/E રેશિયો 10.9 નોંધાયો છે અને ROE 12.0 ટકા છે.</li></ul>
       </div>
@@ -336,7 +379,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>मुख्य सारांश:</strong> CESC Limited ने जानकारी दी है कि उसकी सहायक कंपनी पूर्वा ग्रीन पावर प्राइवेट लिमिटेड ने नोएडा पावर कंपनी लिमिटेड से 215 MW निरंतर हरित ऊर्जा की आपूर्ति के लिए अनुबंध स्वीकार कर लिया है। यह अनुबंध 25 साल की अवधि का है। यह शेयर वर्तमान में ₹127 पर ट्रेड कर रहा है, जिसे 12.0 प्रतिशत के रिटर्न ऑन इक्विटी और 1.80 के डेट-टू-इक्विटी रेशियो का समर्थन प्राप्त है।
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <div style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">निवेशकों के लिए प्रमुख बिंदु</div>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>सहायक कंपनी पूर्वा ग्रीन पावर ने 25 साल के लिए 215 MW हरित ऊर्जा अनुबंध हासिल किया है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>शेयर की कीमत ₹127 पर ट्रेड कर रही है, जो ₹204 के 52-वीक हाई से 37.7 प्रतिशत नीचे है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>कुल कर्ज ₹22,458 करोड़ है और डेट-टू-इक्विटी रेशियो 1.80 पर है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>स्टॉक का P/E रेशियो 10.9 दर्ज किया गया है और ROE 12.0 प्रतिशत है।</li></ul>
       </div>
@@ -349,8 +392,8 @@
 
       
         <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 18px; margin-bottom: 24px;">
-          <h2 style="margin: 0 0 12px 0; font-size: 18.5px; color: #0f172a; border-left:4px solid #0f766e; padding-left:10px;">CESC Ltd Official BSE Order &amp; Contract Details</h2>
-          <table style="width:100%; border-collapse:collapse; font-size:14px;">
+          <h2 style="margin: 0 0 12px 0; font-size: 18.5px; color: #0f172a; border-left:4px solid #b91c1c; padding-left:10px;">CESC Ltd Official BSE Order &amp; Contract Details</h2>
+          <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:14px;">
             <tbody>
               <tr style="border-bottom:1px solid #e2e8f0;"><td style="padding:9px 8px; color:#475569; font-weight:600; width:40%;">Company</td><td style="padding:9px 8px; color:#0f172a; font-weight:700;">CESC Ltd (₹127)</td></tr>
               <tr style="border-bottom:1px solid #e2e8f0; background:#f8fafc;"><td style="padding:9px 8px; color:#475569; font-weight:600;">Client / Awarding Entity</td><td style="padding:9px 8px; color:#0f172a;">Noida Power Company Limited (NPCL)</td></tr>
@@ -359,12 +402,12 @@
               <tr style="border-bottom:1px solid #e2e8f0;"><td style="padding:9px 8px; color:#475569; font-weight:600;">Scope of Work</td><td style="padding:9px 8px; color:#0f172a;">Procurement and supply of clean round-the-clock utility electricity</td></tr>
               <tr style="background:#f8fafc;"><td style="padding:9px 8px; color:#475569; font-weight:600;">Execution Timeline</td><td style="padding:9px 8px; color:#0f172a;">25 years</td></tr>
             </tbody>
-          </table>
+          </table></div>
         </div>
         
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 16px; margin-bottom: 24px; box-sizing: border-box;">
       <h2 style="margin: 0 0 12px 0; font-size: 18px; color: #0f172a; border-left:4px solid #1d4ed8; padding-left:10px;">CESC Ltd Valuation Ratios &amp; 52-Week Range</h2>
-      <table style="width: 100%; border-collapse: collapse; font-size: 13.5px;">
+      <div class="mm-table-wrap"><table style="width: 100%; border-collapse: collapse; font-size: 13.5px;">
         <tbody>
           <tr style="border-bottom: 1px solid #e2e8f0;">
             <td style="padding: 8px 6px; color: #64748b;">Share Price</td><td style="padding: 8px 6px; text-align: right; font-weight: 700; color: #0f172a;">₹127</td>
@@ -391,7 +434,7 @@
             <td style="padding: 8px 6px; color: #64748b; border-left: 1px solid #e2e8f0;">Div Yield / FV</td><td style="padding: 8px 6px; text-align: right; font-weight: 600; color: #0f172a;">N/A (₹1.00)</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
       <p style="margin: 11px 0 0 0; font-size: 14px; color: #334155; line-height:1.65;"><strong>Fundamental Overview:</strong> CESC Ltd shares trade at ₹127, positioning the equity 37.7 percent below its 52-week high of ₹204 and 4.1 percent above its 52-week low of ₹122. The long-term clean energy power supply contract expands green energy integration across group entities. The company carries a total debt of ₹22,458 crore against a debt-to-equity ratio of 1.80.</p>
     </div>
     
@@ -400,7 +443,7 @@
     <div class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
       <h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>CESC Ltd BSE Filing Breakdown: Core Order Details</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>CESC Limited disclosed to financial exchanges that Purvah Green Power Private Limited, a corporate subsidiary, accepted a formal work allocation from Noida Power Company Limited, another affiliated entity. The agreement entails supplying 215 MW of continuous clean electrical capacity across a 25-year duration. The contract allocation was finalized following a tariff bidding structure and digital auction held under federal power ministry guidelines. Regulatory filings confirm the transaction qualifies as an affiliated party arrangement between group entities executed on an independent basis during ordinary business operations.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Valuation Check, 52-Week Position &amp; Balance Sheet</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Trading at ₹127 per share, CESC Ltd commands an aggregate market capitalization of ₹16,880 crore. The equity trades 37.7 percent below its annual peak of ₹204 and rests 4.1 percent above its yearly floor of ₹122. The company registers a stock valuation multiple of 10.9, while the book value is recorded at ₹94.1 per share alongside an annual return on equity of 12.0 percent. On the capital structure front, financial statements report total borrowings of ₹22,458 crore, resulting in a debt-to-equity ratio of 1.80, reflecting typical capital intensity observed within electrical generation and distribution utilities.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Key Operational Factors to Track Ahead</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Integrating 215 MW of continuous renewable generation capacity marks a strategic transition toward greener electrical sourcing within the utility network. Market observers will track project completion milestones, capital expenditure allocations for green assets, and multi-year tariff realizations. Maintaining operating cash flow stability while servicing the existing debt load of ₹22,458 crore remains essential for ongoing execution across regulated distribution and generation business segments.</p>
       <div style="margin: 24px 0;">
-        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">Frequently Asked Questions (CESC Ltd)</h2>
+        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">Frequently Asked Questions (CESC Ltd)</h2>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What did CESC Ltd report in its latest BSE regulatory filing?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>CESC Ltd reported that its subsidiary Purvah Green Power secured a 215 MW continuous clean energy supply contract for 25 years from NPCL.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the debt-to-equity ratio and total borrowings of CESC Ltd?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>CESC Ltd reports total borrowings of ₹22,458 crore and a debt-to-equity ratio of 1.80.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: How is CESC Ltd valued compared to its industry peers?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>CESC Ltd trades at a stock P/E of 10.9, featuring a book value of ₹94.1 and a return on equity of 12.0 percent.</p></div>
       </div>
     </div>
@@ -409,7 +452,7 @@
     <div class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
       <div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>CESC Ltd BSE ફાઇલિંગ વિગતો: મુખ્ય ઓર્ડર માહિતી</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>CESC Limited એ સ્ટોક એક્સચેન્જને જણાવ્યું કે કંપનીની પેટાકંપની પૂર્વાહ ગ્રીન પાવર પ્રાઇવેટ લિમિટેડે, ગ્રૂપની અન્ય પેટાકંપની નોઇડા પાવર કંપની લિમિટેડ દ્વારા જારી કરાયેલ કરાર સ્વીકાર્યો છે. આ કરારમાં 25 વર્ષના લાંબા ગાળા માટે 215 MW ગ્રીન એનર્જીના પુરવઠાનો સમાવેશ થાય છે. આ અવોર્ડ પાવર મંત્રાલયની માર્ગદર્શિકા હેઠળ યોજાયેલ સ્પર્ધાત્મક બિડિંગ પ્રક્રિયા પછી ફાઇનલ કરવામાં આવ્યો હતો. રેગ્યુલેટરી ખુલાસાઓ પુષ્ટિ કરે છે કે આ વ્યવહાર ગ્રૂપની પેટાકંપનીઓ વચ્ચે સંબંધિત પક્ષ વ્યવહાર તરીકે લાયક ઠરે છે પરંતુ વ્યવસાયના સામાન્ય પ્રવાહમાં આર્મ્સ-લેન્થના ધોરણે અમલમાં મૂકવામાં આવ્યો હતો.</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>વેલ્યુએશન ચેક, 52-වීක સ્થિતિ અને બેલેન્સ શીટ</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>પ્રતિ શેર ₹127 પર ટ્રેડ થતી, CESC Ltd નું માર્કેટ કેપિટલાઇઝેશન ₹16,880 કરોડ છે. આ ઇક્વિટી તેની 52-වීක ટોચ ₹204 થી 37.7 ટકા નીચે અને વાર્ષિક તળિયા ₹122 થી 4.1 ટકા ઉપર ટ્રેડ થઈ રહી છે. કંપનીનો સ્ટોક પ્રાઇસ-ટુ-અર્નિંગ્સ મલ્ટિપલ 10.9 છે, જ્યારે બુક વેલ્યુ પ્રતિ શેર ₹94.1 અને વાર્ષિક રિટર્ન ઓન ઇક્વિટી 12.0 ટકા નોંધાઈ છે. કેપિટલ સ્ટ્રક્ચર મોરચે, બેલેન્સ શીટમાં કુલ દેવું ₹22,458 કરોડ દર્શાવવામાં આવ્યું છે, જેના પરિણામે ડેટ-ટુ-ઇક્વિટી રેશિયો 1.80 થાય છે, જે પાવર જનરેશન અને ડિસ્ટ્રિબ્યુશન યુટિલિટીઝમાં સામાન્ય મધ્યમ કેપિટલ ઇન્ટેન્સિટી તરફ નિર્દેશ કરે છે.</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>આગળ ટ્રેક કરવા માટેના મુખ્ય ઓપરેશનલ પરિબળો</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>215 MW ગ્રીન ક્ષમતાનું એકીકરણ યુટિલિટી નેટવર્કની અંદર સ્વચ્છ ઊર્જા સોર્સિંગ તરફ માળખાકીય પરિવર્તન દર્શાવે છે. નિરીક્ષકો પ્રોજેક્ટ અમલીકરણ સીમાચિહ્નો, ગ્રીન એસેટ્સ માટે કેપિટલ ખર્ચ અને લાંબા ગાળાના ટેરિફ વળતર પર નજર રાખશે. નિયંત્રિત ડિસ્ટ્રિબ્યુશન અને જનરેશન સેગમેન્ટ્સમાં ઓપરેશનલ અમલીકરણ માટે ₹22,458 કરોડના અસ્તિત્વમાં રહેલા દેવાના બોજને ચૂકવતી વખતે કેશ ફ્લો સ્થિરતા જાળવવી આવશ્યક રહે છે.</p>
       <div style="margin: 24px 0;">
-        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">CESC Ltd શેર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
+        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">CESC Ltd શેર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: CESC Ltd એ તેના તાજેતરના BSE ફાઇલિંગમાં શું અહેવાલ આપ્યો?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>CESC Ltd એ અહેવાલ આપ્યો કે તેની પેટાકંપની પૂર્વાહ ગ્રીન પાવરે NPCL પાસેથી 25 વર્ષ માટે 215 MW ગ્રીન પાવર સપ્લાય કોન્ટ્રાક્ટ મેળવ્યો છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: CESC Ltd નો ડેટ-ટુ-ઇક્વિટી રેશિયો અને કુલ દેવું કેટલું છે?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>CESC Ltd કુલ દેવું ₹22,458 કરોડ અને ડેટ-ટુ-ઇક્વિટી રેશિયો 1.80 હોવાનો અહેવાલ આપે છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: તેના ઉદ્યોગના સાથીદારોની સરખામણીમાં CESC Ltd નું મૂલ્યાંકન કેવી રીતે થાય છે?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>CESC Ltd P/E 10.9 પર ટ્રેડ થાય છે, જેની બુક વેल્યુ ₹94.1 અને રિટર્ન ઓન ઇક્વિટી 12.0 ટકા છે.</p></div>
       </div>
     </div>
@@ -418,7 +461,7 @@
     <div class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
       <div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>CESC Ltd BSE Filing Breakdown: Core Order Details</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>CESC Limited ने स्टॉक एक्सचेंजों को सूचित किया कि कंपनी की सहायक कंपनी पूर्वा ग्रीन पावर प्राइवेट लिमिटेड ने समूह की एक अन्य सहायक कंपनी नोएडा पावर कंपनी लिमिटेड द्वारा जारी अनुबंध को स्वीकार कर लिया है। इस अनुबंध में 25 वर्षों के लिए दीर्घकालिक आधार पर 215 MW हरित ऊर्जा की आपूर्ति शामिल है। यह अनुबंध विद्युत मंत्रालय के दिशानिर्देशों के तहत आयोजित प्रतिस्पर्धी बिडिंग प्रक्रिया के बाद अंतिम रूप दिया गया था। विनियामक खुलासे पुष्टि करते हैं कि यह लेनदेन समूह की सहायक कंपनियों के बीच एक संबंधित-पार्टी व्यवस्था के रूप में योग्य है, लेकिन व्यवसाय के सामान्य पाठ्यक्रम में आर्म्स-लेंथ के आधार पर निष्पादित किया गया था।</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Valuation Check, 52-Week Position &amp; Balance Sheet</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>प्रति शेयर ₹127 पर ट्रेड करते हुए, CESC Ltd का मार्केट कैपिटलाइजेशन ₹16,880 करोड़ है। यह इक्विटी अपने ₹204 के 52-वीक पीक से 37.7 प्रतिशत नीचे ट्रेड कर रही है और अपने वार्षिक निचले स्तर ₹122 से 4.1 प्रतिशत ऊपर है। कंपनी का स्टॉक प्राइस-टू-अर्निंग्स मल्टीपल 10.9 दर्ज किया गया है, जबकि बुक वैल्यू प्रति शेयर ₹94.1 और वार्षिक रिटर्न ऑन इक्विटी 12.0 प्रतिशत है। पूंजी संरचना के मोर्चे पर, बैलेंस शीट में कुल कर्ज ₹22,458 करोड़ रिपोर्ट किया गया है, जिसके परिणामस्वरूप डेट-टू-इक्विटी रेशियो 1.80 है, जो पावर जनरेशन और डिस्ट्रीब्यूशन यूटिलिटीज में आम मध्यम पूंजी गहनता को दर्शाता है।</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Key Operational Factors to Track Ahead</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>215 MW हरित क्षमता का इंटीग्रेशन यूटिलिटी नेटवर्क के भीतर स्वच्छ ऊर्जा सोर्सिंग की ओर एक संरचनात्मक बदलाव को चिह्नित करता है। विश्लेषक प्रोजेक्ट निष्पादन मील के पत्थर, हरित संपत्तियों के लिए पूंजीगत व्यय आउट-ले और दीर्घकालिक टैरिफ रियलाइजेशन की निगरानी करेंगे। विनियमित वितरण और उत्पादन खंडों में परिचालन निष्पादन के लिए ₹22,458 करोड़ के मौजूदा कर्ज के बोझ को चुकाते हुए नकदी प्रवाह स्थिरता बनाए रखना आवश्यक बना हुआ है।</p>
       <div style="margin: 24px 0;">
-        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">CESC Ltd शेयर से जुड़े मुख्य प्रश्न (FAQs)</div>
+        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">CESC Ltd शेयर से जुड़े मुख्य प्रश्न (FAQs)</div>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What did CESC Ltd report in its latest BSE filing?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>CESC Ltd ने रिपोर्ट किया कि उसकी सहायक कंपनी पूर्वा ग्रीन पावर ने NPCL से 25 साल के लिए 215 MW हरित ऊर्जा सप्लाई अनुबंध हासिल किया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the debt-to-equity ratio and total debt of CESC Ltd?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>CESC Ltd ने ₹22,458 करोड़ का कुल कर्ज और 1.80 का डेट-टू-इक्विटी रेशियो रिपोर्ट किया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: How is CESC Ltd valued compared to its industry peers?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>CESC Ltd 10.9 के स्टॉक P/E पर ट्रेड कर रहा है, जिसकी बुक वैल्यू ₹94.1 और रिटर्न ऑन इक्विटी 12.0 प्रतिशत है।</p></div>
       </div>
     </div>

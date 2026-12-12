@@ -168,7 +168,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -186,6 +186,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -287,7 +330,7 @@
     #mm-post-3e0c5b43-te th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-3e0c5b43-te td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-3e0c5b43-te tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-3e0c5b43-te h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-3e0c5b43-te h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
     #mm-post-3e0c5b43-te p { margin-bottom:14px; }
   </style>
 
@@ -313,12 +356,12 @@
   </nav>
 
   
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">సంక్షిప్తంగా:</strong> నవంబర్ 2026 నుండి భారత్ ఎలక్ట్రానిక్స్ లిమిటెడ్ (BEL) ఎలక్ట్రానిక్ వార్‌ఫేర్, ఏవియానిక్స్, కమ్యూనికేషన్ గేర్ మరియు ట్యాంక్ సబ్-సిస్టమ్స్‌తో కూడిన రూ.755 కోట్ల విలువైన కొత్త దేశీయ రక్షణ కాంట్రాక్టులను దక్కించుకుంది.
     </div>
     
   
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">తెలుసుకోవాల్సిన ముఖ్య వివరాలు</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>భారత్ ఎలక్ట్రానిక్స్ లిమిటెడ్ స్టాక్ ఎక్స్ఛేంజ్ ఫైలింగ్ ద్వారా రూ.755 కోట్ల తాజా ఆర్డర్‌ను దక్కించుకున్నట్లు ప్రకటించింది.</li><li style='margin-bottom:9px; padding-left:4px;'>ఈ కొత్త కాంట్రాక్టులలో ఎలక్ట్రానిక్ వార్‌ఫేర్ సిస్టమ్స్, కమ్యూనికేషన్ గేర్, ఏవియానిక్స్ మరియు ట్యాంక్ సబ్-సిస్టమ్స్ ఉన్నాయి.</li><li style='margin-bottom:9px; padding-left:4px;'>నవంబర్ 2026 నాటి కంపెనీ ప్రకటన తర్వాత ఈ అదనపు ఆర్డర్లు క్రమంగా చేరాయి.</li><li style='margin-bottom:9px; padding-left:4px;'>ఈ కంపెనీ బలమైన రిటర్న్ రేషియోలతో కార్యకలాపాలు నిర్వహిస్తోంది.</li></ul>
     </div>
@@ -364,7 +407,7 @@
     
   
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">BEL ఆర్డర్‌పై తరచుగా అడిగే ప్రశ్నలు (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">BEL ఆర్డర్‌పై తరచుగా అడిగే ప్రశ్నలు (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>ప్ర: BEL దక్కించుకున్న కొత్త ఆర్డర్ ఖచ్చితమైన విలువ ఎంత?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ఎక్స్ఛేంజ్ ఫైలింగ్‌లో వెల్లడించినట్లుగా, భారత్ ఎలక్ట్రానిక్స్ లిమిటెడ్ రూ.755 కోట్ల విలువైన ఆర్డర్లను దక్కించుకుంది.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>ప్ర: BELకి కాంట్రాక్ట్ ఎవరు కేటాయించారు మరియు పనుల పరిధి ఏమిటి?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ఈ దేశీయ రక్షణ ఆర్డర్లను రక్షణ మంత్రిత్వ శాఖ మరియు వివిధ రక్షణ క్లయింట్లు కేటాయించారు. ఇవి ఎలక్ట్రానిక్ వార్‌ఫేర్ సిస్టమ్స్, కమ్యూనికేషన్ గేర్, ఏవియానిక్స్ మరియు ట్యాంక్ సబ్-సిస్టమ్స్‌ను కవర్ చేస్తాయి.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>ప్ర: ఈ ఆర్డర్ అమలు కాలపరిమితి మరియు సంబంధిత పార్టీ స్థితి ఏమిటి?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ఎక్స్ఛేంజ్ ఫైలింగ్ ఖచ్చితమైన పూర్తి గడువును పేర్కొనలేదు. ఈ లావాదేవీ ప్రమోటర్ గ్రూప్ ఆసక్తి లేకుండా నిర్వహించబడింది.</p></div>
     </div>
     

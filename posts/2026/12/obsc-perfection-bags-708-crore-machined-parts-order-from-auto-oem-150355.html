@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-c3504e7b th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-c3504e7b td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-c3504e7b tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-c3504e7b h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-c3504e7b h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -305,12 +348,12 @@
 
   <div id="lang-c3504e7b-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Order Win Summary:</strong> OBSC Perfection Limited has secured a domestic contract worth ₹70.8 crores from an auto components manufacturer for supplying machined parts over a 4.5-year period.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Order Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Company secured a domestic contract valued at ₹70.8 crores from an Indian auto components maker.</li><li style='margin-bottom:9px; padding-left:4px;'>Scope involves manufacturing and supplying precision machined parts over a span of 4.5 years.</li><li style='margin-bottom:9px; padding-left:4px;'>Execution schedule stretches from March 2027 to July 2031, providing long-term revenue visibility.</li><li style='margin-bottom:9px; padding-left:4px;'>Filing confirms the transaction is conducted at arm length with zero promoter interest.</li></ul>
     </div>
@@ -345,7 +388,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Frequently Asked Questions (OBSC Perfection Order)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Frequently Asked Questions (OBSC Perfection Order)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the total value of the order received by OBSC Perfection Limited?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The total contract value is ₹70.8 crores, awarded by a domestic auto components manufacturer.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the scope of work and execution timeline for this contract?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The scope involves the manufacturing and supply of machined parts. Deliveries are scheduled to take place over a period of 4.5 years, running from March 2027 to July 2031.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Is there any related-party involvement in this order?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>No, the company confirmed that the order does not fall under related-party transactions, and promoters have no interest in the client entity.</p></div>
     </div>
     
@@ -353,12 +396,12 @@
 
   <div id="lang-c3504e7b-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ઓર્ડરનો મુખ્ય સારાંશ:</strong> OBSC Perfection Limited ને ઓટો કમ્પોનન્ટ્સ ઉત્પાદક પાસેથી મશીન્ડ પાર્ટ્સના પુરવઠા માટે ₹70.8 કરોડનો ઘરેલુ ઓર્ડર મળ્યો છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં ઓર્ડરની મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>કંપનીએ ભારતીય ઓટો કમ્પોનન્ટ્સ મેકર પાસેથી ₹70.8 કરોડનો ઘરેલુ ઓર્ડર મેળવ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>કામના વ્યાપમાં 4.5 વર્ષના ગાળામાં પ્રિસિઝન મશીન્ડ પાર્ટ્સનું ઉત્પાદન અને પુરવઠો સામેલ છે.</li><li style='margin-bottom:9px; padding-left:4px;'>ઓર્ડર અમલીકરણનો સમયગાળો માર્ચ 2027 થી જુલાઈ 2031 સુધીનો છે, જે લાંબા ગાળાની રેવેન્યુ વિઝિબિલિટી પૂરી પાડે છે.</li><li style='margin-bottom:9px; padding-left:4px;'>રેગ્યુલેટરી ફાઇલિંગ મુજબ આ વ્યવહાર સંપૂર્ણપણે આર્મ્સ લેન્થ ધોરણે થયો છે અને પ્રમોટરનું કોઈ હિત નથી.</li></ul>
     </div>
@@ -393,7 +436,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">OBSC Perfection ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">OBSC Perfection ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: OBSC Perfection Limited ને મળેલા ઓર્ડરનું કુલ મૂલ્ય કેટલું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ઘરેલુ ઓટો કમ્પોનન્ટ્સ ઉત્પાદક દ્વારા આપવામાં આવેલા કુલ કોન્ટ્રાક્ટનું મૂલ્ય ₹70.8 કરોડ છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ કોન્ટ્રાક્ટ માટે કામનો વ્યાપ અને અમલીકરણનો સમયગાળો શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>કામના વ્યાપમાં મશીન્ડ પાર્ટ્સનું ઉત્પાદન અને પુરવઠો સામેલ છે. ડિલિવરી માર્ચ 2027 થી જુલાઈ 2031 સુધીના 4.5 વર્ષના સમયગાળા દરમિયાન નિર્ધારિત છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: શું આ ઓર્ડરમાં કોઈપણ સંબંધિત પક્ષ (related-party) ની સંડોવણી છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ના, કંપનીએ પુષ્ટિ કરી છે કે આ ઓર્ડર સંબંધિત પક્ષના વ્યવહારો હેઠળ આવતો નથી અને ક્લાયન્ટ એન્ટિટીમાં પ્રમોટરોનું કોઈ હિત નથી.</p></div>
     </div>
     
@@ -401,12 +444,12 @@
 
   <div id="lang-c3504e7b-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ऑर्डर का मुख्य सारांश:</strong> OBSC Perfection Limited को एक घरेलू ऑटो कंपोनेंट्स निर्माता से मशीन किए गए पार्ट्स की आपूर्ति के लिए ₹70.8 करोड़ का घरेलू कॉन्ट्रैक्ट मिला है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में ऑर्डर की मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>कंपनी ने भारतीय ऑटो कंपोनेंट्स निर्माता से ₹70.8 करोड़ का घरेलू कॉन्ट्रैक्ट हासिल किया है।</li><li style='margin-bottom:9px; padding-left:4px;'>इसके दायरे में 4.5 साल की अवधि में सटीक मशीन किए गए पार्ट्स का निर्माण और आपूर्ति करना शामिल है।</li><li style='margin-bottom:9px; padding-left:4px;'>एक्जीक्यूशन शेड्यूल मार्च 2027 से जुलाई 2031 तक फैला है, जिससे दीर्घकालिक रेवेन्यू विजिबिलिटी मिलती है।</li><li style='margin-bottom:9px; padding-left:4px;'>फाइलिंग से पुष्टि होती है कि यह ट्रांजैक्शन आर्म्स लेंथ पर है और इसमें प्रमोटर की कोई हिस्सेदारी नहीं है।</li></ul>
     </div>
@@ -441,7 +484,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">OBSC Perfection ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">OBSC Perfection ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: OBSC Perfection Limited को प्राप्त ऑर्डर का कुल मूल्य कितना है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>कुल कॉन्ट्रैक्ट वैल्यू ₹70.8 करोड़ है, जिसे घरेलू ऑटो कंपोनेंट्स निर्माता द्वारा दिया गया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: इस कॉन्ट्रैक्ट के लिए काम का दायरा और एक्जीक्यूशन टाइमलाइन क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>इस दायरे में मशीन किए गए पार्ट्स का निर्माण और आपूर्ति शामिल है। डिलीवरी मार्च 2027 से जुलाई 2031 तक 4.5 साल की अवधि में होने वाली है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: क्या इस ऑर्डर में किसी रिलेटेड-पार्टी की संलिप्तता है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>नहीं, कंपनी ने पुष्टि की है कि यह ऑर्डर रिलेटेड-पार्टी ट्रांजैक्शन के अंतर्गत नहीं आता है, और प्रमोटरों की क्लाइंट एंटिटी में कोई दिलचस्पी नहीं है।</p></div>
     </div>
     

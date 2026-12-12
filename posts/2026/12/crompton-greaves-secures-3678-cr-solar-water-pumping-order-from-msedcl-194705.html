@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-5f82f829 th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-5f82f829 td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-5f82f829 tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-5f82f829 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-5f82f829 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -305,12 +348,12 @@
 
   <div id="lang-5f82f829-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Order Win Summary:</strong> Crompton Greaves Consumer Electricals has secured a domestic contract worth approximately ₹36.78 crore from MSEDCL to deliver 1,710 solar photovoltaic water pumping systems.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Order Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Crompton Greaves wins ₹36.78 crore solar water pump order from MSEDCL.</li><li style='margin-bottom:9px; padding-left:4px;'>Scope involves supply of 1,710 solar photovoltaic water pumping systems.</li><li style='margin-bottom:9px; padding-left:4px;'>Contract is domestic and falls entirely within the ordinary course of business.</li><li style='margin-bottom:9px; padding-left:4px;'>Execution timeline is pegged within 60 days of the Notice to Proceed.</li></ul>
     </div>
@@ -356,7 +399,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Crompton Greaves Order)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Crompton Greaves Order)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the exact order value secured by Crompton Greaves?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Crompton Greaves has secured an order valued at approximately ₹36.78 crores excluding GST from MSEDCL.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Who is the client awarding this contract and what is the project scope?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The contract has been awarded by the Maharashtra State Electricity Distribution Company Limited (MSEDCL) for supplying 1,710 solar photovoltaic water pumping systems.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the execution timeline for this order?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The order is scheduled for execution within 60 days from the date of issue of the Notice to Proceed (NTP) work order.</p></div>
     </div>
     
@@ -364,12 +407,12 @@
 
   <div id="lang-5f82f829-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ઓર્ડરનો મુખ્ય સારાંશ:</strong> Crompton Greaves Consumer Electricals ને MSEDCL તરફથી 1,710 સોલર પંપ પૂરા પાડવા માટે આશરે ₹36.78 કરોડનો સ્થાનિક ઓર્ડર મળ્યો છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં ઓર્ડરની મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Crompton Greaves ને MSEDCL પાસેથી ₹36.78 કરોડનો સોલર વોટર પંપનો ઓર્ડર મળ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>કામના વ્યાપમાં 1,710 સોલર ફોટોવોલ્ટેઇક વોટર પંપ સિસ્ટમ્સનો સપ્લાય કરવાનો સમાવેશ થાય છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ ઓર્ડર સંપૂર્ણપણે સ્થાનિક અને કંપનીના સામાન્ય વેપારિક કામકાજનો જ એક ભાગ છે.</li><li style='margin-bottom:9px; padding-left:4px;'>ઓર્ડર અમલીકરણની સમયમર્યાદા નોટિસ ટુ પ્રોસિડ મળ્યા પછી 60 દિવસની છે.</li></ul>
     </div>
@@ -415,7 +458,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Crompton Greaves ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Crompton Greaves ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Crompton Greaves દ્વારા મેળવવામાં આવેલા ઓર્ડરનું ચોક્કસ મૂલ્ય કેટલું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Crompton Greaves ને MSEDCL પાસેથી જીએસટી વગર આશરે ₹36.78 કરોડની કિંમતનો ઓર્ડર મળ્યો છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ કોન્ટ્રાક્ટ કોણે આપ્યો છે અને પ્રોજેક્ટનો વ્યાપ શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ કોન્ટ્રાક્ટ મહારાષ્ટ્ર સ્ટેટ ઇલેક્ટ્રિસિટી ડિસ્ટ્રિબ્યુશન કંપની લિમિટેડ (MSEDCL) દ્વારા 1,710 સોલર ફોટોવોલ્ટેઇક વોટર પંપ સિસ્ટમ્સના સપ્લાય માટે આપવામાં આવ્યો છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ ઓર્ડર પૂરો કરવાની સમયમર્યાદા શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ ઓર્ડર નોટિસ ટુ પ્રોસિડ (NTP) જારી થયાની તારીખથી 60 દિવસની અંદર પૂરો કરવાનો રહેશે.</p></div>
     </div>
     
@@ -423,12 +466,12 @@
 
   <div id="lang-5f82f829-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ऑर्डर का मुख्य सारांश:</strong> CROMPTON GREAVES CONSUMER ELECTRICALS LIMITED को MSEDCL से लगभग ₹36.78 करोड़ का घरेलू सोलर वॉटर पंप ऑर्डर मिला है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में ऑर्डर की मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Crompton Greaves को MSEDCL से ₹36.78 करोड़ का सोलर वॉटर पंप ऑर्डर मिला है।</li><li style='margin-bottom:9px; padding-left:4px;'>इस कॉन्ट्रैक्ट के तहत 1,710 सोलर फोटोवोल्टिक वॉटर पंपिंग सिस्टम की आपूर्ति की जाएगी।</li><li style='margin-bottom:9px; padding-left:4px;'>यह एक घरेलू ऑर्डर है और कंपनी के सामान्य व्यावसायिक कामकाज का हिस्सा है।</li><li style='margin-bottom:9px; padding-left:4px;'>ऑर्डर पूरा करने की समय सीमा नोटिस टू प्रोसीड (NTP) जारी होने के 60 दिनों के भीतर तय की गई है।</li></ul>
     </div>
@@ -474,7 +517,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Crompton Greaves ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Crompton Greaves ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Crompton Greaves द्वारा प्राप्त किए गए ऑर्डर का सटीक मूल्य कितना है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Crompton Greaves ने MSEDCL से जीएसटी को छोड़कर लगभग ₹36.78 करोड़ का ऑर्डर हासिल किया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: यह कॉन्ट्रैक्ट किस क्लाइंट द्वारा दिया गया है और प्रोजेक्ट का दायरा क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह कॉन्ट्रैक्ट Maharashtra State Electricity Distribution Company Limited (MSEDCL) द्वारा 1,710 सोलर फोटोवोल्टिक वॉटर पंपिंग सिस्टम की आपूर्ति के लिए दिया गया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: इस ऑर्डर को पूरा करने की समय-सीमा क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>इस ऑर्डर को Notice to Proceed (NTP) वर्क ऑर्डर जारी होने की तारीख से 60 दिनों के भीतर पूरा किया जाना है।</p></div>
     </div>
     

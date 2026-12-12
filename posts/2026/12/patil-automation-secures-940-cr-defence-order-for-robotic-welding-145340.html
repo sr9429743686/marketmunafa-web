@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-15b2a504 th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-15b2a504 td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-15b2a504 tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-15b2a504 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-15b2a504 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -304,12 +347,12 @@
 
   <div id="lang-15b2a504-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Key Filing Summary:</strong> Patil Automation Limited secured a ₹9.40 crore defence manufacturing contract through its subsidiary, Mii Robotics, for automated artillery shell welding solutions.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Key Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Subsidiary Mii Robotics bagged a ₹9.40 crore order inclusive of taxes for artillery shell nub welding automation.</li><li style='margin-bottom:9px; padding-left:4px;'>The turnkey automation project is scheduled to be completed and executed by March 2027.</li><li style='margin-bottom:9px; padding-left:4px;'>The group has already delivered five robotic artillery shell nub welding lines to engineering and defence clients.</li><li style='margin-bottom:9px; padding-left:4px;'>Promoter and Managing Director Manoj Patil noted that the win highlights growing confidence in the company's robotic welding capabilities.</li></ul>
     </div>
@@ -367,12 +410,12 @@
 
   <div id="lang-15b2a504-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ફાઈલિંગનો મુખ્ય સારાંશ:</strong> Patil Automation Limited ની સબસીડિયરી Mii Robotics ને આર્ટિલરી શેલ વેલ્ડિંગ સોલ્યુશન્સ માટે ₹9.40 કરોડનો ડિફેન્સ મેન્યુફેક્ચરિંગ કોન્ટ્રાક્ટ મળ્યો છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>સબસીડિયરી Mii Robotics ને આર્ટિલરી શેલ નબ વેલ્ડિંગ ઓટોમેશન માટે ટેક્સ સહિત ₹9.40 કરોડનો ઓર્ડર મળ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ ટર્નકી ઓટોમેશન પ્રોજેક્ટ માર્ચ 2027 સુધીમાં પૂરો કરીને અમલમાં મૂકવાનું આયોજન છે.</li><li style='margin-bottom:9px; padding-left:4px;'>ગ્રુપે અગાઉ એન્જિનિયરિંગ અને ડિફેન્સ ક્લાયન્ટ્સને પાંચ રોબોટિક આર્ટિલરી શેલ નબ વેલ્ડિંગ લાઇન સફળતાપૂર્વક સપ્લાય કરી છે.</li><li style='margin-bottom:9px; padding-left:4px;'>પ્રોમોટર અને મેનેજિંગ ડિરેક્ટર મનોજ પાટીલે જણાવ્યું કે આ ઓર્ડર કંપનીની રોબોટિક વેલ્ડિંગ ક્ષમતાઓમાં વધતો વિશ્વાસ દર્શાવે છે.</li></ul>
     </div>
@@ -435,12 +478,12 @@
 
   <div id="lang-15b2a504-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">फाइलिंग का मुख्य सारांश:</strong> Patil Automation Limited की सहायक कंपनी Mii Robotics को रक्षा क्षेत्र से आर्टिलरी शेल वेल्डिंग सॉल्यूशंस के लिए ₹9.40 करोड़ का अनुबंध मिला है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>सहायक कंपनी Mii Robotics ने टैक्स सहित ₹9.40 करोड़ का आर्टिलरी शेल नब वेल्डिंग ऑटोमेशन ऑर्डर हासिल किया है।</li><li style='margin-bottom:9px; padding-left:4px;'>इस टर्नकी ऑटोमेशन प्रोजेक्ट को मार्च 2027 तक पूरा और निष्पादित किया जाना है।</li><li style='margin-bottom:9px; padding-left:4px;'>समूह पहले ही इंजीनियरिंग और रक्षा ग्राहकों को पांच रोबोटिक आर्टिलरी शेल नब वेल्डिंग लाइनें दे चुका है।</li><li style='margin-bottom:9px; padding-left:4px;'>प्रमोटर और प्रबंध निदेशक मनोज पाटिल ने कहा कि यह जीत कंपनी की रोबोटिक वेल्डिंग क्षमताओं में बढ़ते भरोसे को दर्शाती है।</li></ul>
     </div>

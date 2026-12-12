@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-fe100d7c th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-fe100d7c td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-fe100d7c tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-fe100d7c h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-fe100d7c h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -304,12 +347,12 @@
 
   <div id="lang-fe100d7c-en" class="mm-lang-pane" data-lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Key Filing Summary:</strong> Info Edge has formally updated its key managerial personnel authorizations for stock exchange disclosures and reconstituted multiple board committees effective December 3, 2026.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Key Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Board approves revised authorizations for determining materiality and making exchange disclosures under Regulation 30(5).</li><li style='margin-bottom:9px; padding-left:4px;'>Himanshu Agarwal appointed to the Stakeholders' Relationship Committee following Hitesh Oberoi's cessation.</li><li style='margin-bottom:9px; padding-left:4px;'>Naresh Chand Gupta inducted into the Risk Management Committee as part of the board-level restructuring.</li><li style='margin-bottom:9px; padding-left:4px;'>Changes come into effect starting December 3, 2026, following the conclusion of the board meeting.</li></ul>
     </div>
@@ -370,31 +413,31 @@
 
   <div id="lang-fe100d7c-gu" class="mm-lang-pane" data-lang="gu" style="display:none;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ફાઈલિંગનો મુખ્ય સારાંશ:</strong> Info Edge એ 3 ડિસેમ્બર, 2026થી લાગુ થાય તે રીતે સ્ટોક એક્સચેન્જ ડિસ્ક્લોઝર્સ માટે મુખ્ય મેનેજમેન્ટ કર્મચારીઓની સત્તાવાર મંજૂરીઓ અને બોર્ડ કમિટીઓમાં ફેરફાર કર્યા છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>બોર્ડે રેગ્યુલેશન 30(5) હેઠળ મટિરિયાલિટી નક્કી કરવા અને એક્સચેન્જ ડિસ્ક્લોઝર્સ કરવા માટેની સંશોધિત સત્તાવાર મંજૂરીઓને મંજૂરી આપી છે.</li><li style='margin-bottom:9px; padding-left:4px;'>હિતેશ ઓબેરોયના રાજીનામા બાદ સ્ટેકહોલ્ડર્સ રિલેશન્સ કમિટીમાં હિમાંશુ અગ્રવાલની નિમણૂક કરવામાં આવી છે.</li><li style='margin-bottom:9px; padding-left:4px;'>બોર્ડ સ્તરના પુનર્ગઠનના ભાગરૂપે નરેશ ચંદ્ર ગુપ્તાને રિસ્ક મેનેજમેન્ટ કમિટીમાં સામેલ કરવામાં આવ્યા છે.</li><li style='margin-bottom:9px; padding-left:4px;'>બોર્ડ મીટિંગની સમાપ્તિ બાદ આ તમામ ફેરફારો 3 ડિસેમ્બર, 2026થી અમલમાં આવ્યા છે.</li></ul>
     </div>
     
     <p>₹77,833 કરોડનું લાર્જ-કેપ માર્કેટ કેપિટલાઇઝેશન ધરાવતી અગ્રણી ભારતીય ઇન્ટરનેટ કંપની Info Edge (India) Ltd એ તેના કોર્પોરેટ ગવર્નન્સ ફ્રેમવર્ક, મુખ્ય મેનેજમેન્ટ કર્મચારીઓની સત્તાઓ અને બોર્ડ કમિટીની રચનામાં મોટા ફેરફારોની સત્તાવાર જાહેરાત કરી છે. 2 ડિસેમ્બર, 2026ના રોજ સ્ટોક એક્સચેન્જમાં દાખલ કરવામાં આવેલા આ ડિસ્ક્લોઝર્સ, બિઝનેસ કલાકોના અંતે શ્રી હિતેશ ઓબેરોય દ્વારા તેમની એક્ઝિક્યુટિવ ભૂમિકાઓમાંથી ખસી જવાના પગલે આવ્યા છે.</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">સંશોધિત મટિરિયાલિટી ડિસ્ક્લોઝર્સ અને KMP સત્તાઓ</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">સંશોધિત મટિરિયાલિટી ડિસ્ક્લોઝર્સ અને KMP સત્તાઓ</div>
 
 <p>સિક્યોરિટીઝ એન્ડ એક્સચેન્જ બોર્ડ ઓફ ઇન્ડિયા (લિસ્ટીંગ ઓબ્લિગેશન્સ એન્ડ ડિસ્ક્લોઝર રિક્વાઇરમેન્ટ્સ) રેગ્યુલેશન્સ, 2015ના રેગ્યુલેશન 30 અનુસાર, શ્રી હિતેશ ઓબેરોયના કી મેનેજમેન્ટ પર્સનલ તરીકેના હોદ્દા પરથી હટવાથી ઊભી થયેલી ખાલી જગ્યાઓને પૂરવા માટે બોર્ડ ઓફ ડિરેક્ટર્સની બેઠક મળી હતી. કંપનીએ કોર્પોરેટ ઇવેન્ટ્સની મટિરિયાલિટી નક્કી કરવા અને નેશનલ સ્ટોક એક્સચેન્જ ઓફ ઇન્ડિયા લિમિટેડ તથા BSE લિમિટેડને જરૂરી માહિતી મોકલવા માટેના તેના નિર્ધારિત માળખામાં સુધારો કર્યો છે.</p>
 
 <p>3 ડિસેમ્બર, 2026થી અમલમાં આવેલ, રેગ્યુલેટરી ડિસ્ક્લોઝર્સનું સંચાલન કરવાની જવાબદારી અને સત્તા મુખ્ય અધિકારીઓની નવી રચાયેલી ટીમ પાસે રહેશે. આ ટીમમાં એક્ઝિક્યુટિવ વાઇસ-ચેરમેન, મેનેજિંગ ડિરેક્ટર અને ગ્રુપ ચીફ એક્ઝિક્યુટિવ ઓફિસર શ્રી સંજીવ બિખચંદાની; હોલ-ટાઇમ ડિરેક્ટર અને ચીફ ફાઇનાન્શિયલ ઓફિસર શ્રી હિમાંશુ અગ્રવાલ; અને કંપની સેક્રેટરી તથા કોમ્પ્લાયન્સ ઓફિસર સુશ્રી જયા ભાટિયાનો સમાવેશ થાય છે. આ નિયુક્ત અધિકારીઓ હવે પછી તમામ એક્સચેન્જ સંચાર અને કોમ્પ્લાયન્સ ફાઇલિંગ પર નજર રાખશે.</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">બોર્ડ કમિટીઓનું પુનર્ગઠન અને પેનલમાં ફેરફાર</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">બોર્ડ કમિટીઓનું પુનર્ગઠન અને પેનલમાં ફેરફાર</div>
 
 <p>વહીવટી અપડેટ્સની સાથે-સાથે, Info Edge એ કેટલીક મુખ્ય બોર્ડ-સ્તરની કમિટીઓનું વ્યાપક પુનર્ગઠન કર્યું છે. શ્રી ઓબેરોયના બહાર જવાથી તેમણે સ્ટેકહોલ્ડર્સ રિલેશન્સ કમિટી અને રિસ્ક મેનેજમેન્ટ કમિટીમાંથી વિદાય લેવી પડી છે, જો કે તેઓ કોર્પોરેટ સોશિયલ રિસ્પોન્સિબિલિટી કમિટી સાથે જોડાયેલા રહેશે. નોમિનેશન એન્ડ રેમ્યુનરેશન કમિટીની ભલામણો પર કાર્યવાહી કરતા, બોર્ડે ઓપરેશનલ મજબૂતાઈ અને કોર્પોરેટ ગવર્નન્સ ધોરણો જાળવી રાખવા માટે નવા ચહેરાઓની નિમણૂક કરી છે.</p>
 
 <p>સ્ટેકહોલ્ડર્સ રિલેશન્સ કમિટીમાં હવે સભ્ય તરીકે શ્રી હિમાંશુ અગ્રવાલનો સમાવેશ થાય છે, જેઓ સ્વતંત્ર ડિરેક્ટર અને ચેરપર્સન સુશ્રી ગીતા માથુર તથા બિન-કાર્યકારી ડિરેક્ટર શ્રી કપિલ કપૂર સાથે જોડાશે. દરમિયાન, રિસ્ક મેનેજમેન્ટ કમિટીએ સ્વતંત્ર ડિરેક્ટર શ્રી નરેશ ચંદ્ર ગુપ્તાને સામેલ કરીને પોતાની તાકાત વધારી છે. સંશોધિત પેનલમાં સુશ્રી ગીતા માથુર ચેરપર્સન તરીકે છે, જ્યારે શ્રી સંજીવ બિખચંદાની, શ્રી હિમાંશુ અગ્રવાલ અને શ્રી નરેશ ચંદ્ર ગુપ્તા સભ્યો તરીકે સામેલ છે.</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">ઓપરેશનલ સમયરેખા અને રેગ્યુલેટરી કોમ્પ્લાયન્સ</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">ઓપરેશનલ સમયરેખા અને રેગ્યુલેટરી કોમ્પ્લાયન્સ</div>
 
 <p>બોર્ડની બેઠક બુધવારે સવારે 8:30 વાગ્યે મળી હતી અને માત્ર ચૌદ મિનિટમાં એટલે કે સવારે 8:44 વાગ્યે અસરકારક રીતે પૂર્ણ થઈ હતી. આ વહીવટી ફેરફારોની ઝડપી પ્રક્રિયા Info Edge ની સરળ કોર્પોરેટ સંક્રમણ અને પારદર્શક હિસ્સેદારી સંચાર પ્રત્યેની પ્રતિબદ્ધતાને રેખાંકિત કરે છે. તમામ અપડેટ કરેલી સંપર્ક વિગતો અને કમિટીની યાદીઓ કંપનીના સત્તાવાર પોર્ટલ પર અપલોડ કરવામાં આવી છે અને બોર્યોસને સબમિટ કરવામાં આવી છે.</p>
 
@@ -431,7 +474,7 @@
 
 <p>બજાર વિશ્લેષકો નોંધે છે કે આ રચનાત્મક આંતરિક ગોઠવણો Naukri.com, Jeevansathi, અને 99acres જેવા મુખ્ય ભારતીય વેબ પોર્ટલ પાછળની પેરેન્ટ કંપની માટે વ્યવસાયની અવિરત નિયમનકારી અહેવાલ સુનિશ્ચિત કરે છે.</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
 
 <p><strong>1. Info Edge માં બોર્ડ કમિટીઓ અને KMP માં ફેરફારો ક્યારે અમલમાં આવ્યા?</strong><br>
 આ ફેરફારો 3 ડિસેમ્બર, 2026થી અમલમાં આવ્યા છે.</p>
@@ -445,31 +488,31 @@
 
   <div id="lang-fe100d7c-hi" class="mm-lang-pane" data-lang="hi" style="display:none;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">फाइलिंग का मुख्य सारांश:</strong> Info Edge ने 3 दिसंबर, 2026 से प्रभावी अपने स्टॉक एक्सचेंज डिस्क्लोजर और बोर्ड कमेटियों में बड़े बदलाव किए हैं।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>बोर्ड ने रेगुलेशन 30(5) के तहत मटेरियल घटनाओं तय करने और एक्सचेंज डिस्क्लोजर के लिए संशोधित अधिकृत अधिकारियों को मंजूरी दी।</li><li style='margin-bottom:9px; padding-left:4px;'>हितेश ओबेरोय के हटने के बाद हिमांशु अग्रवाल को स्टेकहोल्डर्स रिलेशनशिप कमेटी में शामिल किया गया है।</li><li style='margin-bottom:9px; padding-left:4px;'>बोर्ड स्तर पर हुए इस पुनर्गठन के तहत नरेश चंद गुप्ता को रिस्क मैनेजमेंट कमेटी में जगह दी गई है।</li><li style='margin-bottom:9px; padding-left:4px;'>बोर्ड मीटिंग समाप्त होने के बाद ये सभी बदलाव 3 दिसंबर, 2026 से लागू हो गए हैं।</li></ul>
     </div>
     
     <p>₹77,833 करोड़ के बड़े मार्केट कैप वाली प्रमुख भारतीय इंटरनेट कंपनी Info Edge (India) Ltd ने अपने कॉर्पोरेट गवर्नेंस ढांचे, प्रमुख प्रबंधकीय कर्मियों (KMP) के अधिकारों और बोर्ड कमेटियों के गठन में बड़े बदलावों की आधिकारिक घोषणा की है। स्टॉक एक्सचेंजों को 2 दिसंबर, 2026 को दी गई नवीनतम जानकारी के अनुसार, यह कदम श्री हितेश ओबेरोय द्वारा अपने कार्यकारी पदों से इस्तीफा देने के बाद उठाया गया है।</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">संशोधित मटेरियल डिस्क्लोजर और KMP अधिकार</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">संशोधित मटेरियल डिस्क्लोजर और KMP अधिकार</div>
 
 <p>भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) के लिस्टिंग ऑब्लिगेशंस एंड डिस्क्लोजर रिक्वायरमेंट्स रेगुलेशन, 2015 के रेगुलेशन 30 के तहत, श्री हितेश ओबेरोय के हटने से खाली हुए प्रशासनिक पदों को भरने के लिए बोर्ड ऑफ डायरेक्टर्स की बैठक हुई। कंपनी ने कॉर्पोरेट घटनाओं की मटेरियलटी तय करने और नेशनल स्टॉक एक्सचेंज ऑफ India Limited तथा BSE Limited को आवश्यक सूचनाएं भेजने के लिए अपने तय ढांचे को संशोधित किया है।</p>
 
 <p>3 दिसंबर, 2026 से प्रभावी, विनियामक खुलासों के प्रबंधन की जिम्मेदारी और अधिकार प्रमुख अधिकारियों की एक नई गठित टीम को सौंपे गए हैं। इस टीम में कार्यकारी उपाध्यक्ष, प्रबंध निदेशक और समूह मुख्य कार्यकारी अधिकारी श्री संजीव बिखचंदानी; पूर्णकालिक निदेशक और मुख्य वित्तीय अधिकारी श्री हिमांशु अग्रवाल; तथा कंपनी सचिव और अनुपालन अधिकारी सुश्री जया भाटिया शामिल हैं। ये अधिकृत अधिकारी आगे से सभी एक्सचेंज कम्युनिकेशंस और अनुपालन फाइलिंग की देखरेख करेंगे।</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">बोर्ड कमेटियों का पुनर्गठन और पैनल में बदलाव</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">बोर्ड कमेटियों का पुनर्गठन और पैनल में बदलाव</div>
 
 <p>प्रशासनिक अपडेट के साथ-साथ, Info Edge ने कई प्रमुख बोर्ड-स्तरीय कमेटियों का व्यापक पुनर्गठन भी किया है। श्री ओबेरोय के बाहर निकलने के कारण उन्हें स्टेकहोल्डर्स रिलेशनशिप कमेटी और रिस्क मैनेजमेंट कमेटी से हटना पड़ा, हालांकि वे कॉर्पोरेट सोशल रिस्पॉन्सिबिलिटी कमेटी से जुड़े रहेंगे। नॉमिनेशन एंड रेमुनरेशन कमेटी की सिफारिशों पर कार्रवाई करते हुए, बोर्ड ने संचालन की मजबूती और कॉर्पोरेट गवर्नेंस मानकों को बनाए रखने के लिए नए चेहरों को नियुक्त किया है।</p>
 
 <p>स्टेकहोल्डर्स रिलेशनशिप कमेटी में अब श्री हिमांशु अग्रवाल को सदस्य के रूप में शामिल किया गया है, जो स्वतंत्र निदेशक और चेयरपर्सन सुश्री गीता माथुर तथा गैर-कार्यकारी निदेशक श्री कपिल कपूर के साथ जुड़ गए हैं। इस बीच, रिस्क मैनेजमेंट कमेटी ने स्वतंत्र निदेशक श्री नरेश चंद गुप्ता को शामिल करके अपनी ताकत बढ़ाई है। संशोधित पैनल में सुश्री गीता माथुर चेयरपर्सन के रूप में हैं, साथ ही श्री संजीव बिखचंदानी, श्री हिमांशु अग्रवाल और श्री नरेश चंद गुप्ता सदस्य के रूप में शामिल हैं।</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">संचालन समयसीमा और विनियामक अनुपालन</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">संचालन समयसीमा और विनियामक अनुपालन</div>
 
 <p>बुधवार की सुबह 8:30 बजे बोर्ड की बैठक बुलाई गई और यह चौदह मिनट के भीतर सुबह 8:44 बजे कुशलतापूर्वक समाप्त हो गई। इन प्रशासनिक बदलावों को तुरंत पूरा करना सहज कॉर्पोरेट बदलावों और पारदर्शी शेयरधारक संचार के प्रति Info Edge की प्रतिबद्धता को रेखांकित करता है। सभी अपडेटेड संपर्क विवरण और कमेटी सूचियां कंपनी के आधिकारिक पोर्टल पर अपलोड कर दी गई हैं और एक्सचेंजों को भी सौंप दी गई हैं।</p>
 
@@ -506,7 +549,7 @@
 
 <p>मार्केट एनालिस्ट्स का कहना है कि ये संरचित आंतरिक बदलाव Naukri.com, Jeevansathi और 99acres जैसे प्रमुख भारतीय वेब पोर्टल्स की मूल कंपनी के लिए व्यावसायिक निरंतरता और निर्बाध विनियामक रिपोर्टिंग सुनिश्चित करते हैं।</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">अक्सर पूछे जाने वाले सवाल (FAQs)</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">अक्सर पूछे जाने वाले सवाल (FAQs)</div>
 
 <p><strong>Q1: Info Edge में KMP डिस्क्लोजर और बोर्ड कमेटियों में बदलाव कब से प्रभावी हुए हैं?</strong><br>
 Ans: ये सभी बदलाव 3 दिसंबर, 2026 से प्रभावी हो गए हैं.</p>

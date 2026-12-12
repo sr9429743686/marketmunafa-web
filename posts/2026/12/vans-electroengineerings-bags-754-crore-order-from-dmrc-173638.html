@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-eb9271f8 th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-eb9271f8 td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-eb9271f8 tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-eb9271f8 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-eb9271f8 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -305,12 +348,12 @@
 
   <div id="lang-eb9271f8-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Order Win Summary:</strong> Vans Electroengineerings has secured a domestic contract worth Rs 7,54,52,740 from Delhi Metro Rail Corporation Limited for testing and supply of 25KV Vacuum Circuit Breakers and Vacuum Interrupters.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Order Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Vans Electroengineerings Limited announced a domestic order win under Regulation 30 of SEBI LODR regulations.</li><li style='margin-bottom:9px; padding-left:4px;'>The contract size stands at Rs 7,54,52,740, inclusive of all duties and taxes.</li><li style='margin-bottom:9px; padding-left:4px;'>The awarding entity is the Delhi Metro Rail Corporation Limited (DMRC).</li><li style='margin-bottom:9px; padding-left:4px;'>The project entails testing and supply of single pole 25KV vacuum circuit breakers and single pole vacuum interrupters.</li></ul>
     </div>
@@ -356,7 +399,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Vans Electro Order)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Vans Electro Order)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the exact financial value of the order received by Vans Electroengineerings?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The total order value is Rs 7,54,52,740, which is inclusive of all duties and taxes.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Who is the client awarding the contract and what is the scope of work?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The contract has been awarded by the Delhi Metro Rail Corporation Limited (DMRC) for the testing and supply of 25KV Single Pole Vacuum Circuit Breakers and Single Pole Vacuum Interrupters.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the execution timeframe and is it a related-party transaction?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The order is scheduled to be executed within 120 days. The company has clarified that it is a domestic order with no promoter interest, conducted on an arm&#x27;s length basis.</p></div>
     </div>
     
@@ -364,12 +407,12 @@
 
   <div id="lang-eb9271f8-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ઓર્ડરનો મુખ્ય સારાંશ:</strong> Vans Electroengineerings Limited ને Delhi Metro Rail Corporation Limited તરફથી ₹7,54,52,740 નો નવો ડોમેસ્ટિક ઓર્ડર મળ્યો છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં ઓર્ડરની મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Vans Electroengineerings Limited એ SEBI ના નિયમો હેઠળ નવા ઓર્ડરની સત્તાવાર જાહેરાત કરી છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ કોન્ટ્રાક્ટનું કદ તમામ ટેક્સ અને ડ્યુટી સહિત ₹7,54,52,740 છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ ઓર્ડર આપનાર મુખ્ય સંસ્થા Delhi Metro Rail Corporation Limited (DMRC) છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ પ્રોજેક્ટ હેઠળ 25KV વેક્યુમ સર્કિટ બ્રેકર અને વેક્યુમ ઇન્ટરપ્ટરનું ટેસ્ટિંગ અને સપ્લાય કરવાનું રહેશે.</li></ul>
     </div>
@@ -415,7 +458,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Vans Electro ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Vans Electro ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Vans Electroengineerings ને મળેલા ઓર્ડરનું ચોક્કસ નાણાકીય મૂલ્ય કેટલું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ઓર્ડરનું કુલ મૂલ્ય ₹7,54,52,740 છે, જેમાં તમામ ટેક્સ અને ડ્યુટીનો સમાવેશ થાય છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ કોન્ટ્રાક્ટ કઈ સંસ્થાએ આપ્યો છે અને તેમાં કામનો વ્યાપ શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ કોન્ટ્રાક્ટ Delhi Metro Rail Corporation Limited (DMRC) દ્વારા 25KV સિંગલ પોલ વેક્યુમ સર્કિટ બ્રેકર્સ અને વેક્યુમ ઇન્ટરપ્ટર્સના ટેસ્ટિંગ અને સપ્લાય માટે આપવામાં આવ્યો છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: ઓર્ડર પૂરો કરવાનો સમયગાળો શું છે અને શું આ કોઈ સંબંધિત પક્ષનો વ્યવહાર છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ ઓર્ડર 120 દિવસની અંદર પૂરો કરવાનો રહેશે. કંપનીએ સ્પષ્ટતા કરી છે કે આ એક ડોમેસ્ટિક ઓર્ડર છે જેમાં પ્રમોટરનું કોઈ હિત નથી અને તે સંપૂર્ણપણે આર્મ્સ લેન્થ ધોરણે કરવામાં આવ્યો છે.</p></div>
     </div>
     
@@ -423,12 +466,12 @@
 
   <div id="lang-eb9271f8-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ऑर्डर का मुख्य सारांश:</strong> Vans Electroengineerings Limited को दिल्ली मेट्रो रेल कॉर्पोरेशन लिमिटेड (DMRC) से 25KV वैक्यूम सर्किट ब्रेकर और वैक्यूम इंटरप्रटर की टेस्टिंग और सप्लाई के लिए ₹7,54,52,740 का घरेलू ऑर्डर मिला है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में ऑर्डर की मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Vans Electroengineerings Limited ने सेबी (SEBI) नियमों के तहत एक नया घरेलू ऑर्डर मिलने की जानकारी दी है।</li><li style='margin-bottom:9px; padding-left:4px;'>सभी शुल्कों और करों सहित इस कॉन्ट्रैक्ट का कुल आकार ₹7,54,52,740 है।</li><li style='margin-bottom:9px; padding-left:4px;'>यह ऑर्डर दिल्ली मेट्रो रेल कॉर्पोरेशन लिमिटेड (DMRC) द्वारा प्रदान किया गया है।</li><li style='margin-bottom:9px; padding-left:4px;'>प्रोजेक्ट के तहत सिंगल पोल 25KV वैक्यूम सर्किट ब्रेकर्स और सिंगल पोल वैक्यूम इंटरप्रटर्स की टेस्टिंग और सप्लाई की जानी है।</li></ul>
     </div>
@@ -474,7 +517,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Vans Electro ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Vans Electro ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Vans Electroengineerings को मिले ऑर्डर का सटीक वित्तीय मूल्य क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>कुल ऑर्डर का मूल्य ₹7,54,52,740 है, जिसमें सभी शुल्क और कर शामिल हैं।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: कॉन्ट्रैक्ट देने वाला ग्राहक कौन है और काम का दायरा क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह कॉन्ट्रैक्ट दिल्ली मेट्रो रेल कॉर्पोरेशन लिमिटेड (DMRC) द्वारा 25KV सिंगल पोल वैक्यूम सर्किट ब्रेकर्स और सिंगल पोल वैक्यूम इंटरप्रटर्स की टेस्टिंग और सप्लाई के लिए दिया गया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: काम पूरा करने की समय सीमा क्या है और क्या यह संबंधित पक्ष का लेनदेन है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>इस ऑर्डर को 120 दिनों के भीतर पूरा किया जाना है। कंपनी ने स्पष्ट किया है कि यह एक घरेलू ऑर्डर है जिसमें प्रमोटर की कोई हिस्सेदारी नहीं है और इसे आर्म्स-लेंथ के आधार पर किया गया है।</p></div>
     </div>
     

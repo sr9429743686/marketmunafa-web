@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-637fcf20 th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-637fcf20 td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-637fcf20 tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-637fcf20 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-637fcf20 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -304,12 +347,12 @@
 
   <div id="lang-637fcf20-en" class="mm-lang-pane" data-lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Key Filing Summary:</strong> Puravankara Limited's acquisition of a 3.68-acre land parcel in Hebbal strengthens its ongoing commercial real estate development footprint.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Key Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Puravankara acquired a 3.68-acre land parcel in Bengaluru's Hebbal locality.</li><li style='margin-bottom:9px; padding-left:4px;'>Total development area including landowner share spans roughly 4.32 acres with 0.94 msft leasable space.</li><li style='margin-bottom:9px; padding-left:4px;'>The acquisition increases the company's ongoing commercial development portfolio to 3.17 msft.</li><li style='margin-bottom:9px; padding-left:4px;'>The move aligns with the firm's FY27 strategy encompassing multiple strategic land and property acquisitions.</li></ul>
     </div>
@@ -319,12 +362,12 @@
 
   <div id="lang-637fcf20-gu" class="mm-lang-pane" data-lang="gu" style="display:none;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ફાઈલિંગનો મુખ્ય સારાંશ:</strong> Puravankara Limited દ્વારા હેબ્બાલમાં 3.68 એકર જમીનનું અધિગ્રહણ કરવાથી કંપનીના ચાલુ કોમર્શિયલ રિયલ એસ્ટેટ વિકાસના પગલાં વધુ મજબૂત બન્યા છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Puravankara દ્વારા બેંગલુરુના મુખ્ય હેબ્બાલ વિસ્તારમાં 3.68 એકર જમીનનો ટુકડો ખરીદવામાં આવ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>જમીનમાલિકના હિસ્સા સહિત કુલ વિકાસ વિસ્તાર અંદાજે 4.32 એકર છે અને તેમાં 0.94 msft ભાડે આપી શકાય તેવી જગ્યા મળશે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ અધિગ્રહણથી કંપનીનો ચાલુ કોમર્શિયલ ડેવલપમેન્ટ પોર્ટફોલિયો વધીને 3.17 msft થઈ ગયો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ પગલું કંપનીની FY27 ની વ્યૂહરચના સાથે સુસંગત છે જેમાં અનેક વ્યૂહાત્મક જમીન અને પ્રોપર્ટી હસ્તગત કરવાનો સમાવેશ થાય છે.</li></ul>
     </div>
@@ -334,12 +377,12 @@
 
   <div id="lang-637fcf20-hi" class="mm-lang-pane" data-lang="hi" style="display:none;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">फाइलिंग का मुख्य सारांश:</strong> Puravankara Limited द्वारा हेब्बाल में 3.68 एकड़ जमीन का अधिग्रहण कंपनी के कमर्शियल रियल एस्टेट पोर्टफोलियो को मजबूत करता है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Puravankara ने बेंगलुरु के प्रमुख हेब्बाल इलाके में 3.68 एकड़ जमीन का अधिग्रहण किया है।</li><li style='margin-bottom:9px; padding-left:4px;'>landowner के हिस्से को मिलाकर कुल विकास क्षेत्र लगभग 4.32 एकड़ है, जिसमें 0.94 msft लीसेबल स्पेस मिलेगा।</li><li style='margin-bottom:9px; padding-left:4px;'>इस अधिग्रहण से कंपनी का चालू कमर्शियल विकास पोर्टफोलियो बढ़कर 3.17 msft हो गया है।</li><li style='margin-bottom:9px; padding-left:4px;'>यह कदम वित्त वर्ष FY27 की कई रणनीतिक भूमि अधिग्रहण योजनाओं के अनुरूप है।</li></ul>
     </div>

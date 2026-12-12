@@ -168,7 +168,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -186,6 +186,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -297,7 +340,7 @@
         <strong>முக்கிய சுருக்கம்:</strong> ESDS Software Solution Ltd நிறுவனம் செப்டம்பர் 2026 முடிந்த காலாண்டில் ₹31 கோடி நிகர லாபத்தை ஈட்டியுள்ளது. கடந்த ஆண்டு இதே காலாண்டில் நிறுவனம் ₹22 கோடி லாபம் ஈட்டியிருந்த நிலையில், தற்போது லாபம் 40.9 சதவீதம் அதிகரித்துள்ளது. கிளவுட் மற்றும் தரவு மைய சேவைகளை வழங்கி வரும் இந்நிறுவனத்தின் செயல்பாட்டு வருவாய் ₹138 கோடியாக பதிவாகியுள்ளது.
       </p>
 
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <h2 style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">முதலீட்டாளர்களுக்கான முக்கிய அம்சங்கள்</h2>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>செப்டம்பர் 2026 காலாண்டின் செயல்பாட்டு வருவாய் ₹138 கோடியாக உயர்ந்துள்ளது.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>இயக்க லாபம் ₹58 கோடியாக மேம்பட்டுள்ளது.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>நிறுவனத்தின் மொத்த கடன் ₹113 கோடியாகவும், கடன்-பங்கு விகிதம் 0.09 ஆகவும் உள்ளது.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>இந்நிறுவனத்தின் பங்கு விலை விகிதம் (P/E) 98.0 ஆகவும், புத்தக மதிப்பு ₹110 ஆகவும் உள்ளது.</li></ul>
       </div>
@@ -309,12 +352,12 @@
 
       
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px; margin-bottom: 24px; box-sizing: border-box;">
-      <h2 style="margin: 0 0 8px 0; font-size: 18px; color: #0f172a; border-left:4px solid #0f766e; padding-left:10px;">ESDS Software Q2 FY27 அதிகாரப்பூர்வ BSE நிதி முடிவுகள் (Consolidated)</h2>
+      <h2 style="margin: 0 0 8px 0; font-size: 18px; color: #0f172a; border-left:4px solid #b91c1c; padding-left:10px;">ESDS Software Q2 FY27 அதிகாரப்பூர்வ BSE நிதி முடிவுகள் (Consolidated)</h2>
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; color: #64748b; font-size: 12.5px; margin-bottom: 10px;">
         <span>December 08, 2026 | பங்கு விலை: <strong style="color:#0f172a;">₹1,079</strong></span>
         <span>மதிப்பு ₹ கோடியில்</span>
       </div>
-      <table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12.5px; text-align: right;">
+      <div class="mm-table-wrap"><table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12.5px; text-align: right;">
         <thead>
           <tr style="border-top: 1px solid #cbd5e1; border-bottom: 1px solid #cbd5e1; color: #0f172a; font-weight: 700; background: #f8fafc;">
             <th style="text-align: left; padding: 8px 4px; width: 28%;">விவரம்</th>
@@ -343,7 +386,7 @@
             <td style="padding: 9px 4px; font-weight: 700; color: #0f766e;">+40.9%</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
 
     <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; margin-bottom: 22px; text-align: center;">
@@ -358,7 +401,7 @@
       
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 16px; margin-bottom: 24px; box-sizing: border-box;">
       <h2 style="margin: 0 0 12px 0; font-size: 18px; color: #0f172a; border-left:4px solid #1d4ed8; padding-left:10px;">ESDS Software மதிப்பீட்டு விகிதங்கள் &amp; 52-வார நிலை</h2>
-      <table style="width: 100%; border-collapse: collapse; font-size: 13px;">
+      <div class="mm-table-wrap"><table style="width: 100%; border-collapse: collapse; font-size: 13px;">
         <tbody>
           <tr style="border-bottom: 1px solid #e2e8f0;">
             <td style="padding: 8px 5px; color: #64748b;">பங்கு விலை</td><td style="padding: 8px 5px; text-align: right; font-weight: 700; color: #0f172a;">₹1,079</td>
@@ -385,7 +428,7 @@
             <td style="padding: 8px 5px; color: #64748b; border-left: 1px solid #e2e8f0;">டிவிடெண்ட் / FV</td><td style="padding: 8px 5px; text-align: right; font-weight: 600; color: #0f172a;">N/A (₹1.00)</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
       <p style="margin: 11px 0 0 0; font-size: 14px; color: #334155; line-height:1.65;"><strong>அடிப்படைக் குறிப்பு:</strong> இந்நிறுவனத்தின் பங்கு தற்போது ₹1,079-ல் வர்த்தகமாகிறது. இது அதன் 52 வார உச்சமான ₹1,864-ஐ விட 42.1 சதவீதம் சரிவிலும், குறைந்தபட்ச விலையான ₹746-ஐ விட 44.6 சதவீதம் உயர்விலும் உள்ளது.</p>
     </div>
     
@@ -423,7 +466,7 @@
       <h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>ESDS Software Solution Ltd வருவாய் வளர்ச்சி: ₹138 கோடியை எட்டியது</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>ESDS Software Solution Ltd நிறுவனம் செப்டம்பர் 2026 காலாண்டில் ₹138 கோடி செயல்பாட்டு வருவாயை பதிவு செய்துள்ளது. கடந்த நிதியாண்டின் இதே காலாண்டில் வருவாய் ₹94 கோடியாக இருந்தது குறிப்பிடத்தக்கது.</p><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>நிறுவனம் தனது கிளவுட் மற்றும் தரவு மைய சேவைகள் மூலம் ₹58 கோடி இயக்க லாபத்தை ஈட்டியுள்ளது. நிறுவனத்தின் வாடிக்கையாளர்கள் மத்தியில் டிஜிட்டல் சேவைகளுக்கான வரவேற்பு தொடர்ந்து அதிகரித்து வருவதால் இந்த வளர்ச்சி சாத்தியமாகியுள்ளது.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>நிதி நிலைத்தன்மை மற்றும் மதிப்பீட்டு அளவீடுகள்</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>இந்நிறுவனம் தனது நிதி கட்டமைப்பை மிகவும் வலுவாகப் பராமரித்து வருகிறது. இதன் மொத்தக் கடன் ₹113 கோடியாக உள்ள நிலையில், பங்குதாரர் முதலீட்டுடன் ஒப்பிடும்போது கடன்-பங்கு விகிதம் 0.09 என்ற குறைந்த அளவிலேயே தொடர்கிறது.</p><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>தற்போதைய சந்தை விலையான ₹1,079 அடிப்படையில், நிறுவனத்தின் P/E விகிதம் 98.0 ஆக உள்ளது. மேலும், நிறுவனத்தின் புத்தக மதிப்பு ஒரு பங்குக்கு ₹110 என்றும், பங்கு மூலதனத்தின் மீதான லாபம் (ROE) 24.9% என்றும் பதிவாகியுள்ளது.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>செயல்பாட்டு மைல்கற்கள் மற்றும் எதிர்காலத் திட்டங்கள்</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>நிறுவன மேலாண்மை தரவு மைய வணிகத்தை விரிவுபடுத்துவதிலும், வாடிக்கையாளர்களுடன் நீண்டகால உறவை மேம்படுத்துவதிலும் தீவிர கவனம் செலுத்தி வருகிறது. சிங்கப்பூர் மற்றும் துபாயில் திட்டமிடப்பட்டுள்ள நிறுவன முதலீட்டாளர் சந்திப்புகள் இதற்கு மேலும் வலு சேர்க்கும்.</p><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>பெரிய கிளவுட் ஒப்பந்தங்களை உரிய காலத்தில் நிறைவேற்றுவதும், லாப வரம்பின் சீரான தன்மையைப் பாதுகாப்பதும் நிறுவனத்தின் அடுத்தடுத்த காலாண்டு இலக்குகளாக இருக்கும்.</p>
 
       <div style="margin: 24px 0;">
-        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">அடிக்கடி கேட்கப்படும் கேள்விகள் (FAQs) (ESDS Software)</h2>
+        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">அடிக்கடி கேட்கப்படும் கேள்விகள் (FAQs) (ESDS Software)</h2>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>கே: ESDS Software Solution Ltd நிறுவனத்தின் சமீபத்திய காலாண்டு முடிவுகள் என்ன?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>செப்டம்பர் 2026 காலாண்டில் இந்நிறுவனம் ₹138 கோடி வருவாயில் ₹31 கோடி நிகர லாபத்தைப் பதிவு செய்துள்ளது.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>கே: இந்நிறுவனத்தின் மொத்தக் கடன் மற்றும் கடன்-பங்கு விகிதம் எவ்வளவு?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>நிறுவனத்தின் மொத்தக் கடன் ₹113 கோடியாகும். இதன் கடன்-பங்கு விகிதம் 0.09 என்ற பாதுகாப்பான அளவில் உள்ளது.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>கே: ESDS Software பங்கின் முக்கிய மதிப்பீட்டு அளவீடுகள் என்ன?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>இப்பங்கின் P/E விகிதம் 98.0 ஆகவும், புத்தக மதிப்பு ₹110 ஆகவும், ROE விகிதம் 24.9% ஆகவும் உள்ளது.</p></div>
       </div>
 

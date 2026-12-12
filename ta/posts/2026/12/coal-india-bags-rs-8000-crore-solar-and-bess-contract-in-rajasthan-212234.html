@@ -168,7 +168,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -186,6 +186,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -287,7 +330,7 @@
     #mm-post-eaba6972-ta th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-eaba6972-ta td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-eaba6972-ta tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-eaba6972-ta h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-eaba6972-ta h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
     #mm-post-eaba6972-ta p { margin-bottom:14px; }
   </style>
 
@@ -313,12 +356,12 @@
   </nav>
 
   
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ஆர்டர் சுருக்கம்:</strong> ராஜஸ்தான் சோலார் பார்க் டெவலப்மென்ட் கம்பெனியிடமிருந்து 975 MW சோலார் பிவி மற்றும் 2540 MWh பேட்டரி ஆற்றல் சேமிப்பு அமைப்பு (BESS) திட்டத்தை அமைக்க கோல் இந்தியா சுமார் ரூ.8,000 கோடி மதிப்பில் ஆர்டரைப் பெற்றுள்ளது.
     </div>
     
   
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">ஆர்டரின் முக்கிய அம்சங்கள்</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>ஆர்டர் வழங்கும் நிறுவனம்: ராஜஸ்தான் சோலார் பார்க் டெவலப்மென்ட் கம்பெனி லிமிடெட்.</li><li style='margin-bottom:9px; padding-left:4px;'>திட்டத்தின் நோக்கம்: 975 MW சோலார் பிவி மின் உற்பத்தி திட்டம் மற்றும் 2540 MWh பேட்டரி ஆற்றல் சேமிப்பு அமைப்பு (BESS) நிறுவுதல்.</li><li style='margin-bottom:9px; padding-left:4px;'>இடம்: பிகானீர் மாவட்டம், ராஜஸ்தான், புகல் சோலார் பூங்கா.</li><li style='margin-bottom:9px; padding-left:4px;'>மதிப்பிடப்பட்ட திட்டச் செலவு ரூ.8,000 கோடியாகும் மற்றும் நிறைவேற்றும் காலம் 24 மாதங்களாகும்.</li></ul>
     </div>
@@ -364,7 +407,7 @@
     
   
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Coal India ஆர்டர் குறித்த கேள்விகள் (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Coal India ஆர்டர் குறித்த கேள்விகள் (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>கே: கோல் இந்தியா பெற்றுள்ள புதிய ஆர்டரின் சரியான மதிப்பு என்ன?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>பங்குச்சந்தை தாக்கலின்படி, புதிதாகப் பெறப்பட்ட ஒப்பந்தத்தின் மதிப்பிடப்பட்ட திட்டச் செலவு ரூ.8,000 கோடியாகும்.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>கே: கோல் இந்தியா நிறுவனத்திற்கு ஆர்டர் வழங்கியவர் யார் மற்றும் பணியின் நோக்கம் என்ன?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ராஜஸ்தான் மாநிலம் பிகானீரில் உள்ள புகல் சோலார் பூங்காவில் 975 MW சோலார் பிவி மின் உற்பத்தி திட்டம் மற்றும் 2540 MWh பேட்டரி ஆற்றல் சேமிப்பு அமைப்பை அமைக்க ராஜஸ்தான் சோலார் பார்க் டெவலப்மென்ட் கம்பெனி லிமிடெட் இந்த ஒப்பந்தத்தை வழங்கியுள்ளது.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>கே: இந்த ஆர்டரை நிறைவேற்றும் காலம் மற்றும் தொடர்புடைய தரப்பு நிலை என்ன?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>மின் கொள்முதல் ஒப்பந்தம் (PPA) கையெழுத்தானதிலிருந்து 24 மாதங்களுக்குள் இத்திட்டம் நிறைவேற்றப்பட வேண்டும். இது உள்நாட்டு மற்றும் தொடர்புடைய தரப்பு தொடர்பு இல்லாத வணிகப் பரிவர்த்தனை என அறிவிப்பில் உறுதிப்படுத்தப்பட்டுள்ளது.</p></div>
     </div>
     

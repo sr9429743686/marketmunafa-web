@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-82e32ebb th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-82e32ebb td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-82e32ebb tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-82e32ebb h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-82e32ebb h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -305,12 +348,12 @@
 
   <div id="lang-82e32ebb-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Order Win Summary:</strong> Shakti Pumps (India) Limited has officially announced receiving a new contract disclosure via exchange filings.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Order Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Shakti Pumps informs NSE about bagging a new order or contract.</li><li style='margin-bottom:9px; padding-left:4px;'>Small cap company trades at a current market price of ₹381.00.</li><li style='margin-bottom:9px; padding-left:4px;'>Filing falls under regulatory guidelines of Sub-para 4-Para B.</li><li style='margin-bottom:9px; padding-left:4px;'>Strict exchange disclosure maintains corporate governance standards.</li></ul>
     </div>
@@ -318,7 +361,7 @@
     <p>Shakti Pumps (India) Limited has officially notified the stock exchanges regarding the bagging and receiving of a fresh order or contract. The corporate disclosure, submitted under Sub-para 4-Para B requirements, underlines the ongoing business pipeline for the small cap manufacturing firm.</p><p>Market participants tracking the pumps and solar energy equipment sector closely monitor such regulatory updates for insights into order book expansion. While routine exchange notifications outline corporate developments, this latest disclosure highlights the company's active engagement in securing fresh business contracts.</p><h2>Contract Details and Regulatory Exchange Filing Overview</h2><p>As per the official filing submitted to the National Stock Exchange of India (NSE) on December 03, 2026, Shakti Pumps formally reported the receipt of new orders. Below is the structured breakdown of the disclosed information based strictly on the exchange communication:</p><div class="mm-table-wrap"><table><thead><tr><th>Parameter</th><th>Details</th></tr></thead><tbody><tr><td>Order / Contract Value</td><td>Not Disclosed in Filing</td></tr><tr><td>Awarding Entity / Client</td><td>Not Disclosed in Initial Filing</td></tr><tr><td>Order Nature</td><td>New Order / Contract</td></tr><tr><td>Scope of Work / Project Details</td><td>Bagging/Receiving of orders/contracts (Sub-para 4-Para B)</td></tr><tr><td>Execution Timeline / Period</td><td>As per Project Schedule</td></tr><tr><td>Related-Party Transaction Disclosure</td><td>Not Applicable / Nil</td></tr></tbody></table></div><h2>Financial Snapshot and Market Standing of Shakti Pumps</h2><p>Shakti Pumps (India) Limited operates within the small-cap segment with a market capitalization of ₹4,704 crore. The company's stock currently trades at a price of ₹381.00, positioned within a 52-week trading range where the peak touched ₹797.00 and the low stood at ₹337.00. Fundamental metrics indicate a price-to-earnings (P/E) multiple of 29.3, alongside a return on equity (ROE) of 18.0% and a return on capital employed (ROCE) of 23.6%, reflecting established capital efficiency in its operational sphere.</p><p>Investors and market analysts reviewing the small-cap pump manufacturer typically cross-verify these corporate disclosures with quarterly financial reports and governance updates. Execution timelines, financial parameters, and specific client identities associated with upcoming project deliveries are generally subject to further corporate communications or subsequent stock exchange disclosures as projects advance toward completion.</p><h2>Shakti Pumps Secures Strategic Market Order to Drive Operational Momentum</h2><p>Shakti Pumps (India) Limited has officially notified the stock exchanges about securing a significant new order under regulatory disclosure norms. Operationally, project execution of this scale requires the company to leverage its advanced manufacturing capabilities in solar pumps, energy-efficient motors, and customized pumping solutions. Such institutional contracts validate the firm's technical expertise in executing complex water infrastructure and agricultural modernization projects, ensuring steady factory utilization rates and streamlined supply chain operations across its production facilities.</p><p>From a financial perspective, Shakti Pumps operates as a small-cap entity with a current market capitalization of ₹4,704 crore. The stock trades at a price-to-earnings (P/E) multiple of 29.3, reflecting market valuations based on recent earnings reports. Market participants track the company within a 52-week trading range spanning a high of ₹797.00 and a low of ₹337.00, with the current market price standing at ₹381.00. Fundamental return metrics indicate operational efficiency, underscored by a Return on Equity (ROE) of 18.0 percent and a Return on Capital Employed (ROCE) of 23.6 percent, demonstrating capital allocation effectiveness.</p>
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Shakti Pumps Order)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Shakti Pumps Order)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the exact order value disclosed by Shakti Pumps?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The official exchange filing dated December 03, 2026, did not explicitly disclose a specific monetary value for the bagged contract.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Who is the awarding client for this Shakti Pumps contract?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The client identity and specific awarding entity were not detailed in the initial regulatory filing submitted to the exchange.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the current market capitalization of Shakti Pumps?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Shakti Pumps (India) Limited holds a verified market capitalization of ₹4,704 crore and trades at a current market price of ₹381.00.</p></div>
     </div>
     
@@ -326,12 +369,12 @@
 
   <div id="lang-82e32ebb-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ઓર્ડરનો મુખ્ય સારાંશ:</strong> Shakti Pumps (India) Limited ને સ્ટોક એક્સચેન્જ ફાઇલિંગ દ્વારા નવો કોન્ટ્રાક્ટ મળ્યાની સત્તાવાર માહિતી મળી છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં ઓર્ડરની મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Shakti Pumps એ NSE ને નવા ઓર્ડર અથવા કોન્ટ્રાક્ટ મળ્યા અંગે જાણ કરી છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ સ્મોલ કેપ કંપનીનો શેર હાલમાં ₹381.00 ના ભાવ પર ટ્રેડ થઈ રહ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ ફાઇલિંગ સબ-પેરા 4-પેરા B ના રેગ્યુલેટરી નિયમો હેઠળ કરવામાં આવ્યું છે.</li><li style='margin-bottom:9px; padding-left:4px;'>સ્ટોક એક્સચેન્જનું આ નિયમિત ડિસ્ક્લોઝર કોર્પોરેટ ગવર્નન્સ ધોરણો જાળવી રાખે છે.</li></ul>
     </div>
@@ -339,7 +382,7 @@
     <p>Shakti Pumps (India) Limited એ નવા ઓર્ડર અથવા કોન્ટ્રાક્ટ મેળવવા અંગે સ્ટોક એક્સચેન્જને સત્તાવાર રીતે સૂચિત કર્યા છે. સબ-પેરા 4-પેરા B ની જરૂરિયાતો હેઠળ રજૂ કરાયેલ આ કોર્પોરેટ ડિસ્ક્લોઝર, સ્મોલ કેપ મેન્યુફેક્ચરીંગ ફર્મ માટે ચાલુ બિઝનેસ પાઇપલાઇનને રેખાંકિત કરે છે.</p><p>પંપ અને સોલર એનર્જી ઇક્વિપમેન્ટ સેક્ટર પર નજર રાખતા બજારના સહભાગીઓ ઓર્ડર બુકના વિસ્તરણની ઝાંખી મેળવવા માટે આવા નિયમનકારી અપડેટ્સનું નજીકથી નિરીક્ષણ કરે છે. એક્સચેન્જના નિયમિત નોટિફિકેશન્સમાં કોર્પોરેટ વિકાસની રૂપરેખા આપવામાં આવે છે, ત્યારે આ તાજેતરનું ડિસ્ક્લોઝર નવા બિઝનેસ કોન્ટ્રાક્ટ્સ મેળવવામાં કંપનીની સક્રિય સંડોવણીને પ્રકાશિત કરે છે.</p><h2>કોન્ટ્રાક્ટની વિગતો અને રેગ્યુલેટરી એક્સચેન્જ ફાઇલિંગ ઓવરવ્યુ</h2><p>તારીખ 03 ડિસેમ્બર, 2026 ના રોજ નેશનલ સ્ટોક એક્સચેન્જ ઓફ ઇન્ડિયા (NSE) ને સબમિટ કરવામાં આવેલા સત્તાવાર ફાઇલિંગ મુજબ, Shakti Pumps એ નવા ઓર્ડર મળ્યાની formal ઘોષણા કરી છે. એક્સચેન્જ કોમ્યુનિકેશનના આધારે જાહેર કરાયેલી માહિતીનું માળખાકીય વિશ્લેષણ નીચે મુજબ છે:</p><div class="mm-table-wrap"><table><thead><tr><th>પેરામીટર</th><th>વિગતો</th></tr></thead><tbody><tr><td>ઓર્ડર / કોન્ટ્રાક્ટનું મૂલ્ય</td><td>ફાઇલિંગમાં જાહેર કરવામાં આવ્યું નથી</td></tr><tr><td>ઓર્ડર આપનાર એન્ટિટી / ક્લાયન્ટ</td><td>પ્રારંભિક ફાઇલિંગમાં જાહેર કરવામાં આવ્યું નથી</td></tr><tr><td>ઓર્ડરનું સ્વરૂપ</td><td>નવો ઓર્ડર / કોન્ટ્રાક્ટ</td></tr><tr><td>કામનો વ્યાપ / પ્રોજેક્ટની વિગતો</td><td>ઓર્ડર/કોન્ટ્રાક્ટ મેળવવાની બાબત (સબ-પેરા 4-પેરા B)</td></tr><tr><td>અમલીકરણની સમયમર્યાદા / સમયગાળો</td><td>પ્રોજેક્ટ સમયપત્રક મુજબ</td></tr><tr><td>સંબંધિત પક્ષના વ્યવહારનું ડિસ્ક્લોઝર</td><td>લાગુ પડતું નથી / શૂન્ય</td></tr></tbody></table></div><h2>Shakti Pumps નું નાણાકીય ચિત્ર અને બજારમાં સ્થાન</h2><p>Shakti Pumps (India) Limited એ ₹4,704 કરોડના માર્કેટ કેપિટલાઇઝેશન સાથે સ્મોલ-કેપ સેગમેન્ટમાં કાર્ય કરે છે. કંપનીનો શેર હાલમાં ₹381.00 ના ભાવ પર ટ્રેડ થઈ રહ્યો છે, જે તેની 52-સપ્તાહની ઊંચી સપાટી ₹797.00 અને નીચી સપાટી ₹337.00 ની શ્રેણી વચ્ચે સ્થાન ધરાવે છે. ફંડામેન્ટલ મેટ્રિક્સ 29.3 ના મલ્ટીપલ પર પ્રાઇસ-ટુ-અર્નિંગ્સ (P/E) દર્શાવે છે, સાથે જ 18.0% નો રિટર્ન ઓન ઇક્વિટી (ROE) અને 23.6% નો રિટર્ન ઓન કેપિટલ એમ્પ્લોયડ (ROCE) છે, જે તેના ઓપરેશનલ ક્ષેત્રમાં સ્થિર મૂડી કાર્યક્ષમતાને પ્રતિબિંબિત કરે છે.</p><p>સ્મોલ-કેપ પંપ ઉત્પાદકની સમીક્ષા કરતા રોકાણકારો અને માર્કેટ એનાલિસ્ટ્સ સામાન્ય રીતે ત્રિમાસિક નાણાકીય અહેવાલો અને ગવર્નન્સ અપડેટ્સ સાથે આ કોર્પોરેટ ડિસ્ક્લોઝરને ક્રોસ-વેરિફાઇ કરે છે. પ્રોજેક્ટ્સ પૂર્ણ થવાની દિશામાં આગળ વધે તેમ આગામી પ્રોજેક્ટ ડિલિવરી સાથે જોડાયેલી અમલીકરણ સમયમર્યાદા, નાણાકીય પરિમાણો અને ચોક્કસ ક્લાયન્ટની ઓળખ સામાન્ય રીતે વધુ કોર્પોરેટ કમ્યુનિકેશન અથવા સ્ટોક એક્સચેન્જ ડિસ્ક્લોઝરને આધીન હોય છે.</p><h2>શક્તિ પમ્પ્સ ઓપરેશનલ ગતિ જાળવી રાખવા માટે વ્યૂહાત્મક ઓર્ડર મેળવે છે</h2><p>શક્તિ પમ્પ્સ (ઇન્ડિયા) લિમિટેડે નિયમનકારી ખુલાસાના ધોરણો હેઠળ એક મહત્વપૂર્ણ નવો ઓર્ડર મેળવવા અંગે સત્તાવાર રીતે સ્ટોક એક્સચેન્જને માહિતગાર કર્યા છે. ઓપરેશનલ દ્રષ્ટિએ, આ સ્કેલના પ્રોજેક્ટ અમલીકરણ માટે કંપનીએ સોલર પંપ, ઉર્જા-કાર્યક્ષમ મોટર્સ અને કસ્ટમાઇઝ્ડ પંપીંગ સોલ્યુશન્સમાં તેની ઉન્નત ઉત્પાદન ક્ષમતાઓનો ઉપયોગ કરવો જરૂરી બને છે. આવા સંસ્થાગત કરારો જટિલ પાણીના ઇન્ફ્રાસ્ટ્રક્ચર અને કૃષિ આધુનિકીકરણ પ્રોજેક્ટ્સને અમલમાં મૂકવામાં કંપનીની તકનીકી કુશળતાને માન્ય કરે છે, જે તેના ઉત્પાદન એકમોમાં સ્થિર ફેક્ટરી વપરાશ દર અને સુવ્યવસ્થિત સપ્લાય ચેઇન કામગીરી સુનિશ્ચિત કરે છે.</p><p>નાણાકીય દ્રષ્ટિએ, શક્તિ પમ્પ્સ ₹4,704 કરોડના વર્તમાન માર્કેટ કેપિટલાઇઝેશન સાથે સ્મોલ-કેપ એન્ટિટી તરીકે કાર્ય કરે છે. આ શેર તાજેતરના કમાણી અહેવાલોના આધારે બજાર મૂલ્યાંકનને પ્રતિબિંબિત કરતા 29.3 ના પ્રાઇસ-ટુ-અર્નિંગ્સ (P/E) ગુણાંક પર ટ્રેડ થાય છે. બજારના સહભાગીઓ વર્તમાન બજાર કિંમત ₹381.00 સાથે ₹797.00 ની ઊંચી અને ₹337.00 ની નીચી સપાટી ધરાવતી 52-સપ્તાહની ટ્રેડિંગ શ્રેણીમાં કંપનીને ટ્રેક કરે છે. મૂળભૂત રિટર્ન મેટ્રિક્સ ઓપરેશનલ કાર્યક્ષમતા દર્શાવે છે, જે 18.0 ટકાના રિટર્ન ઓન ઇક્વિટી (ROE) અને 23.6 ટકાના રિટર્ન ઓન કેપિટલ એમ્પ્લોઇડ (ROCE) દ્વારા રેખાંકિત છે.</p>
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Shakti Pumps ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Shakti Pumps ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Shakti Pumps દ્વારા જાહેર કરવામાં આવેલું ચોક્કસ ઓર્ડર મૂલ્ય કેટલું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>તારીખ 03 ડિસેમ્બર, 2026 ના સત્તાવાર એક્સચેન્જ ફાઇલિંગમાં મેળવેલા કોન્ટ્રાક્ટ માટે કોઈ ચોક્કસ નાણાકીય મૂલ્ય સ્પષ્ટપણે જાહેર કરવામાં આવ્યું નથી.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Shakti Pumps ના આ કોન્ટ્રાક્ટ માટે ઓર્ડર આપનાર ક્લાયન્ટ કોણ છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>એક્સચેન્જમાં સબમિટ કરવામાં આવેલા પ્રારંભિક રેગ્યુલેટરી ફાઇલિંગમાં ક્લાયન્ટની ઓળખ અને ચોક્કસ ઓર્ડર આપનાર એન્ટિટીની વિગતો આપવામાં આવી નથી.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Shakti Pumps નું વર્તમાન માર્કેટ કેપિટલાઇઝેશન કેટલું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Shakti Pumps (India) Limited નું વેરિફાઇડ માર્કેટ કેપિટલાઇઝેશન ₹4,704 કરોડ છે અને શેર હાલમાં ₹381.00 ના ભાવ પર ટ્રેડ થઈ રહ્યો છે.</p></div>
     </div>
     
@@ -347,12 +390,12 @@
 
   <div id="lang-82e32ebb-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ऑर्डर का मुख्य सारांश:</strong> Shakti Pumps (India) Limited ने स्टॉक एक्सचेंज फाइलिंग के जरिए एक नया ऑर्डर या कॉन्ट्रैक्ट मिलने की आधिकारिक सूचना दी है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में ऑर्डर की मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Shakti Pumps ने NSE को नया ऑर्डर या कॉन्ट्रैक्ट मिलने की जानकारी दी है।</li><li style='margin-bottom:9px; padding-left:4px;'>यह स्मॉल-कैप कंपनी वर्तमान में ₹381.00 के भाव पर ट्रेड कर रही है।</li><li style='margin-bottom:9px; padding-left:4px;'>यह फाइलिंग सब-पैरा 4-पैरा बी के नियामक दिशानिर्देशों के तहत की गई है।</li><li style='margin-bottom:9px; padding-left:4px;'>कड़े एक्सचेंज डिस्क्लोजर कॉर्पोरेट गवर्नेंस के मानकों को बनाए रखते हैं।</li></ul>
     </div>
@@ -360,7 +403,7 @@
     <p>Shakti Pumps (India) Limited ने एक नया ऑर्डर या कॉन्ट्रैक्ट मिलने की औपचारिक सूचना स्टॉक एक्सचेंजों को दे दी है। Sub-para 4-Para B की आवश्यकताओं के तहत सौंपी गई यह कॉर्पोरेट जानकारी इस स्मॉल-कैप मैन्युफैक्चरिंग फर्म की मजबूत बिजनेस पाइपलाइन को दर्शाती है।</p><p>पंप और सोलर एनर्जी उपकरण सेक्टर पर नजर रखने वाले बाजार के जानकारों के लिए ऐसे नियामक अपडेट्स ऑर्डर बुक के विस्तार को समझने का एक अहम जरिया होते हैं। हालांकि नियमित एक्सचेंज नोटिफिकेशन कॉर्पोरेट गतिविधियों की रूपरेखा पेश करते हैं, लेकिन यह ताजा डिस्क्लोजर कंपनी की तरफ से नए कारोबारी अनुबंध हासिल करने में लगातार सक्रियता को रेखांकित करता है।</p><h2>कॉन्ट्रैक्ट विवरण और नियामक एक्सचेंज फाइलिंग का अवलोकन</h2><p>National Stock Exchange of India (NSE) को 03 दिसंबर 2026 को सौंपी गई आधिकारिक फाइलिंग के अनुसार, Shakti Pumps ने नए ऑर्डर मिलने की औपचारिक रिपोर्ट दी है। एक्सचेंज के साथ साझा की गई जानकारी के आधार पर इसका संरचित विवरण नीचे दिया गया है:</p><div class="mm-table-wrap"><table><thead><tr><th>पैरामीटर</th><th>विवरण</th></tr></thead><tbody><tr><td>ऑर्डर / कॉन्ट्रैक्ट वैल्यू</td><td>फाइलिंग में खुलासा नहीं किया गया</td></tr><tr><td>ऑर्डर देने वाली एंटिटी / क्लाइंट</td><td>शुरुआती फाइलिंग में खुलासा नहीं</td></tr><tr><td>ऑर्डर की प्रकृति</td><td>नया ऑर्डर / कॉन्ट्रैक्ट</td></tr><tr><td>काम का दायरा / प्रोजेक्ट विवरण</td><td>ऑर्डर/कॉन्ट्रैक्ट मिलना (Sub-para 4-Para B)</td></tr><tr><td>एक्जीक्यूशन की समयसीमा / अवधि</td><td>प्रोजेक्ट शेड्यूल के अनुसार</td></tr><tr><td>संबंधित पक्ष (Related-Party) लेनदेन का खुलासा</td><td>लागू नहीं / शून्य</td></tr></tbody></table></div><h2>Shakti Pumps का वित्तीय स्नैपशॉट और बाजार में स्थिति</h2><p>Shakti Pumps (India) Limited स्मॉल-कैप सेगमेंट के तहत आती है और इसका मार्केट कैपिटलाइजेशन ₹4,704 crore है। कंपनी का शेयर वर्तमान में ₹381.00 के भाव पर ट्रेड कर रहा है। इसके 52 हफ्तों के ट्रेडिंग रेंज की बात करें तो इसका ऊपरी स्तर ₹797.00 और निचला स्तर ₹337.00 रहा है। बुनियादी वित्तीय मैट्रिक्स के अनुसार इसका P/E मल्टीपल 29.3 है, जबकि ROE 18.0% और ROCE 23.6% दर्ज किया गया है, जो इसके कामकाज में स्थापित पूंजी दक्षता को दर्शाता है।</p><p>इस स्मॉल-कैप पंप निर्माता कंपनी की समीक्षा करने वाले निवेशक और मार्केट एनालिस्ट आमतौर पर इन कॉर्पोरेट डिस्क्लोजर का मिलान तिमाही वित्तीय रिपोर्ट और गवर्नेंस अपडेट के साथ करते हैं। जैसे-जैसे प्रोजेक्ट पूरे होने की दिशा में आगे बढ़ते हैं, एक्जीक्यूशन की समयसीमा, वित्तीय पैरामीटर और आगामी प्रोजेक्ट डिलीवरी से जुड़े विशिष्ट क्लाइंट के नाम आमतौर पर बाद के कॉर्पोरेट कम्युनिकेशन या स्टॉक एक्सचेंज डिस्क्लोजर के जरिए सामने आते हैं।</p><h2>शक्ति पंप्स ने परिचालन गति बनाए रखने के लिए रणनीतिक बाजार आदेश हासिल किया</h2><p>शक्ति पंप्स (इंडिया) लिमिटेड ने विनियामक प्रकटीकरण मानदंडों के तहत एक महत्वपूर्ण नए ऑर्डर को हासिल करने के बारे में आधिकारिक तौर पर स्टॉक एक्सचेंजों को सूचित किया है। परिचालन की दृष्टि से, इस पैमाने के प्रोजेक्ट निष्पादन के लिए कंपनी को सौर पंपों, ऊर्जा-कुशल मोटरों और अनुकूलित पंपिंग समाधानों में अपनी उन्नत विनिर्माण क्षमताओं का लाभ उठाने की आवश्यकता होती है। ऐसे संस्थागत अनुबंध जटिल जल बुनियादी ढांचे और कृषि आधुनिकीकरण परियोजनाओं को निष्पादित करने में फर्म की तकनीकी विशेषज्ञता को मान्य करते हैं, जिससे इसकी उत्पादन सुविधाओं में स्थिर कारखाना उपयोग दर और सुव्यवस्थित आपूर्ति श्रृंखला संचालन सुनिश्चित होता है।</p><p>वित्तीय दृष्टिकोण से, शक्ति पंप्स ₹4,704 करोड़ के वर्तमान बाजार पूंजीकरण के साथ एक स्मॉल-कैप इकाई के रूप में संचालित होता है। यह स्टॉक हालिया आय रिपोर्टों के आधार पर बाजार मूल्यांकन को दर्शाते हुए 29.3 के मूल्य-से-आय (P/E) गुणक पर ट्रेड करता है। बाजार के प्रतिभागी वर्तमान बाजार मूल्य ₹381.00 के साथ ₹797.00 के उच्च और ₹337.00 के निम्न स्तर वाली 52-सप्ताह की ट्रेडिंग रेंज के भीतर कंपनी को ट्रैक करते हैं। मौलिक रिटर्न मेट्रिक्स परिचालन दक्षता को दर्शाते हैं, जो 18.0 प्रतिशत के रिटर्न ऑन इक्विटी (ROE) और 23.6 प्रतिशत के रिटर्न ऑन कैपिटल एम्प्लॉयड (ROCE) द्वारा रेखांकित हैं।</p>
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Shakti Pumps ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Shakti Pumps ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Shakti Pumps द्वारा खुलासे में ऑर्डर की सटीक वैल्यू क्या बताई गई है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>03 दिसंबर 2026 की आधिकारिक एक्सचेंज फाइलिंग में मिले हुए कॉन्ट्रैक्ट की किसी विशिष्ट मौद्रिक वैल्यू का स्पष्ट खुलासा नहीं किया गया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Shakti Pumps के इस कॉन्ट्रैक्ट के लिए ऑर्डर देने वाला क्लाइंट कौन है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>एक्सचेंज को सौंपी गई शुरुआती नियामक फाइलिंग में क्लाइंट की पहचान और ऑर्डर देने वाली विशिष्ट एंटिटी का विवरण नहीं दिया गया था।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Shakti Pumps का वर्तमान मार्केट कैपिटलाइजेशन कितना है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Shakti Pumps (India) Limited का वेरिफाइड मार्केट कैपिटलाइजेशन ₹4,704 crore है और इसका शेयर वर्तमान में ₹381.00 के भाव पर ट्रेड कर रहा है।</p></div>
     </div>
     

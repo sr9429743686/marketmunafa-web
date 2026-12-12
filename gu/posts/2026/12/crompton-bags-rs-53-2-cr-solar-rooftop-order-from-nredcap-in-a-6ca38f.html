@@ -168,7 +168,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -186,6 +186,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -287,7 +330,7 @@
     #mm-post-6ca38fc6-gu th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-6ca38fc6-gu td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-6ca38fc6-gu tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-6ca38fc6-gu h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-6ca38fc6-gu h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
     #mm-post-6ca38fc6-gu p { margin-bottom:14px; }
   </style>
 
@@ -313,7 +356,7 @@
   </nav>
   
   
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">રોકાણકારો માટે કામની વાત</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Crompton ને જીએસટી વગર રૂ. 53.2 કરોડની કિંમતના 5,000 વધારાના સોલાર રૂફટોપ યુનિટનો ઓર્ડર મળ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ કરાર PM Surya Ghar: Muft Bijli Yojana માળખા હેઠળ APEPDCL દ્વારા આપવામાં આવ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ પ્રોજેક્ટમાં 2kW સોલાર રૂફટોપ સિસ્ટમ્સની ડિઝાઇન, એન્જિનિયરિંગ, પુરવઠો, ઇન્સ્ટોલેશન, ટેસ્ટિંગ અને કમિશનિંગનો સમાવેશ થાય છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ પ્રોજેક્ટ આંધ્રપ્રદેશના ટેક્કાલી અને મંડપેટા પેટા-વિભાગોમાં ત્રણ મહિનાના સમયગાળામાં પૂરો કરવામાં આવશે.</li></ul>
     </div>
@@ -321,7 +364,7 @@
   <p>Crompton Greaves Consumer Electricals ને Eastern Power Distribution Company of AP Limited પાસેથી જીએસટી વગર રૂ. 53.2 કરોડનો ઘરેલુ ઓર્ડર મળ્યો છે. એક્સચેન્જ ફાઇલિંગ દર્શાવે છે કે કંપની આંધ્રપ્રદેશમાં ગ્રાહકો માટે યુટિલિટી-આધારિત એગ્રીગેશન મોડેલ હેઠળ 5,000 સોલાર રૂફટોપ યુનિટ પૂરા પાડશે.</p><p>આ કરાર કેન્દ્ર સરકારની અગ્રણી યોજના PM Surya Ghar: Muft Bijli Yojana નો એક ભાગ છે. આ ભૌતિક ઇન્સ્ટોલેશનનું કામ રાજ્યના બે ચોક્કસ વિસ્તારોમાં વહેંચવામાં આવ્યું છે, જેમાં 3,500 યુનિટ ટેક્કાલી ડિવિઝનને અને 1,500 યુનિટ રાજમહેન્દ્રવરમની મંડપેટા સબ-ડિવિઝનને ફાળવવામાં આવ્યા છે.</p><h2>આ ઓર્ડરમાં ચોક્કસ શું કામ કરવાનું છે અને તે કયા વિસ્તારોમાં પાર પડશે?</h2><p>આ પ્રોજેક્ટના અવકાશ મુજબ એન્જિનિયરિંગ ટીમે પ્રમાણભૂત 2kW સોલાર રૂફટોપ સિસ્ટમ્સની સંપૂર્ણ ડિઝાઇન, પ્રોક્યોરમેન્ટ, સપ્લાય, સાઇટ ઇન્સ્ટોલેશન, ટેસ્ટિંગ અને આખરી કમિશનિંગની જવાબદારી સંભાળવાની રહેશે. નિયમનકારી ખુલાસામાં નોંધવામાં આવ્યું છે કે ઓર્ડર મળ્યાથી આશરે ત્રણ મહિનાની અંદર આ સમગ્ર કામ પૂરું કરવાનું રહેશે. આ કંપની માટે છેલ્લા છ મહિનામાં નોંધાયેલો બીજો મોટો સોલાર ઓર્ડર છે, જે રાજ્યમાં અગાઉના મોટા પાયે સોલાર ફાળવણીમાં ઉમેરો કરે છે.</p><h2>આંધ્રપ્રદેશમાં ગ્રાઉન્ડ લેવલનું કામ સમયસર પૂરું કરવા કંપની કેવી તૈયારી કરી રહી છે?</h2><p>ત્રણ મહિનાના કડક ડિલિવરી લક્ષ્યને પહોંચી વળવા Crompton અને તેના નિયુક્ત પ્રોજેક્ટ સાથીઓ સક્રિયપણે સપ્લાય ચેઇન અને ગ્રાઉન્ડ લેબર લોજિસ્ટિક્સને મજબૂત કરી રહ્યા છે. ગ્રાહક પ્રાદેશિક રાજ્ય વીજ યુટિલિટી હોવાથી, ચૂકવણી અને બિલિંગ માઈલસ્ટોન્સ માળખાકીય સરકારી ટેન્ડર માર્ગદર્શિકાને અનુસરે છે, જેમાં કોઈ સંબંધિત પક્ષકારના હિત કે જટિલતાઓ નથી.</p><div class="mm-table-wrap"><table><thead><tr><th>વિગત</th><th>માહિતી</th></tr></thead><tbody><tr><td>ઓર્ડરનું મૂલ્ય</td><td>રૂ. 53,17,27,006 (જીએસટી વગર)</td></tr><tr><td>ક્લાયન્ટ / કંપની</td><td>Eastern Power Distribution Company of AP Limited (APEPDCL)</td></tr><tr><td>ઓર્ડરનો પ્રકાર</td><td>ડોમેસ્ટિક</td></tr><tr><td>ડોમેસ્ટિક/ઇન્ટરનેશનલ</td><td>ડોમેસ્ટિક</td></tr><tr><td>કામની વિગત</td><td>5,000 યુનિટ 2KW સોલાર રૂફટોપ સિસ્ટમ્સની ડિઝાઇન, એન્જિનિયરિંગ, સપ્લાય, ઇન્સ્ટોલેશન, ટેસ્ટિંગ અને કમિશનિંગ</td></tr><tr><td>સમયમર્યાદા</td><td>આશરે 3 મહિના</td></tr><tr><td>સંબંધિત પક્ષકાર ખુલાસો</td><td>ના (કોઈ પ્રમોટર હિત નથી)</td></tr></tbody></table></div><p>આગામી નેવું દિવસ દરમિયાન કામગીરીનું ટ્રેકિંગ દર્શાવશે કે ક્ષેત્રીય ટીમો સ્થાનિક ગ્રીડ સિંક્રાઇઝેશન અને ગ્રાહક સાઇટની તૈયારીની ચકાસણી કેટલી કુશળતાપૂર્વક પાર પાડે છે. આ ચાલુ સોલાર પ્રોજેક્ટ કંપનીને તેના મુખ્ય ગ્રાહક ઇલેક્ટ્રિકલ ઉપકરણોના સેગમેન્ટ ઉપરાંત આવકનો એક ભરોસાપાત્ર સ્ત્રોત પૂરો પાડે છે.</p>
   
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Crompton ઓર્ડર અંગે રોકાણકારોના ટૂંકા સવાલ-જવાબ</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Crompton ઓર્ડર અંગે રોકાણકારોના ટૂંકા સવાલ-જવાબ</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Crompton ને મળેલા નવા ઓર્ડરનું ચોક્કસ મૂલ્ય કેટલું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ ઓર્ડર 5,000 સોલાર રૂફટોપ યુનિટ માટે જીએસટી વગર રૂ. 53.17 કરોડનો છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Crompton ને આ કોન્ટ્રાક્ટ કોણે આપ્યો છે અને તેમાં શું કામ કરવાનું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ કરાર PM Surya Ghar યોજના હેઠળ Eastern Power Distribution Company of AP Limited દ્વારા આપવામાં આવ્યો છે, જેમાં 2kW રૂફટોપ સોલાર સિસ્ટમની ડિઝાઇન, સપ્લાય, ઇન્સ્ટોલેશન અને કમિશનિંગનો સમાવેશ થાય છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ ઓર્ડરનો અમલ કરવાનો સમયગાળો કેટલો છે અને તેમાં કોઈ સંબંધિત પક્ષકારનું હિત છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ પ્રોજેક્ટ અંદાજે ત્રણ મહિનામાં પૂર્ણ કરવાનો છે, અને એક્સચેન્જ ખુલાસો પુષ્ટિ કરે છે કે તે પ્રમાણભૂત ઘરેલુ કરાર છે જેમાં કોઈ સંબંધિત પક્ષકારના વ્યવહારો કે પ્રમોટરનું હિત નથી.</p></div>
     </div>
     

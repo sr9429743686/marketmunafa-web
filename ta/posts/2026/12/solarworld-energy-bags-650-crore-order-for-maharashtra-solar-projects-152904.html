@@ -168,7 +168,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -186,6 +186,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -287,7 +330,7 @@
     #mm-post-e732e902-ta th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-e732e902-ta td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-e732e902-ta tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-e732e902-ta h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-e732e902-ta h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
     #mm-post-e732e902-ta p { margin-bottom:14px; }
   </style>
 
@@ -313,12 +356,12 @@
   </nav>
 
   
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ஆர்டர் சுருக்கம்:</strong> Solarworld Energy நிறுவனம் முன்னணி நிறுவனத்திடமிருந்து ₹650 கோடி மதிப்பிலான புதிய சோலார் ஒட்டுமொத்த ஆர்டரைப் பெற்றுள்ளதன் மூலம் தனது சந்தை மதிப்பில் சுமார் 61.49% அளவுக்கு வருவாய் வளர்ச்சியைப் பெற்றுள்ளது.
     </div>
     
   
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">ஆர்டரின் முக்கிய அம்சங்கள்</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>முன்னணி புதுப்பிக்கத்தக்க எரிசக்தி நிறுவனத்திடமிருந்து ஜிஎஸ்டி நீங்கலாக ₹650 கோடி மதிப்பிலான உள்நாட்டு பணி ஆணையை Solarworld Energy பெற்றுள்ளது.</li><li style='margin-bottom:9px; padding-left:4px;'>மகாராஷ்டிராவில் 200 மெகாவாட் (AC) கட்டமைப்புடன் இணைக்கப்பட்ட சோலார் பிவி திட்டங்களுக்கான டர்ன்கீ இபிசி (EPC) பணிகளை மேற்கொள்ள இந்த ஒப்பந்தம் வழிவகுக்கிறது.</li><li style='margin-bottom:9px; padding-left:4px;'>இந்த திட்டத்தில் தொடர்புடைய மின்பாதை அமைக்கும் பணிகள் மற்றும் 15 மாத கால விரிவான பராமரிப்பு உத்தரவாதமும் (O&amp;M) அடங்கும்.</li><li style='margin-bottom:9px; padding-left:4px;'>ஒவ்வொரு தளத்திலும் பணிகள் தொடங்கிய நாளிலிருந்து 12 மாதங்களுக்குள் திட்டத்தை முடிக்க வேண்டும், மேலும் செயல்பாட்டுக்குக் கொண்டுவர கூடுதல் 60 நாட்கள் அவகாசம் வழங்கப்பட்டுள்ளது.</li></ul>
     </div>
@@ -364,7 +407,7 @@
     
   
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Solarworld Energy ஆர்டர் குறித்த கேள்விகள் (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Solarworld Energy ஆர்டர் குறித்த கேள்விகள் (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>கே: Solarworld Energy பெற்றுள்ள புதிய ஆர்டரின் சரியான மதிப்பு என்ன?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>அதிகபட்சம் 200 மெகாவாட் (AC) திறனுக்காக மெகாவாட்டிற்கு ₹3.25 கோடி என்ற கணக்கில், ஜிஎஸ்டி நீங்கலாக இந்த ஒப்பந்தத்தின் மொத்த மதிப்பு ₹650.00 கோடியாகும்.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>கே: Solarworld Energy-க்கு இந்த ஒப்பந்தத்தை வழங்கியவர் யார் மற்றும் இதன் பணி விவரம் என்ன?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>மகாராஷ்டிராவில் உள்ள பல்வேறு தளங்களில் கட்டமைப்புடன் இணைக்கப்பட்ட சோலார் பிவி மின் திட்டங்களுக்கான டர்ன்கீ இபிசி (EPC) பணிகள், மின்பாதை அமைப்பு மற்றும் 15 மாத பராமரிப்பு (O&amp;M) பணிகளுக்காக முன்னணி உள்நாட்டு புதுப்பிக்கத்தக்க எரிசக்தி நிறுவனம் இந்த ஒப்பந்தத்தை வழங்கியுள்ளது.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>கே: இந்த ஆர்டரின் நிறைவேற்றும் காலம் மற்றும் தொடர்புடைய தரப்பு நிலை என்ன?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ஒவ்வொரு தளத்திலும் பணிகள் தொடங்கும் தேதியிலிருந்து 12 மாதங்களுக்குள் மற்றும் 60 நாட்கள் கூடுதல் அவகாசத்திற்குள் பணிகள் முடிக்கப்பட வேண்டும். இது ஒரு முறையான வணிகப் பரிமாற்றம் என்றும், இதில் எந்தவிதமான புரொமோட்டர் தொடர்பும் இல்லை என்றும் நிறுவனம் உறுதிப்படுத்தியுள்ளது.</p></div>
     </div>
     

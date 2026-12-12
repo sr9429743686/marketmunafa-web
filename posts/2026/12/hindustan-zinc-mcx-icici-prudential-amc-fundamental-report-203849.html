@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -317,7 +360,7 @@
     </nav>
     
 
-      <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:15px 18px; margin-bottom:20px;">
+      <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:15px 18px; margin-bottom:20px;">
         <h2 style="margin:0 0 10px 0; font-size:18px; font-weight:800; color:#0f172a;">Key Screening Highlights</h2>
         <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b;"><li style='margin-bottom:8px; line-height:1.7;'>Quantitative screening enforced a maximum Debt-to-Equity ratio of 0.50, minimum ROE of 12%, and excluded banks and NBFCs.</li><li style='margin-bottom:8px; line-height:1.7;'>Hindustan Zinc Ltd reported Sep 2026 quarter PAT surging 140.0% year-on-year from ₹2,632 crore to ₹6,317 crore.</li><li style='margin-bottom:8px; line-height:1.7;'>ICICI Prudential Asset Management Co Ltd delivered annual profit growth of 24.4% for Mar 2026, supported by an ROE of 85.8%.</li><li style='margin-bottom:8px; line-height:1.7;'>Analysis of low-debt companies trading below their 52-week highs highlights valuation pullbacks in fundamentally sound large-cap equities.</li></ul>
       </div>
@@ -327,7 +370,7 @@
       </h2>
       
     <div style="width:100%; overflow-x:auto; margin:16px 0 22px 0; border:1px solid #cbd5e1; border-radius:10px;">
-      <table style="width:100%; border-collapse:collapse; font-size:13px; min-width:620px;">
+      <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px; min-width:620px;">
         <thead>
           <tr style="background:#0f172a; color:#ffffff; text-align:left;">
             <th style="padding:9px 6px;">Company</th>
@@ -385,7 +428,7 @@
           <td style="padding:8px 6px; text-align:right;">+24.4%</td>
         </tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
     
 
@@ -448,7 +491,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹538.00 / ₹733.00</td>
@@ -467,7 +510,7 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">60.71% / -26.6%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">For the Sep 2026 vs Sep 2025 period, Hindustan Zinc Ltd recorded a PAT jump of 140.0%, rising from ₹2,632 crore to ₹6,317 crore. Revenue grew 2433.3% to ₹76 crore. The company maintains a Debt-to-Equity ratio of 0.22, an ROE of 76.5%, and trades at a P/E of 11.0 against an industry P/E of 0.0.</p>
         </section>
@@ -480,7 +523,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹4,112.00 / ₹4,120.00</td>
@@ -499,7 +542,7 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">N/A / -0.2%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">Multi Commodity Exchange of India Ltd posted a Sep 2026 vs Sep 2025 PAT increase of 131.0%, moving from ₹197 crore to ₹455 crore alongside revenue growth of 267.7% to reach ₹114 crore. The balance sheet reflects a clean Debt-to-Equity ratio of 0.0, an ROE of 56.3%, and a stock P/E multiple of 58.3.</p>
         </section>
@@ -512,7 +555,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹2,323.00 / ₹2,400.00</td>
@@ -531,13 +574,13 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">N/A / -3.2%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">National Stock Exchange Of India Ltd reported Sep 2026 vs Sep 2025 PAT of ₹2,578 crore, a 22.9% rise compared to ₹2,098 crore previously. Revenue advanced 10.6% to ₹4,067 crore. The firm operates with a low Debt-to-Equity ratio of 0.01, an ROE of 30.5%, and a P/E ratio of 53.2.</p>
         </section>
         
 
-      <h2 id="part2-annual" style="font-size:19px; font-weight:800; color:#0f172a; margin:28px 0 12px 0; background:#f8fafc; padding:10px 14px; border-left:4px solid #0f766e; border-radius:6px;">
+      <h2 id="part2-annual" style="font-size:19px; font-weight:800; color:#0f172a; margin:28px 0 12px 0; background:#f8fafc; padding:10px 14px; border-left:4px solid #b91c1c; border-radius:6px;">
         Part 2: Top 5 Annual Profit Growth Leaders
       </h2>
       <div style="text-align:center; margin:12px 0 18px 0;"><img src="https://quickchart.io/chart?width=750&height=370&backgroundColor=white&c=%7B%22type%22%3A%20%22bar%22%2C%20%22data%22%3A%20%7B%22labels%22%3A%20%5B%22ICICI%20Prudenti%22%5D%2C%20%22datasets%22%3A%20%5B%7B%22label%22%3A%20%22Annual%20Growth%20%28%25%29%22%2C%20%22data%22%3A%20%5B24.4%5D%2C%20%22backgroundColor%22%3A%20%22%230f766e%22%2C%20%22borderRadius%22%3A%206%7D%5D%7D%2C%20%22options%22%3A%20%7B%22plugins%22%3A%20%7B%22title%22%3A%20%7B%22display%22%3A%20true%2C%20%22text%22%3A%20%22Top%205%20Annual%20Profit%20Growth%20%28%25%29%22%2C%20%22font%22%3A%20%7B%22size%22%3A%2015%7D%7D%2C%20%22datalabels%22%3A%20%7B%22display%22%3A%20true%2C%20%22anchor%22%3A%20%22end%22%2C%20%22align%22%3A%20%22top%22%2C%20%22color%22%3A%20%22%230f172a%22%2C%20%22font%22%3A%20%7B%22weight%22%3A%20%22bold%22%7D%7D%7D%2C%20%22scales%22%3A%20%7B%22y%22%3A%20%7B%22beginAtZero%22%3A%20true%2C%20%22suggestedMax%22%3A%2030%7D%7D%7D%7D" alt="Top 5 Annual Profit Growth Chart (06 Dec 2026)" width="750" height="370" loading="lazy" style="max-width:100%; height:auto; border-radius:8px; border:1px solid #e2e8f0;" /></div>
@@ -550,7 +593,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹2,857.00 / ₹3,611.00</td>
@@ -569,7 +612,7 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">85.6% / -20.9%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">ICICI Prudential Asset Management Co Ltd achieved an annual PAT of ₹3,298 crore for Mar 2026 vs Mar 2025, marking a 24.4% growth from ₹2,651 crore. The asset manager demonstrated exceptional operational efficiency with an ROE of 85.8% and an ROCE of 115.0%. Its balance sheet remains debt-free with a Debt-to-Equity ratio of 0.0.</p>
         </section>
@@ -588,7 +631,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹538.00 / ₹733.00</td>
@@ -607,7 +650,7 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">60.71% / -26.6%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">Hindustan Zinc Ltd currently trades at ₹538.0, which is 26.6% below its 52-week high of ₹733.0. The company exhibits a conservative Debt-to-Equity ratio of 0.22, robust return ratios with an ROE of 76.5% and ROCE of 69.2%, and an attractive valuation P/E multiple of 11.0.</p>
         </section>
@@ -620,7 +663,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹2,857.00 / ₹3,611.00</td>
@@ -639,7 +682,7 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">85.6% / -20.9%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">ICICI Prudential Asset Management Co Ltd trades at ₹2857.0, sitting 20.9% below its 52-week high of ₹3611.0. The company maintains a zero-debt structure with a Debt-to-Equity ratio of 0.0, supported by a high ROE of 85.8% and an earnings per share of 71.6.</p>
         </section>
@@ -653,7 +696,7 @@
       </div>
 
       <div id="faqs-section" style="margin:24px 0;">
-        <h2 style="font-size:19px; font-weight:800; color:#0f172a; margin-bottom:12px; border-left:4px solid #0f766e; padding-left:10px;">Frequently Asked Questions (FAQs)</h2>
+        <h2 style="font-size:19px; font-weight:800; color:#0f172a; margin-bottom:12px; border-left:4px solid #b91c1c; padding-left:10px;">Frequently Asked Questions (FAQs)</h2>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Which low-debt companies reported strong quarterly profit growth as of 06 Dec 2026?</h3><p style='margin:0; font-size:14.5px; line-height:1.7; color:#334155;'>Hindustan Zinc Ltd reported a Sep 2026 quarterly PAT of ₹6,317 crore, up 140.0% year-on-year, while Multi Commodity Exchange of India Ltd posted a PAT of ₹455 crore, representing a 131.0% increase.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Why are banks and NBFCs excluded from a low Debt-to-Equity stock screen?</h3><p style='margin:0; font-size:14.5px; line-height:1.7; color:#334155;'>Lending institutions use customer deposits and borrowings as raw material for their business model, resulting in inherently high leverage ratios that are structurally incomparable with non-financial manufacturing and service enterprises.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Why do low-debt profitable stocks sometimes trade below their 52-week high?</h3><p style='margin:0; font-size:14.5px; line-height:1.7; color:#334155;'>Equities often trade below peak valuations due to sector rotation, broader market consolidation, or the normalization of valuation multiples following rapid earnings expansions.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What exact quantitative filters were used in this Market Munafa screen?</h3><p style='margin:0; font-size:14.5px; line-height:1.7; color:#334155;'>The screen applied a minimum market capitalization of ₹500 crore, a Debt-to-Equity ratio of 0.50 or lower, a Return on Equity of at least 12%, and the exclusion of banking and financial services firms.</p></div>
       </div>
     </div>
@@ -677,7 +720,7 @@
     </nav>
     
 
-      <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:15px 18px; margin-bottom:20px;">
+      <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:15px 18px; margin-bottom:20px;">
         <div style="margin:0 0 10px 0; font-size:18px; font-weight:800; color:#0f172a;">આ રિપોર્ટની મુખ્ય બાબતો</div>
         <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b;"><li style='margin-bottom:8px; line-height:1.7;'>માત્ર એ જ કંપનીઓને સામેલ કરવામાં આવી છે જેનો ડેબ્ટ-ટુ-ઇક્વિટી રેશિયો મહત્તમ 0.50, ROE ઓછામાં ઓછો 12% હોય અને બેન્કો તથા NBFCs ને બાકાત રાખવામાં આવ્યા છે.</li><li style='margin-bottom:8px; line-height:1.7;'>Hindustan Zinc Ltd નો Sep 2026 ક્વાર્ટરનો PAT વાર્ષિક ધોરણે ₹2,632 કરોડથી 140.0% વધીને ₹6,317 કરોડ પર પહોંચ્યો છે.</li><li style='margin-bottom:8px; line-height:1.7;'>ICICI Prudential Asset Management Co Ltd એ 85.8% ના ROE ના ટેકા સાથે Mar 2026 માટે વાર્ષિક નફામાં 24.4% ની વૃદ્ધિ નોંધાવી છે.</li><li style='margin-bottom:8px; line-height:1.7;'>52-વીક હાઈથી નીચે ટ્રેડ થઈ રહી ઓછું દેવું ધરાવતી કંપનીઓનું વિશ્લેષણ ફંડામેન્ટલી મજબૂત લાર્જ-કેપ ઇક્વિટીઝમાં વેલ્યુએશન પુલબૅક દર્શાવે છે.</li></ul>
       </div>
@@ -687,7 +730,7 @@
       </div>
       
     <div style="width:100%; overflow-x:auto; margin:16px 0 22px 0; border:1px solid #cbd5e1; border-radius:10px;">
-      <table style="width:100%; border-collapse:collapse; font-size:13px; min-width:620px;">
+      <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px; min-width:620px;">
         <thead>
           <tr style="background:#0f172a; color:#ffffff; text-align:left;">
             <th style="padding:9px 6px;">Company</th>
@@ -745,7 +788,7 @@
           <td style="padding:8px 6px; text-align:right;">+24.4%</td>
         </tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
     
 
@@ -808,7 +851,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹538.00 / ₹733.00</td>
@@ -827,7 +870,7 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">60.71% / -26.6%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">Sep 2026 અને Sep 2025 ના સમયગાળા માટે, Hindustan Zinc Ltd એ PAT માં 140.0% નો ઉછાળો નોંધાવ્યો છે, જે ₹2,632 કરોડથી વધીને ₹6,317 કરોડ થયો છે. રેવેન્યુ 2433.3% વધીને ₹76 કરોડ થઈ છે. કંપની 0.22 નો ડેબ્ટ-ટુ-ઇક્વિટી રેશિયો, 76.5% નો ROE જાળવી રાખે છે અને ઉદ્યોગના 0.0 ના P/E સામે 11.0 ના P/E પર ટ્રેડ થાય છે.</p>
         </section>
@@ -840,7 +883,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹4,112.00 / ₹4,120.00</td>
@@ -859,7 +902,7 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">N/A / -0.2%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">Multi Commodity Exchange of India Ltd એ Sep 2026 અને Sep 2025 ની સરખામણીમાં PAT માં 131.0% નો વધારો નોંધાવ્યો છે, જે ₹197 કરોડથી વધીને ₹455 કરોડ થયો છે અને સાથે જ રેવેન્યુ 267.7% વધીને ₹114 કરોડ પર પહોંચી છે. બેલેન્સ શીટ 0.0 નો ક્લીન ડેબ્ટ-ટુ-ઇક્વિટી રેશિયો, 56.3% નો ROE અને 58.3 ના સ્ટોક P/E મલ્ટીપલ દર્શાવે છે.</p>
         </section>
@@ -872,7 +915,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹2,323.00 / ₹2,400.00</td>
@@ -891,13 +934,13 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">N/A / -3.2%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">National Stock Exchange Of India Ltd નો Sep 2026 અને Sep 2025 નો PAT ₹2,578 કરોડ નોંધાયો છે, જે અગાઉના ₹2,098 કરોડની સરખામણીમાં 22.9% નો વધારો દર્શાવે છે. રેવેન્યુ 10.6% વધીને ₹4,067 કરોડ થઈ છે. આ પેઢી 0.01 ના ઓછા ડેબ્ટ-ટુ-ઇક્વિટી રેશિયો, 30.5% ના ROE અને 53.2 ના P/E રેશિયો સાથે કામ કરે છે.</p>
         </section>
         
 
-      <div id="gu-part2-annual" style="font-size:19px; font-weight:800; color:#0f172a; margin:28px 0 12px 0; background:#f8fafc; padding:10px 14px; border-left:4px solid #0f766e; border-radius:6px;">
+      <div id="gu-part2-annual" style="font-size:19px; font-weight:800; color:#0f172a; margin:28px 0 12px 0; background:#f8fafc; padding:10px 14px; border-left:4px solid #b91c1c; border-radius:6px;">
         ભાગ 2: વાર્ષિક (Annual) નફા વૃદ્ધિમાં અગ્રેસર ટોપ 5 શેર્સ
       </div>
       <div style="text-align:center; margin:12px 0 18px 0;"><img src="https://quickchart.io/chart?width=750&height=370&backgroundColor=white&c=%7B%22type%22%3A%20%22bar%22%2C%20%22data%22%3A%20%7B%22labels%22%3A%20%5B%22ICICI%20Prudenti%22%5D%2C%20%22datasets%22%3A%20%5B%7B%22label%22%3A%20%22Annual%20Growth%20%28%25%29%22%2C%20%22data%22%3A%20%5B24.4%5D%2C%20%22backgroundColor%22%3A%20%22%230f766e%22%2C%20%22borderRadius%22%3A%206%7D%5D%7D%2C%20%22options%22%3A%20%7B%22plugins%22%3A%20%7B%22title%22%3A%20%7B%22display%22%3A%20true%2C%20%22text%22%3A%20%22Top%205%20Annual%20Profit%20Growth%20%28%25%29%22%2C%20%22font%22%3A%20%7B%22size%22%3A%2015%7D%7D%2C%20%22datalabels%22%3A%20%7B%22display%22%3A%20true%2C%20%22anchor%22%3A%20%22end%22%2C%20%22align%22%3A%20%22top%22%2C%20%22color%22%3A%20%22%230f172a%22%2C%20%22font%22%3A%20%7B%22weight%22%3A%20%22bold%22%7D%7D%7D%2C%20%22scales%22%3A%20%7B%22y%22%3A%20%7B%22beginAtZero%22%3A%20true%2C%20%22suggestedMax%22%3A%2030%7D%7D%7D%7D" alt="Top 5 Annual Profit Growth Chart (06 Dec 2026)" width="750" height="370" loading="lazy" style="max-width:100%; height:auto; border-radius:8px; border:1px solid #e2e8f0;" /></div>
@@ -910,7 +953,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹2,857.00 / ₹3,611.00</td>
@@ -929,7 +972,7 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">85.6% / -20.9%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">ICICI Prudential Asset Management Co Ltd એ Mar 2026 અને Mar 2025 માટે વાર્ષિક PAT ₹3,298 કરોડ મેળવ્યો છે, જે ₹2,651 કરોડથી 24.4% ની વૃદ્ધિ દર્શાવે છે. એસેટ મેનેજરે 85.8% ના ROE અને 115.0% ના ROCE સાથે ઉત્કૃષ્ટ ઓપરેશનલ કાર્યક્ષમતા દર્શાવી છે. તેની બેલેન્સ શીટ 0.0 ના ડેબ્ટ-ટુ-ઇક્વિટી રેશિયો સાથે દેવામુક્ત છે.</p>
         </section>
@@ -948,7 +991,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹538.00 / ₹733.00</td>
@@ -967,7 +1010,7 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">60.71% / -26.6%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">Hindustan Zinc Ltd હાલમાં ₹538.0 પર ટ્રેડ થઈ રહી છે, જે તેની 52-વીક હાઈ ₹733.0 થી 26.6% નીચે છે. કંપની રૂઢિચુસ્ત 0.22 નો ડેબ્ટ-ટુ-ઇક્વિટી રેશિયો, 76.5% નો ROE અને 69.2% ના ROCE સાથે મજબૂત રિટર્ન રેશિયો અને 11.0 ના આકર્ષક વેલ્યુએશન P/E મલ્ટીપલ દર્શાવે છે.</p>
         </section>
@@ -980,7 +1023,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹2,857.00 / ₹3,611.00</td>
@@ -999,7 +1042,7 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">85.6% / -20.9%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">ICICI Prudential Asset Management Co Ltd ₹2857.0 પર ટ્રેડ થઈ રહી છે, જે તેની 52-વીક હાઈ ₹3611.0 થી 20.9% નીચે છે. કંપની 0.0 ના ડેબ્ટ-ટુ-ઇક્વિટી રેશિયો સાથે શૂન્ય-દેવા માળખું જાળવી રાખે છે, જેને 85.8% ના ઉચ્ચ ROE અને 71.6 ના અર્નિંગ્સ પર શેરનું સમર્થન પ્રાપ્ત છે.</p>
         </section>
@@ -1013,7 +1056,7 @@
       </div>
 
       <div id="gu-faqs-section" style="margin:24px 0;">
-        <div style="font-size:19px; font-weight:800; color:#0f172a; margin-bottom:12px; border-left:4px solid #0f766e; padding-left:10px;">રોકાણકારોના વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
+        <div style="font-size:19px; font-weight:800; color:#0f172a; margin-bottom:12px; border-left:4px solid #b91c1c; padding-left:10px;">રોકાણકારોના વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: 06 Dec 2026 ની સ્થિતિએ કઈ ઓછું દેવું ધરાવતી કંપનીઓએ મજબૂત ત્રિમાસિક નફાની વૃદ્ધિ નોંધાવી છે?</div><p style='margin:0; font-size:14.5px; line-height:1.7; color:#334155;'>Hindustan Zinc Ltd એ Sep 2026 નો ત્રિમાસિક PAT ₹6,317 કરોડ નોંધાવ્યો છે, જે વાર્ષિક ધોરણે 140.0% વધુ છે, જ્યારે Multi Commodity Exchange of India Ltd એ ₹455 કરોડનો PAT નોંધાવ્યો છે, જે 131.0% નો વધારો દર્શાવે છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: ઓછા ડેબ્ટ-ટુ-ઇક્વિટી સ્ટોક સ્ક્રીનમાંથી બેન્કો અને NBFCs ને શા માટે બાકાત રાખવામાં આવે છે?</div><p style='margin:0; font-size:14.5px; line-height:1.7; color:#334155;'>ધિરાણ આપતી સંસ્થાઓ ગ્રાહકોની થાપણો અને ધિરાણને તેમના વ્યવસાય મોડેલ માટે કાચા માલ તરીકે વાપરે છે, જેના પરિણામે સ્વાભાવિક રીતે ઊંચા લિવરેજ રેશિયો હોય છે જે બિન-નાણાકીય ઉત્પાદન અને સેવા સાહસો સાથે માળખાકીય રીતે સરખાવી શકાતા નથી.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: ઓછું દેવું ધરાવતા નફાકારક શેરો ક્યારેક તેમની 52-વીક હાઈથી નીચે શા માટે ટ્રેડ થાય છે?</div><p style='margin:0; font-size:14.5px; line-height:1.7; color:#334155;'>સેક્ટર રોટેશન, વ્યાપક બજાર કોન્સોલિડેશન અથવા ઝડપી કમાણીના વિસ્તરણ પછી વેલ્યુએશન મલ્ટીપલ્સના સામાન્યીકરણને કારણે ઇક્વિટીઝ ઘણીવાર પીક વેલ્યુએશનથી નીચે ટ્રેડ થાય છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: આ માર્કેટ મુનાફા સ્ક્રીનમાં કયા ચોક્કસ જથ્થાત્મક ફિલ્ટર્સનો ઉપયોગ કરવામાં આવ્યો હતો?</div><p style='margin:0; font-size:14.5px; line-height:1.7; color:#334155;'>સ્ક્રીનમાં ઓછામાં ઓછું ₹500 કરોડનું માર્કેટ કેપિટલાઇઝેશન, 0.50 કે તેથી ઓછો ડેબ્ટ-ટુ-ઇક્વિટી રેશિયો, ઓછામાં ઓછો 12% ROE અને બેન્કિંગ તથા નાણાકીય સેવાઓ આપતી પેઢીઓને બાકાત રાખવામાં આવી છે.</p></div>
       </div>
     </div>
@@ -1037,7 +1080,7 @@
     </nav>
     
 
-      <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:15px 18px; margin-bottom:20px;">
+      <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:15px 18px; margin-bottom:20px;">
         <div style="margin:0 0 10px 0; font-size:18px; font-weight:800; color:#0f172a;">इस रिपोर्ट की प्रमुख बातें</div>
         <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b;"><li style='margin-bottom:8px; line-height:1.7;'>मात्रात्मक स्क्रीनिंग में अधिकतम 0.50 का Debt-to-Equity अनुपात, न्यूनतम 12% ROE लागू किया गया, और बैंकों तथा NBFCs को बाहर रखा गया।</li><li style='margin-bottom:8px; line-height:1.7;'>Hindustan Zinc Ltd ने Sep 2026 तिमाही के लिए PAT में साल-दर-साल 140.0% की जबरदस्त वृद्धि दर्ज की, जो ₹2,632 crore से बढ़कर ₹6,317 crore हो गया।</li><li style='margin-bottom:8px; line-height:1.7;'>ICICI Prudential Asset Management Co Ltd ने Mar 2026 के लिए 24.4% की वार्षिक लाभ वृद्धि दर्ज की, जिसे 85.8% के ROE का समर्थन प्राप्त है।</li><li style='margin-bottom:8px; line-height:1.7;'>कम कर्ज वाली उन कंपनियों का विश्लेषण जो अपने 52-week highs से नीचे ट्रेड कर रही हैं, फंडामेंटल रूप से मजबूत लार्ज-कैप इक्विटी में वैल्यूएशन में गिरावट को उजागर करता है।</li></ul>
       </div>
@@ -1047,7 +1090,7 @@
       </div>
       
     <div style="width:100%; overflow-x:auto; margin:16px 0 22px 0; border:1px solid #cbd5e1; border-radius:10px;">
-      <table style="width:100%; border-collapse:collapse; font-size:13px; min-width:620px;">
+      <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px; min-width:620px;">
         <thead>
           <tr style="background:#0f172a; color:#ffffff; text-align:left;">
             <th style="padding:9px 6px;">Company</th>
@@ -1105,7 +1148,7 @@
           <td style="padding:8px 6px; text-align:right;">+24.4%</td>
         </tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
     
 
@@ -1168,7 +1211,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹538.00 / ₹733.00</td>
@@ -1187,7 +1230,7 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">60.71% / -26.6%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">Sep 2026 बनाम Sep 2025 की अवधि के लिए, Hindustan Zinc Ltd ने 140.0% की PAT छलांग दर्ज की, जो ₹2,632 crore से बढ़कर ₹6,317 crore हो गई। राजस्व 2433.3% बढ़कर ₹76 crore हो गया। कंपनी 0.22 का Debt-to-Equity अनुपात, 76.5% का ROE बनाए रखती है, और 0.0 के उद्योग P/E के मुकाबले 11.0 के P/E पर ट्रेड करती है।</p>
         </section>
@@ -1200,7 +1243,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹4,112.00 / ₹4,120.00</td>
@@ -1219,7 +1262,7 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">N/A / -0.2%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">Multi Commodity Exchange of India Ltd ने Sep 2026 बनाम Sep 2025 में PAT में 131.0% की वृद्धि दर्ज की, जो ₹197 crore से बढ़कर ₹455 crore हो गई, साथ ही राजस्व में 267.7% की वृद्धि के साथ यह ₹114 crore तक पहुंच गया। बैलेंस शीट 0.0 का स्वच्छ Debt-to-Equity अनुपात, 56.3% का ROE, और 58.3 का स्टॉक P/E múltiples दर्शाती है।</p>
         </section>
@@ -1232,7 +1275,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹2,323.00 / ₹2,400.00</td>
@@ -1251,13 +1294,13 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">N/A / -3.2%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">National Stock Exchange Of India Ltd ने Sep 2026 बनाम Sep 2025 का PAT ₹2,578 crore दर्ज किया, जो पिछले ₹2,098 crore की तुलना में 22.9% की वृद्धि है। राजस्व 10.6% बढ़कर ₹4,067 crore हो गया। यह फर्म 0.01 के कम Debt-to-Equity अनुपात, 30.5% के ROE और 53.2 के P/E अनुपात के साथ संचालित होती है।</p>
         </section>
         
 
-      <div id="hi-part2-annual" style="font-size:19px; font-weight:800; color:#0f172a; margin:28px 0 12px 0; background:#f8fafc; padding:10px 14px; border-left:4px solid #0f766e; border-radius:6px;">
+      <div id="hi-part2-annual" style="font-size:19px; font-weight:800; color:#0f172a; margin:28px 0 12px 0; background:#f8fafc; padding:10px 14px; border-left:4px solid #b91c1c; border-radius:6px;">
         भाग 2: सालाना (Annual) मुनाफा वृद्धि में आगे टॉप 5 शेयर
       </div>
       <div style="text-align:center; margin:12px 0 18px 0;"><img src="https://quickchart.io/chart?width=750&height=370&backgroundColor=white&c=%7B%22type%22%3A%20%22bar%22%2C%20%22data%22%3A%20%7B%22labels%22%3A%20%5B%22ICICI%20Prudenti%22%5D%2C%20%22datasets%22%3A%20%5B%7B%22label%22%3A%20%22Annual%20Growth%20%28%25%29%22%2C%20%22data%22%3A%20%5B24.4%5D%2C%20%22backgroundColor%22%3A%20%22%230f766e%22%2C%20%22borderRadius%22%3A%206%7D%5D%7D%2C%20%22options%22%3A%20%7B%22plugins%22%3A%20%7B%22title%22%3A%20%7B%22display%22%3A%20true%2C%20%22text%22%3A%20%22Top%205%20Annual%20Profit%20Growth%20%28%25%29%22%2C%20%22font%22%3A%20%7B%22size%22%3A%2015%7D%7D%2C%20%22datalabels%22%3A%20%7B%22display%22%3A%20true%2C%20%22anchor%22%3A%20%22end%22%2C%20%22align%22%3A%20%22top%22%2C%20%22color%22%3A%20%22%230f172a%22%2C%20%22font%22%3A%20%7B%22weight%22%3A%20%22bold%22%7D%7D%7D%2C%20%22scales%22%3A%20%7B%22y%22%3A%20%7B%22beginAtZero%22%3A%20true%2C%20%22suggestedMax%22%3A%2030%7D%7D%7D%7D" alt="Top 5 Annual Profit Growth Chart (06 Dec 2026)" width="750" height="370" loading="lazy" style="max-width:100%; height:auto; border-radius:8px; border:1px solid #e2e8f0;" /></div>
@@ -1270,7 +1313,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹2,857.00 / ₹3,611.00</td>
@@ -1289,7 +1332,7 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">85.6% / -20.9%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">ICICI Prudential Asset Management Co Ltd ने Mar 2026 बनाम Mar 2025 के लिए ₹3,298 crore का वार्षिक PAT हासिल किया, जो ₹2,651 crore से 24.4% की वृद्धि को दर्शाता है। एसेट मैनेजर ने 85.8% के ROE और 115.0% के ROCE के साथ असाधारण परिचालन दक्षता का प्रदर्शन किया। इसकी बैलेंस शीट 0.0 के Debt-to-Equity अनुपात के साथ कर्ज मुक्त बनी हुई है।</p>
         </section>
@@ -1308,7 +1351,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹538.00 / ₹733.00</td>
@@ -1327,7 +1370,7 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">60.71% / -26.6%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">Hindustan Zinc Ltd वर्तमान में ₹538.0 पर ट्रेड कर रहा है, जो इसके 52-week high ₹733.0 से 26.6% नीचे है। कंपनी 0.22 का रूढ़िवादी Debt-to-Equity अनुपात, 76.5% के ROE और 69.2% के ROCE के साथ मजबूत रिटर्न अनुपात, और 11.0 के आकर्षक वैल्यूएशन P/E मल्टीपल का प्रदर्शन करती है।</p>
         </section>
@@ -1340,7 +1383,7 @@
             Verified Periods: Quarter (Sep 2026 vs Sep 2025) &nbsp;|&nbsp; Annual (Mar 2026 vs Mar 2025)
           </div>
           <div style="width:100%; overflow-x:auto; margin-bottom:12px;">
-            <table style="width:100%; border-collapse:collapse; font-size:13px;">
+            <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:13px;">
               <tbody>
                 <tr style="border-bottom:1px solid #e2e8f0;">
                   <td style="padding:7px 5px; color:#64748b;">CMP / 52W High</td><td style="padding:7px 5px; text-align:right; font-weight:700; color:#0f172a;">₹2,857.00 / ₹3,611.00</td>
@@ -1359,7 +1402,7 @@
                   <td style="padding:7px 5px; color:#64748b; border-left:1px solid #e2e8f0;">Promoter / Below 52W</td><td style="padding:7px 5px; text-align:right; font-weight:600;">85.6% / -20.9%</td>
                 </tr>
               </tbody>
-            </table>
+            </table></div>
           </div>
           <p style="margin:0; font-size:15px; line-height:1.8; color:#1e293b;">ICICI Prudential Asset Management Co Ltd ₹2857.0 पर ट्रेड कर रहा है, जो इसके 52-week high ₹3611.0 से 20.9% नीचे है। कंपनी 0.0 के Debt-to-Equity अनुपात के साथ शून्य-ऋण संरचना बनाए रखती है, जिसे 85.8% के उच्च ROE और 71.6 के earnings per share का समर्थन प्राप्त है।</p>
         </section>
@@ -1373,7 +1416,7 @@
       </div>
 
       <div id="hi-faqs-section" style="margin:24px 0;">
-        <div style="font-size:19px; font-weight:800; color:#0f172a; margin-bottom:12px; border-left:4px solid #0f766e; padding-left:10px;">निवेशकों के अक्सर पूछे जाने वाले प्रश्न (FAQs)</div>
+        <div style="font-size:19px; font-weight:800; color:#0f172a; margin-bottom:12px; border-left:4px solid #b91c1c; padding-left:10px;">निवेशकों के अक्सर पूछे जाने वाले प्रश्न (FAQs)</div>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: 06 Dec 2026 तक किन कम कर्ज वाली कंपनियों ने मजबूत तिमाही लाभ वृद्धि दर्ज की?</div><p style='margin:0; font-size:14.5px; line-height:1.7; color:#334155;'>Hindustan Zinc Ltd ने Sep 2026 की तिमाही PAT ₹6,317 crore दर्ज की, जो साल-दर-साल 140.0% अधिक है, जबकि Multi Commodity Exchange of India Ltd ने ₹455 crore का PAT दर्ज किया, जो 131.0% की वृद्धि को दर्शाता है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: कम Debt-to-Equity स्टॉक स्क्रीन से बैंकों और NBFCs को क्यों बाहर रखा गया है?</div><p style='margin:0; font-size:14.5px; line-height:1.7; color:#334155;'>ऋण देने वाले संस्थान अपने व्यवसाय मॉडल के लिए कच्चे माल के रूप में ग्राहक जमा और उधार का उपयोग करते हैं, जिसके परिणामस्वरूप स्वाभाविक रूप से उच्च उत्तोलन अनुपात होते हैं जो गैर-वित्तीय विनिर्माण और सेवा उद्यमों के साथ संरचनात्मक रूप से अतुलनीय हैं।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: कम कर्ज वाले लाभदायक स्टॉक कभी-कभी अपने 52-week high से नीचे क्यों ट्रेड करते हैं?</div><p style='margin:0; font-size:14.5px; line-height:1.7; color:#334155;'>इक्विटी अक्सर सेक्टर रोटेशन, व्यापक बाजार समेकन, या तेजी से हुई आय विस्तार के बाद वैल्यूएशन मल्टीपल्स के सामान्यीकरण के कारण चरम मूल्यांकन से नीचे ट्रेड करती है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: इस मार्केट मुनाफा स्क्रीन में किन सटीक मात्रात्मक फिल्टर का उपयोग किया गया था?</div><p style='margin:0; font-size:14.5px; line-height:1.7; color:#334155;'>स्क्रीन में न्यूनतम ₹500 crore का बाजार पूंजीकरण, 0.50 या उससे कम का Debt-to-Equity अनुपात, कम से कम 12% का Return on Equity, और बैंकिंग तथा वित्तीय सेवा फर्मों को बाहर रखा गया था।</p></div>
       </div>
     </div>

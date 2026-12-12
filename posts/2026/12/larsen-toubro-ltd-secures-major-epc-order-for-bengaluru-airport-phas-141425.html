@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -306,7 +349,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>Executive Summary:</strong> Larsen &amp; Toubro Ltd announced that its Public Spaces, Airports and Health business vertical has secured a major engineering, procurement and construction contract from Bangalore International Airport Ltd for the Phase-II development of Terminal 2 at Kempegowda International Airport. The stock currently trades at ₹4,113, reflecting a return on equity of 15.9 percent alongside a total debt of ₹140,300 Cr and a debt-to-equity ratio of 1.24.
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <h2 style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">Key Financial Highlights</h2>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Secured major EPC contract for Bengaluru Airport Terminal 2 Phase-II brownfield development.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>52-Week trading range spans a high of ₹4,440 and a low of ₹3,288 against the current price of ₹4,113.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Balance sheet structure shows total debt at ₹140,300 Cr with a debt-to-equity ratio of 1.24.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Valuation metrics indicate a stock P/E of 29.9 and a return on equity of 15.9 percent.</li></ul>
       </div>
@@ -321,7 +364,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>મુખ્ય સારાંશ:</strong> Larsen &amp; Toubro Ltd એ જાહેરાત કરી છે કે તેના પબ્લિક સ્પેસ, એરપોર્ટ અને હેલ્થ બિઝનેસ વર્ટિકલને બેંગ્લોર ઇન્ટરનેશનલ એરપોર્ટ લિમિટેડ તરફથી કેમ્પેગૌડા ઇન્ટરનેશનલ એરપોર્ટ પર ટર્મિનલ 2 ના ફ્રેઝ-II વિસ્તરણ માટે એક મોટો ઇજનેરી, પ્રોક્યોરમેન્ટ અને કન્સ્ટ્રક્શન ઓર્ડર મળ્યો છે. આ શેર હાલમાં ₹4,113 પર ટ્રેડ થઈ રહ્યો છે, જે 15.9 ટકા નો રિટર્ન ઓન ઇક્વિટી તેમજ ₹140,300 Cr નું કુલ દેવું અને 1.24 ના Debt-to-Equity રેશિયો દર્શાવે છે.
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <div style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">રોકાણકારો માટે મહત્વના મુદ્દા</div>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>બೆಂಗಳೂರು એરપોર્ટ ટર્મિનલ 2 ફ્રેઝ-II બ્રાઉનફિલ્ડ વિસ્તરણ માટે મોટો EPC કોન્ટ્રાક્ટ મેળવ્યો છે.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>52-Week ટ્રેડિંગ રેન્જ ₹4,440 ની ઉચ્ચ સપાટી અને ₹3,288 ની નીચી સપાટી વચ્ચે છે, જેની સામે વર્તમાન ભાવ ₹4,113 છે.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>બેલેન્સ શીટ માળખું ₹140,300 Cr ના કુલ દેવા સાથે 1.24 નો Debt-to-Equity રેશિયો દર્શાવે છે.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>વેલ્યુએશન મેટ્રિક્સ 29.9 નો સ્ટોક P/E અને 15.9 ટકા નો રિટર્ન ઓન ઇક્વિટી દર્શાવે છે.</li></ul>
       </div>
@@ -336,7 +379,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>मुख्य सारांश:</strong> Larsen &amp; Toubro Ltd ने घोषणा की है कि उसके पब्लिक स्पेसेस, एयरपोर्ट्स और हेल्थ बिजनेस वर्टिकल को बेंगलुरु इंटरनेशनल एयरपोर्ट लिमिटेड से केम्पेगौड़ा अंतरराष्ट्रीय हवाई अड्डे पर टर्मिनल 2 के फेज-II विस्तार के लिए एक बड़ा इंजीनियरिंग, प्रोक्योरमेंट और कंस्ट्रक्शन (EPC) ऑर्डर मिला है। यह स्टॉक वर्तमान में ₹4,113 पर ट्रेड कर रहा है, जो 15.9 प्रतिशत के रिटर्न ऑन इक्विटी (ROE) के साथ-साथ ₹140,300 Cr के कुल कर्ज और 1.24 के डेट-टू-इक्विटी रेश्यो को दर्शाता है।
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <div style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">निवेशकों के लिए प्रमुख बिंदु</div>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>बेंगलुरु एयरपोर्ट के टर्मिनल 2 फेज-II ब्राउनफील्ड विस्तार के लिए बड़ा EPC कॉन्ट्रैक्ट हासिल हुआ।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>₹4,113 के मौजूदा भाव के मुकाबले 52-वीक ट्रेडिंग रेंज ₹4,440 के उच्च स्तर और ₹3,288 के निचले स्तर के बीच है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>बैलेंस शीट संरचना में कुल कर्ज ₹140,300 Cr और डेट-टू-इक्विटी रेश्यो 1.24 दर्ज किया गया है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>वैरीएशन मेट्रिक्स के अनुसार स्टॉक का P/E मल्टीपल 29.9 और रिटर्न ऑन इक्विटी 15.9 प्रतिशत है।</li></ul>
       </div>
@@ -349,8 +392,8 @@
 
       
         <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 18px; margin-bottom: 24px;">
-          <h2 style="margin: 0 0 12px 0; font-size: 18.5px; color: #0f172a; border-left:4px solid #0f766e; padding-left:10px;">Larsen &amp; Toubro Ltd Official BSE Order &amp; Contract Details</h2>
-          <table style="width:100%; border-collapse:collapse; font-size:14px;">
+          <h2 style="margin: 0 0 12px 0; font-size: 18.5px; color: #0f172a; border-left:4px solid #b91c1c; padding-left:10px;">Larsen &amp; Toubro Ltd Official BSE Order &amp; Contract Details</h2>
+          <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:14px;">
             <tbody>
               <tr style="border-bottom:1px solid #e2e8f0;"><td style="padding:9px 8px; color:#475569; font-weight:600; width:40%;">Company</td><td style="padding:9px 8px; color:#0f172a; font-weight:700;">Larsen &amp; Toubro Ltd (₹4,113)</td></tr>
               <tr style="border-bottom:1px solid #e2e8f0; background:#f8fafc;"><td style="padding:9px 8px; color:#475569; font-weight:600;">Client / Awarding Entity</td><td style="padding:9px 8px; color:#0f172a;">Bangalore International Airport Ltd (BIAL)</td></tr>
@@ -359,12 +402,12 @@
               <tr style="border-bottom:1px solid #e2e8f0;"><td style="padding:9px 8px; color:#475569; font-weight:600;">Scope of Work</td><td style="padding:9px 8px; color:#0f172a;">Phase-II of Terminal 2 brownfield expansion at Kempegowda International Airport, Bengaluru, involving structural works, architectural finishes, electromechanical services, airport systems and associated apron infrastructure</td></tr>
               <tr style="background:#f8fafc;"><td style="padding:9px 8px; color:#475569; font-weight:600;">Execution Timeline</td><td style="padding:9px 8px; color:#0f172a;">As per standard EPC execution schedules</td></tr>
             </tbody>
-          </table>
+          </table></div>
         </div>
         
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 16px; margin-bottom: 24px; box-sizing: border-box;">
       <h2 style="margin: 0 0 12px 0; font-size: 18px; color: #0f172a; border-left:4px solid #1d4ed8; padding-left:10px;">Larsen &amp; Toubro Ltd Valuation Ratios &amp; 52-Week Range</h2>
-      <table style="width: 100%; border-collapse: collapse; font-size: 13.5px;">
+      <div class="mm-table-wrap"><table style="width: 100%; border-collapse: collapse; font-size: 13.5px;">
         <tbody>
           <tr style="border-bottom: 1px solid #e2e8f0;">
             <td style="padding: 8px 6px; color: #64748b;">Share Price</td><td style="padding: 8px 6px; text-align: right; font-weight: 700; color: #0f172a;">₹4,113</td>
@@ -391,7 +434,7 @@
             <td style="padding: 8px 6px; color: #64748b; border-left: 1px solid #e2e8f0;">Div Yield / FV</td><td style="padding: 8px 6px; text-align: right; font-weight: 600; color: #0f172a;">N/A (₹2.00)</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
       <p style="margin: 11px 0 0 0; font-size: 14px; color: #334155; line-height:1.65;"><strong>Fundamental Overview:</strong> Larsen &amp; Toubro Ltd shares trade at ₹4,113, positioned 7.4 percent below its 52-week high of ₹4,440 and 25.1 percent above its 52-week low of ₹3,288. The engineering conglomerate maintains a solid balance sheet backing with a total debt of ₹140,300 Cr and a debt-to-equity ratio of 1.24, supporting large-scale infrastructure execution.</p>
     </div>
     
@@ -400,7 +443,7 @@
     <div class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
       <h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Larsen &amp; Toubro Ltd BSE Filing Breakdown: Core Order Details</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Engineering and construction major Larsen &amp; Toubro Ltd has informed stock exchanges about securing a major contract from Bangalore International Airport Ltd. Categorized under the major classification ranging between ₹5,000 Cr to ₹10,000 Cr, the project involves the brownfield expansion of Terminal 2 at Kempegowda International Airport in Bengaluru. The scope encompasses comprehensive engineering, procurement, and construction services designed to elevate traveller volume limits to 45 million annual visitors. The execution framework includes complex structural works, architectural finishes, specialized electromechanical services, advanced airport systems, and associated apron infrastructure. This contract builds upon the company&#x27;s prior execution track record at the same airport, which included the delivery of Terminal 1, associated airside infrastructure, and Phase-I of Terminal 2.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Valuation Check, 52-Week Position &amp; Balance Sheet</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Larsen &amp; Toubro Ltd shares exchange hands at ₹4,113 on the bourses, placing the large-cap entity at a market capitalization of ₹5,65,969 Cr. The equity is positioned 7.4 percent below its 52-week high of ₹4,440 and stands 25.1 percent above its 52-week low of ₹3,288. On the valuation front, the stock trades at a price-to-earnings multiple of 29.9, backed by a book value of ₹821 per share. The return metrics indicate a return on equity of 15.9 percent and a return on capital employed of 14.6 percent. The consolidated balance sheet exhibits total debt of ₹140,300 Cr, resulting in a manageable debt-to-equity ratio of 1.24, which adequately supports the execution of large-scale infrastructure and heavy engineering order books.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Key Operational Factors to Track Ahead</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Execution velocity across massive infrastructure orders remains a primary operational metric for the conglomerate. The successful delivery of complex brownfield airport expansions reinforces execution capabilities within the public spaces and airports vertical. Working capital management, raw material cost stability, and cash flow conversions from large EPC projects will dictate operational efficiency in upcoming quarters. Sustained order inflows across domestic and international geographies continue to support revenue visibility for the core infrastructure division without reliance on external speculative market sentiments.</p>
       <div style="margin: 24px 0;">
-        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">Frequently Asked Questions (Larsen &amp; Toubro Ltd)</h2>
+        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">Frequently Asked Questions (Larsen &amp; Toubro Ltd)</h2>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What order did Larsen &amp; Toubro Ltd announce in its latest BSE filing?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Larsen &amp; Toubro Ltd secured a major EPC order from Bangalore International Airport Ltd for the Phase-II expansion of Terminal 2 at Kempegowda International Airport, Bengaluru, aiming to expand volume capacity to 45 million annual visitors.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the debt-to-equity ratio and total debt of Larsen &amp; Toubro Ltd?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Larsen &amp; Toubro Ltd reports a total debt of ₹140,300 Cr and a debt-to-equity ratio of 1.24 on its consolidated balance sheet.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: How is Larsen &amp; Toubro Ltd valued in terms of P/E and return ratios?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The stock trades at a price-to-earnings multiple of 29.9 with a book value of ₹821, delivering a return on equity of 15.9 percent and a return on capital employed of 14.6 percent.</p></div>
       </div>
     </div>
@@ -409,7 +452,7 @@
     <div class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
       <div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Larsen &amp; Toubro Ltd BSE ફાઇલિંગ વિગતવાર: મુખ્ય ઓર્ડર વિગતો</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>ઇજનેરી અને બાંધકામ ક્ષેત્રની અગ્રણી કંપની Larsen &amp; Toubro Ltd એ બેંગ્લોર ઇન્ટરનેશનલ એરપોર્ટ લિમિટેડ પાસેથી મોટો કોન્ટ્રાક્ટ મેળવવાની સ્ટોક એક્સચેન્જોને જાણ કરી છે. ₹5,000 Cr થી ₹10,000 Cr વચ્ચેના મોટા વર્ગીકરણ હેઠળ આવતા, આ પ્રોજેક્ટમાં બેંગલુરુમાં કેમ્પેગૌડા ઇન્ટરનેશનલ એરપોર્ટ પર ટર્મિનલ 2 નું બ્રાઉનફિલ્ડ વિસ્તરણ સામેલ છે. આ વ્યાપક ઇજનેરી, પ્રોક્યોરમેન્ટ અને કન્સ્ટ્રક્શન સેવાઓ પ્રદાન કરે છે જે પેસેન્જર હેન્ડલિંગ ક્ષમતાને વાર્ષિક 45 મિલિયન મુસાફરો સુધી વધારવા માટે ડિઝાઇન કરવામાં આવી છે. એક્ઝિક્યુશન ફ્રેમવર્કમાં જટિલ સ્ટ્રક્ચરલ કામો, આર્કિટેક્ચરલ ફિનિશિંગ, વિશિષ્ટ ઇલેક્ટ્રોમેકેનિકલ સેવાઓ, અદ્યતન એરપોર્ટ સિસ્ટમ્સ અને સંબંધિત એપ્રન ઇન્ફ્રાસ્ટ્રક્ચરનો સમાવેશ થાય છે. આ કોન્ટ્રાક્ટ કંપનીના અગાઉના એરપોર્ટ પરના ટ્રેક રેકોર્ડ પર આધારિત છે, જેમાં ટર્મિનલ 1 ની ડિલિવરી, સંબંધિત એરસાઇડ ઇન્ફ્રાસ્ટ્રક્ચર અને ટર્મિનલ 2 ના ફ્રેઝ-I નો સમાવેશ થાય છે.</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>વેલ્યુએશન ચેક, 52-સપ્તાહની સ્થિતિ અને બેલેન્સ શીટ</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Larsen &amp; Toubro Ltd ના શેર બોર્સ પર ₹4,113 પર લેવડ-દેવડ કરી રહ્યા છે, જે આ લાર્જ-કેપ એન્ટિટીને ₹5,65,969 Cr ના માર્કેટ કેપિટલાઇઝેશન પર મૂકે છે. આ ઇક્વિટી તેના 52-સપ્તાહના ઉચ્ચતમ સ્તર ₹4,440 થી 7.4 ટકા નીચે અને તેના 52-સપ્તાહના નીચા સ્તર ₹3,288 થી 25.1 ટકા ઉપર સ્થિત છે. વેલ્યુએશન મોરચે, આ સ્ટોક 29.9 ના પ્રાઇસ-ટુ-અર્નિંગ્સ મલ્ટિપલ પર ટ્રેડ થાય છે, જે પ્રતિ શેર ₹821 ના બુક વેલ્યુ દ્વારા સમર્થિત છે. રિટર્ન મેટ્રિક્સ 15.9 ટકા નો રિટર્ન ઓન ઇક્વિટી અને 14.6 ટકા નો રિટર્ન ઓન કેપિટલ એમ્પ્લોયડ દર્શાવે છે. કોન્સોલિડેટેડ બેલેન્સ શીટ ₹140,300 Cr નું કુલ દેવું દર્શાવે છે, જેના પરિણામે 1.24 નો વ્યવસ્થાપિત Debt-to-Equity રેશિયો મળે છે, જે મોટા પાયે ઇન્ફ્રાસ્ટ્રક્ચર અને હેવી એન્જિનિયરિંગ ઓર્ડર બુકના અમલીકરણને પૂરતો ટેકો આપે છે.</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>આગળ ટ્રેક કરવા માટેના મુખ્ય ઓપરેશનલ પરિબળો</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>વિશાળ ઇન્ફ્રાસ્ટ્રક્ચર ઓર્ડર્સમાં અમલીકરણનો વેગ આ સમૂહ માટે પ્રાથમિક ઓપરેશનલ મેટ્રિક રહે છે. જટિલ બ્રાઉનફિલ્ડ એરપોર્ટ વિસ્તરણની સફળ ડિલિવરી પબ્લિક સ્પેસ અને એરપોર્ટ વર્ટિકલની અંદર એક્ઝિક્યુશન ક્ષમતાઓને મજબૂત બનાવે છે. વર્કિંગ કેપિટલ મેનેજમેન્ટ, કાચા માલના ખર્ચની સ્થિરતા અને મોટા EPC પ્રોજેક્ટ્સમાંથી કેશ ફ્લો કન્વર્ઝન આગામી ત્રિમાસિક ગાળામાં ઓપરેશનલ કાર્યક્ષમતા નક્કી કરશે. ઘરેલું અને આંતરરાષ્ટ્રીય ભૌગોલિક ક્ષેત્રોમાં સતત ઓર્ડર ઇનફ્લો બાહ્ય સેટિમેન્ટ પર આધાર રાખ્યા વિના કોર ઇન્ફ્રાસ્ટ્રક્ચર ડિવિઝન માટે રેવેન્યુ વિઝિબિલિટીને ટેકો આપવાનું ચાલુ રાખે છે.</p>
       <div style="margin: 24px 0;">
-        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">Larsen &amp; Toubro Ltd શેર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
+        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">Larsen &amp; Toubro Ltd શેર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Larsen &amp; Toubro Ltd એ તેના તાજેતરના BSE ફાઇલિંગમાં કયા ઓર્ડરની જાહેરાત કરી?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Larsen &amp; Toubro Ltd એ બેંગ્લોર ઇન્ટરનેશનલ એરપોર્ટ લિમિટેડ પાસેથી બેંગલુરુના કેમ્પેગૌડા ઇન્ટરનેશનલ એરપોર્ટ પર ટર્મિનલ 2 ના ફ્રેઝ-II વિસ્તરણ માટે એક મોટો EPC ઓર્ડર મેળવ્યો છે, જેનો હેતુ ક્ષમતાને વાર્ષિક 45 મિલિયન મુસાફરો સુધી વિસ્તૃત કરવાનો છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Larsen &amp; Toubro Ltd નો Debt-to-Equity રેશિયો અને કુલ દેવું કેટલું છે?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Larsen &amp; Toubro Ltd તેની કોન્સોલિડેટેડ બેલેન્સ શીટ પર ₹140,300 Cr નું કુલ દેવું અને 1.24 નો Debt-to-Equity રેશિયો દર્શાવે છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: P/E અને રિટર્ન રેશિયોના સંદર્ભમાં Larsen &amp; Toubro Ltd નું મૂલ્યાંકન કેવી રીતે થાય છે?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ સ્ટોક ₹821 ના બુક વેલ્યુ સાથે 29.9 ના પ્રાઇસ-ટુ-અર્નિંગ્સ મલ્ટિપલ પર ટ્રેડ થાય છે, જે 15.9 ટકા નો રિટર્ન ઓન ઇક્વિટી અને 14.6 ટકા નો રિટર્ન ઓન કેપિટલ એમ્પ્લોયડ પ્રદાન કરે છે.</p></div>
       </div>
     </div>
@@ -418,7 +461,7 @@
     <div class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
       <div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Larsen &amp; Toubro Ltd BSE Filing Breakdown: Core Order Details</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>इंजीनियरिंग और कंस्ट्रक्शन क्षेत्र की दिग्गज कंपनी Larsen &amp; Toubro Ltd ने स्टॉक एक्सचेंजों को बेंगलुरु इंटरनेशनल एयरपोर्ट लिमिटेड से एक बड़ा कॉन्ट्रैक्ट मिलने की जानकारी दी है। ₹5,000 Cr से ₹10,000 Cr के बीच के बड़े वर्गीकरण के तहत आने वाले इस प्रोजेक्ट में बेंगलुरु स्थित केम्पेगौड़ा अंतरराष्ट्रीय हवाई अड्डे पर टर्मिनल 2 का ब्राउनफील्ड विस्तार शामिल है। इसके दायरे में व्यापक इंजीनियरिंग, प्रोक्योरमेंट और कंस्ट्रक्शन सेवाएं शामिल हैं, जिन्हें पैसेंजर हैंडलिंग क्षमता को बढ़ाकर 45 मिलियन प्रति वर्ष करने के लिए डिजाइन किया गया है। इसके निष्पादन ढांचे में जटिल स्ट्रक्चरल कार्य, आर्किटेक्चरल फिनिशिंग, विशेष इलेक्ट्रोमैकेनिकल सेवाएं, उन्नत एयरपोर्ट सिस्टम और संबंधित एप्रन इंफ्रास्ट्रक्चर शामिल हैं। यह कॉन्ट्रैक्ट इसी हवाई अड्डे पर कंपनी के पिछले ट्रैक रिकॉर्ड पर आधारित है, जिसमें टर्मिनल 1, संबंधित एयरसाइड इंफ्रास्ट्रक्चर और टर्मिनल 2 के फेज-I की डिलीवरी शामिल थी।</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Valuation Check, 52-Week Position &amp; Balance Sheet</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Larsen &amp; Toubro Ltd के शेयर बाजारों में ₹4,113 पर ट्रेड कर रहे हैं, जिससे इस लार्ज-कैप एंटिटी का मार्केट कैपिटलाइजेशन ₹5,65,969 Cr हो जाता है। यह इक्विटी अपने 52-वीक के उच्च स्तर ₹4,440 से 7.4 प्रतिशत नीचे और 52-वीक के निचले स्तर ₹3,288 से 25.1 प्रतिशत ऊपर है। वैल्यूएशन मोर्चे पर, स्टॉक 29.9 के प्राइस-टू-अर्निंग्स मल्टीपल पर ट्रेड कर रहा है, जिसके पीछे ₹821 प्रति शेयर की बुक वैल्यू है। रिटर्न मेट्रिक्स 15.9 प्रतिशत का रिटर्न ऑन इक्विटी और 14.6 प्रतिशत का रिटर्न ऑन कैपिटल एंप्लॉयड दर्शाते हैं। कंसोलिडेटेड बैलेंस शीट में ₹140,300 Cr का कुल कर्ज दिखाई देता है, जिसके परिणामस्वरूप 1.24 का प्रबंधनीय डेट-टू-इक्विटी रेश्यो है, जो बड़े पैमाने पर इंफ्रास्ट्रक्चर और हेवी इंजीनियरिंग ऑर्डर बुक के निष्पादन का पर्याप्त समर्थन करता है।</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Key Operational Factors to Track Ahead</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>बड़े पैमाने पर बुनियादी ढांचा ऑर्डर में निष्पादन की गति (एक्जीक्यूशन वेलोसिटी) इस समूह के लिए एक प्राथमिक परिचालन मीट्रिक बनी हुई है। जटिल ब्राउनफील्ड एयरपोर्ट विस्तार की सफल डिलीवरी पब्लिक स्पेसेस और एयरपोर्ट्स वर्टिकल के भीतर निष्पादन क्षमताओं को मजबूत करती है। वर्किंग कैपिटल मैनेजमेंट, कच्चे माल की लागत में स्थिरता और बड़े EPC प्रोजेक्ट्स से कैश फ्लो कन्वर्जन आने वाली तिमाहियों में परिचालन दक्षता तय करेंगे। घरेलू और अंतरराष्ट्रीय क्षेत्रों में लगातार ऑर्डर मिलने से बाहरी सट्टेबाजी बाजार की भावनाओं पर निर्भरता के बिना कोर इंफ्रास्ट्रक्चर डिवीजन के लिए रेवेन्यू विजिबिलिटी बनी हुई है।</p>
       <div style="margin: 24px 0;">
-        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">Larsen &amp; Toubro Ltd शेयर से जुड़े मुख्य प्रश्न (FAQs)</div>
+        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">Larsen &amp; Toubro Ltd शेयर से जुड़े मुख्य प्रश्न (FAQs)</div>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Larsen &amp; Toubro Ltd ने अपनी हालिया BSE फाइलिंग में किस ऑर्डर की घोषणा की?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Larsen &amp; Toubro Ltd ने बेंगलुरु के केम्पेगौड़ा अंतरराष्ट्रीय हवाई अड्डे पर टर्मिनल 2 के फेज-II विस्तार के लिए बेंगलुरु इंटरनेशनल एयरपोर्ट लिमिटेड से एक बड़ा EPC ऑर्डर हासिल किया है, जिसका उद्देश्य क्षमता को बढ़ाकर प्रति वर्ष 45 मिलियन यात्रियों तक पहुंचाना है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Larsen &amp; Toubro Ltd का डेट-टू-इक्विटी रेश्यो और कुल कर्ज कितना है?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Larsen &amp; Toubro Ltd ने अपनी कंसोलिडेटेड बैलेंस शीट में ₹140,300 Cr के कुल कर्ज और 1.24 के डेट-टू-इक्विटी रेश्यो की सूचना दी है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: P/E और रिटर्न रेश्यो के मामले में Larsen &amp; Toubro Ltd का मूल्यांकन कैसा है?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह स्टॉक ₹821 की बुक वैल्यू के साथ 29.9 के प्राइस-टू-अर्निंग्स मल्टीपल पर ट्रेड करता है, जो 15.9 प्रतिशत का रिटर्न ऑन इक्विटी और 14.6 प्रतिशत का रिटर्न ऑन कैपिटल एंप्लॉयड प्रदान करता है।</p></div>
       </div>
     </div>

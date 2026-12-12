@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -276,7 +319,7 @@
     #mm-post-334d3254 th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-334d3254 td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; }
     #mm-post-334d3254 tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-334d3254 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-334d3254 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -304,12 +347,12 @@
 
   <div id="lang-334d3254-en" class="mm-lang-pane" data-lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Key Filing Summary:</strong> The corporate disclosure regarding joint venture agreements highlights ongoing strategic realignments by the small-cap manufacturer.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Key Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Ram Ratna Wires submitted a formal corporate disclosure to the NSE on November 30, 2026.</li><li style='margin-bottom:9px; padding-left:4px;'>The regulatory filing centers around entering into joint venture agreements, contracts, and arrangements.</li><li style='margin-bottom:9px; padding-left:4px;'>The company commands a small-cap market capitalization of approximately ₹4,694 crore.</li><li style='margin-bottom:9px; padding-left:4px;'>Detailed financial outlays and specific partnership partner names remain undisclosed in the initial notice.</li></ul>
     </div>
@@ -317,7 +360,7 @@
     <p>Ram Ratna Wires Limited has officially notified the domestic bourses regarding the finalization of new joint venture agreements. In a regulatory filing submitted to the National Stock Exchange on November 30, 2026, the small-cap manufacturing entity confirmed the execution of corporate contracts and arrangements categorized under agreements and MOUs.</p>
 <p>Operating within a market capitalization bracket of ₹4,694 crore, the firm's latest disclosure alerts market participants to strategic structural updates. While the formal notice outlines the broad categorization of the corporate action, specific financial outlay numbers and partner identities have not been detailed in the primary exchange release.</p>
 
-<table>
+<div class="mm-table-wrap"><table>
   <thead>
     <tr>
       <th>Entity / Company</th>
@@ -336,7 +379,7 @@
       <td>Joint venture pacts entered; specific financial figures undisclosed.</td>
     </tr>
   </tbody>
-</table>
+</table></div>
 
 <h2>Breakdown of the Exchange Filing</h2>
 <p>The formal exchange notification relies on standard XBRL reporting structures to communicate structural updates to investors and regulators. According to the data provided by Ram Ratna Wires, the primary trigger for the disclosure involves entering into structured business arrangements and joint ventures. Corporate disclosures of this nature typically outline future operational alignments, though exhaustive legal terms remain restricted to internal corporate documentation unless mandated by SEBI listing obligations.</p>
@@ -358,12 +401,12 @@
 
   <div id="lang-334d3254-gu" class="mm-lang-pane" data-lang="gu" style="display:none;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ફાઈલિંગનો મુખ્ય સારાંશ:</strong> Ram Ratna Wires દ્વારા નવા જોઈન્ટ વેન્ચર કરાર અંગે કરવામાં આવેલી કોર્પોરેટ જાહેરાત સ્મોલ-કેપ મેન્યુફેક્ચરિંગ સેગમેન્ટમાં કંપનીના વ્યૂહાત્મક ફેરફારો દર્શાવે છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Ram Ratna Wires દ્વારા 30 નવેમ્બર, 2026 ના રોજ NSE પર સત્તાવાર કોર્પોરેટ ડિસ્ક્લોઝર રજૂ કરવામાં આવ્યું.</li><li style='margin-bottom:9px; padding-left:4px;'>આ નિયમનકારી ફાઇલિંગ મુખ્યત્વે નવા જોઈન્ટ વેન્ચર કરાર, સમજૂતીઓ અને વ્યવસ્થા સાથે જોડાયેલું છે.</li><li style='margin-bottom:9px; padding-left:4px;'>કંપનીનું માર્કેટ કેપિટલાઇઝેશન અંદાજે ₹4,694 કરોડ જેટલું સ્મોલ-કેપ કેટેગરીમાં છે.</li><li style='margin-bottom:9px; padding-left:4px;'>પ્રારંભિક નોટિસમાં નાણાકીય આંકડાઓ અને ભાગીદાર કંપનીઓના ચોક્કસ નામોનો ખુલાસો કરવામાં આવ્યો નથી.</li></ul>
     </div>
@@ -371,7 +414,7 @@
     <p>Ram Ratna Wires Limited દ્વારા નવા જોઈન્ટ વેન્ચર કરારને આખરી સ્વરૂપ આપવા બાબતે સ્થાનિક સ્ટોક એક્સચેન્જને સત્તાવાર રીતે જાણ કરવામાં આવી છે. National Stock Exchange માં 30 નવેમ્બર, 2026 ના રોજ સબમિટ કરવામાં આવેલા નિયમનકારી ફાઇલિંગમાં, આ સ્મોલ-કેપ મેન્યુફેક્ચરિંગ કંપનીએ વિવિધ કોર્પોરેટ કરાર અને વ્યવસ્થાઓ અમલમાં મૂક્યાની પુષ્ટિ કરી છે.</p>
 <p>અંદાજે ₹4,694 કરોડ ના માર્કેટ કેપિટલાઇઝેશન સાથે કામ કરતી આ કંપનીનું તાજેતરનું ડિસ્ક્લોઝર બજારના સહભાગીઓનું ધ્યાન વ્યૂહાત્મક માળખાકીય અપડેટ્સ તરફ ખેંચે છે. સત્તાવાર નોટિસમાં કોર્પોરેટ એક્શનના વ્યાપક વર્ગીકરણની રૂપરેખા આપવામાં આવી છે, છતાં પ્રાથમિક એક્સચેન્જ રિલીઝમાં નાણાકીય ખર્ચના ચોક્કસ આંકડા અને ભાગીદારોની ઓળખ વિગતવાર જણાવવામાં આવી નથી.</p>
 
-<table>
+<div class="mm-table-wrap"><table>
   <thead>
     <tr>
       <th>Entity / Company</th>
@@ -390,17 +433,17 @@
       <td>Joint venture pacts entered; specific financial figures undisclosed.</td>
     </tr>
   </tbody>
-</table>
+</table></div>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">Breakdown of the Exchange Filing</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">Breakdown of the Exchange Filing</div>
 <p>સત્તાવાર એક્સચેન્જ નોટિફિકેશન રોકાણકારો અને રેગ્યુલેટર્સને માળખાકીય અપડેટ્સ સંચાર કરવા માટે પ્રમાણભૂત XBRL રિપોર્ટિંગ સ્ટ્રક્ચર પર આધાર રાખે છે. Ram Ratna Wires દ્વારા પૂરા પાડવામાં આવેલા ડેટા મુજબ, આ ડિસ્ક્લોઝર પાછળનું પ્રાથમિક કારણ સ્ટ્રક્ચર્ડ બિઝનેસ વ્યવસ્થાઓ અને જોઈન્ટ વેન્ચર્સમાં પ્રવેશવાનું છે. આ પ્રકારના કોર્પોરેટ ડિસ્ક્લોઝરમાં સામાન્ય રીતે ભવિષ્યના ઓપરેશનલ એલાઈનમેન્ટની રૂપરેખા આપવામાં આવે છે, જો કે SEBI ની લિસ્ટિંગ આવશ્યકતાઓ હેઠળ ફરજિયાત ન હોય ત્યાં સુધી ચોક્કસ કાનૂની શરતો આંતરિક કોર્પોરેટ દસ્તાવેજો પૂરતી મર્યાદિત રહે છે.</p>
 <p>ફાઇલિંગનું વિશ્લેષણ કરતા માર્કેટ એનાલિસ્ટ્સ નોંધે છે કે કંપનીએ પ્રમાણભૂત ડિસ્ક્લોઝર ટાઈમલાઈનનું પાલન કર્યું છે. ઉપલબ્ધ દસ્તાવેજીકરણ માત્ર જોઈન્ટ વેન્ચર ફ્રેમવર્કની હાજરી પર કેન્દ્રિત હોવાથી, ઇક્વિટી વિશ્લેષકો ઇક્વિટી ડાઇલ્યુશન કે કેપિટલ કમિટમેન્ટ અંગે વધારાની માત્રાત્મક વિગતો માટે આગામી ત્રિમાસિક અહેવાલો અથવા એક્સચેન્જના સ્પષ્ટતા તરફ નજર રાખવા પર ભાર મૂકે છે.</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">Business and Sector Context</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">Business and Sector Context</div>
 <p>Ram Ratna Wires ભારતના સ્પર્ધાત્મક મેન્યુફેક્ચરિંગ અને ઇન્ડસ્ટ્રિયલ વાયરિંગ સેક્ટરમાં કાર્ય કરે છે, જે વિવિધ ઘરેલું અને આંતરરાષ્ટ્રીય ઇજનેરી જરૂરિયાતોને સંતોષે છે. આ ઔદ્યોગિક સેગમેન્ટમાં સ્મોલ-કેપ કંપનીઓ ઓપરેશનલ ક્ષમતાઓને વિસ્તૃત કરવા, લોકલાઈઝ્ડ ડિસ્ટ્રિબ્યુશન નેટવર્ક મેળવવા અથવા આંતરિક દેવા પર સંપૂર્ણ આધાર રાખ્યા વગર ટેક્નોલોજીકલ ઇન્ફ્રાસ્ટ્રક્ચર વધારવા માટે અવારનવાર જોઈન્ટ વેન્ચર મોડેલનો ઉપયોગ કરે છે.</p>
 <p>મેન્યુફેક્ચરિંગ ઇકોસિસ્ટમની અંદર કરવામાં આવતી વ્યૂહાત્મક ભાગીદારીઓ માટે ટોપ-લાઇન રેવન્યુ ગ્રોથ કે માર્જિન સુધારણામાં પરિવર્તિત થતા પહેલા લાંબા ગાળાના સમયગાળાની જરૂર પડે છે. પરિણામે, સંસ્થાકીય રોકાણકારો અને રિટેલ રોકાણકારો આવા ડિસ્ક્લોઝરને તાત્કાલિક ત્રિમાસિક કમાણી પરની અસર કરતાં લાંબા ગાળાના ઓપરેશનલ સિનર્જીના દૃષ્ટિકોણથી મૂલવે છે.</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">Key Factors to Track</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">Key Factors to Track</div>
 <p>NSE અને BSE પર આ કાઉન્ટર પર નજર રાખતા નિરીક્ષકો મેનેજમેન્ટ ટીમ તરફથી આવનારા અનુગામી ડિસ્ક્લોઝર પર ધ્યાન આપશે. અનુસરવા માટેના મહત્વપૂર્ણ પરિમાણોમાં જોઈન્ટ વેન્ચર ભાગીદારોની ઓળખ અંગેના સત્તાવાર ખુલાસાઓ, કુલ મૂડીખર્ચની પ્રતિબદ્ધતાઓ અને નવી વ્યવસ્થા હેઠળ વ્યાપારી ઓપરેશન્સ શરૂ થવાની કોઈપણ અંદાજિત સમયરેખાનો સમાવેશ થાય છે.</p>
 <p>વધુમાં, નિયમનકારી પાલન આદેશ આપે છે કે શેરના ભાવ કે ઓપરેશનल ક્ષમતાને અસર કરતા મહત્વપૂર્ણ વિકાસ સતત અપડેટ થવા જોઈએ. આ નવા કરાર વ્યાપક કોર્પોરેટ ગ્રોથ રોડમેપમાં કેવી રીતે ફીટ બેસે છે તે અંગે એક્ઝિક્યુટિવ લીડરશિપ તરફથી વિગતવાર ટિપ્પણી મેળવવા માટે સ્ટેકહોલ્ડર્સે આગામી કોર્પોરેટ ગવર્નન્સ રિપોર્ટ અને નિર્ધારિત અર્નિંગ કોલ્સની સમીક્ષા કરવી જોઈએ.</p>
 
@@ -412,12 +455,12 @@
 
   <div id="lang-334d3254-hi" class="mm-lang-pane" data-lang="hi" style="display:none;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">फाइलिंग का मुख्य सारांश:</strong> ज्वाइंट वेंचर समझौतों से जुड़े कॉरपोरेट खुलासे से इस स्मॉल-कैप मैन्युफैक्चरर की रणनीतिक संरचनात्मक बदलावों की प्रक्रिया सामने आती है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Ram Ratna Wires ने 30 नवंबर, 2026 को NSE को एक औपचारिक कॉरपोरेट प्रकटीकरण (डिस्क्लोजर) सौंपा।</li><li style='margin-bottom:9px; padding-left:4px;'>यह विनियामक फाइलिंग मुख्य रूप से नए ज्वाइंट वेंचर समझौतों, अनुबंधों और व्यवस्थाओं से जुड़ी हुई है।</li><li style='margin-bottom:9px; padding-left:4px;'>कंपनी का मार्केट कैपिटलाइजेशन लगभग ₹4,694 करोड़ है, जो इसे स्मॉल-कैप श्रेणी में रखता है।</li><li style='margin-bottom:9px; padding-left:4px;'>प्रारंभिक एक्सचेंज नोटिस में विस्तृत वित्तीय परिव्यय (फाइनेंशियल आउटले) और विशिष्ट साझेदारों के नामों का खुलासा नहीं किया गया है।</li></ul>
     </div>
@@ -425,7 +468,7 @@
     <p>Ram Ratna Wires Limited ने घरेलू शेयर बाजारों को आधिकारिक तौर पर सूचित करते हुए नए ज्वाइंट वेंचर समझौतों के अंतिम रूप लेने की जानकारी दी है। National Stock Exchange को 30 नवंबर, 2026 को सौंपी गई एक विनियामक फाइलिंग में, इस स्मॉल-कैप मैन्युफैक्चरिंग इकाई ने समझौतों और एमओयू (MOUs) के तहत आने वाले कॉरपोरेट अनुबंधों और व्यवस्थाओं के निष्पादन की पुष्टि की है।</p>
 <p>₹4,694 करोड़ के मार्केट कैपिटलाइजेशन ब्रैकेट के भीतर काम करने वाली इस फर्म का ताजा खुलासा बाजार के भागीदारों को रणनीतिक संरचनात्मक अपडेट के प्रति सचेत करता है। हालांकि औपचारिक नोटिस कॉरपोरेट एक्शन के व्यापक वर्गीकरण को रेखांकित करता है, लेकिन प्राइमरी एक्सचेंज रिलीज में विशिष्ट वित्तीय परिव्यय के आंकड़े और पार्टनर की पहचान का विवरण नहीं दिया गया है।</p>
 
-<table>
+<div class="mm-table-wrap"><table>
   <thead>
     <tr>
       <th>Entity / Company</th>
@@ -444,15 +487,15 @@
       <td>Joint venture pacts entered; specific financial figures undisclosed.</td>
     </tr>
   </tbody>
-</table>
+</table></div>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">Exchange Filing का विस्तृत विश्लेषण</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">Exchange Filing का विस्तृत विश्लेषण</div>
 <p>औपचारिक एक्सचेंज नोटिफिकेशन निवेशकों और नियामकों को संरचनात्मक अपडेट्स की जानकारी देने के लिए मानक XBRL रिपोर्टिंग संरचनाओं पर निर्भर करता है। Ram Ratna Wires द्वारा प्रदान किए गए आंकड़ों के अनुसार, प्रकटीकरण (डिस्क्लोजर) के लिए प्राथमिक ट्रिगर संरचित व्यावसायिक व्यवस्थाओं और ज्वाइंट वेंचर्स में प्रवेश करना है। इस प्रकृति के कॉरपोरेट खुलासे आमतौर पर भविष्य के परिचालन संरेखण (ऑपरेशनल अलाइनमेंट) की रूपरेखा तैयार करते हैं, हालांकि जब तक SEBI लिस्टिंग के दायित्व अनिवार्य न करें, तब तक विस्तृत कानूनी शर्तें आंतरिक कॉरपोरेट दस्तावेजों तक ही सीमित रहती हैं।</p><p>फाइलिंग का विश्लेषण करने वाले बाजार के प्रतिभागियों का कहना है कि कंपनी ने मानक प्रकटीकरण समयसीमा का पालन किया है। चूंकि उपलब्ध दस्तावेज पूरी तरह से ज्वाइंट वेंचर ढांचे के अस्तित्व पर केंद्रित हैं, इसलिए इक्विटी विश्लेषक इक्विटी डाइल्यूशन या पूंजी प्रतिबद्धता के संबंध में अतिरिक्त मात्रात्मक गहराई के लिए आगामी त्रैमासिक रिपोर्ट या इसके बाद के एक्सचेंज स्पष्टीकरणों पर नजर रखने पर जोर देते हैं।</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">बिजनेस और सेक्टर का संदर्भ</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">बिजनेस और सेक्टर का संदर्भ</div>
 <p>Ram Ratna Wires प्रतिस्पर्धी भारतीय मैन्युफैक्चरिंग और इंडस्ट्रियल वायरिंग सेक्टर के भीतर काम करती है, जो विभिन्न घरेलू और अंतरराष्ट्रीय इंजीनियरिंग आवश्यकताओं को पूरा करती है। इस औद्योगिक खंड में स्मॉल-कैप फर्म अक्सर परिचालन क्षमताओं का विस्तार करने, स्थानीय वितरण नेटवर्क तक पहुंचने, या केवल आंतरिक ऋण वित्तपोषण पर निर्भर रहे बिना अपनी तकनीकी बुनियादी संरचना को बढ़ाने के लिए ज्वाइंट वेंचर मॉडल का उपयोग करती हैं।</p><p>मैन्युफैक्चरिंग इकोसिस्टम के भीतर रणनीतिक टाई-अप्स को टॉप-लाइन राजस्व वृद्धि या मार्जिन सुधार में बदलने से पहले अक्सर लंबी अवधि के जेस्टेशन पीरियड की आवश्यकता होती है। परिणामस्वरूप, संस्थागत धारक (इंस्टीट्यूशनल होल्डर्स) और खुदरा निवेशक (रिटेल इन्वेस्टर्स) तत्काल त्रैमासिक आय प्रभाव के बजाय दीर्घकालिक परिचालन तालमेल के दृष्टिकोण से ऐसे खुलासों का मूल्यांकन करते हैं।</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">ट्रैक करने योग्य मुख्य कारक</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">ट्रैक करने योग्य मुख्य कारक</div>
 <p>NSE और BSE पर काउंटर पर नजर रखने वाले ऑब्जर्वर प्रबंधन टीम की ओर से आने वाले कई बाद के खुलासों पर गौर करेंगे। अनुसरण करने योग्य महत्वपूर्ण मापदंडों में ज्वाइंट वेंचर पार्टनर की पहचान के संबंध में आधिकारिक स्पष्टीकरण, कुल पूंजीगत व्यय (कैपेक्स) प्रतिबद्धताएं, और नई व्यवस्था के तहत व्यावसायिक परिचालन शुरू होने के लिए कोई भी अनुमानित समयसीमा शामिल है।</p><p>इसके अलावा, विनियामक अनुपालन (रेगुलेटरी कम्प्लायंस) यह अनिवार्य करता है कि शेयर की कीमत या परिचालन क्षमता को प्रभावित करने वाले महत्वपूर्ण विकासों को लगातार अपडेट किया जाना चाहिए। हितधारकों (स्टेकहोल्डर्स) को यह समझने के लिए कि ये नए समझौते व्यापक कॉरपोरेट विकास रोडवे में कैसे फिट बैठते हैं, आगामी कॉरपोरेट गवर्नेंस रिपोर्ट और कार्यकारी नेतृत्व की निर्धारित अर्निंग्स कॉल्स की विस्तृत टिप्पणियों की समीक्षा करनी चाहिए।</p>
 
 <h3>FAQs</h3>
@@ -464,10 +507,10 @@
   
     <div style="margin:20px 0 22px 0;">
       <div style="font-size:15.5px; font-weight:800; color:#0f172a; margin-bottom:8px;">Company Key Financial Snapshot (Public Data Reference)</div>
-      <table>
+      <div class="mm-table-wrap"><table>
         <thead><tr><th>Metric</th><th>Latest Available Figure</th></tr></thead>
         <tbody><tr><td><strong>Market Cap</strong></td><td>₹4,694 Cr (Small Cap)</td></tr><tr><td><strong>Current Price (Ref)</strong></td><td>₹503.00</td></tr><tr><td><strong>52-Week High / Low</strong></td><td>₹663.00 / ₹268.00</td></tr><tr><td><strong>Stock P/E</strong></td><td>32.8</td></tr><tr><td><strong>ROE</strong></td><td>20.6%</td></tr><tr><td><strong>ROCE</strong></td><td>23.6%</td></tr></tbody>
-      </table>
+      </table></div>
     </div>
     
   

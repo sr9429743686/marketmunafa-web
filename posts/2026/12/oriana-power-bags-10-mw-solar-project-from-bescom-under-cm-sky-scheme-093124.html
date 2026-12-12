@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-e5ef9ed4 th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-e5ef9ed4 td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-e5ef9ed4 tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-e5ef9ed4 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-e5ef9ed4 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -305,12 +348,12 @@
 
   <div id="lang-e5ef9ed4-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Order Win Summary:</strong> Oriana Power has secured a 10 MW solar power contract from BESCOM under a long-term Power Purchase Agreement featuring a levelised tariff of ₹3.19 per unit.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Order Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Oriana Power bags a 10 MW solar contract from Bangalore Electricity Supply Company Limited (BESCOM).</li><li style='margin-bottom:9px; padding-left:4px;'>The assignment is granted under the Mukhya Mantri Soura Krishi Yojane (CM-SKY) Scheme located in Karnataka.</li><li style='margin-bottom:9px; padding-left:4px;'>The agreement follows a Build, Own and Operate (BOO) operational model spanning a 25-year PPA duration.</li><li style='margin-bottom:9px; padding-left:4px;'>The levelised tariff is fixed at ₹3.19 per unit, inclusive of relevant taxes, GST, and statutory duties.</li></ul>
     </div>
@@ -345,7 +388,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Oriana Power Order)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Oriana Power Order)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the total capacity of the solar power project awarded to Oriana Power?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Oriana Power has been awarded a 10 MW solar power project located in Karnataka under the CM-SKY scheme.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Who is the client awarding this solar project and what is the tariff structure?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The project has been awarded by Bangalore Electricity Supply Company Limited (BESCOM) at a levelised tariff of ₹3.19 per unit for a period of 25 years.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Is the transaction classified as a related-party contract?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>No, the company has confirmed that the order does not fall within the ambit of related-party transactions and no promoter group entity has any interest in BESCOM.</p></div>
     </div>
     
@@ -353,12 +396,12 @@
 
   <div id="lang-e5ef9ed4-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ઓર્ડરનો મુખ્ય સારાંશ:</strong> Oriana Power Limited ને BESCOM પાસેથી કર્ણાટકમાં 25 વર્ષના પાવર પરચેઝ એગ્રીમેન્ટ (PPA) હેઠળ 10 MW નો સોલાર પાવર પ્રોજેક્ટ મળ્યો છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં ઓર્ડરની મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Oriana Power ને Bangalore Electricity Supply Company Limited (BESCOM) તરફથી 10 MW નો સોલાર પ્રોજેક્ટ મળ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ પ્રોજેક્ટ કર્ણાટકમાં Mukhya Mantri Soura Krishi Yojane (CM-SKY) યોજના હેઠળ આપવામાં આવ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ કરાર Build, Own and Operate (BOO) મોડેલ પર આધારિત છે અને PPA નો સમયગાળો 25 વર્ષનો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>વીજળીનો દર (tariff) તમામ કરવેરા અને GST સાથે પ્રતિ યુનિટ ₹3.19 નક્કી કરવામાં આવ્યો છે.</li></ul>
     </div>
@@ -393,7 +436,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Oriana Power ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Oriana Power ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Oriana Power ને મળેલા સોલાર પાવર પ્રોજેક્ટની કુલ ક્ષમતા કેટલી છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Oriana Power ને CM-SKY યોજના હેઠળ કર્ણાટકમાં 10 MW નો સોલાર પાવર પ્રોજેક્ટ મળ્યો છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ સોલાર પ્રોજેક્ટ કોણે આપ્યો છે અને તેનું ટેરિફ માળખું શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ પ્રોજેક્ટ Bangalore Electricity Supply Company Limited (BESCOM) દ્વારા 25 વર્ષ માટે પ્રતિ યુનિટ ₹3.19 ના ટેરિફ પર આપવામાં આવ્યો છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: શું આ વ્યવહાર સંબંધિત પક્ષના કરાર (related-party contract) તરીકે વર્ગીકૃત થયેલ છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ના, કંપનીએ પુષ્ટિ કરી છે કે આ ઓર્ડર સંબંધિત પક્ષના વ્યવહારોના વ્યાપમાં આવતો નથી અને BESCOM માં પ્રમોટર ગ્રુપનું કોઈ હિત નથી.</p></div>
     </div>
     
@@ -401,12 +444,12 @@
 
   <div id="lang-e5ef9ed4-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ऑर्डर का मुख्य सारांश:</strong> Oriana Power को BESCOM से 25 साल के पावर परचेस एग्रीमेंट (PPA) के तहत ₹3.19 प्रति यूनिट के टैरिफ पर 10 MW का सोलर प्रोजेक्ट मिला है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में ऑर्डर की मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Oriana Power Limited को Bangalore Electricity Supply Company Limited (BESCOM) से 10 MW का सोलर प्रोजेक्ट मिला है।</li><li style='margin-bottom:9px; padding-left:4px;'>यह कॉन्ट्रैक्ट कर्नाटक में Mukhya Mantri Soura Krishi Yojane (CM-SKY) स्कीम के तहत दिया गया है।</li><li style='margin-bottom:9px; padding-left:4px;'>इस प्रोजेक्ट को Build, Own and Operate (BOO) मॉडल के आधार पर तैयार किया जाएगा और इसका PPA टर्म 25 साल का है।</li><li style='margin-bottom:9px; padding-left:4px;'>इसमें लागू टैक्स, GST और ड्यूटीज को शामिल करते हुए लेवलाइज़्ड टैरिफ ₹3.19 प्रति यूनिट तय किया गया है।</li></ul>
     </div>
@@ -441,7 +484,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Oriana Power ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Oriana Power ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Oriana Power को मिले सोलर पावर प्रोजेक्ट की कुल क्षमता कितनी है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Oriana Power को CM-SKY योजना के तहत कर्नाटक में स्थित 10 MW का सोलर पावर प्रोजेक्ट दिया गया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: इस सोलर प्रोजेक्ट को किस क्लाइंट ने दिया है और इसके लिए टैरिफ स्ट्रक्चर क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>इस प्रोजेक्ट को Bangalore Electricity Supply Company Limited (BESCOM) ने 25 साल की अवधि के लिए ₹3.19 प्रति यूनिट के लेवलाइज़्ड टैरिफ पर दिया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: क्या इस ट्रांजैक्शन को रिलेटेड-पार्टी कॉन्ट्रैक्ट के रूप में वर्गीकृत किया गया है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>नहीं, कंपनी ने पुष्टि की है कि यह ऑर्डर रिलेटेड-पार्टी ट्रांजैक्शंस के दायरे में नहीं आता है और BESCOM में प्रमोटर ग्रुप की किसी भी एंटिटी की कोई हिस्सेदारी या रुचि नहीं है।</p></div>
     </div>
     

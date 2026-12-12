@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-d9117a13 th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-d9117a13 td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-d9117a13 tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-d9117a13 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-d9117a13 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -305,12 +348,12 @@
 
   <div id="lang-d9117a13-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Order Win Summary:</strong> Saatvik Green Energy has secured a domestic order worth Rs 236 crore from an independent power producer for supplying solar PV modules.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Order Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Saatvik Green Energy has bagged a domestic commercial contract valued at Rs 236 crore.</li><li style='margin-bottom:9px; padding-left:4px;'>The order involves supplying high-efficiency N-Type TOPCon G12R modules.</li><li style='margin-bottom:9px; padding-left:4px;'>Execution of the contract will be handled by Saatvik Solar Industries Private Limited, a material subsidiary.</li><li style='margin-bottom:9px; padding-left:4px;'>All project deliveries are scheduled for completion by February 2027.</li></ul>
     </div>
@@ -357,7 +400,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Saatvik Green Order)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Saatvik Green Order)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the total value of the order secured by Saatvik Green Energy?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Saatvik Green Energy has secured a domestic contract valued at Rs 236 crore for the supply of solar photovoltaic modules.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the scope of work and who is executing the project?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The scope involves supplying 200 MW of high-efficiency N-Type TOPCon G12R modules, executed by Saatvik Solar Industries Private Limited, a material subsidiary of the company.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the timeline for completing this contract?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The entire order is scheduled to be successfully executed and delivered by February 2027.</p></div>
     </div>
     
@@ -365,12 +408,12 @@
 
   <div id="lang-d9117a13-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ઓર્ડરનો મુખ્ય સારાંશ:</strong> Saatvik Green Energy Limited ને સોલાર પીવી મોડ્યુલ સપ્લાય કરવા માટે એક સ્વતંત્ર પાવર પ્રોડ્યુસર પાસેથી રૂ. 236 કરોડનો ઘરેલુ ઓર્ડર મળ્યો છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં ઓર્ડરની મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Saatvik Green Energy ને રૂ. 236 કરોડનો મોટો ઘરેલુ કોમર્શિયલ ઓર્ડર મળ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ ઓર્ડરમાં હાઈ-એફિશિયન્સી N-Type TOPCon G12R મોડ્યુલનો સપ્લાય કરવાનો સમાવેશ થાય છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ પ્રોજેક્ટનો અમલ તેની મુખ્ય સબસીડરી કંપની Saatvik Solar Industries Private Limited દ્વારા કરવામાં આવશે.</li><li style='margin-bottom:9px; padding-left:4px;'>ઓર્ડરની તમામ ડિલિવરી ફેબ્રુઆરી 2027 સુધીમાં પૂરી કરવાનું આયોજન છે.</li></ul>
     </div>
@@ -417,7 +460,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Saatvik Green ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Saatvik Green ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Saatvik Green Energy દ્વારા મેળવવામાં આવેલા ઓર્ડરનું કુલ મૂલ્ય કેટલું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Saatvik Green Energy ને સોલાર પીવી મોડ્યુલ સપ્લાય કરવા માટે રૂ. 236 કરોડનો ઘરેલુ કોન્ટ્રાક્ટ મળ્યો છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ પ્રોજેક્ટમાં કામનો વ્યાપ શું છે અને તેનું અમલીકરણ કોણ કરશે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ પ્રોજેક્ટમાં 200 MW ના હાઈ-એફિશિયન્સી N-Type TOPCon G12R મોડ્યુલ સપ્લાય કરવાનો સમાવેશ થાય છે, જેનું એક્ઝિક્યુશન કંપનીની સબસીડરી Saatvik Solar Industries Private Limited દ્વારા થશે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ કોન્ટ્રાક્ટ પૂરો કરવાની સમયમ્યાદા શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ સમગ્ર ઓર્ડરનું સફળતાપૂર્વક અમલીકરણ કરીને ફેબ્રુઆરી 2027 સુધીમાં ડિલિવરી પૂર્ણ કરવાનું આયોજન છે.</p></div>
     </div>
     
@@ -425,12 +468,12 @@
 
   <div id="lang-d9117a13-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ऑर्डर का मुख्य सारांश:</strong> Saatvik Green Energy Limited ने सोलर पीवी मॉड्यूल की आपूर्ति के लिए एक स्वतंत्र पावर प्रोड्यूसर से ₹236 करोड़ का घरेलू ऑर्डर हासिल किया है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में ऑर्डर की मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Saatvik Green Energy ने ₹236 करोड़ का घरेलू कॉमर्शियल कॉन्ट्रैक्ट हासिल किया है।</li><li style='margin-bottom:9px; padding-left:4px;'>इस ऑर्डर में हाई-एफिशिएंसी N-Type TOPCon G12R मॉड्यूल की आपूर्ति शामिल है।</li><li style='margin-bottom:9px; padding-left:4px;'>इस कॉन्ट्रैक्ट का निष्पादन कंपनी की प्रमुख सहायक कंपनी Saatvik Solar Industries Private Limited द्वारा किया जाएगा।</li><li style='margin-bottom:9px; padding-left:4px;'>परियोजना की सभी डिलीवरी फरवरी 2027 तक पूरी करने का शेड्यूल है।</li></ul>
     </div>
@@ -477,7 +520,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Saatvik Green ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Saatvik Green ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Saatvik Green Energy द्वारा हासिल किए गए ऑर्डर की कुल वैल्यू कितनी है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Saatvik Green Energy ने सोलर फोटोवोल्टेक मॉड्यूल की आपूर्ति के लिए ₹236 करोड़ का घरेलू कॉन्ट्रैक्ट हासिल किया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: इस प्रोजेक्ट में काम का दायरा क्या है और इसे कौन निष्पादित कर रहा है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>इस दायरे में 200 MW के हाई-एफिशिएंसी N-Type TOPCon G12R मॉड्यूल की आपूर्ति शामिल है, जिसे कंपनी की प्रमुख सहायक कंपनी Saatvik Solar Industries Private Limited द्वारा निष्पादित किया जाएगा।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: इस कॉन्ट्रैक्ट को पूरा करने की समय सीमा क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>पूरे ऑर्डर को फरवरी 2027 तक सफलतापूर्वक निष्पादित और डिलीवर किए जाने का शेड्यूल है।</p></div>
     </div>
     

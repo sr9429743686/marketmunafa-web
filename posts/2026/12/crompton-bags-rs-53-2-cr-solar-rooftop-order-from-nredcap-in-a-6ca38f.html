@@ -168,7 +168,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -186,6 +186,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -287,7 +330,7 @@
     #mm-post-6ca38fc6-en th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-6ca38fc6-en td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-6ca38fc6-en tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-6ca38fc6-en h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-6ca38fc6-en h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
     #mm-post-6ca38fc6-en p { margin-bottom:14px; }
   </style>
 
@@ -313,7 +356,7 @@
   </nav>
   
   
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">What Investors Should Know</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Crompton bagged an order for 5,000 additional solar rooftop units worth Rs 53.2 crore excluding GST.</li><li style='margin-bottom:9px; padding-left:4px;'>The contract was awarded by APEPDCL under the PM Surya Ghar: Muft Bijli Yojana framework.</li><li style='margin-bottom:9px; padding-left:4px;'>The scope involves designing, engineering, supplying, installing, testing, and commissioning 2kW solar rooftop systems.</li><li style='margin-bottom:9px; padding-left:4px;'>The project will be executed across the Tekkali and Mandapeta sub-divisions in Andhra Pradesh over a period of three months.</li></ul>
     </div>
@@ -321,7 +364,7 @@
   <p>Crompton Greaves Consumer Electricals just bagged a domestic order worth Rs 53.2 crore excluding GST from the Eastern Power Distribution Company of AP Limited. The exchange filing shows the company will supply 5,000 solar rooftop units for consumers in Andhra Pradesh under a utility-led aggregation model.</p><p>This contract forms part of the central government flagship PM Surya Ghar: Muft Bijli Yojana initiative. The physical installation work is split between two specific regions in the state, with 3,500 units assigned to the Tekkali division and 1,500 units designated for the Mandapeta sub-division of Rajamahendravaram.</p><h2>What Does This Order Actually Cover and Where Will It Be Executed?</h2><p>The project scope requires the engineering team to handle complete design, procurement, supply, site installation, testing, and final commissioning of standard 2kW solar rooftop systems. The regulatory disclosure notes that the entire job must be finished in roughly three months from award. This marks the second tracked order win for the company over the past six months, adding to previous large-scale solar allotments in the state.</p><p>With a mid-cap market valuation of Rs 13,053 crore and a nearly debt-free balance sheet showing a low debt-to-equity ratio of 0.06, the business absorbs routine public sector execution tasks without straining working capital pools. The financial parameters reflect an ROE of 10.3 percent alongside an ROCE of 19.0 percent. The order-to-mcap ratio sits at 0.41 percent, reflecting a steady flow of project additions rather than a sudden standalone spike.</p><h2>How Will Crompton Handle the Ground-Level Execution in Andhra Pradesh?</h2><p>Crompton and its designated project partner are actively firming up supply chains and ground labor logistics to meet the tight three-month delivery target. Because the client is a regional state power utility, payments and billing milestones follow structured government tender guidelines without any related-party complications or promoter interest.</p><div class="mm-table-wrap"><table><thead><tr><th>Parameter</th><th>Details</th></tr></thead><tbody><tr><td>Order / Contract Value</td><td>Rs 53,17,27,006 (excluding GST)</td></tr><tr><td>Awarding Entity / Client</td><td>Eastern Power Distribution Company of AP Limited (APEPDCL) / NREDCAP</td></tr><tr><td>Order Nature</td><td>Domestic</td></tr><tr><td>Scope of Work / Project Details</td><td>Design, Engineering, Supply, Installation, Testing &amp; Commissioning of 5,000 units of 2KW Solar Rooftop Systems</td></tr><tr><td>Execution Timeline / Period</td><td>Approx 3 months</td></tr><tr><td>Related-Party Transaction Disclosure</td><td>No (Arm's length; no promoter interest)</td></tr></tbody></table></div><p>Execution tracking over the next ninety days will show how efficiently the field teams clear local grid synchronizations and consumer site readiness checks. The ongoing solar push gives the company a reliable revenue stream outside its core consumer electrical appliances segment.</p>
   
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Quick Investor Q&amp;A on Crompton&#x27;s Order</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Quick Investor Q&amp;A on Crompton&#x27;s Order</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the exact value of the new order won by Crompton?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The order is valued at Rs 53.17 crore excluding GST for 5,000 solar rooftop units.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Who awarded the contract to Crompton and what is the scope of work?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The contract was awarded by the Eastern Power Distribution Company of AP Limited under the PM Surya Ghar scheme, covering the design, supply, installation, and commissioning of 2kW rooftop solar systems.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the execution period and related-party status of this order?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The project is scheduled for completion in approximately three months, and the exchange disclosure confirms it is a standard domestic contract with no related-party transactions or promoter interest.</p></div>
     </div>
     

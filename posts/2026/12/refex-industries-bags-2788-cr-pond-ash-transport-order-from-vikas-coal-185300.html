@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-6df38158 th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-6df38158 td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-6df38158 tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-6df38158 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-6df38158 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -305,12 +348,12 @@
 
   <div id="lang-6df38158-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Order Win Summary:</strong> Refex Industries has secured a domestic slab-wise rate contract valued at ₹27.88 crore from Vikas Coal and Minerals for the transportation of pond ash.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Order Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Refex Industries won a slab-wise rate contract worth ₹27.88 crore for pond ash transport.</li><li style='margin-bottom:9px; padding-left:4px;'>The domestic contract was awarded by Vikas Coal and Minerals Private Limited.</li><li style='margin-bottom:9px; padding-left:4px;'>The execution period spans one year with an option to extend by another six months.</li><li style='margin-bottom:9px; padding-left:4px;'>The disclosure confirmed no related-party transactions or promoter group interests are involved.</li></ul>
     </div>
@@ -318,7 +361,7 @@
     <p><strong>Refex Industries Limited</strong> has announced the successful receipt of a major domestic contract in an exchange filing submitted to the National Stock Exchange. The small-cap corporate secured a slab-wise rate contract valued at <strong>₹27.87 crore</strong> (approximately ₹27.88 crore) from <strong>Vikas Coal and Minerals Private Limited</strong> for specialized industrial logistics operations.</p><p>The latest win involves the execution of supply and services related to the slab-wise transportation of pond ash, a byproduct generated from thermal power plants. Operating within its core business verticals, Refex Industries will manage these domestic logistical movements over an extended timeframe, reinforcing its active operational footprint in the waste management and ash handling sector.</p><h2>Contract Specifications and Verified Order Parameters</h2><p>As per the regulatory disclosures submitted under Regulation 30 of the SEBI Listing Obligations and Disclosure Requirements, the transaction forms part of the company's ordinary course of business. The counterparty, Vikas Coal and Minerals, is registered in India with corporate registration details establishing it as an independent entity with no cross-holdings or related-party links to Refex's promoter group.</p><div class="mm-table-wrap"><table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;"><thead><tr><th>Parameter</th><th>Details</th></tr></thead><tbody><tr><td>Order / Contract Value</td><td>₹27,87,84,000 (INR 27.88 Crore, GST terms as applicable)</td></tr><tr><td>Awarding Entity / Client</td><td>Vikas Coal and Minerals Private Limited</td></tr><tr><td>Order Nature</td><td>Domestic</td></tr><tr><td>Scope of Work / Project Details</td><td>Slab-wise rate contract for the transportation of Pond Ash</td></tr><tr><td>Execution Timeline / Period</td><td>1 year (extendable by a further period of 6 months)</td></tr><tr><td>Related-Party Transaction Disclosure</td><td>None (Non-related party transaction; no promoter interest)</td></tr></tbody></table></div><h2>Operational Timeline and Fundamental Financial Standing</h2><p>The newly awarded slab-wise rate contract is structured to remain valid for a period of one full year from the date of occurrence, with an official provision allowing for an extension of an additional six months based on operational requirements. This structured timeline allows the company to plan its ash transport deployment efficiently while maintaining consistent revenue flows from its logistics division.</p><p>Refex Industries Limited commands a market capitalization of ₹2,786 crore, positioning it firmly in the small-cap segment of the Indian stock market, with shares trading at a current market price of ₹203.00 within a 52-week range of ₹371.00 and ₹188.00. Backed by a fundamental profile featuring a price-to-earnings multiple of 9.4, a return on equity of 17.8 percent, a return on capital employed of 22.7 percent, and a low debt-to-equity ratio of 0.18, the firm maintains a sound balance sheet structure as it undertakes new industrial mandates.</p>
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Refex Industries Order)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Refex Industries Order)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the exact financial value of the order bagged by Refex Industries?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The order is valued at ₹27,87,84,000, which translates to approximately ₹27.88 crore.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Who is the client awarding the pond ash transportation contract?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The contract has been awarded by Vikas Coal and Minerals Private Limited, an independent domestic entity.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the execution timeframe and related-party status for this contract?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The contract is valid for one year with an option to extend by another six months, and the filing confirms it is not a related-party transaction.</p></div>
     </div>
     
@@ -326,12 +369,12 @@
 
   <div id="lang-6df38158-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ઓર્ડરનો મુખ્ય સારાંશ:</strong> Refex Industries ને Vikas Coal and Minerals તરફથી પોન્ડ એશના પરિવહન માટે ₹27.88 કરોડનો સ્થાનિક સ્લેબ-વાઈઝ રેટ કોન્ટ્રાક્ટ મળ્યો છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં ઓર્ડરની મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Refex Industries ને પોન્ડ એશના ટ્રાન્સપોર્ટેશન માટે ₹27.88 કરોડનો સ્લેબ-વાઈઝ કોન્ટ્રાક્ટ મળ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ ડોમેસ્ટીક કોન્ટ્રાક્ટ Vikas Coal and Minerals Private Limited દ્વારા આપવામાં આવ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>કોન્ટ્રાક્ટનો અમલ કરવાનો સમયગાળો એક વર્ષનો છે, જેને વધુ છ મહિના માટે લંબાવી શકાશે.</li><li style='margin-bottom:9px; padding-left:4px;'>રેગ્યુલેટરી ફાઇલિંગમાં પુષ્ટિ કરવામાં આવી છે કે આમાં કોઈ રિલેટેડ-પાર્ટી ટ્રાન્ઝેક્શન કે પ્રમોટર ગ્રુપનું હિત સામેલ નથી.</li></ul>
     </div>
@@ -339,7 +382,7 @@
     <p><strong>Refex Industries Limited</strong> એ નેશનલ સ્ટોક એક્સચેન્જને મોકલેલી રેગ્યુલેટરી ફાઇલિંગમાં એક મોટો ઘરેલુ કોન્ટ્રાક્ટ મેળવ્યાની સત્તાવાર જાહેરાત કરી છે. આ સ્મોલ-કેપ કોર્પોરેટે <strong>Vikas Coal and Minerals Private Limited</strong> પાસેથી સ્પેસિયાલાઈઝ્ડ ઈન્ડસ્ટ્રીયલ લોજિસ્ટિક્સ ઓપરેશન્સ માટે <strong>₹27.87 કરોડ</strong> (લગભગ ₹27.88 કરોડ) નો સ્લેબ-વાઈઝ રેટ કોન્ટ્રાક્ટ મેળવ્યો છે.</p><p>આ નવા ઓર્ડરમાં થર્મલ પાવર પ્લાન્ટ્સમાંથી નિકળતા બાય-પ્રોડક્ટ એવા પોન્ડ એશ (રાખ) ના સ્લેબ-વાઈઝ પરિવહન સંબંધિત સપ્લાય અને સર્વિસિસનો સમાવેશ થાય છે. કંપની તેના મુખ્ય બિઝનેસ વર્ટિકલ અંતર્ગત આ ડોમેસ્ટીક લોજિસ્ટિક્સ મૂવમેન્ટ્સનું સંચાલન કરશે, જેનાથી વેસ્ટ મેનેજમેન્ટ અને એશ હેન્ડલિંગ સેક્ટરમાં તેની ઓપરેશનલ પકડ વધુ મજબૂત બનશે.</p><h2>કોન્ટ્રાક્ટની વિગતો અને ઓર્ડરના વેરિફાઈડ પેરામીટર્સ</h2><p>SEBI ના લિસ્ટિંગ ઓબ્લિગેશન્સ એન્ડ ડિસ્ક્લોઝર રિક્વાયર્મેન્ટ્સના રેગ્યુલેશન 30 હેઠળ સબમિટ કરાયેલા ખુલાસા મુજબ, આ વ્યવહાર કંપનીના સામાન્ય વ્યવસાયિક ધોરણે છે. સામેવાળી પાર્ટી, Vikas Coal and Minerals, ભારતમાં રજિસ્ટર્ડ એક સ્વતંત્ર એન્ટિટી છે અને Refex ના પ્રમોટર ગ્રુપ સાથે તેનું કોઈ ક્રોસ-હોલ્ડિંગ કે રિલેટેડ-પાર્ટી કનેક્શન નથી.</p><div class="mm-table-wrap"><table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;"><thead><tr><th>પેરામીટર</th><th>વિગતો</th></tr></thead><tbody><tr><td>ઓર્ડર / કોન્ટ્રાક્ટનું મૂલ્ય</td><td>₹27,87,84,000 (INR 27.88 કરોડ, લાગુ પડતા જીએસટી નિયમો મુજબ)</td></tr><tr><td>ઓર્ડર આપનાર ક્લાયન્ટ</td><td>Vikas Coal and Minerals Private Limited</td></tr><tr><td>ઓર્ડરનો પ્રકાર</td><td>ડોમેસ્ટીક (સ્થાનિક)</td></tr><tr><td>કામનો વ્યાપ / પ્રોજેક્ટની વિગતો</td><td>પોન્ડ એશના પરિવહન માટેનો સ્લેબ-વાઈઝ રેટ કોન્ટ્રાક્ટ</td></tr><tr><td>અમલીકરણનો સમયગાળો</td><td>1 વર્ષ (વધુ 6 મહિના સુધી લંબાવવાનો વિકલ્પ ઉપલબ્ધ)</td></tr><tr><td>રિલેટેડ-પાર્ટી ટ્રાન્ઝેક્શન ડિસ્ક્લોઝર</td><td>કોઈ નહીં (બિન-સંબંધિત પક્ષનો વ્યવહાર; પ્રમોટરનું કોઈ હિત નથી)</td></tr></tbody></table></div><h2>ઓપરેશનલ સમયગાળો અને ફંડામેન્ટલ નાણાકીય સ્થિતિ</h2><p>આ નવો સ્લેબ-વાઈઝ રેટ કોન્ટ્રાક્ટ તેની તારીખથી એક પૂરા વર્ષ માટે માન્ય રહે તે રીતે તૈયાર કરવામાં આવ્યો છે, જેમાં ઓપરેશનલ જરૂરિયાતોને આધારે વધારાના છ મહિના માટે લંબાવવાની સત્તાવાર જોગવાઈ પણ છે. આ માળખાકીય સમયગાળો કંપનીને લોજિસ્ટિક્સ ડિવિઝનમાંથી સતત આવક જાળવી રાખીને એશ ટ્રાન્સપોર્ટ ડિપ્લોયમેન્ટનું અસરકારક આયોજન કરવામાં મદદ કરશે.</p><p>Refex Industries Limited નું માર્કેટ કેપિટલાઇઝેશન ₹2,786 કરોડ છે, જે તેને ભારતીય શેરબજારના સ્મોલ-કેપ સેગમેન્ટમાં મજબૂત સ્થાન આપે છે. કંપનીના શેર્સ હાલમાં ₹203.00 ના ભાવે ટ્રેડ થઈ રહ્યા છે, જે તેમની 52-સપ્તાહની ઊંચી સપાટી ₹371.00 અને નીચી સપાટી ₹188.00 ની વચ્ચે છે. પ્રાઇસ-ટુ-અર્નિંગ મલ્ટિપલ 9.4, રિટર્ન ઓન ઇક્વિટી 17.8 ટકા, રિટર્ન ઓન કેપિટલ એમ્પ્લોયડ 22.7 ટકા અને નીચા ડેબ્ટ-ટુ-ઇક્વિટી રેશિયો 0.18 જેવા મજબૂત ફંડામેન્ટલ્સ સાથે કંપની નવા ઓર્ડર્સ પર કામ કરવા સજ્જ છે.</p>
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Refex Industries ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Refex Industries ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Refex Industries ને મળેલા ઓર્ડરનું ચોક્કસ નાણાકીય મૂલ્ય કેટલું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ ઓર્ડરનું મૂલ્ય ₹27,87,84,000 છે, જે આશરે ₹27.88 કરોડ થાય છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: પોન્ડ એશના પરિવહનનો આ કોન્ટ્રાક્ટ કઈ કંપનીએ આપ્યો છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ કોન્ટ્રાક્ટ Vikas Coal and Minerals Private Limited નામની સ્વતંત્ર સ્થાનિક કંપની દ્વારા આપવામાં આવ્યો છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ કોન્ટ્રાક્ટ માટે અમલીકરણનો સમયગાળો અને રિલેટેડ-પાર્ટીની સ્થિતિ શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ કોન્ટ્રાક્ટ એક વર્ષ માટે માન્ય છે જેને વધુ છ મહિના લંબાવી શકાય છે, અને ફાઇલિંગ મુજબ આ કોઈ રિલેટેડ-પાર્ટી ટ્રાન્ઝેક્શન નથી.</p></div>
     </div>
     
@@ -347,12 +390,12 @@
 
   <div id="lang-6df38158-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ऑर्डर का मुख्य सारांश:</strong> Refex Industries को Vikas Coal and Minerals से पॉन्ड ऐश के परिवहन के लिए ₹27.88 करोड़ का घरेलू स्लैब-वाइज रेट कॉन्ट्रैक्ट मिला है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में ऑर्डर की मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Refex Industries को पॉन्ड ऐश परिवहन के लिए ₹27.88 करोड़ का स्लैब-वाइज रेट कॉन्ट्रैक्ट मिला है।</li><li style='margin-bottom:9px; padding-left:4px;'>यह घरेलू कॉन्ट्रैक्ट Vikas Coal and Minerals Private Limited द्वारा दिया गया है।</li><li style='margin-bottom:9px; padding-left:4px;'>इसकी कार्य अवधि एक साल है जिसे आगे छह महीने और बढ़ाने का विकल्प है।</li><li style='margin-bottom:9px; padding-left:4px;'>कंपनी ने स्पष्ट किया है कि इस सौदे में कोई रिलेटेड-पार्टी ट्रांजेक्शन या प्रमोटर समूह का हित शामिल नहीं है।</li></ul>
     </div>
@@ -360,7 +403,7 @@
     <p><strong>Refex Industries Limited</strong> ने नेशनल स्टॉक एक्सचेंज को दी गई नियामक फाइलिंग में एक बड़े घरेलू कॉन्ट्रैक्ट मिलने की घोषणा की है। स्मॉल-कैप कॉर्पोरेट कंपनी ने विशेष औद्योगिक लॉजिस्टिक्स परिचालन के लिए <strong>Vikas Coal and Minerals Private Limited</strong> से <strong>₹27.87 करोड़</strong> (लगभग ₹27.88 करोड़) का स्लैब-वाइज रेट कॉन्ट्रैक्ट हासिल किया है।</p><p>इस नए ऑर्डर में थर्मल पावर प्लांटों से निकलने वाले उप-उत्पाद यानी पॉन्ड ऐश के स्लैब-वाइज परिवहन से जुड़े सप्लाई और सर्विसेज का काम शामिल है। अपने मुख्य कारोबारी क्षेत्रों के तहत काम करते हुए, Refex Industries वेस्ट मैनेजमेंट और ऐश हैंडलिंग सेक्टर में अपनी मजबूत परिचालन स्थिति को पुख्ता करते हुए एक विस्तारित समयावधि में इन घरेलू लॉजिस्टिक गतिविधियों का प्रबंधन करेगी।</p><h2>कॉन्ट्रैक्ट की विशेषताएं और सत्यापित ऑर्डर पैरामीटर्स</h2><p>SEBI की लिस्टिंग ऑब्लिगेशन एंड डिस्क्लोजर रिक्वायरमेंट्स के रेगुलेशन 30 के तहत दी गई विनियामक जानकारियों के मुताबिक, यह सौदा कंपनी के सामान्य कारोबारी कामकाज का हिस्सा है। काउंटरपार्टी Vikas Coal and Minerals भारत में रजिस्टर्ड एक स्वतंत्र इकाई है, जिसके Refex के प्रमोटर ग्रुप के साथ कोई क्रॉस-होल्डिंग या रिलेटेड-पार्टी संबंध नहीं हैं।</p><div class="mm-table-wrap"><table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%;"><thead><tr><th>पैरामीटर</th><th>विवरण</th></tr></thead><tbody><tr><td>ऑर्डर / कॉन्ट्रैक्ट वैल्यू</td><td>₹27,87,84,000 (INR 27.88 करोड़, लागू जीएसटी शर्तों के अनुसार)</td></tr><tr><td>ऑर्डर देने वाली इकाई / क्लाइंट</td><td>Vikas Coal and Minerals Private Limited</td></tr><tr><td>ऑर्डर की प्रकृति</td><td>घरेलू (Domestic)</td></tr><tr><td>काम का दायरा / प्रोजेक्ट विवरण</td><td>पॉन्ड ऐश के परिवहन के लिए स्लैब-वाइज रेट कॉन्ट्रैक्ट</td></tr><tr><td>एक्जीक्यूशन टाइमलाइन / अवधि</td><td>1 वर्ष (आगे 6 महीने की अवधि के लिए बढ़ाने के विकल्प के साथ)</td></tr><tr><td>रिलेटेड-पार्टी ट्रांजेक्शन का खुलासा</td><td>कोई नहीं (नॉन-रिलेटेड पार्टी ट्रांजेक्शन; कोई प्रमोटर हित शामिल नहीं)</td></tr></tbody></table></div><h2>ऑपरेशनल टाइमलाइन और बुनियादी वित्तीय स्थिति</h2><p>यह नया स्लैब-वाइज रेट कॉन्ट्रैक्ट मिलने की तारीख से पूरे एक साल की अवधि के लिए वैध रहेगा, जिसमें परिचालन आवश्यकताओं के आधार पर इसे अतिरिक्त छह महीने तक बढ़ाने का आधिकारिक प्रावधान भी है। इस संरचित टाइमलाइन से कंपनी को अपने लॉजिस्टिक्स डिवीजन से निरंतर राजस्व प्रवाह बनाए रखते हुए अपने ऐश ट्रांसपोर्ट डिप्लॉयमेंट की योजना कुशलतापूर्वक बनाने में मदद मिलती है।</p><p>Refex Industries Limited का मार्केट कैपिटलाइजेशन ₹2,786 करोड़ है, जो इसे भारतीय शेयर बाजार के स्मॉल-कैप सेगमेंट में मजबूती से स्थापित करता है। कंपनी के शेयर वर्तमान में ₹203.00 पर ट्रेड कर रहे हैं, जो ₹371.00 और ₹188.00 के 52-सप्ताह के दायरे में हैं। प्राइस-टू-earnings मल्टीपल 9.4, रिटर्न ऑन इक्विटी 17.8 प्रतिशत, रिटर्न ऑन कैपिटल एम्प्लॉयड 22.7 प्रतिशत और कम डेट-टू-इक्विटी रेशियो 0.18 जैसे मजबूत फंडामेंटल्स के साथ कंपनी नए औद्योगिक ऑर्डर लेते समय एक स्वस्थ बैलेंस शीट संरचना को दर्शाती है।</p>
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Refex Industries ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Refex Industries ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Refex Industries को मिले ऑर्डर की सटीक वित्तीय वैल्यू क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>इस ऑर्डर की वैल्यू ₹27,87,84,000 है, जो लगभग ₹27.88 करोड़ बैठती है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: पॉन्ड ऐश परिवहन का यह कॉन्ट्रैक्ट किस क्लाइंट ने दिया है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह कॉन्ट्रैक्ट Vikas Coal and Minerals Private Limited द्वारा दिया गया है, जो एक स्वतंत्र घरेलू इकाई है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: इस कॉन्ट्रैक्ट की एक्जीक्यूशन टाइमलाइन और रिलेटेड-पार्टी स्टेटस क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह कॉन्ट्रैक्ट एक साल के लिए वैध है जिसे छह महीने और बढ़ाया जा सकता है, और फाइलिंग से पुष्टि होती है कि यह कोई रिलेटेड-पार्टी ट्रांजेक्शन नहीं है।</p></div>
     </div>
     

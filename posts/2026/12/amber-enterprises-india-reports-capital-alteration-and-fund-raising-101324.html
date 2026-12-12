@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -276,7 +319,7 @@
     #mm-post-07de8995 th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-07de8995 td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; }
     #mm-post-07de8995 tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-07de8995 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-07de8995 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -304,12 +347,12 @@
 
   <div id="lang-07de8995-en" class="mm-lang-pane" data-lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Key Filing Summary:</strong> The corporate filing outlines administrative steps regarding capital alteration and fund raising activities for the large-cap manufacturing entity.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Key Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Amber Enterprises India Limited submitted an official corporate disclosure to the National Stock Exchange on December 01, 2026.</li><li style='margin-bottom:9px; padding-left:4px;'>The regulatory filing specifically addresses the alteration of capital and fund raising measures through XBRL reporting.</li><li style='margin-bottom:9px; padding-left:4px;'>Market participants track such corporate actions closely to understand structural adjustments within large-cap manufacturing firms.</li><li style='margin-bottom:9px; padding-left:4px;'>No specific financial amounts or share allocation ratios were disclosed in the summary text of the exchange notification.</li></ul>
     </div>
@@ -318,7 +361,7 @@
 
 <p>The large-cap manufacturing entity, which commands a market capitalization of ₹24,104 crore, submitted the notification to keep institutional and retail market participants informed about ongoing corporate developments. While the exchange filing establishes the official intent regarding capital and funding parameters, detailed pricing, timelines, and quantum figures remain subject to subsequent board actions and regulatory clearances. Market observers note that such filings are routine administrative measures designed to maintain transparency with stakeholders while laying the procedural groundwork for future strategic initiatives.</p>
 
-<table>
+<div class="mm-table-wrap"><table>
   <thead>
     <tr>
       <th>Parameter</th>
@@ -347,7 +390,7 @@
       <td>₹24,104 Crore (Large Cap)</td>
     </tr>
   </tbody>
-</table>
+</table></div>
 
 <h2>1. Breakdown of the Exchange Filing</h2>
 <p>Corporate disclosures involving capital alteration typically signal internal restructuring or preparation for upcoming financial requirements. In this specific notification, Amber Enterprises utilized the XBRL submission format to document its latest resolutions. The official text outlines structural changes to authorized capital or procedural permissions required for mobilizing capital, though specific utilization targets were not detailed in the summary document.</p>
@@ -366,12 +409,12 @@
 
   <div id="lang-07de8995-gu" class="mm-lang-pane" data-lang="gu" style="display:none;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ફાઈલિંગનો મુખ્ય સારાંશ:</strong> કંપની દ્વારા કેપિટલ સ્ટ્રક્ચર અને ફંડ રેઇઝિંગ બાબતે નેશનલ સ્ટોક એક્સચેન્જમાં ઓફિશિયલ રેગ્યુલેટરી ફાઇલિંગ સબમિટ કરવામાં આવ્યું છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Amber Enterprises India Limited દ્વારા 01 ડિસેમ્બર, 2026 ના રોજ નેશનલ સ્ટોક એક્સચેન્જને ઓફિશિયલ કોર્પોરેટ ડિસ્ક્લોઝર મોકલવામાં આવ્યું છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ રેગ્યુલેટરી ફાઇલિંગમાં એક્સબીઆરએલ રિપોર્ટિંગ દ્વારા કેપિટલ ફેરફાર અને ફંડ રેઇઝિંગની કાર્યવાહી વિશે માહિતી આપવામાં આવી છે.</li><li style='margin-bottom:9px; padding-left:4px;'>લાર્જ-કેપ મેન્યુફેક્ચરિંગ કંપનીઓમાં થતા આવા સ્ટ્રક્ચરલ ફેરફારો પર માર્કેટના સહભાગીઓ દ્વારા સતત નજર રાખવામાં આવે છે.</li><li style='margin-bottom:9px; padding-left:4px;'>એક્સચેન્જ નોટિફિકેશનની સમરી ટેક્સ્ટમાં કોઈ ચોક્કસ નાણાકીય રકમ કે શેર એલોકેશન રેશિયોનો ઉલ્લેખ કરવામાં આવ્યો નથી.</li></ul>
     </div>
@@ -380,7 +423,7 @@
 
 <p>₹24,104 Crore નું માર્કેટ કેપિટલાઇઝેશન ધરાવતી આ લાર્જ-કેપ મેન્યુફેક્ચરિંગ કંપનીએ સંસ્થાકીય અને રિટેલ માર્કેટ સહભાગીઓને ચાલુ કોર્પોરેટ વિકાસથી માહિતગાર રાખવા માટે આ નોટિફિકેશન સબમિટ કર્યું છે. એક્સચેન્જ ફાઇલિંગ કેપિટલ અને ફંડિંગના પરિમાણો અંગેનો સત્તાવાર ઇરાદો સ્પષ્ટ કરે છે, જ્યારે વિગતવાર પ્રાઇસિંગ, સમયમર્યાદા અને ક્વોન્ટમ આંકડાઓ આગામી બોર્ડ મીટિંગ્સ અને નિયમનકારી મંજૂરીઓને આધીન રહેશે.</p>
 
-<table>
+<div class="mm-table-wrap"><table>
   <thead>
     <tr>
       <th>પેરામીટર</th>
@@ -409,23 +452,23 @@
       <td>₹24,104 Crore (Large Cap)</td>
     </tr>
   </tbody>
-</table>
+</table></div>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">1. એક્સચેન્જ ફાઇલિંગનું વિશ્લેષણ</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">1. એક્સચેન્જ ફાઇલિંગનું વિશ્લેષણ</div>
 <p>કેપિટલ ફેરફાર સાથે સંકળાયેલા કોર્પોરેટ ડિસ્ક્લોઝર સામાન્ય રીતે આંતરિક રીસ્ટ્રક્ચરિંગ અથવા આગામી નાણાકીય જરૂરિયાતો માટેની તૈયારીઓ તરફ ઈશારો કરે છે. આ ચોક્કસ નોટિફિકેશનમાં, Amber Enterprises દ્વારા તેના તાજેતરના ઠરાવોને દસ્તાવેજીકૃત કરવા માટે એક્સબીઆરએલ સબમિશન ફોર્મેટનો ઉપયોગ કરવામાં આવ્યો છે. અધિકૃત લખાણમાં અધિકૃત કેપિટલ અથવા મૂડી એકત્ર કરવા માટે જરૂરી પ્રક્રિયાગત પરવાનગીઓમાં માળખાકીય ફેરફારોની રૂપરેખા આપવામાં આવી છે, જોકે સારાંશ દસ્તાવેજમાં ચોક્કસ ઉપયોગના લક્ષ્યોની વિગતો આપવામાં આવી નથી.</p>
 
 <p>નિયમનકારી પાલન ધોરણો સૂચવે છે કે સૂચિબદ્ધ કંપનીઓએ ઇક્વિટી માળખામાં ફેરફાર કરતી અથવા ધિરાણ માળખાને અસર કરતી કોઈપણ કાર્યવાહી વિશે સ્ટોક એક્સચેન્જોને તાત્કાલિક જાણ કરવી જોઈએ. માર્કેટના વિશ્લેષકો આ ફાઇલિંગ્સની ઝીણવટભરી તપાસ કરે છે જેથી મૂડી વિસ્તરણ વર્તમાન શેરહોલ્ડિંગ વિતરણ અને લાંબા ગાળાની બેલેન્સ શીટની મજબૂતાઈને કેવી રીતે પ્રભાવિત કરી શકે છે તેનું મૂલ્યાંકન કરી શકાય.</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">2. બિઝનેસ અને સેક્ટરનો સંદર્ભ</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">2. બિઝનેસ અને સેક્ટરનો સંદર્ભ</div>
 <p>કન્ઝ્યુમર ડ્યુરેબલ્સ અને ઘટકોના મેન્યુફેક્ચરિંગ ઇકોસિસ્ટમમાં કામ કરતી, Amber Enterprises એર કંડિશનર્સ અને સંબંધિત સબસિસ્ટમ્સ માટે ઓરિજિનલ ડિઝાઇન મેન્યુફેક્ચરિંગમાં અગ્રણી સ્થાન જાળવી રાખે છે. આ સેક્ટરમાં કેપિટલ એલોકેશનની વ્યૂહરચનાઓ મોસમી માંગમાં વધારો, સપ્લાય ચાઈનનો વિસ્તાર, અથવા બદલાતા કાર્યક્ષમતા ધોરણોને પહોંચી વળવા માટે જરૂરી ટેક્નોલોજી અપગ્રેડ સાથે વારંવાર સુસંગત હોય છે.</p>
 
 <p>લાર્જ-કેપ મેન્યુફેક્ચરિંગ કંપનીઓ ફંડિંગના ખર્ચને શ્રેષ્ઠ બનાવવા અને ચાલુ કેપિટલ ખર્ચ પ્રોગ્રામ્સને ટેકો આપવા માટે નિયમિતપણે તેમના કેપિટલ માળખાની સમીક્ષા કરે છે. વર્તમાન મેક્રોએકોનોમિક સ્થિતિ અને કોર્પોરેટ વૃદ્ધિના ઉદ્દેશ્યોના આધારે, મૂડીના પરિમાણોમાં ફેરફાર એ પાયાના પગલાં તરીકે સેવા આપે છે જે ચોક્કસ દેવા અથવા ઇક્વિટી ઇશ્યૂ કરવાની પ્રક્રિયાઓ પહેલાં આવે છે.</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">3. ટ્રેક કરવા માટેના મુખ્ય પરિબળો</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">3. ટ્રેક કરવા માટેના મુખ્ય પરિબળો</div>
 <p>ઇક્વિટી માર્કેટના સક્રિય સહભાગીઓ સૂચિત ફંડ રેઇઝિંગના સ્કેલ અને માળખા સંબંધિત પૂરક વિગતો માટે કંપનીના અનુગામી ડિસ્ક્લોઝર પર નજર રાખે છે. જોવાલાયક મુખ્ય તત્વોમાં સંભવિત ડાઇલ્યુશન અસરો, ડેબ્ટ-ઇક્વિટી રેશિયોમાં ફેરફાર અને બોર્ડ ઓફ ડિરેક્ટર્સ દ્વારા મંજૂર કરાયેલ અમલીકરણ માટેની સમયમર્યાદાનો સમાવેશ થાય છે.</p>
 <p>શેરહોલ્ડર મીટિંગ્સ, પોસ્ટલ બેલેટ અથવા ચોક્કસ પ્રાઇસિંગ મંજૂરીઓ અંગેની વધારાની નોટિફિકેશનો વધુ સ્પષ્ટતા પ્રદાન કરશે કે મેનેજમેન્ટ નોંધાયેલા કેપિટલ ફેરફારોને કેવી રીતે અમલમાં મૂકવાનો ઇરાદો ધરાવે છે. આ પ્રશાસનિક પગલાંઓની પ્રગતિને ટ્રેક કરવા માટે સત્તાવાર એક્સચેન્જ અપડેટ્સનું સતત નિરીક્ષણ કરવું આવશ્યક રહે છે.</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
 <p><strong>પ્રશ્ન 1: Amber Enterprises દ્વારા એક્સચેન્જમાં કયા પ્રકારનું ફાઇલિંગ કરવામાં આવ્યું છે?</strong><br>જવાબ: કંપનીએ એક્સબીઆરએલ રિપોર્ટિંગ ફ્રેમવર્ક હેઠળ કેપિટલ ફેરફાર અને ફંડ રેઇઝિંગ સંબંધિત કોર્પોરેટ અપડેટ્સ માટેનું નોટિફિકેશન સબમિટ કર્યું છે.</p>
 
 <p><strong>પ્રશ્ન 2: આ નોટિફિકેશનમાં કોઈ નાણાકીય આંકડાઓ કે શેર રેશિયો જાહેર કરવામાં આવ્યા છે?</strong><br>જવાબ: ના, એક્સચેન્જ નોટિફિકેશનની સમરી ટેક્સ્ટમાં ચોક્કસ નાણાકીય રકમ કે શેર એલોકેશન રેશિયોનો ઉલ્લેખ કરવામાં આવ્યો નથી.</p>
@@ -435,12 +478,12 @@
 
   <div id="lang-07de8995-hi" class="mm-lang-pane" data-lang="hi" style="display:none;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">फाइलिंग का मुख्य सारांश:</strong> कॉर्पोरेट फाइलिंग में लार्ज-कैप मैन्युफैक्चरिंग कंपनी के लिए पूंजी परिवर्तन और फंड जुटाने की गतिविधियों से संबंधित प्रशासनिक कदमों की रूपरेखा दी गई है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Amber Enterprises India Limited ने 01 दिसंबर, 2026 को नेशनल स्टॉक एक्सचेंज को एक आधिकारिक कॉर्पोरेट डिस्क्लोजर सौंपा।</li><li style='margin-bottom:9px; padding-left:4px;'>नियामक फाइलिंग विशेष रूप से XBRL रिपोर्टिंग के माध्यम से पूंजी में परिवर्तन और फंड जुटाने के उपायों को संबोधित करती है।</li><li style='margin-bottom:9px; padding-left:4px;'>लार्ज-कैप मैन्युफैक्चरिंग फर्मों के भीतर संरचनात्मक बदलावों को समझने के लिए बाजार के प्रतिभागी ऐसे कॉर्पोरेट actions पर बारीकी से नजर रखते हैं।</li><li style='margin-bottom:9px; padding-left:4px;'>एक्सचेंज नोटिफिकेशन के सारांश पाठ में किसी भी विशिष्ट वित्तीय राशि या शेयर आवंटन अनुपात का खुलासा नहीं किया गया था।</li></ul>
     </div>
@@ -449,7 +492,7 @@
 
 <p>लार्ज-कैप मैन्युफैक्चरिंग एंटिटी, जिसका मार्केट कैपिटलाइजेशन ₹24,104 Crore है, ने संस्थागत और खुदरा बाजार के प्रतिभागियों को चल रहे कॉर्पोरेट विकास के बारे में सूचित रखने के लिए यह नोटिफिकेशन प्रस्तुत किया है। हालांकि एक्सचेंज फाइलिंग पूंजी और फंडिंग मापदंडों के संबंध में आधिकारिक इराद स्थापित करती है, लेकिन विस्तृत मूल्य निर्धारण, समयसीमा और क्वांटम आंकड़े बाद के बोर्ड निर्णयों और नियामक Clearances के अधीन हैं।</p>
 
-<table>
+<div class="mm-table-wrap"><table>
   <thead>
     <tr>
       <th>पैरामीटर</th>
@@ -478,23 +521,23 @@
       <td>₹24,104 Crore (लार्ज कैप)</td>
     </tr>
   </tbody>
-</table>
+</table></div>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">1. एक्सचेंज फाइलिंग का विवरण</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">1. एक्सचेंज फाइलिंग का विवरण</div>
 <p>पूंजी परिवर्तन से जुड़े कॉर्पोरेट डिस्क्लोजर आमतौर पर आंतरिक पुनर्गठन या आगामी वित्तीय आवश्यकताओं की तैयारी का संकेत देते हैं। इस विशिष्ट नोटिफिकेशन में, Amber Enterprises ने अपने नवीनतम प्रस्तावों का दस्तावेजीकरण करने के लिए XBRL सबमिशन फॉर्मेट का उपयोग किया। आधिकारिक पाठ में अधिकृत पूंजी में संरचनात्मक परिवर्तनों या पूंजी जुटाने के लिए आवश्यक प्रक्रियात्मक अनुमतियों की रूपरेखा दी गई है, हालांकि सारांश दस्तावेज में विशिष्ट उपयोग के लक्ष्यों का विवरण नहीं दिया गया था।</p>
 
 <p>नियामक अनुपालन मानदंड यह अनिवार्य करते हैं कि सूचीबद्ध कंपनियां इक्विटी संरचना या उधार के ढांचे को बदलने वाली किसी भी कार्यवाही के बारे में स्टॉक एक्सचेंजों को तुरंत सूचित करें। बाजार विश्लेषक इन फाइलिंग की सूक्ष्मता से जांच करते हैं ताकि यह मूल्यांकन किया जा सके कि पूंजी विस्तार मौजूदा शेयरधारिता वितरण और लंबी अवधि की बैलेंस शीट की ताकत को कैसे प्रभावित कर सकता है।</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">2. बिजनेस और सेक्टर का संदर्भ</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">2. बिजनेस और सेक्टर का संदर्भ</div>
 <p>कंस्यूमर ड्यूरेबल्स और कंपोनेंट्स मैन्युफैक्चरिंग इकोसिस्टम के भीतर काम करते हुए, Amber Enterprises एयर कंडीशनर और संबंधित सबसिस्टम के लिए ओरिजिनल डिजाइन मैन्युफैक्चरिंग में एक प्रमुख स्थान रखता है। इस क्षेत्र में पूंजी आवंटन रणनीतियां अक्सर मौसमी मांग में तेजी, आपूर्ति श्रृंखला के विस्तार, या दक्षता मानकों को पूरा करने के लिए आवश्यक तकनीकी उन्नयन के साथ मेल खाती हैं।</p>
 
 <p>लार्ज-कैप मैन्युफैक्चरिंग एंटिटी फंडिंग लागत को अनुकूलित करने और चल रहे पूंजीगत व्यय कार्यक्रमों का समर्थन करने के लिए नियमित रूप से अपने पूंजी संरचनाओं की समीक्षा करती हैं। प्रचलित macroeconomic स्थितियों और कॉर्पोरेट विकास उद्देश्यों के आधार पर, पूंजी मापदंडों में परिवर्तन उन foundational कदमों के रूप में कार्य करते हैं जो विशिष्ट ऋण या इक्विटी जारी करने की प्रक्रियाओं से पहले होते हैं।</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">3. ट्रैक करने योग्य प्रमुख कारक</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">3. ट्रैक करने योग्य प्रमुख कारक</div>
 <p>इक्विटी बाजारों में सतर्क प्रतिभागी प्रस्तावित फंड जुटाने के पैमाने और संरचना के संबंध में पूरक विवरण के लिए कंपनी के बाद के डिस्क्लोजर पर नजर रखते हैं। देखने योग्य प्रमुख तत्वों में संभावित डाइल्यूशन प्रभाव, ऋण-इक्विटी अनुपात समायोजन, और निदेशक मंडल द्वारा अनुमोदित कार्यान्वयन की समयसीमा शामिल है।</p>
 <p>शेयरधारक बैठकों, पोस्टल बैलट, या विशिष्ट मूल्य निर्धारण अनुमोदनों से संबंधित अतिरिक्त नोटिफिकेशन इस बात पर और अधिक स्पष्टता प्रदान करेंगे कि प्रबंधन रिपोर्ट किए गए पूंजी परिवर्तनों को कैसे निष्पादित करने का इरादा रखता है। इन प्रशासनिक उपायों की प्रगति को ट्रैक करने के लिए आधिकारिक एक्सचेंज अपडेट का निरंतर अवलोकन आवश्यक बना हुआ है।</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">अक्सर पूछे जाने वाले प्रश्न (FAQs)</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">अक्सर पूछे जाने वाले प्रश्न (FAQs)</div>
 <p><strong>Q1: Amber Enterprises India Limited द्वारा एक्सचेंज को हाल ही में सौंपी गई फाइलिंग का मुख्य विषय क्या है?</strong><br>उत्तर: यह फाइलिंग पूंजी के परिवर्तन और XBRL रिपोर्टिंग ढांचे के माध्यम से फंड जुटाने की गतिविधियों से संबंधित प्रशासनिक कदमों को रेखांकित करती है।</p>
 
 <p><strong>Q2: इस कॉर्पोरेट डिस्क्लोजर में क्या कोई विशिष्ट वित्तीय आंकड़े या शेयर अनुपात प्रदान किए गए हैं?</strong><br>उत्तर: नहीं, एक्सचेंज नोटिफिकेशन के सारांश पाठ में विशिष्ट मूल्य निर्धारण, मात्रा या शेयर आवंटन अनुपात का खुलासा नहीं किया गया है।</p>
@@ -505,10 +548,10 @@
   
     <div style="margin:20px 0 22px 0;">
       <div style="font-size:15.5px; font-weight:800; color:#0f172a; margin-bottom:8px;">Company Key Financial Snapshot (Public Data Reference)</div>
-      <table>
+      <div class="mm-table-wrap"><table>
         <thead><tr><th>Metric</th><th>Latest Available Figure</th></tr></thead>
         <tbody><tr><td><strong>Market Cap</strong></td><td>₹24,104 Cr (Large Cap)</td></tr><tr><td><strong>Current Price (Ref)</strong></td><td>₹6,835.00</td></tr><tr><td><strong>52-Week High / Low</strong></td><td>₹8,974.00 / ₹5,400.00</td></tr><tr><td><strong>Stock P/E</strong></td><td>143.0</td></tr><tr><td><strong>ROE</strong></td><td>6.0%</td></tr><tr><td><strong>ROCE</strong></td><td>10.3%</td></tr></tbody>
-      </table>
+      </table></div>
     </div>
     
   

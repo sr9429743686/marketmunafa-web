@@ -168,7 +168,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -186,6 +186,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -287,7 +330,7 @@
     #mm-post-6ca38fc6-te th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-6ca38fc6-te td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-6ca38fc6-te tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-6ca38fc6-te h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-6ca38fc6-te h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
     #mm-post-6ca38fc6-te p { margin-bottom:14px; }
   </style>
 
@@ -313,7 +356,7 @@
   </nav>
   
   
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">ఇన్వెస్టర్లు తెలుసుకోవాల్సినవి</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>జీఎస్‌టీని మినహాయించి రూ. 53.2 కోట్ల విలువైన 5,000 అదనపు సోలార్ రూఫ్‌టాప్ యూనిట్ల ఆర్డర్‌ను క్రోమ్టన్ దక్కించుకుంది.</li><li style='margin-bottom:9px; padding-left:4px;'>పీఎం సూర్యఘర్: ముఫ్త్ బిజ్లీ యోజన పథకం కింద APEPDCL ఈ కాంట్రాక్‌ను కేటాయించింది.</li><li style='margin-bottom:9px; padding-left:4px;'>2kW సోలార్ రూఫ్‌టాప్ సిస్టమ్స్‌ను డిజైన్ చేయడం, ఇంజనీరింగ్, సప్లై, ఇన్‌స్టాలేషన్, టెస్టింగ్, మరియు కమిషనింగ్ చేయడం ఈ ప్రాజెక్ట్ పరిధిలో ఉంది.</li><li style='margin-bottom:9px; padding-left:4px;'>ఈ ప్రాజెక్ట్ ఆంధ్రప్రదేశ్‌లోని టెక్కలి మరియు మండపేట సబ్-డివిజన్లలో మూడు నెలల కాలపరిమితిలో పూర్తి చేయబడుతుంది.</li></ul>
     </div>
@@ -321,7 +364,7 @@
   <p>Eastern Power Distribution Company of AP Limited నుంచి జీఎస్‌టీని మినహాయించి రూ. 53.2 కోట్ల విలువైన దేశీయ ఆర్డర్‌ను క్రోమ్టన్ గ్రీవ్స్ కన్స్యూమర్ ఎలక్ట్రికల్స్ దక్కించుకుంది. ఎక్స్ఛేంజ్ ఫైలింగ్ ప్రకారం, ఆంధ్రప్రదేశ్‌లోని వినియోగదారుల కోసం కంపెనీ 5,000 సోలార్ రూఫ్‌టాప్ యూనిట్లను సరఫరా చేయనుంది.</p><p>ఈ కాంట్రాక్ట్ కేంద్ర ప్రభుత్వ ప్రతిష్టాత్మక పీఎం సూర్యఘర్: ముఫ్త్ బిజ్లీ యోజన కార్యక్రమంలో భాగం. ఈ ప్రాజెక్ట్ కింద టెక్కలి డివిజన్‌కు 3,500 యూనిట్లు, రాజమహేంద్రవరం పరిధిలోని మండపేట సబ్-డివిజన్‌కు 1,500 యూనిట్లు కేటాయించారు.</p><h2>ఈ ఆర్డర్ దేనికి సంబంధించింది మరియు ఎక్కడ అమలు చేయబడుతుంది?</h2><p>ఈ ప్రాజెక్ట్ పరిధిలో ప్రామాణికమైన 2kW సోలార్ రూఫ్‌టాప్ సిస్టమ్స్‌ను డిజైన్ చేయడం, ప్రొక్యూర్మెంట్, సప్లై, సైట్ ఇన్‌స్టాలేషన్, టెస్టింగ్ మరియు ఫైనల్ కమిషనింగ్ చేయడం వంటి పనులు ఉన్నాయి. ఆర్డర్ పొందిన నాటి నుంచి దాదాపు మూడు నెలల్లో ఈ పనులన్నీ పూర్తి చేయాల్సి ఉంటుందని నియంత్రణ సంస్థల ప్రకటన స్పష్టం చేసింది.</p><p>రూ. 13,053 కోట్ల మార్కెట్ క్యాపిటలైజేషన్ కలిగి ఉన్న ఈ కంపెనీ, 0.06 స్వల్ప డెట్-ఈక్విటీ నిష్పత్తితో దాదాపు అప్పులు లేని బ్యాలెన్స్ షీట్‌ను కలిగి ఉంది. దీని ద్వారా పబ్లిక్ సెక్టార్ ప్రాజెక్టులను వర్కింగ్ క్యాపిటల్ పై ఎలాంటి ఒత్తిడి లేకుండా సులభంగా పూర్తి చేయగలదు. ఈ ఆర్థిక పారామీటర్లు 10.3 శాతం ROE మరియు 19.0 శాతం ROCEని ప్రతిబింబిస్తున్నాయి.</p><h2>ఆంధ్రప్రదేశ్‌లో క్షేత్రస్థాయి పనులను క్రోమ్టన్ ఎలా నిర్వహిస్తుంది?</h2><p>నిర్దేశిత మూడు నెలల డెలివరీ లక్ష్యాన్ని చేరుకోవడానికి క్రోమ్టన్ మరియు దాని ప్రాజెక్ట్ భాగస్వామి సప్లై చైన్, గ్రౌండ్ లేబర్ లాజిస్టిక్స్‌ను వేగవంతం చేస్తున్నాయి. క్లయింట్ ఒక ప్రాంతీయ ప్రభుత్వ విద్యుత్ యుటిలిటీ కావడం వల్ల, చెల్లింపులు మరియు బిల్లింగ్ మైలురాళ్లు ప్రభుత్వ టెండర్ మార్గదర్శకాల ప్రకారం సజావుగా సాగుతాయి.</p><div class="mm-table-wrap"><table><thead><tr><th>వివరం</th><th>సమాచారం</th></tr></thead><tbody><tr><td>ఆర్డర్ విలువ</td><td>₹53,17,27,006 (జీఎస్‌టీ మినహాయించి)</td></tr><tr><td>క్లయింట్ / సంస్థ</td><td>Eastern Power Distribution Company of AP Limited (APEPDCL) / NREDCAP</td></tr><tr><td>ఆర్డర్ రకం</td><td>దేశీయ</td></tr><tr><td>దేశీయ/అంతర్జాతీయ</td><td>దేశీయ</td></tr><tr><td>పని వివరాలు</td><td>5,000 యూనిట్ల 2KW సోలార్ రూఫ్‌టాప్ సిస్టమ్స్ డిజైన్, ఇంజనీరింగ్, సప్లై, ఇన్‌స్టాలేషన్, టెస్టింగ్ &amp; కమిషనింగ్</td></tr><tr><td>పూర్తి చేసే గడువు</td><td>దాదాపు 3 నెలలు</td></tr><tr><td>సంబంధిత పార్టీ ప్రకటన</td><td>కాదు (ప్రమోటర్ ఆసక్తి లేదు)</td></tr></tbody></table></div><p>రాబోయే తొంబై రోజుల్లో ఫీల్డ్ టీమ్స్ స్థానిక గ్రిడ్ సింక్రొనైజేషన్ మరియు కన్స్యూమర్ సైట్ రెడీనెస్ చెక్స్‌ను ఎంత సమర్థవంతంగా పూర్తి చేస్తాయనే దానిపై ఈ ప్రాజెక్ట్ అమలు ఆధారపడి ఉంటుంది. ఈ సోలార్ ప్రాజెక్ట్ ద్వారా కంపెనీకి తన ప్రధాన కన్స్యూమర్ ఎలక్ట్రికల్ ఉపకరణాల వ్యాపారంతో పాటు మరో స్థిరమైన ఆదాయ వనరు లభిస్తుంది.</p>
   
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Crompton ఆర్డర్‌పై ఇన్వెస్టర్ల ప్రశ్నలు-సమాధానాలు</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Crompton ఆర్డర్‌పై ఇన్వెస్టర్ల ప్రశ్నలు-సమాధానాలు</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>ప్ర: క్రోమ్టన్ దక్కించుకున్న కొత్త ఆర్డర్ ఖచ్చితమైన విలువ ఎంత?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>జీఎస్‌టీ మినహాయించి 5,000 సోలార్ రూఫ్‌టాప్ యూనిట్ల కోసం ఈ ఆర్డర్ విలువ రూ. 53.17 కోట్లుగా ఉంది.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>ప్ర: క్రోమ్టన్‌కు ఈ కాంట్రాక్ట్ ఎవరు కేటాయించారు మరియు దీని పరిధి ఏమిటి?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>పీఎం సూర్యఘర్ పథకం కింద Eastern Power Distribution Company of AP Limited ఈ కాంట్రాక్ట్‌ను కేటాయించింది. దీనిలో 2kW రూఫ్‌టాప్ సోలార్ సిస్టమ్స్ డిజైన్, సప్లై, ఇన్‌స్టాలేషన్ మరియు కమిషనింగ్ పనులు ఉన్నాయి.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>ప్ర: ఈ ఆర్డర్ పూర్తి చేసే గడువు మరియు సంబంధిత పార్టీ స్థితి ఏమిటి?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ఈ ప్రాజెక్ట్ సుమారు మూడు నెలల్లో పూర్తి కానుంది. ఇది ఎలాంటి సంబంధిత పార్టీ లావాదేవీలు లేని ప్రామాణిక దేశీయ కాంట్రాక్ట్ అని ఎక్స్ఛేంజ్ డిస్‌క్లోజర్ స్పష్టం చేసింది.</p></div>
     </div>
     

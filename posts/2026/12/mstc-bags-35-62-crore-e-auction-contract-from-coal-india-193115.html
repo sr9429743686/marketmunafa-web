@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-a0ef4548 th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-a0ef4548 td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-a0ef4548 tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-a0ef4548 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-a0ef4548 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -305,12 +348,12 @@
 
   <div id="lang-a0ef4548-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Order Win Summary:</strong> MSTC has secured a ₹35.62 crore domestic contract from Coal India Limited to provide e-auction services for coal and coal products over a four-year period.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Order Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>MSTC bagged a domestic e-auction services contract valued at ₹35.62 crore from Coal India Limited.</li><li style='margin-bottom:9px; padding-left:4px;'>The scope involves conducting e-auctions for coal and coal products through the MSTC platform.</li><li style='margin-bottom:9px; padding-left:4px;'>Coal India has awarded 40% of the required events to MSTC under this arrangement.</li><li style='margin-bottom:9px; padding-left:4px;'>The contract agreement remains valid for a total duration of four years.</li></ul>
     </div>
@@ -356,7 +399,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Frequently Asked Questions (MSTC Order)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Frequently Asked Questions (MSTC Order)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the exact value of the new order won by MSTC?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>MSTC secured an order valued at approximately ₹35.62 crore, which is inclusive of applicable Goods and Services Tax.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Who awarded the contract to MSTC and what is the scope of work?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The contract was awarded by Coal India Limited. The scope requires MSTC to provide services for conducting e-auctions of coal and coal products through its platform for 40% of the scheduled events.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the execution period and related-party status of this order?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The agreement is valid for a period of four years. The company confirmed that the transaction is conducted at arm&#x27;s length with no promoter or group interest in Coal India Limited.</p></div>
     </div>
     
@@ -364,12 +407,12 @@
 
   <div id="lang-a0ef4548-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ઓર્ડરનો મુખ્ય સારાંશ:</strong> સરકારી ક્ષેત્રની કંપની MSTC લિમિટેડને Coal India Limited પાસેથી કોલસાની ઈ-ઓક્શન સેવાઓ માટે ₹35.62 કરોડનો ડોમેસ્ટિક ઓર્ડર મળ્યો છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં ઓર્ડરની મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>MSTC લિમિટેડે Coal India Limited પાસેથી ₹35.62 કરોડનો ઈ-ઓક્શન સેવાઓનો ઓર્ડર મેળવ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ કરાર હેઠળ કંપનીએ પોતાના પ્લેટફોર્મ દ્વારા કોલસા અને તેની પેદાશો માટે ઈ-ઓક્શનનું સંચાલન કરવાનું રહેશે.</li><li style='margin-bottom:9px; padding-left:4px;'>Coal India દ્વારા કુલ જરૂરિયાતના 40% ઇવેન્ટ્સનું કામ MSTCને સોંપવામાં આવ્યું છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ ઓર્ડરની અમલીકરણ સમયમર્યાદા કુલ ચાર વર્ષની રહેશે.</li></ul>
     </div>
@@ -415,7 +458,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">MSTC ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">MSTC ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: MSTC દ્વારા મેળવેલા નવા ઓર્ડરનું ચોક્કસ મૂલ્ય કેટલું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>MSTC એ આશરે ₹35.62 કરોડનો ઓર્ડર મેળવ્યો છે, જેમાં લાગુ પડતા ગુડ્સ એન્ડ સર્વિસ ટેક્સનો સમાવેશ થાય છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ કોન્ટ્રાક્ટ કોણે આપ્યો છે અને તેમાં કામની વિગત શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ કોન્ટ્રાક્ટ Coal India Limited દ્વારા આપવામાં આવ્યો છે. આજના કરાર હેઠળ MSTCએ નિર્ધારિત ઇવેન્ટ્સમાંથી 40% માટે પોતાના પ્લેટફોર્મ પર કોલસા અને કોલસાની પેદાશોના ઈ-ઓક્શનની સેવાઓ પૂરી પાડવાની રહેશે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ ઓર્ડરની કામ પૂર્ણ કરવાની સમયમર્યાદા અને સંબંધિત પક્ષકારની સ્થિતિ શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ કરાર ચાર વર્ષના સમયગાળા માટે માન્ય છે. કંપનીએ પુષ્ટિ કરી છે કે આ વ્યવહાર કોઈપણ પ્રમોટર અથવા ગ્રુપના હિત વિના સંપૂર્ણપણે સ્વતંત્ર ધોરણે કરવામાં આવ્યો છે.</p></div>
     </div>
     
@@ -423,12 +466,12 @@
 
   <div id="lang-a0ef4548-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ऑर्डर का मुख्य सारांश:</strong> सरकारी ई-कॉमर्स सेवा प्रदाता कंपनी MSTC Limited को Coal India Limited से कोयला और कोयला उत्पादों की ई-नीलामी सेवाएं प्रदान करने के लिए ₹35.62 करोड़ का घरेलू अनुबंध मिला है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में ऑर्डर की मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>MSTC को Coal India Limited से ₹35.62 करोड़ का घरेलू ई-नीलामी सेवा अनुबंध मिला है।</li><li style='margin-bottom:9px; padding-left:4px;'>इस अनुबंध के दायरे में MSTC के डिजिटल प्लेटफॉर्म के जरिए कोयला और कोयला उत्पादों की ई-नीलामी आयोजित करना शामिल है।</li><li style='margin-bottom:9px; padding-left:4px;'>Coal India ने इस व्यवस्था के तहत अपनी कुल आवश्यक इवेंट्स का 40 प्रतिशत हिस्सा MSTC को सौंपा है।</li><li style='margin-bottom:9px; padding-left:4px;'>यह अनुबंध कुल चार साल की अवधि के लिए वैध रहेगा।</li></ul>
     </div>
@@ -474,7 +517,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">MSTC ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">MSTC ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: MSTC द्वारा जीते गए नए ऑर्डर का सटीक मूल्य कितना है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>MSTC ने लगभग ₹35.62 करोड़ मूल्य का ऑर्डर हासिल किया है, जिसमें लागू वस्तु एवं सेवा कर शामिल है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: MSTC को यह अनुबंध किसने दिया और काम का दायरा क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह अनुबंध Coal India Limited द्वारा दिया गया है। इसके दायरे में MSTC को अपने प्लेटफॉर्म के माध्यम से अनुसूचित इवेंट्स के 40 प्रतिशत हिस्से के लिए कोयला और कोयला उत्पादों की ई-नीलामी सेवाएं प्रदान करनी होंगी।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: इस ऑर्डर को पूरा करने की अवधि और रिलेटेड-पार्टी की स्थिति क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह समझौता चार साल की अवधि के लिए वैध है। कंपनी ने पुष्टि की है कि यह सौदा स्वतंत्र रूप से किया गया है और इसमें Coal India Limited के साथ कोई प्रमोटर या ग्रुप हित शामिल नहीं है।</p></div>
     </div>
     

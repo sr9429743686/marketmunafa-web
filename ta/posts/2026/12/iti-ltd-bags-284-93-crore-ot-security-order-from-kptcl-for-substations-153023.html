@@ -168,7 +168,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -186,6 +186,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -287,7 +330,7 @@
     #mm-post-504bbe90-ta th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-504bbe90-ta td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-504bbe90-ta tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-504bbe90-ta h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-504bbe90-ta h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
     #mm-post-504bbe90-ta p { margin-bottom:14px; }
   </style>
 
@@ -313,12 +356,12 @@
   </nav>
 
   
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ஆர்டர் சுருக்கம்:</strong> ITI Ltd நிறுவனம் KPTCL நிறுவனத்திடம் இருந்து 1,474 சப்-ஸ்டேஷன்களுக்குப் பாதுகாப்பான உள்கட்டமைப்பு தீர்வுகளை நிறுவ ரூ.284.93 கோடி மதிப்பிலான உள்நாட்டு ஒப்பந்தத்தைப் பெற்றுள்ளது.
     </div>
     
   
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">ஆர்டரின் முக்கிய அம்சங்கள்</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>கர்நாடக பவர் டிரான்ஸ்மிஷன் கார்ப்பரேஷன் லிமிடெட் (KPTCL) நிறுவனத்திடம் இருந்து ரூ.284.93 கோடி மதிப்பிலான உள்நாட்டு ஆர்டரை ITI Ltd பெற்றுள்ளது.</li><li style='margin-bottom:9px; padding-left:4px;'>இந்தத் திட்டமானது ஒருங்கிணைந்த பாதுகாப்பான உள்கட்டமைப்பு தீர்வை வடிவமைப்பு, விநியோகம், நிறுவுதல், கட்டமைப்பு, பரிசோதனை மற்றும் இயக்கி வழங்குவதை உள்ளடக்கியது.</li><li style='margin-bottom:9px; padding-left:4px;'>இதன் செயல் பரப்பு 1,474 சப்-ஸ்டேஷன்கள், 6 ஏரியா லோட் டெஸ்பாட்ச் சென்டர் (ALDC) இடங்கள் மற்றும் டேட்டா சென்டர், டிசாஸ்டர் ரெக்கவரி வசதிகளை உள்ளடக்கியது.</li><li style='margin-bottom:9px; padding-left:4px;'>மொத்தத் திட்டக் காலம் 78 மாதங்கள் ஆகும். இதில் 18 மாதங்கள் செயலாக்கக் காலமாகவும், 60 மாதங்கள் விரிவான ஆண்டு பராமரிப்பு ஒப்பந்தமாகவும் (CAMC) பிரிக்கப்பட்டுள்ளது.</li></ul>
     </div>
@@ -364,7 +407,7 @@
     
   
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">ITI Ltd ஆர்டர் குறித்த கேள்விகள் (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">ITI Ltd ஆர்டர் குறித்த கேள்விகள் (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>கே: ITI Ltd பெற்றுள்ள புதிய ஆர்டரின் சரியான மதிப்பு என்ன?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>பாதுகாப்பான உள்கட்டமைப்பு தீர்வுகளை அமைப்பதற்காக KPTCL நிறுவனத்திடம் இருந்து ரூ.284.93 கோடி மதிப்பிலான ஆர்டரை ITI Ltd பெற்றுள்ளது.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>கே: இந்த ஒப்பந்தத்தை வழங்கியவர் யார் மற்றும் இதன் பணியின் பரப்பு என்ன?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>இந்த ஒப்பந்தம் கர்நாடக பவர் டிரான்ஸ்மிஷன் கார்ப்பரேஷன் லிமிடெட் (KPTCL) நிறுவனத்தால் வழங்கப்பட்டது. இதன் பணியின் பரப்பானது 1,474 சப்-ஸ்டேஷன்கள், 6 ALDC இடங்கள், டேட்டா சென்டர் மற்றும் OT ஃபயர்வால்கள் மற்றும் மேம்பட்ட அச்சுறுத்தல் பாதுகாப்புடன் கூடிய டிசாஸ்டர் ரெக்கவரி தளத்தை உள்ளடக்கியது.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>கே: இந்த ஆர்டரின் நிறைவேற்றும் காலம் மற்றும் தொடர்புடைய தரப்பு நிலை என்ன?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>மொத்தத் திட்டக் காலம் 78 மாதங்கள் ஆகும். இதில் 18 மாதங்கள் செயலாக்கத்திற்காகவும், 60 மாதங்கள் CAMC-க்காகவும் பிரிக்கப்பட்டுள்ளது. இந்தப் பரிவர்த்தனை முற்றிலும் வணிக ரீதியிலானது மற்றும் விளம்பரதாரர்களின் ஈடுபாடு எதுவும் இல்லை.</p></div>
     </div>
     

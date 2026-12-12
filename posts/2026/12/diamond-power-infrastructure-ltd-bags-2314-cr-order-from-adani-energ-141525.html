@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -306,7 +349,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>Executive Summary:</strong> Diamond Power Infrastructure Ltd has announced securing a significant memorandum of understanding valued at approximately ₹2,314.38 crore from Adani Energy Solutions Limited for power transmission conductors and electrical equipment. Trading at ₹350, the company carries a total debt of ₹1,979 crore with a debt-to-equity ratio of 2.59, while maintaining a market capitalisation of ₹20,927 crore following this major order win.
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <h2 style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">Key Financial Highlights</h2>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Order value of ₹2,314.38 crore excluding GST, lifting total order book to ₹7,564.38 crore.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>52-Week range spans from ₹116 low to ₹407 high, with current price at ₹350.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Total Debt stands at ₹1,979 crore with a debt-to-equity ratio of 2.59.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Stock P/E ratio is recorded at 75.7 against an unspecified industry P/E benchmark.</li></ul>
       </div>
@@ -321,7 +364,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>મુખ્ય સારાંશ:</strong> Diamond Power Infrastructure Ltd એ Adani Energy Solutions Limited પાસેથી પાવર ટ્રાન્સમિશન કંડક્ટર્સ અને ઇલેક્ટ્રિકલ સાધનો માટે આશરે ₹2,314.38 કરોડના નોંધપાત્ર મેમોરેન્ડમ ઓફ અંડરસ્ટેન્ડિંગ મેળવ્યાની જાહેરાત કરી છે. ₹350 ના ભાવે ટ્રેડ થઈ રહેલી આ કંપનીનું કુલ દેવું ₹1,979 કરોડ છે અને ડેટ-ટુ-ઇક્વિટી રેશિયો 2.59 છે, જ્યારે આ મોટા ઓર્ડર વિન બાદ કંપનીનું માર્કેટ કેપિટલાઇઝેશન ₹20,927 કરોડ છે.
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <div style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">રોકાણકારો માટે મહત્વના મુદ્દા</div>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>GST વગર ઓર્ડરનું મૂલ્ય ₹2,314.38 કરોડ છે, જેની સાથે કુલ ઓર્ડર બુક વધીને ₹7,564.38 કરોડ થઈ ગઈ છે.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>52-Week રેન્જ ₹116 ની નીચી સપાટીથી ₹407 ની ઊંચી સપાટી વચ્ચે છે, અને હાલનો ભાવ ₹350 છે.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>કુલ દેવું ₹1,979 કરોડ છે અને ડેટ-ટુ-ઇક્વિટી રેશિયો 2.59 નોંધાયો છે.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>સ્ટોક P/E રેશિયો અસ્પષ્ટ ઇન્ડસ્ટ્રી P/E બેન્ચમાર્ક સામે 75.7 પર નોંધાયો છે.</li></ul>
       </div>
@@ -336,7 +379,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>मुख्य सारांश:</strong> Diamond Power Infrastructure Ltd ने Adani Energy Solutions Limited से पावर ट्रांसमिशन कंडक्टर और इलेक्ट्रिकल उपकरणों के लिए लगभग ₹2,314.38 crore के महत्वपूर्ण एमओयू (समझौता ज्ञापन) हासिल करने की घोषणा की है। ₹350 पर ट्रेड कर रही इस कंपनी पर कुल ₹1,979 crore का कर्ज है और इसका डेट-टू-इक्विटी अनुपात 2.59 है, जबकि इस बड़े ऑर्डर के मिलने के बाद इसका मार्केट कैपिटलाइजेशन ₹20,927 crore हो गया है।
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <div style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">निवेशकों के लिए प्रमुख बिंदु</div>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>GST को छोड़कर ₹2,314.38 crore का ऑर्डर मूल्य, जिससे कुल ऑर्डर बुक बढ़कर ₹7,564.38 crore हो गई है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>52-Week का दायरा ₹116 के निचले स्तर से ₹407 के ऊपरी स्तर तक है, और वर्तमान कीमत ₹350 पर है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>कुल कर्ज ₹1,979 crore है और डेट-टू-इक्विटी अनुपात 2.59 है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>स्टॉक का P/E अनुपात बिना किसी निर्दिष्ट उद्योग P/E बेंचमार्क के मुकाबले 75.7 दर्ज किया गया है।</li></ul>
       </div>
@@ -349,8 +392,8 @@
 
       
         <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 18px; margin-bottom: 24px;">
-          <h2 style="margin: 0 0 12px 0; font-size: 18.5px; color: #0f172a; border-left:4px solid #0f766e; padding-left:10px;">Diamond Power Official BSE Order &amp; Contract Details</h2>
-          <table style="width:100%; border-collapse:collapse; font-size:14px;">
+          <h2 style="margin: 0 0 12px 0; font-size: 18.5px; color: #0f172a; border-left:4px solid #b91c1c; padding-left:10px;">Diamond Power Official BSE Order &amp; Contract Details</h2>
+          <div class="mm-table-wrap"><table style="width:100%; border-collapse:collapse; font-size:14px;">
             <tbody>
               <tr style="border-bottom:1px solid #e2e8f0;"><td style="padding:9px 8px; color:#475569; font-weight:600; width:40%;">Company</td><td style="padding:9px 8px; color:#0f172a; font-weight:700;">Diamond Power (₹350)</td></tr>
               <tr style="border-bottom:1px solid #e2e8f0; background:#f8fafc;"><td style="padding:9px 8px; color:#475569; font-weight:600;">Client / Awarding Entity</td><td style="padding:9px 8px; color:#0f172a;">Adani Energy Solutions Limited</td></tr>
@@ -359,12 +402,12 @@
               <tr style="border-bottom:1px solid #e2e8f0;"><td style="padding:9px 8px; color:#475569; font-weight:600;">Scope of Work</td><td style="padding:9px 8px; color:#0f172a;">Supply of AL-59 conductors (Zebra and Moose) aggregating about 51,187 km and related electrical equipment for transmission projects</td></tr>
               <tr style="background:#f8fafc;"><td style="padding:9px 8px; color:#475569; font-weight:600;">Execution Timeline</td><td style="padding:9px 8px; color:#0f172a;">Three years</td></tr>
             </tbody>
-          </table>
+          </table></div>
         </div>
         
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 16px; margin-bottom: 24px; box-sizing: border-box;">
       <h2 style="margin: 0 0 12px 0; font-size: 18px; color: #0f172a; border-left:4px solid #1d4ed8; padding-left:10px;">Diamond Power Valuation Ratios &amp; 52-Week Range</h2>
-      <table style="width: 100%; border-collapse: collapse; font-size: 13.5px;">
+      <div class="mm-table-wrap"><table style="width: 100%; border-collapse: collapse; font-size: 13.5px;">
         <tbody>
           <tr style="border-bottom: 1px solid #e2e8f0;">
             <td style="padding: 8px 6px; color: #64748b;">Share Price</td><td style="padding: 8px 6px; text-align: right; font-weight: 700; color: #0f172a;">₹350</td>
@@ -391,7 +434,7 @@
             <td style="padding: 8px 6px; color: #64748b; border-left: 1px solid #e2e8f0;">Div Yield / FV</td><td style="padding: 8px 6px; text-align: right; font-weight: 600; color: #0f172a;">N/A (₹1.00)</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
       <p style="margin: 11px 0 0 0; font-size: 14px; color: #334155; line-height:1.65;"><strong>Fundamental Overview:</strong> The equity trades at ₹350, positioned 14.0 percent below its 52-week high of ₹407 and significantly above its 52-week low of ₹116. The major contract win substantially expands the company order book to ₹7,564.38 crore, providing multi-year revenue visibility while managing a total debt of ₹1,979 crore.</p>
     </div>
     
@@ -400,7 +443,7 @@
     <div class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
       <h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Diamond Power Infrastructure Ltd BSE Filing Breakdown: Core Numbers &amp; Drivers</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Diamond Power Infrastructure Ltd has formally notified the stock exchanges regarding a Memorandum of Understanding signed with Adani Energy Solutions Limited on December 2, 2026. The agreement encompasses the supply of AL-59 conductors, including Zebra and Moose variants, totaling approximately 51,187 kilometers equivalent to 68,541 metric tonnes, alongside related electrical equipment. The aggregate basic value is pegged at ₹2,314.38 crore excluding GST, which scales up to ₹2,730.97 crore inclusive of applicable taxes. Prior to this development, the company&#x27;s order book stood at approximately ₹5,250 crore. With the integration of this new contract, the total outstanding order book expands to roughly ₹7,564.38 crore. Management noted that the execution window spans three years, with pricing structured subject to metal price movements and currency fluctuations.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Valuation Check, 52-Week Position &amp; Balance Sheet</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>From a balance sheet perspective, Diamond Power Infrastructure Ltd reports a total debt of ₹1,979 crore, resulting in a debt-to-equity ratio of 2.59. The equity stock trades at ₹350, which places it 14.0 percent under its 52-week peak of ₹407, while showing a substantial recovery of 201.7 percent above its 52-week trough of ₹116. The company carries a market capitalisation of ₹20,927 crore and a stock price-to-earnings ratio of 75.7. Book value is reported at ₹12.8 per share. The broader financial profile reflects active capital deployment toward expanding manufacturing capabilities at its Vadodara facility to cater to growing power transmission demands across domestic utility networks.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Key Operational Factors to Track Ahead</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Operational execution over the next three years will remain the primary monitorable for stakeholders tracking the company&#x27;s order delivery schedule. The contract deliverables target specific transmission infrastructure initiatives, including projects in Maharashtra, Gujarat, and other regional corridors. Because pricing formulas are tied to London Metal Exchange aluminium indices and currency fluctuations, raw material cost pass-through mechanisms will influence operating margin realizations. Capacity utilization at the 110-acre Vadodara manufacturing complex, backed by captive aluminium rod mills, will dictate the pace of milestone completions and working capital cycles moving forward.</p>
       <div style="margin: 24px 0;">
-        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">Frequently Asked Questions (Diamond Power)</h2>
+        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">Frequently Asked Questions (Diamond Power)</h2>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What did Diamond Power Infrastructure Ltd report in its latest BSE filing?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Diamond Power Infrastructure Ltd announced entering into an MOU with Adani Energy Solutions Limited for the supply of transmission conductors and electrical equipment valued at ₹2,314.38 crore, taking its total order book to ₹7,564.38 crore.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the debt-to-equity ratio and total debt of Diamond Power Infrastructure Ltd?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The company reports a total debt of ₹1,979 crore and a debt-to-equity ratio of 2.59 based on verified fundamental data.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: How is Diamond Power Infrastructure Ltd valued compared to its industry peers?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The stock trades at a price-to-earnings ratio of 75.7 with a book value of ₹12.8 per share, against a market capitalisation of ₹20,927 crore.</p></div>
       </div>
     </div>
@@ -409,7 +452,7 @@
     <div class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
       <div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Diamond Power Infrastructure Ltd BSE Filing Breakdown: Core Numbers &amp; Drivers</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Diamond Power Infrastructure Ltd એ 2 ડિસેમ્બર, 2026 ના રોજ Adani Energy Solutions Limited સાથે હસ્તાક્ષર કરાયેલા મેમોરેન્ડમ ઓફ અંડરસ્ટેન્ડિંગ અંગે સ્ટોક એક્સચેન્જને જાણ કરી છે. આ કરારમાં ઝેબ્રા અને મૂઝ વેરિઅન્ટ્સ સહિત AL-59 કંડક્ટર્સનો પુરવઠો સામેલ છે, જે કુલ આશરે 51,187 કિલોમીટર એટલે કે 68,541 મેટ્રિક ટન છે, સાથે સંબંધિત ઇલેક્ટ્રિકલ સાધનો પણ છે. GST સિવાય કુલ બેઝિક વેલ્યુ ₹2,314.38 કરોડ નક્કી કરવામાં આવી છે, જે લાગુ કરવેરા સાથે વધીને ₹2,730.97 કરોડ થાય છે. આ વિકાસ પહેલાં, કંપનીની ઓર્ડર બુક આશરે ₹5,250 કરોડ હતી. આ નવા કોન્ટ્રાક્ટના જોડાણ સાથે, કુલ આઉટસ્ટેન્ડિંગ ઓર્ડર બુક વધીને આશરે ₹7,564.38 કરોડ થઈ ગઈ છે. મેનેજમેન્ટે નોંધ્યું છે કે એક્ઝિક્યુશન વિન્ડો ત્રણ વર્ષની છે.</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Valuation Check, 52-Week Position &amp; Balance Sheet</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>બેલેન્સ શીટના દૃષ્ટિકોણથી, Diamond Power Infrastructure Ltd એ ₹1,979 કરોડનું કુલ દેવું નોંધાવ્યું છે, જેના પરિણામે ડેટ-ટુ-ઇક્વિટી રેશિયો 2.59 થાય છે. ઇક્વિટી સ્ટોક ₹350 પર ટ્રેડ થાય છે, જે તેની 52-week ની ટોચ ₹407 કરતાં 14.0 ટકા નીચે છે, જ્યારે તેની 52-week ની નીચી સપાટી ₹116 કરતાં 201.7 ટકાનો મજબૂત રિકવરી દર્શાવે છે. કંપનીનું માર્કેટ કેપિટલાઇઝેશન ₹20,927 કરોડ અને સ્ટોક પ્રાઇસ-ટુ-એર્નિંગ્સ રેશિયો 75.7 છે. બુક વેલ્યુ પ્રતિ શેર ₹12.8 નોંધાઈ છે.</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Key Operational Factors to Track Ahead</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>કંપનીના ઓર્ડર ડિલિવરી શેડ્યૂલને ટ્રેક કરતા સ્ટેકહોલ્ડર્સ માટે આગામી ત્રણ વર્ષમાં ઓપરેશનલ એક્ઝિક્યુશન પ્રાથમિક મોનિટર યોગ્ય રહેશે. કોન્ટ્રાક્ટ ડિલિવરેબલ્સ ચોક્કસ ટ્રાન્સમિશન ઇન્ફ્રાસ્ટ્રક્ચર પહેલને લક્ષ્ય બનાવે છે, જેમાં મહારાષ્ટ્ર, ગુજરાત અને અન્ય પ્રાદેશિક કોરિડોરના પ્રોજેક્ટ્સ સામેલ છે. કેપ્ટિવ એલ્યુમિનિયમ રોડ મિલ્સ દ્વારા સમર્થિત 110-એકર વડોદરા મેન્યુફેક્ચરિંગ કોમ્પ્લેક્સ ખાતે કેપેસિટી યુટિલાઇઝેશન આગળ વધતાં માઇલસ્ટોન પૂર્ણ થવાની ગતિ નક્કી કરશે.</p>
       <div style="margin: 24px 0;">
-        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">Diamond Power શેર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
+        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">Diamond Power શેર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What did Diamond Power Infrastructure Ltd report in its latest BSE filing?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Diamond Power Infrastructure Ltd એ ટ્રાન્સમિશન કંડક્ટર્સ અને ઇલેક્ટ્રિકલ સાધનોના પુરવઠા માટે Adani Energy Solutions Limited સાથે MOU માં પ્રવેશવાની જાહેરાત કરી છે, જેનું મૂલ્ય ₹2,314.38 કરોડ છે, જેનાથી તેની કુલ ઓર્ડર બુક ₹7,564.38 કરોડ થઈ ગઈ છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the debt-to-equity ratio and total debt of Diamond Power Infrastructure Ltd?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ચકાસાયેલ ફંડામેન્ટલ ડેટાના આધારે કંપની કુલ દેવું ₹1,979 કરોડ અને ડેટ-ટુ-ઇક્વિટી રેશિયો 2.59 નોંધાવે છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: How is Diamond Power Infrastructure Ltd valued compared to its industry peers?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ સ્ટોક ₹20,927 કરોડના માર્કેટ કેપિટલાઇઝેશન સામે પ્રતિ શેર ₹12.8 ની બુક વેલ્યુ સાથે 75.7 ના પ્રાઇસ-ટુ-એર્નિંગ્સ રેશિયો પર ટ્રેડ થાય છે.</p></div>
       </div>
     </div>
@@ -418,7 +461,7 @@
     <div class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
       <div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Diamond Power Infrastructure Ltd BSE Filing Breakdown: Core Numbers &amp; Drivers</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Diamond Power Infrastructure Ltd ने 2 दिसंबर, 2026 को Adani Energy Solutions Limited के साथ हस्ताक्षरित एक समझौता ज्ञापन के संबंध में स्टॉक एक्सचेंजों को औपचारिक रूप से सूचित किया है। इस समझौते में ज़ेब्रा और मूस वेरिएंट सहित AL-59 कंडक्टरों की आपूर्ति शामिल है, जो कुल मिलाकर लगभग 51,187 किलोमीटर यानी 68,541 मीट्रिक टन है, साथ ही इससे संबंधित इलेक्ट्रिकल उपकरण भी शामिल हैं। जीएसटी को छोड़कर कुल बेसिक वैल्यू ₹2,314.38 crore आंकी गई है, जो लागू टैक्स को मिलाकर ₹2,730.97 crore तक पहुंच जाती है। इस विकास से पहले, कंपनी की ऑर्डर बुक लगभग ₹5,250 crore थी। इस नए अनुबंध के जुड़ने से कुल बकाया ऑर्डर बुक बढ़कर लगभग ₹7,564.38 crore हो गई है। प्रबंधन ने उल्लेख किया कि निष्पादन की समय-सीमा तीन साल है।</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Valuation Check, 52-Week Position &amp; Balance Sheet</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>बैलेंस शीट के दृष्टिकोण से, Diamond Power Infrastructure Ltd ने ₹1,979 crore के कुल कर्ज की सूचना दी है, जिसके परिणामस्वरूप डेट-टू-इक्विटी अनुपात 2.59 है। इक्विटी स्टॉक ₹350 पर ट्रेड कर रहा है, जो इसके 52-week के उच्चतम स्तर ₹407 से 14.0 प्रतिशत नीचे है, जबकि इसके 52-week के निचले स्तर ₹116 से 201.7 प्रतिशत की मजबूत रिकवरी को दर्शाता है। कंपनी का मार्केट कैपिटलाइजेशन ₹20,927 crore और स्टॉक का प्राइस-टू-अर्निंग अनुपात 75.7 है। बुक वैल्यू ₹12.8 प्रति शेयर दर्ज की गई है।</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Key Operational Factors to Track Ahead</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>कंपनी के ऑर्डर डिलीवरी शेड्यूल पर नजर रखने वाले स्टेकहोल्डर्स के लिए अगले तीन वर्षों में ऑपरेशनल निष्पादन प्राथमिक निगरानी बिंदु बना रहेगा। अनुबंध के तहत डिलीवरी का लक्ष्य विशिष्ट ट्रांसमिशन बुनियादी ढांचा पहलों पर है, जिसमें महाराष्ट्र, गुजरात और अन्य क्षेत्रीय कॉरिडोर की परियोजनाएं शामिल हैं। कैप्टिव एल्यूमीनियम रॉड मिलों द्वारा समर्थित 110 एकड़ के वडोदरा मैन्युफैक्चरिंग कॉम्प्लेक्स में क्षमता उपयोग, आगे चलकर मील के पत्थर को पूरा करने की गति को तय करेगा।</p>
       <div style="margin: 24px 0;">
-        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">Diamond Power शेयर से जुड़े मुख्य प्रश्न (FAQs)</div>
+        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">Diamond Power शेयर से जुड़े मुख्य प्रश्न (FAQs)</div>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What did Diamond Power Infrastructure Ltd report in its latest BSE filing?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Diamond Power Infrastructure Ltd ने घोषणा की है कि उसने ट्रांसमिशन कंडक्टरों और इलेक्ट्रिकल उपकरणों की आपूर्ति के लिए Adani Energy Solutions Limited के साथ ₹2,314.38 crore मूल्य का एक एमओयू किया है, जिससे इसकी कुल ऑर्डर बुक ₹7,564.38 crore हो गई है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the debt-to-equity ratio and total debt of Diamond Power Infrastructure Ltd?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>सत्यापित फंडामेंटल डेटा के आधार पर कंपनी ने कुल ₹1,979 crore का कर्ज और 2.59 का डेट-टू-इक्विटी अनुपात दर्ज किया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: How is Diamond Power Infrastructure Ltd valued compared to its industry peers?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह स्टॉक ₹20,927 crore के मार्केट कैपिटलाइजेशन के मुकाबले ₹12.8 प्रति शेयर की बुक वैल्यू के साथ 75.7 के प्राइस-टू-अर्निंग अनुपात पर ट्रेड कर रहा है।</p></div>
       </div>
     </div>

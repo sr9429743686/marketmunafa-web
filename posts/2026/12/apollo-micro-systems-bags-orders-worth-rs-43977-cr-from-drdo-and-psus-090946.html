@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-6059bd2f th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-6059bd2f td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-6059bd2f tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-6059bd2f h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-6059bd2f h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -305,12 +348,12 @@
 
   <div id="lang-6059bd2f-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Order Win Summary:</strong> Apollo Micro Systems has secured a significant domestic contract worth Rs 439.77 crore from DRDO, defence PSUs, and private sector clients, bolstering its order book in the defence electronics segment.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Order Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Apollo Micro Systems received contracts aggregating Rs 4,397.69 million in the ordinary course of business.</li><li style='margin-bottom:9px; padding-left:4px;'>The client roster features the Defence Research and Development Organisation (DRDO), key defence public sector undertakings, and private firms.</li><li style='margin-bottom:9px; padding-left:4px;'>The mid-cap firm operates with a moderate debt-to-equity ratio of 0.45, supporting its working capital requirements for large defence orders.</li><li style='margin-bottom:9px; padding-left:4px;'>Regulatory disclosures confirm that the transaction does not involve any related-party interests.</li></ul>
     </div>
@@ -356,7 +399,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Apollo Micro Order)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Apollo Micro Order)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the total value of orders received by Apollo Micro Systems?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Apollo Micro Systems secured orders aggregating to Rs 439.77 crore (INR 4,397.69 million) from DRDO, defence PSUs, and private companies.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Who are the primary clients awarding these contracts to Apollo Micro?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The contracts have been awarded by the Defence Research and Development Organisation (DRDO), various defence public sector undertakings, and private corporate entities.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Are there any related-party transactions involved in this order win?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>No, the company confirmed in its regulatory exchange filing that these orders do not involve any related-party transactions.</p></div>
     </div>
     
@@ -364,12 +407,12 @@
 
   <div id="lang-6059bd2f-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ઓર્ડરનો મુખ્ય સારાંશ:</strong> Apollo Micro Systems ને DRDO, સંરક્ષણ PSU અને ખાનગી ક્ષેત્રની કંપનીઓ પાસેથી રૂ. 439.77 કરોડના મોટા ઓર્ડર મળ્યા છે, જેનાથી કંપનીના ડિફેન્સ ઇલેક્ટ્રોનિક્સ સેગમેન્ટના ઓર્ડર બુકને મજબૂતી મળી છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં ઓર્ડરની મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Apollo Micro Systems ને નિયમિત વેપાર હેઠળ કુલ રૂ. 4,397.69 મિલિયનના ઓર્ડર મળ્યા છે.</li><li style='margin-bottom:9px; padding-left:4px;'>ગ્રાહકોની યાદીમાં DRDO, અગ્રણી ડિફેન્સ PSU અને ખાનગી કંપનીઓ સામેલ છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ મિડ-કેપ કંપની 0.45 ના મધ્યમ ડેટ-ટુ-ઇક્વિટી રેશિયો સાથે કામ કરે છે, જે મોટા રક્ષણ ઓર્ડર માટે કાર્યશૂન્ય મૂડીની જરૂરિયાતોને ટેકો આપે છે.</li><li style='margin-bottom:9px; padding-left:4px;'>નિયમનકારી ખુલાસાઓ પુષ્ટિ કરે છે કે આ વ્યવહારમાં કોઈ સંબંધિત પક્ષ (related-party) ના હિતો સામેલ નથી.</li></ul>
     </div>
@@ -415,7 +458,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Apollo Micro ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Apollo Micro ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Apollo Micro Systems ને મળેલા ઓર્ડરનું કુલ મૂલ્ય કેટલું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Apollo Micro Systems એ DRDO, ડિફેન્સ PSU અને ખાનગી કંપનીઓ પાસેથી રૂ. 439.77 કરોડ (INR 4,397.69 મિલિયન) ના કુલ ઓર્ડર સુરક્ષિત કર્યા છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Apollo Micro ને આ કરારો આપનાર મુખ્ય ગ્રાહકો કોણ છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ કરારો Defence Research and Development Organisation (DRDO), વિવિધ ડિફેન્સ પબ્લિક સેક્ટર અંડરટેકિંગ્સ અને ખાનગી કોર્પોરેટ સંસ્થાઓ દ્વારા આપવામાં આવ્યા છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: શું આ ઓર્ડર જીતવામાં કોઈ સંબંધિત પક્ષ (related-party) ના વ્યવહારો સામેલ છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ના, કંપનીએ તેના નિયમનકારી એક્સચેન્જ ફાઇલિંગમાં પુષ્ટિ કરી છે કે આ ઓર્ડરોમાં કોઈ સંબંધિત પક્ષના વ્યવહારો સામેલ નથી.</p></div>
     </div>
     
@@ -423,12 +466,12 @@
 
   <div id="lang-6059bd2f-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ऑर्डर का मुख्य सारांश:</strong> Apollo Micro Systems ने DRDO, रक्षा पीएसयू और प्राइवेट सेक्टर के ग्राहकों से ₹439.77 करोड़ का बड़ा घरेलू कॉन्ट्रैक्ट हासिल किया है, जिससे डिफेंस इलेक्ट्रॉनिक्स सेगमेंट में इसका ऑर्डर बुक मजबूत हुआ है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में ऑर्डर की मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Apollo Micro Systems को सामान्य व्यावसायिक गतिविधियों के तहत कुल ₹4,397.69 मिलियन के ऑर्डर मिले हैं।</li><li style='margin-bottom:9px; padding-left:4px;'>क्लाइंट लिस्ट में रक्षा अनुसंधान और विकास संगठन (DRDO), प्रमुख रक्षा सार्वजनिक क्षेत्र के उपक्रम और प्राइवेट कंपनियां शामिल हैं।</li><li style='margin-bottom:9px; padding-left:4px;'>यह मिड-कैप कंपनी 0.45 के मॉडरेट डेट-टू-इक्विटी रेशियो के साथ काम कर रही है, जो बड़े रक्षा ऑर्डर्स के लिए इसकी वर्किंग कैपिटल जरूरतों को सपोर्ट करता है।</li><li style='margin-bottom:9px; padding-left:4px;'>रेगुलेटरी खुलासों से पुष्टि होती है कि इस लेनदेन में किसी भी प्रकार का रिलेटेड-पार्टी इंटरेस्ट शामिल नहीं है।</li></ul>
     </div>
@@ -474,7 +517,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Apollo Micro ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Apollo Micro ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Apollo Micro Systems द्वारा प्राप्त ऑर्डर्स का कुल मूल्य कितना है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Apollo Micro Systems ने DRDO, रक्षा पीएसयू और प्राइवेट कंपनियों से कुल ₹439.77 करोड़ (INR 4,397.69 मिलियन) के ऑर्डर हासिल किए हैं।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Apollo Micro को ये कॉन्ट्रैक्ट प्रदान करने वाले प्राथमिक ग्राहक कौन हैं?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>इन कॉन्ट्रैक्ट्स को रक्षा अनुसंधान और विकास संगठन (DRDO), विभिन्न रक्षा सार्वजनिक क्षेत्र के उपक्रमों और प्राइवेट कॉर्पोरेट संस्थाओं द्वारा प्रदान किया गया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: क्या इस ऑर्डर जीत में कोई रिलेटेड-पार्टी ट्रांजैक्शन शामिल है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>नहीं, कंपनी ने अपनी रेगुलेटरी एक्सचेंज फाइलिंग में पुष्टि की है कि इन ऑर्डर्स में कोई भी रिलेटेड-पार्टी ट्रांजैक्शन शामिल नहीं है।</p></div>
     </div>
     

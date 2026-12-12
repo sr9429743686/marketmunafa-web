@@ -168,7 +168,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -186,6 +186,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -297,7 +340,7 @@
         <strong>ముఖ్య సారాంశం:</strong> ఈఎస్‌డీఎస్ సాఫ్ట్‌వేర్ సొల్యూషన్స్ లిమిటెడ్ (ESDS Software Solution Ltd) సెప్టెంబర్ 2026తో ముగిసిన తైమాసికానికి గాను రూ.31 కోట్ల నికర లాభాన్ని ఆర్జించింది. క్రితం ఏడాది ఇదే కాలంలో నమోదైన రూ.22 కోట్ల లాభంతో పోలిస్తే ఇది 40.9 శాతం వృద్ధిని కనబరిచింది. క్లౌడ్, మేనేజ్డ్ డేటా సెంటర్ సేవలు అందించే ఈ కంపెనీ కార్యకలాపాల ద్వారా వచ్చే ఆదాయం రూ.138 కోట్లుగా నమోదైంది. ప్రస్తుతం ఈ స్టాక్ రూ.1,079 వద్ద ట్రేడవుతుండగా, కంపెనీ ROE 24.9 శాతంగా మరియు డెట్-ఈక్విటీ నిష్పత్తి 0.09గా ఉంది.
       </p>
 
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <h2 style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">పెట్టుబడిదారులకు ముఖ్య అంశాలు</h2>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>సెప్టెంబర్ 2026 తైమాసికంలో నిర్వహణ ఆదాయం రూ.138 కోట్లకు చేరుకుంది (క్రితం ఏడాది ఇదే కాలంలో రూ.94 కోట్లు).</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>కంపెనీ ఆపరేటింగ్ లాభం గత ఏడాది ఇదే కాలంలోని రూ.49 కోట్ల నుంచి రూ.58 కోట్లకు మెరుగుపడింది.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>బ్యాలెన్స్ షీట్‌పై మొత్తం రుణం రూ.113 కోట్లుగా ఉండగా, డెట్-ఈక్విటీ నిష్పత్తి 0.09 వద్ద చాలా పటిష్టంగా ఉంది.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>ఈ స్టాక్ 98.0 PE మల్టిపుల్‌తో ట్రేడవుతుండగా, షేరు బుక్ వాల్యూ రూ.110గా ఉంది.</li></ul>
       </div>
@@ -309,12 +352,12 @@
 
       
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px; margin-bottom: 24px; box-sizing: border-box;">
-      <h2 style="margin: 0 0 8px 0; font-size: 18px; color: #0f172a; border-left:4px solid #0f766e; padding-left:10px;">ESDS Software Q2 FY27 అధికారిక BSE ఆర్థిక ఫలితాలు (Consolidated)</h2>
+      <h2 style="margin: 0 0 8px 0; font-size: 18px; color: #0f172a; border-left:4px solid #b91c1c; padding-left:10px;">ESDS Software Q2 FY27 అధికారిక BSE ఆర్థిక ఫలితాలు (Consolidated)</h2>
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; color: #64748b; font-size: 12.5px; margin-bottom: 10px;">
         <span>December 08, 2026 | షేర్ ధర: <strong style="color:#0f172a;">₹1,079</strong></span>
         <span>విలువ ₹ కోట్లలో</span>
       </div>
-      <table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12.5px; text-align: right;">
+      <div class="mm-table-wrap"><table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12.5px; text-align: right;">
         <thead>
           <tr style="border-top: 1px solid #cbd5e1; border-bottom: 1px solid #cbd5e1; color: #0f172a; font-weight: 700; background: #f8fafc;">
             <th style="text-align: left; padding: 8px 4px; width: 28%;">వివరం</th>
@@ -343,7 +386,7 @@
             <td style="padding: 9px 4px; font-weight: 700; color: #0f766e;">+40.9%</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
 
     <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; margin-bottom: 22px; text-align: center;">
@@ -358,7 +401,7 @@
       
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 16px; margin-bottom: 24px; box-sizing: border-box;">
       <h2 style="margin: 0 0 12px 0; font-size: 18px; color: #0f172a; border-left:4px solid #1d4ed8; padding-left:10px;">ESDS Software వాల్యుయేషన్ నిష్పత్తులు &amp; 52-వారాల శ్రేణి</h2>
-      <table style="width: 100%; border-collapse: collapse; font-size: 13px;">
+      <div class="mm-table-wrap"><table style="width: 100%; border-collapse: collapse; font-size: 13px;">
         <tbody>
           <tr style="border-bottom: 1px solid #e2e8f0;">
             <td style="padding: 8px 5px; color: #64748b;">షేర్ ధర</td><td style="padding: 8px 5px; text-align: right; font-weight: 700; color: #0f172a;">₹1,079</td>
@@ -385,7 +428,7 @@
             <td style="padding: 8px 5px; color: #64748b; border-left: 1px solid #e2e8f0;">డివిడెండ్ / FV</td><td style="padding: 8px 5px; text-align: right; font-weight: 600; color: #0f172a;">N/A (₹1.00)</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
       <p style="margin: 11px 0 0 0; font-size: 14px; color: #334155; line-height:1.65;"><strong>ఫండమెంటల్ గమనిక:</strong> ఈ స్టాక్ తన 52 వారాల గరిష్ట ధర రూ.1,864 నుంచి 42.1 శాతం తక్కువగా రూ.1,079 వద్ద ట్రేడవుతోంది. అలాగే 52 వారాల కనిష్ట ధర రూ.746 నుంచి 44.6 శాతం లాభంతో కొనసాగుతోంది.</p>
     </div>
     
@@ -423,7 +466,7 @@
       <h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>రూ.138 కోట్లకు చేరిన ESDS Software Solution Ltd ఆదాయం</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>సెప్టెంబర్ 2026తో ముగిసిన తైమాసికంలో ESDS Software Solution Ltd రూ.138 కోట్ల నిర్వహణ ఆదాయాన్ని నమోదు చేసింది. క్రితం ఆర్థిక సంవత్సరం ఇదే కాలంలో ఇది రూ.94 కోట్లుగా ఉండేది. క్లౌడ్ మరియు డేటా సెంటర్ సేవల విభాగంలో స్థిరమైన పనితీరు కారణంగా కంపెనీ రూ.58 కోట్ల ఆపరేటింగ్ లాభాన్ని సాధించింది.</p><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>సమీక్షా కాలంలో నికర లాభం రూ.31 కోట్లకు చేరింది. గత ఏడాది సెప్టెంబర్‌లో ఇది రూ.22 కోట్లుగా నమోదైంది. ఈ ఆదాయ వృద్ధి ఎంటర్‌ప్రైజ్ క్లయింట్ల నుంచి మేనేజ్డ్ హోస్టింగ్, డిజిటల్ ట్రాన్స్‌ఫర్మేషన్ పరిష్కారాలకు ఉన్న నిరంతర డిమాండ్‌ను ప్రతిబింబిస్తోంది.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>బ్యాలెన్స్ షీట్ క్రమశిక్షణ మరియు వాల్యుయేషన్ మెట్రిక్స్</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>కంపెనీ తన మూలధన నిర్మాణాన్ని అత్యంత పటిష్టంగా ఉంచుకుంది. మొత్తం రుణం రూ.113 కోట్లుగా ఉండగా, డెట్-ఈక్విటీ నిష్పత్తి 0.09గా చాలా తక్కువ స్థాయిలో ఉంది. ఈ ఆర్థిక పరిస్థితి వలన ద్రవ్య లభ్యతపై ఎలాంటి భారం పడకుండానే నిరంతర పెట్టుబడులు పెట్టడానికి వీలవుతుంది.</p><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>ప్రస్తుత మార్కెట్ ధర రూ.1,079 వద్ద ఈ స్టాక్ 98.0 PE నిష్పత్తితో ట్రేడవుతోంది. కంపెనీ ఒక్కో షేరుకు బుక్ వాల్యూ రూ.110గాను, ఈక్విటీపై రాబడి (ROE) 24.9 శాతంగాను నమోదైంది. ఇది వాటాదారుల నిధులను సమర్థవంతంగా వినియోగిస్తున్నట్లు తెలుపుతోంది.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>కార్యకలాపాల మైలురాళ్లు మరియు రాబోయే సంస్థాగత సమావేశాలు</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>మేనేజ్‌మెంట్ ఎంటర్‌ప్రైజ్ కస్టమర్లతో సంబంధాలను మరింత బలపరచుకోవడంపై, అలాగే దేశీయ మరియు ప్రాంతీయ మార్కెట్లలో తమ ఉనికిని విస్తరించడంపై దృష్టి సారిస్తోంది. సింగపూర్, దుబాయ్‌లలో జరగనున్న ఇన్‌స్టిట్యూషనల్ ఇన్వెస్టర్ మీటింగ్స్ ద్వారా కంపెనీ తన కార్పొరేట్ ప్రొఫైల్‌ను మరింత బలోపేతం చేయనుంది.</p><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>పెద్ద క్లౌడ్ డిప్లాయ్‌మెంట్ కాంట్రాక్టుల అమలు గడువులను పర్యవేక్షించడం మరియు మార్జిన్ల స్థిరత్వాన్ని కాపాడుకోవడం రాబోయే తైమాసికాల్లో కంపెనీకి కీలకం కానున్నాయి.</p>
 
       <div style="margin: 24px 0;">
-        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">తరచుగా అడిగే ప్రశ్నలు (FAQs) (ESDS Software)</h2>
+        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">తరచుగా అడిగే ప్రశ్నలు (FAQs) (ESDS Software)</h2>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>ప్ర: ESDS Software Solution Ltd సెప్టెంబర్ 2026 తైమాసికానికి గాను రూ.138 కోట్ల నిర్వహణ ఆదాయంపై రూ.31 కోట్ల నికర లాభాన్ని ప్రకటించింది.</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ESDS Software Solution Ltd సెప్టెంబర్ 2026 తైమాసికానికి గాను రూ.138 కోట్ల నిర్వహణ ఆదాయంపై రూ.31 కోట్ల నికర లాభాన్ని ప్రకటించింది.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>ప్ర: ESDS Software Solution Ltd మొత్తం రుణం మరియు డెట్-ఈక్విటీ నిష్పత్తి ఎంత?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>కంపెనీ మొత్తం రుణం రూ.113 కోట్లుగా ఉండగా, డెట్-ఈక్విటీ నిష్పత్తి 0.09గా చాలా సురక్షితమైన స్థాయిలో ఉంది.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>ప్ర: ఆర్థిక నిష్పత్తుల ప్రకారం ESDS Software Solution Ltd వాల్యుయేషన్ ఎలా ఉంది?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ఈ స్టాక్ 98.0 PE నిష్పత్తితో ట్రేడవుతుండగా, ఒక్కో షేరు బుక్ వాల్యూ రూ.110గా మరియు ఈక్విటీపై రాబడి (ROE) 24.9 శాతంగా ఉంది.</p></div>
       </div>
 

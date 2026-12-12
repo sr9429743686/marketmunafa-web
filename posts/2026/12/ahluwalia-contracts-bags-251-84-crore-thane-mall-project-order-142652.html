@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-02d7711f th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-02d7711f td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-02d7711f tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-02d7711f h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-02d7711f h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -305,12 +348,12 @@
 
   <div id="lang-02d7711f-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Order Win Summary:</strong> Ahluwalia Contracts has bagged a domestic civil construction order worth ₹251.84 crore from Sparkle Two Mall Developers for executing a major commercial project in Thane.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Order Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Ahluwalia Contracts secured a domestic civil construction order valued at ₹251.84 crore on December 7, 2026.</li><li style='margin-bottom:9px; padding-left:4px;'>The client awarding the contract is Sparkle Two Mall Developers Pvt. Ltd.</li><li style='margin-bottom:9px; padding-left:4px;'>The project involves structural and foundational construction for a commercial hub comprising a retail complex, entertainment zone, and parking facility in Majiwada, Thane.</li><li style='margin-bottom:9px; padding-left:4px;'>The total execution timeline assigned for completing the contract is 23 months.</li></ul>
     </div>
@@ -357,7 +400,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Ahluwalia Contracts Order)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Ahluwalia Contracts Order)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the exact value of the new order won by Ahluwalia Contracts?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Ahluwalia Contracts secured an order valued at ₹251,84,36,541, which translates to approximately ₹251.84 crore.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Who awarded the contract to Ahluwalia Contracts and what is the scope of work?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The contract was awarded by Sparkle Two Mall Developers Pvt. Ltd. It involves executing structural and foundational works for a commercial retail, entertainment, and parking facility at Majiwada in Thane, Maharashtra.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the execution period and related-party status of this order?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The project is scheduled to be executed within 23 months. The company confirmed that the contract is in the ordinary course of business and is not a related-party transaction.</p></div>
     </div>
     
@@ -365,12 +408,12 @@
 
   <div id="lang-02d7711f-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ઓર્ડરનો મુખ્ય સારાંશ:</strong> Ahluwalia Contracts (India) Limited ને થાણેમાં કોમર્શિયલ પ્રોજેક્ટના નિર્માણ માટે Sparkle Two Mall Developers તરફથી ₹251.84 કરોડનો સ્થાનિક સિવિલ કન્સ્ટ્રક્શન ઓર્ડર મળ્યો છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં ઓર્ડરની મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Ahluwalia Contracts ને 7 ડિસેમ્બર, 2026 ના રોજ ₹251.84 કરોડનો ડોમેસ્ટિક સિવિલ કન્સ્ટ્રક્શન ઓર્ડર મળ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ કોન્ટ્રાક્ટ Sparkle Two Mall Developers Pvt. Ltd. દ્વારા આપવામાં આવ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ પ્રોજેક્ટમાં થાણેના માજીવાડા ખાતે મોલ, મલ્ટિપ્લેક્સ અને મલ્ટી-લેવલ કાર પાર્ક માટે માળખાકીય સિવિલ કામોનો સમાવેશ થાય છે.</li><li style='margin-bottom:9px; padding-left:4px;'>કોન્ટ્રાક્ટ પૂર્ણ કરવા માટે કુલ 23 મહિનાનો સમયગાળો નક્કી કરવામાં આવ્યો છે.</li></ul>
     </div>
@@ -417,7 +460,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Ahluwalia Contracts ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Ahluwalia Contracts ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Ahluwalia Contracts દ્વારા જીવવામાં આવેલા નવા ઓર્ડરનું ચોક્કસ મૂલ્ય કેટલું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Ahluwalia Contracts એ ₹251,84,36,541 ની કિંમતનો ઓર્ડર મેળવ્યો છે, જે આશરે ₹251.84 કરોડ થાય છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Ahluwalia Contracts ને આ કોન્ટ્રાક્ટ કોણે આપ્યો છે અને તેમાં કામનો વ્યાપ શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ કોન્ટ્રાક્ટ Sparkle Two Mall Developers Pvt. Ltd. દ્વારા આપવામાં આવ્યો છે. તેમાં મહારાષ્ટ્રના થાણે સ્થિત માજીવાડા ખાતે મોલ, મલ્ટિપ્લેક્સ અને મલ્ટી-લેવલ કાર પાર્ક માટે સિવિલ કામોના અમલીકરણનો સમાવેશ થાય છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ ઓર્ડર માટે કામ પૂર્ણ કરવાનો સમયગાળો અને સંબંધિત પક્ષકારની સ્થિતિ શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ પ્રોજેક્ટ 23 મહિનાની અંદર પૂર્ણ કરવાનો સમયપત્રક છે. કંપનીએ પુષ્ટિ કરી છે કે કોન્ટ્રાક્ટ સામાન્ય વ્યવસાયિક પ્રક્રિયા હેઠળ છે અને તે કોઈ પરસ્પર સંબંધિત પક્ષકારનો વ્યવહાર નથી.</p></div>
     </div>
     
@@ -425,12 +468,12 @@
 
   <div id="lang-02d7711f-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ऑर्डर का मुख्य सारांश:</strong> Ahluwalia Contracts (India) Limited को Thane में एक बड़े कमर्शियल प्रोजेक्ट के लिए Sparkle Two Mall Developers से ₹251.84 करोड़ का घरेलू सिविल कंस्ट्रक्शन ऑर्डर मिला है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में ऑर्डर की मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Ahluwalia Contracts को 7 दिसंबर 2026 को ₹251.84 करोड़ का घरेलू सिविल कंस्ट्रक्शन ऑर्डर हासिल हुआ।</li><li style='margin-bottom:9px; padding-left:4px;'>यह कॉन्ट्रैक्ट Sparkle Two Mall Developers Pvt. Ltd. द्वारा दिया गया है।</li><li style='margin-bottom:9px; padding-left:4px;'>प्रोजेक्ट के तहत ठाणे के माजिवाड़ा में मॉल, मल्टीप्लेक्स और मल्टी-लेवल कार पार्क के लिए संरचनात्मक सिविल निर्माण कार्य किया जाएगा।</li><li style='margin-bottom:9px; padding-left:4px;'>इस कॉन्ट्रैक्ट को पूरा करने के लिए कुल 23 महीने की समयसीमा तय की गई है।</li></ul>
     </div>
@@ -477,7 +520,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Ahluwalia Contracts ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Ahluwalia Contracts ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Ahluwalia Contracts को मिले नए ऑर्डर की सटीक कीमत कितनी है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Ahluwalia Contracts को ₹251,84,36,541 का ऑर्डर मिला है, जो लगभग ₹251.84 करोड़ बैठता है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Ahluwalia Contracts को यह कॉन्ट्रैक्ट किसने दिया है और इसके तहत क्या काम होना है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह कॉन्ट्रैक्ट Sparkle Two Mall Developers Pvt. Ltd. द्वारा दिया गया है। इसमें महाराष्ट्र के ठाणे स्थित माजिवाड़ा में एक मॉल, मल्टीप्लेक्स और मल्टी-लेवल कार पार्क के लिए सिविल कार्य कराना शामिल है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: इस ऑर्डर को पूरा करने की अवधि और संबंधित-पक्षकार स्टेटस क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>इस प्रोजेक्ट को पूरा करने की समयसीमा 23 महीने तय की गई है। कंपनी ने स्पष्ट किया है कि यह कॉन्ट्रैक्ट सामान्य कारोबारी गतिविधियों का हिस्सा है और यह कोई संबंधित-पक्षकार लेनदेन नहीं है।</p></div>
     </div>
     

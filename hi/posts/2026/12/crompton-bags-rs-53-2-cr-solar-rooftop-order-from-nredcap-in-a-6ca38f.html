@@ -168,7 +168,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -186,6 +186,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -287,7 +330,7 @@
     #mm-post-6ca38fc6-hi th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-6ca38fc6-hi td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-6ca38fc6-hi tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-6ca38fc6-hi h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-6ca38fc6-hi h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
     #mm-post-6ca38fc6-hi p { margin-bottom:14px; }
   </style>
 
@@ -313,7 +356,7 @@
   </nav>
   
   
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">निवेशकों के लिए काम की बात</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Crompton को जीएसटी को छोड़कर ₹53.2 करोड़ की कीमत पर 5,000 सोलर रूफटॉप यूनिट का ऑर्डर मिला है।</li><li style='margin-bottom:9px; padding-left:4px;'>यह अनुबंध PM Surya Ghar: Muft Bijli Yojana के तहत APEPDCL द्वारा दिया गया है।</li><li style='margin-bottom:9px; padding-left:4px;'>इस प्रोजेक्ट में 2kW के सोलर रूफटॉप सिस्टम की डिजाइन, इंजीनियरिंग, आपूर्ति, स्थापना, टेस्टिंग और कमीशनिंग शामिल है।</li><li style='margin-bottom:9px; padding-left:4px;'>इस प्रोजेक्ट को आंध्र प्रदेश के टेक्कली और मंडपेटा सब-डिवीजन में तीन महीने की अवधि के भीतर पूरा किया जाएगा।</li></ul>
     </div>
@@ -321,7 +364,7 @@
   <p>Crompton Greaves Consumer Electricals को Eastern Power Distribution Company of AP Limited से जीएसटी को छोड़कर ₹53.2 करोड़ का घरेलू ऑर्डर मिला है। एक्सचेंज फाइलिंग के मुताबिक, कंपनी आंध्र प्रदेश में उपभोक्ताओं के लिए यूटिलिटी-लेड एग्रीगेशन मॉडल के तहत 5,000 सोलर रूफटॉप यूनिट की आपूर्ति करेगी।</p><p>यह अनुबंध केंद्र सरकार की प्रमुख योजना PM Surya Ghar: Muft Bijli Yojana का हिस्सा है। इस प्रोजेक्ट के तहत होने वाले फिजिकल इंस्टॉलेशन का काम राज्य के दो अलग-अलग हिस्सों में बंटा हुआ है, जिसमें से 3,500 यूनिट्स टेक्कली डिवीजन के लिए और 1,500 यूनिट्स मंडपेटा सब-डिवीजन के लिए तय की गई हैं।</p><h2>इस ऑर्डर में असल में क्या काम होना है और प्रोजेक्ट कहां लगाया जाएगा?</h2><p>प्रोजेक्ट के दायरे के तहत इंजीनियरिंग टीम को स्टैंडर्ड 2kW सोलर रूफटॉप सिस्टम की पूरी डिजाइन, प्रोक्योरमेंट, सप्लाई, साइट इंस्टॉलेशन, टेस्टिंग और फाइनल कमीशनिंग का जिम्मा संभालना होगा। रेगुलेटरी खुलासे से पता चलता है कि पूरा काम ऑर्डर मिलने के लगभग तीन महीने के भीतर खत्म करना जरूरी है। पिछले छह महीनों के दौरान कंपनी को मिला यह दूसरा बड़ा सोलर ऑर्डर है, जिससे राज्य में उसकी सोलर हिस्सेदारी को और मजबूती मिली है।</p><p>₹13,053 करोड़ के मार्केट कैप और 0.06 के कम डेट-टू-इक्विटी रेशियो वाली इस कंपनी की बैलेंस शीट लगभग कर्ज-मुक्त है, जिससे यह वर्किंग कैपिटल पर बिना किसी अतिरिक्त दबाव के आसानी से सरकारी प्रोजेक्ट पूरे कर लेती है। इसके वित्तीय पैरामीटर्स में 10.3 प्रतिशत का ROE और 19.0 प्रतिशत का ROCE शामिल है। ऑर्डर-टू-मार्केट-कैप रेशियो 0.41 प्रतिशत पर है, जो अचानक आई तेजी के बजाय लगातार मिल रहे प्रोजेक्ट्स को दर्शाता है।</p><h2>आंध्र प्रदेश में जमीन पर इस प्रोजेक्ट को कैसे पूरा करेगी कंपनी?</h2><p>Crompton और उसकी प्रोजेक्ट पार्टनर टीम तीन महीने के कड़े डिलीवरी टारगेट को पूरा करने के लिए सप्लाई चेन और जमीनी स्तर पर लेबर लॉजिस्टिक्स को तेजी से अंतिम रूप दे रही है। चूंकि क्लाइंट एक रीजनल स्टेट पावर यूटिलिटी है, इसलिए पेमेंट और बिलिंग से जुड़े चरण सरकारी टेंडर के नियमों के मुताबिक बिना किसी रिलेटेड-पार्टी उलझन या प्रमोटर हित के आगे बढ़ेंगे।</p><div class="mm-table-wrap"><table><thead><tr><th>विवरण</th><th>जानकारी</th></tr></thead><tbody><tr><td>ऑर्डर की रकम</td><td>₹53.2 करोड़ (जीएसटी को छोड़कर)</td></tr><tr><td>क्लाइंट / ऑर्डर देने वाली संस्था</td><td>Eastern Power Distribution Company of AP Limited (APEPDCL)</td></tr><tr><td>ऑर्डर का प्रकार</td><td>घरेलू</td></tr><tr><td>काम का दायरा</td><td>5,000 यूनिट 2kW सोलर रूफटॉप सिस्टम की डिजाइन, इंजीनियरिंग, आपूर्ति, स्थापना, टेस्टिंग और कमीशनिंग</td></tr><tr><td>पूरा करने की अवधि</td><td>3 महीने</td></tr><tr><td>रिलेटेड-पार्टी खुलासा</td><td>नहीं (कोई प्रमोटर हित नहीं)</td></tr></tbody></table></div><p>आने वाले नब्बे दिनों में यह देखना अहम होगा कि फील्ड टीमें स्थानीय ग्रिड सिंक्रनाइज़ेशन और कंज्यूमर साइट रेडीनेस की जांच कितनी तेजी से पूरी करती हैं। सोलर सेक्टर में जारी यह कामकाज कंपनी को उसके मुख्य कंज्यूमर इलेक्ट्रिकल अप्लायंसेज सेगमेंट से हटकर रेवेन्यू का एक और भरोसेमंद जरिया देता है।</p>
   
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Crompton ऑर्डर पर निवेशकों के छोटे सवाल-जवाब</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Crompton ऑर्डर पर निवेशकों के छोटे सवाल-जवाब</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Crompton को मिले नए ऑर्डर की सटीक वैल्यू कितनी है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह ऑर्डर 5,000 सोलर रूफटॉप यूनिट के लिए जीएसटी को छोड़कर ₹53.2 करोड़ का है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Crompton को यह कॉन्ट्रैक्ट किसने दिया है और इसमें क्या काम करना है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह कॉन्ट्रैक्ट PM Surya Ghar योजना के तहत Eastern Power Distribution Company of AP Limited द्वारा दिया गया है, जिसमें 2kW रूफटॉप सोलर सिस्टम की डिजाइन, आपूर्ति, स्थापना और कमीशनिंग शामिल है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: इस ऑर्डर को पूरा करने की समय-सीमा क्या है और क्या इसमें कोई प्रमोटर हित है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>इस प्रोजेक्ट को तीन महीने में पूरा किया जाना है, और एक्सचेंज फाइलिंग से पुष्टि होती है कि यह एक सामान्य घरेलू अनुबंध है जिसमें कोई रिलेटेड-पार्टी ट्रांजैक्शन या प्रमोटर हित शामिल नहीं है।</p></div>
     </div>
     

@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-e6fef73c th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-e6fef73c td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-e6fef73c tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-e6fef73c h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-e6fef73c h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -305,12 +348,12 @@
 
   <div id="lang-e6fef73c-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Order Win Summary:</strong> Apeejay Surrendra Park Hotels has secured a long-term domestic concession contract from the Directorate of Tourism, Government of Meghalaya, to develop, operate, and maintain a 5-star business hotel under a public-private partnership model.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Order Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Apeejay Surrendra Park Hotels entered into a concession agreement with the Directorate of Tourism, Government of Meghalaya.</li><li style='margin-bottom:9px; padding-left:4px;'>The project involves the development, operation, and maintenance of a 5-star business hotel on a Design, Build, Finance, Operate and Transfer basis.</li><li style='margin-bottom:9px; padding-left:4px;'>The company will pay an upfront premium of ₹7 crore along with annual lease rentals and a 4.15% revenue share.</li><li style='margin-bottom:9px; padding-left:4px;'>The concession spans a total period of 60 years, which includes a 3-year construction and development timeline.</li></ul>
     </div>
@@ -356,7 +399,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Park Hotels Order)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Park Hotels Order)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the financial commitment involved in Park Hotels&#x27;s Meghalaya contract?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Apeejay Surrendra Park Hotels will pay an upfront premium of ₹7 crore to the Directorate of Tourism, Government of Meghalaya, along with annual concession fees, lease rentals, and a 4.15% revenue share of gross revenue.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Who is the awarding client and what is the scope of work?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The contract is awarded by the Directorate of Tourism, Government of Meghalaya. The scope entails developing, operating, and maintaining a 5-star business hotel on a Design, Build, Finance, Operate and Transfer basis under a Public Private Partnership.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the execution timeline and are there any related-party interests?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The concession period spans 60 years from the Appointed Date, which includes a 3-year window for construction and development. The company has confirmed that no promoter or group company has any related-party interest in the awarding entity.</p></div>
     </div>
     
@@ -364,12 +407,12 @@
 
   <div id="lang-e6fef73c-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ઓર્ડરનો મુખ્ય સારાંશ:</strong> Apeejay Surrendra Park Hotels ને મેઘાલય સરકારના પ્રવાસન નિયામક પાસેથી પબ્લિક-પ્રાઇવેટ પાર્ટનરશિપ મોડેલ હેઠળ 5-સ્ટાર બિઝનેસ હોટેલ વિકસાવવા અને ચલાવવાનો લાંબા ગાળાનો કોન્ટ્રાક્ટ મળ્યો છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં ઓર્ડરની મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Apeejay Surrendra Park Hotels એ મેઘાલય સરકારના પ્રવાસન નિયામક સાથે કન્સેશન કરાર કર્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ પ્રોજેક્ટમાં ડિઝાઇન, બિલ્ડ, ફાઇનાન્સ, ઓપરેટ અને ટ્રાન્સફર (DBFOT) ધોરણે 5-સ્ટાર બિઝનેસ હોટેલનું નિર્માણ અને સંચાલન સામેલ છે.</li><li style='margin-bottom:9px; padding-left:4px;'>કંપની ₹7 કરોડની અપફ્રન્ટ પ્રીમિયમ રકમ તેમજ વાર્ષિક લીઝ રેન્ટ અને 4.15% રેવન્યુ શેર ચૂકવશે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ કરારનો કુલ સમયગાળો 60 વર્ષનો છે, જેમાં 3 વર્ષનો બાંધકામ અને વિકાસ સમયગાળો સામેલ છે.</li></ul>
     </div>
@@ -415,7 +458,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Park Hotels ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Park Hotels ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Park Hotels ના મેઘાલય કોન્ટ્રાક્ટમાં કઈ નાણાકીય જવાબદારીઓ સામેલ છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Apeejay Surrendra Park Hotels મેઘાલય સરકારના પ્રવાસન નિયામકને ₹7 કરોડનું અપફ્રન્ટ પ્રીમિયમ ચૂકવશે, સાથે જ વાર્ષિક કન્સેશન ફી, લીઝ રેન્ટ અને કુલ આવકના 4.15% હિસ્સો પણ ચૂકવશે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ ઓર્ડર આપનાર ક્લાયન્ટ કોણ છે અને કામનો વ્યાપ શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ કોન્ટ્રાક્ટ મેઘાલય સરકારના પ્રવાસન નિયામક દ્વારા આપવામાં આવ્યો છે. કામના વ્યાપમાં પબ્લિક-પ્રાઇવેટ પાર્ટનરશિપ હેઠળ ડિઝાઇન, બિલ્ડ, ફાઇનાન્સ, ઓપરેટ અને ટ્રાન્સફર ધોરણે 5-સ્ટાર બિઝનેસ હોટેલ વિકસાવવી, ચલાવવી અને જાળવણી કરવાનું સામેલ છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: પ્રોજેક્ટનો અમલીકરણ સમયગાળો કેટલો છે અને શું કોઈ સંબંધિત પક્ષનું હિત સામેલ છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>કન્સેશનનો સમયગાળો નિર્ધારિત તારીખથી 60 વર્ષનો છે, જેમાં બાંધકામ અને વિકાસ માટે 3 વર્ષનો સમય સામેલ છે. કંપનીએ પુષ્ટિ કરી છે કે ઓર્ડર આપનાર સંસ્થામાં પ્રમોટર કે ગ્રુપ કંપનીનું કોઈ સંબંધિત પક્ષનું હિત નથી.</p></div>
     </div>
     
@@ -423,12 +466,12 @@
 
   <div id="lang-e6fef73c-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ऑर्डर का मुख्य सारांश:</strong> Apeejay Surrendra Park Hotels ने मेघालय सरकार के पर्यटन निदेशालय से पब्लिक-प्राइवेट पार्टनरशिप मॉडल के तहत 5-स्टार बिजनेस होटल के विकास और संचालन के लिए एक लॉन्ग-टर्म घरेलू कंसेशन कॉन्ट्रैक्ट हासिल किया है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में ऑर्डर की मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Apeejay Surrendra Park Hotels ने मेघालय सरकार के पर्यटन निदेशालय के साथ एक कंसेशन एग्रीमेंट साइन किया है।</li><li style='margin-bottom:9px; padding-left:4px;'>इस प्रोजेक्ट में डिजाइन, बिल्ड, फाइनेंस, ऑपरेट और ट्रांसफर (DBFOT) के आधार पर 5-स्टार बिजनेस होटल का विकास, संचालन और रखरखाव शामिल है।</li><li style='margin-bottom:9px; padding-left:4px;'>कंपनी राज्य प्राधिकरण को ₹7 करोड़ का अपफ्रंट प्रीमियम, वार्षिक लीज रेंटल और 4.15% रेवेन्यू शेयर का भुगतान करेगी।</li><li style='margin-bottom:9px; padding-left:4px;'>यह कंसेशन कुल 60 साल की अवधि के लिए है, जिसमें 3 साल का कंस्ट्रक्शन और डेवलपमेंट टाइमलाइन शामिल है।</li></ul>
     </div>
@@ -474,7 +517,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Park Hotels ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Park Hotels ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Park Hotels के मेघालय कॉन्ट्रैक्ट में शामिल वित्तीय प्रतिबद्धता क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Apeejay Surrendra Park Hotels मेघालय सरकार के पर्यटन निदेशालय को ₹7 करोड़ का अपफ्रंट प्रीमियम, वार्षिक कंसेशन शुल्क, लीज रेंटल और सकल राजस्व का 4.15% रेवेन्यू शेयर का भुगतान करेगी।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: ऑर्डर देने वाला क्लाइंट कौन है और काम का दायरा क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह कॉन्ट्रैक्ट पर्यटन निदेशालय, मेघालय सरकार द्वारा दिया गया है। इसके दायरे में पब्लिक-प्राइवेट पार्टनरशिप के तहत डिजाइन, बिल्ड, फाइनेंस, ऑपरेट और ट्रांसफर (DBFOT) आधार पर 5-स्टार बिजनेस होटल का विकास, संचालन और रखरखाव शामिल है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: निष्पादन समयसीमा क्या है और क्या कोई संबंधित-पक्ष (related-party) हित शामिल है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>कंसेशन की अवधि नियुक्त तिथि से 60 वर्ष है, जिसमें निर्माण और विकास के लिए 3 साल की खिड़की शामिल है। कंपनी ने पुष्टि की है कि किसी भी प्रमोटर या ग्रुप कंपनी का ऑर्डर देने वाली संस्था में कोई संबंधित-पक्ष हित नहीं है।</p></div>
     </div>
     

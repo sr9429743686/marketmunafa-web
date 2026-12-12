@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -306,7 +349,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>Executive Summary:</strong> Prostarm Info Systems Ltd reported operating revenue of Rs 120.01 Cr for the quarter ended September 2026, marking an increase compared to Rs 65.92 Cr recorded in the same period last year. Net profit stood at Rs 6.07 Cr. The company shares trade at Rs 139 with an ROE of 16.9% and a total debt of Rs 114 Cr, reflecting a debt-to-equity ratio of 0.38.
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <h2 style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">Key Financial Highlights</h2>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Quarterly revenue reached Rs 120.01 Cr compared to Rs 65.92 Cr YoY, while net profit registered at Rs 6.07 Cr.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Share price trades at Rs 139, positioned between its 52-week high of Rs 194 and low of Rs 114.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Total debt stands at Rs 114 Cr with a conservative debt-to-equity ratio of 0.38.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Valuation metrics show a stock P/E of 24.2 and a return on equity of 16.9%.</li></ul>
       </div>
@@ -321,7 +364,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>મુખ્ય સારાંશ:</strong> Prostarm Info Systems Ltd દ્વારા સપ્ટેમ્બર 2026 ના રોજ પૂરા થયેલા ત્રિમાસિક ગાળા માટે કુલ ઓપરેટિંગ આવક Rs 120.01 Cr જાહેર કરવામાં આવી છે, જે ગયા વર્ષના સમાન સમયગાળામાં Rs 65.92 Cr હતી. કંપનીનો ચોખ્ખો નફો Rs 6.07 Cr નોંધાયો છે. આ શેર હાલમાં Rs 139 પર ટ્રેડ થઈ રહ્યો છે અને કંપનીનો ROE 16.9% તેમજ કુલ દેવું Rs 114 Cr છે, જે 0.38 નો ડેટ-ટુ-ઇક્વિટી રેશિયો દર્શાવે છે.
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <div style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">રોકાણકારો માટે મહત્વના મુદ્દા</div>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>સમીક્ષા હેઠળના ત્રિમાસિક ગાળામાં આવક વધીને Rs 120.01 Cr થઈ જે ગયા વર્ષે Rs 65.92 Cr હતી, જ્યારે ચોખ્ખો નફો Rs 6.07 Cr નોંધાયો.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>શેરભાવ Rs 139 પર છે, જે તેની 52-વીક ઊંચી સપાટી Rs 194 અને નીચી સપાટી Rs 114 ની વચ્ચે સ્થિત છે.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>કંપનીનું કુલ દેવું Rs 114 Cr છે અને ડેટ-ટુ-ઇક્વિટી રેશિયો 0.38 પર જળવાઈ રહ્યો છે.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>વેલ્યુએશન મેટ્રિક્સ મુજબ કંપનીનો P/E 24.2 અને ROE 16.9% છે.</li></ul>
       </div>
@@ -336,7 +379,7 @@
       <p style="font-size: 16px; line-height: 1.85; color: #0f172a; background: #f8fafc; padding: 15px 18px; border-radius: 8px; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; margin-bottom: 18px;">
         <strong>मुख्य सारांश:</strong> Prostarm Info Systems Ltd ने सितंबर 2026 को समाप्त तिमाही के लिए ₹120.01 Cr का ऑपरेटिंग रेवेन्यू दर्ज किया है, जो पिछले साल की इसी अवधि में दर्ज ₹65.92 Cr से अधिक है। कंपनी का नेट प्रॉफिट ₹6.07 Cr रहा। कंपनी के शेयर ₹139 पर ट्रेड कर रहे हैं, जिसका ROE 16.9% और कुल कर्ज ₹114 Cr है, जो 0.38 के डेट-टू-इक्विटी रेश्यो को दर्शाता है।
       </p>
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <div style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">निवेशकों के लिए प्रमुख बिंदु</div>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>तिमाही रेवेन्यू YoY आधार पर ₹65.92 Cr से बढ़कर ₹120.01 Cr पहुंच गया, जबकि नेट प्रॉफिट ₹6.07 Cr दर्ज किया गया।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>शेयर मूल्य ₹139 पर ट्रेड कर रहा है, जो इसके 52-सप्ताह के हाई ₹194 और लो ₹114 के बीच स्थित है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>कुल कर्ज ₹114 Cr है और इसका डेट-टू-इक्विटी रेश्यो 0.38 का रूढ़िवादी स्तर पर है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>वैरीएशन मेट्रिक्स के अनुसार स्टॉक का P/E मल्टीपल 24.2 और रिटर्न ऑन इक्विटी 16.9% है।</li></ul>
       </div>
@@ -349,12 +392,12 @@
 
       
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px; margin-bottom: 24px; box-sizing: border-box;">
-      <h2 style="margin: 0 0 8px 0; font-size: 18px; color: #0f172a; border-left:4px solid #0f766e; padding-left:10px;">Prostarm Info Q2 FY27 Official BSE Results (Consolidated)</h2>
+      <h2 style="margin: 0 0 8px 0; font-size: 18px; color: #0f172a; border-left:4px solid #b91c1c; padding-left:10px;">Prostarm Info Q2 FY27 Official BSE Results (Consolidated)</h2>
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; color: #64748b; font-size: 12.5px; margin-bottom: 10px;">
         <span>December 03, 2026 | Price: <strong style="color:#0f172a;">₹139</strong></span>
         <span>Figures in ₹ Crore</span>
       </div>
-      <table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12.5px; text-align: right;">
+      <div class="mm-table-wrap"><table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12.5px; text-align: right;">
         <thead>
           <tr style="border-top: 1px solid #cbd5e1; border-bottom: 1px solid #cbd5e1; color: #0f172a; font-weight: 700; background: #f8fafc;">
             <th style="text-align: left; padding: 8px 4px; width: 28%;">Metric</th>
@@ -383,7 +426,7 @@
             <td style="padding: 9px 4px; font-weight: 700; color: #b91c1c;">-26.6%</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
 
     <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; margin-bottom: 22px; text-align: center;">
@@ -398,7 +441,7 @@
       
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 16px; margin-bottom: 24px; box-sizing: border-box;">
       <h2 style="margin: 0 0 12px 0; font-size: 18px; color: #0f172a; border-left:4px solid #1d4ed8; padding-left:10px;">Prostarm Info Valuation Ratios &amp; 52-Week Range</h2>
-      <table style="width: 100%; border-collapse: collapse; font-size: 13px;">
+      <div class="mm-table-wrap"><table style="width: 100%; border-collapse: collapse; font-size: 13px;">
         <tbody>
           <tr style="border-bottom: 1px solid #e2e8f0;">
             <td style="padding: 8px 5px; color: #64748b;">Share Price</td><td style="padding: 8px 5px; text-align: right; font-weight: 700; color: #0f172a;">₹139</td>
@@ -425,7 +468,7 @@
             <td style="padding: 8px 5px; color: #64748b; border-left: 1px solid #e2e8f0;">Div Yield / FV</td><td style="padding: 8px 5px; text-align: right; font-weight: 600; color: #0f172a;">N/A (₹10.0)</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
       <p style="margin: 11px 0 0 0; font-size: 14px; color: #334155; line-height:1.65;"><strong>Fundamental Overview:</strong> The stock trades at Rs 139, holding roughly 28% below its 52-week high of Rs 194 and staying comfortably above its 52-week low of Rs 114. Prostarm Info Systems Ltd recorded a significant top-line expansion in the September quarter alongside moderate profitability shifts, underpinned by a conservative debt-to-equity posture.</p>
     </div>
     
@@ -465,7 +508,7 @@
     
       <h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Prostarm Info Systems Ltd BSE Filing Breakdown: Revenue, EBITDA &amp; PAT</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Prostarm Info Systems Ltd posted robust top-line growth for the quarter ended September 2026, with total revenue scaling to Rs 120.01 Cr from Rs 65.92 Cr in the corresponding period of the previous fiscal year. However, operating profit moderated to Rs 9.35 Cr compared to Rs 11.21 Cr previously, indicating some pressure on operational margins amid higher business volume. Net profit for the quarter settled at Rs 6.07 Cr, reflecting a normalisation from Rs 8.27 Cr reported in September 2025. Market observers continue to track execution efficiency and cost absorption trends across upcoming quarters.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Valuation Check, 52-Week Position &amp; Balance Sheet</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>The company shares are currently changing hands at Rs 139, which places the valuation at a stock P/E multiple of 24.2. The counter remains down roughly 28% from its 52-week peak of Rs 194 while staying above its 52-week trough of Rs 114. From a balance-sheet perspective, Prostarm maintains a sound financial profile with a total debt load of Rs 114 Cr and a manageable debt-to-equity ratio of 0.38. With a book value of Rs 50.6 and a return on equity of 16.9%, the firm demonstrates steady capital utilisation.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Business Outlook: Key Operational Factors to Track Ahead</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Management focus remains centered on scaling operational capabilities and meeting growing demand across targeted technology and power infrastructure segments. Key checkpoints for investors in forthcoming quarters will include gross margin stability, working capital efficiency, and debt servicing capabilities. While revenue growth momentum remains encouraging, sustaining profitability margins in a competitive operating environment will dictate medium-term performance trajectories.</p>
       <div style="margin: 24px 0;">
-        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">Frequently Asked Questions (Prostarm Info)</h2>
+        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">Frequently Asked Questions (Prostarm Info)</h2>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What did Prostarm Info Systems Ltd report in its latest BSE quarterly results?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Prostarm Info Systems Ltd reported September 2026 quarterly revenue of Rs 120.01 Cr and a net profit of Rs 6.07 Cr.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the debt-to-equity ratio and total debt of Prostarm Info Systems Ltd?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The company carries a total debt of Rs 114 Cr, translating to a conservative debt-to-equity ratio of 0.38.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: How is Prostarm Info Systems Ltd valued compared to its industry peers?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The stock trades at a P/E multiple of 24.2 with an ROE of 16.9% and a book value per share of Rs 50.6.</p></div>
       </div>
     </div>
@@ -505,7 +548,7 @@
     
       <div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Prostarm Info Systems Ltd BSE Filing Breakdown: Revenue, EBITDA &amp; PAT</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Prostarm Info Systems Ltd દ્વારા સપ્ટેમ્બર 2026 ના રોજ પૂરા થયેલા ક્વાર્ટરમાં મજબૂત ટોપ-લાઇન ગ્રોથ નોંધાવવામાં આવ્યો છે, જેમાં કુલ આવક ગત નાણાકીય વર્ષના સમાનગાળાના Rs 65.92 Cr થી વધીને Rs 120.01 Cr થઈ ગઈ છે. જોકે, ઊંચા બિઝનેસ વોલ્યુમ વચ્ચે ઓપરેટિંગ માર્જિન પરના દબાણને કારણે ઓપરેટિંગ નફો ઘટીને Rs 9.35 Cr થયો જે અગાઉ Rs 11.21 Cr હતો. સપ્ટેમ્બર 2025 માં જણાવેલ Rs 8.27 Cr ની સરખામણીએ આ ક્વાર્ટરનો ચોખ્ખો નફો Rs 6.07 Cr પર સ્થિર થયો છે. બજારના નિરીક્ષકો આગામી ત્રિમાસિક ગાળામાં એક્ઝિક્યુશન એફિશિયન્સી અને કોસ્ટ એબ્સોર્પ્શન ટ્રેન્ડ્સ પર નજર રાખી રહ્યા છે.</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Valuation Check, 52-Week Position &amp; Balance Sheet</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>કંપનીના શેર હાલમાં Rs 139 પર લેવડદેવડ થઈ રહ્યા છે, જે મુજબ તેનું વેલ્યુએશન P/E મલ્ટીપલ 24.2 દર્શાવે છે. આ કાઉન્ટર તેની 52-વીક નીચી સપાટી Rs 114 થી ઉપર છે જ્યારે 52-વીક ઊંચી સપાટી Rs 194 થી અંદાજે 28% નીચે ટ્રેડ થઈ રહ્યું છે. બેલેન્સ શીટ મોરચે, Prostarm નું નાણાકીય માળખું મજબૂત છે જેમાં કુલ દેવું Rs 114 Cr અને સંચાલનયોગ્ય ડેટ-ટુ-ઇક્વિટી રેશિયો 0.38 છે. Rs 50.6 ની બુક વેલ્યુ અને 16.9% ના ROE સાથે કંપની સ્થિર કેપિટલ યુટિલાઇઝેશન દર્શાવે છે.</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Business Outlook: Key Operational Factors to Track Ahead</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>મેનેજમેન્ટનું મુખ્ય ધ્યાન ઓપરેટિંગ ક્ષમતા વધારવા અને ટાર્ગેટેડ ટેક્નોલોજી તથા પાવર ઇન્ફ્રાસ્ટ્રક્ચર સેગમેન્ટ્સની વધતી માંગને પહોંચી વળવા પર છે. રોકાણકારો માટે આગામી ક્વાર્ટરમાં ગ્રોસ માર્જિન સ્થિરતા, વર્કિંગ કેપિટલ એફિશિયન્સી અને ડેટ સર્વિસિંગ ક્ષમતા મહત્ત્વના મુદ્દા રહેશે. આવક વૃદ્ધિનો વેગ પ્રોત્સાહક છે, છતાં સ્પર્ધાત્મક વાતાવરણમાં નફાકારકતાના માર્જિન જાળવી રાખવા તે મધ્યમ ગાળાના દેખાવને નક્કી કરશે.</p>
       <div style="margin: 24px 0;">
-        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">Prostarm Info શેર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
+        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">Prostarm Info શેર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</div>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Prostarm Info Systems Ltd ના તાજેતરના BSE ત્રિમાસિક પરિણામોમાં શું આંકડા આવ્યા?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Prostarm Info Systems Ltd દ્વારા સપ્ટેમ્બર 2026 ક્વાર્ટર માટે Rs 120.01 Cr ની આવક અને Rs 6.07 Cr નો ચોખ્ખો નફો જાહેર કરવામાં આવ્યો છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Prostarm Info Systems Ltd નો ડેટ-ટુ-ઇક્વિટી રેશિયો અને કુલ દેવું કેટલું છે?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>કંપની પર કુલ Rs 114 Cr નું દેવું છે, જેનો ડેટ-ટુ-ઇક્વિટી રેશિયો 0.38 જેટલો કન્ઝર્વેટિવ છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: ઇન્ડસ્ટ્રીના અન્ય સમકક્ષોની સરખામણીમાં Prostarm Info Systems Ltd નું વેલ્યુએશન કેવું છે?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ શેર 24.2 ના P/E મલ્ટીપલ પર ટ્રેડ થાય છે અને કંપનીનો ROE 16.9% તથા પ્રતિ શેર બુક વેલ્યુ Rs 50.6 છે.</p></div>
       </div>
     </div>
@@ -545,7 +588,7 @@
     
       <div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Prostarm Info Systems Ltd BSE फाइलिंग विश्लेषण: रेवेन्यू, EBITDA और PAT</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Prostarm Info Systems Ltd ने सितंबर 2026 को समाप्त तिमाही के लिए मजबूत टॉप-लाइन ग्रोथ दर्ज की, जिसमें कुल रेवेन्यू पिछले वित्त वर्ष की इसी अवधि के ₹65.92 Cr से बढ़कर ₹120.01 Cr हो गया। हालांकि, ऊंचे बिजनेस वॉल्यूम के बीच ऑपरेशनल मार्जिन पर कुछ दबाव के कारण ऑपरेटिंग प्रॉफिट पिछले ₹11.21 Cr से घटकर ₹9.35 Cr रह गया। तिमाही के लिए नेट प्रॉफिट ₹6.07 Cr पर settle हुआ, जो सितंबर 2025 में दर्ज ₹8.27 Cr से सामान्यीकरण को दर्शाता है। बाजार के जानकारों द्वारा आगामी तिमाहियों में निष्पादन दक्षता और लागत अवशोषण के रुझानों पर लगातार नजर रखी जा रही है।</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>वैरीएशन चेक, 52-सप्ताह की स्थिति और बैलेंस शीट</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>कंपनी के शेयर वर्तमान में ₹139 पर ट्रेड कर रहे हैं, जिससे इसका वैरीएशन 24.2 के स्टॉक P/E मल्टीपल पर है। यह काउंटर अपने 52-सप्ताह के उच्चतम स्तर ₹194 से लगभग 28% नीचे है जबकि अपने 52-सप्ताह के निचले स्तर ₹114 से ऊपर बना हुआ है। बैलेंस शीट के दृष्टिकोण से, Prostarm ₹114 Cr के कुल कर्ज और 0.38 के प्रबंधनीय डेट-टू-इक्विटी रेश्यो के साथ एक ठोस वित्तीय प्रोफाइल बनाए हुए है। ₹50.6 के बुक वैल्यू और 16.9% के रिटर्न ऑन इक्विटी के साथ फर्म स्थिर पूंजी उपयोग को प्रदर्शित करती है।</p><div style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>बिजनेस आउटपुट: आगे ट्रैक करने योग्य प्रमुख ऑपरेशनल कारक</div><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>मैनेजमेंट का फोकस ऑपरेशनल क्षमताओं को बढ़ाने और लक्षित टेक्नोलॉजी व पावर इन्फ्रास्ट्रक्चर सेगमेंट में बढ़ती मांग को पूरा करने पर केंद्रित है। आगामी तिमाहियों में निवेशकों के लिए प्रमुख चेकपॉइंट्स में ग्रॉस मार्जिन स्थिरता, वर्किंग कैपिटल दक्षता और कर्ज चुकाने की क्षमताएं शामिल होंगी। हालांकि रेवेन्यू ग्रोथ की गति उत्साहजनक बनी हुई है, लेकिन प्रतिस्पर्धी कामकाजी माहौल में लाभ मार्जिन को बनाए रखना मध्यम अवधि के प्रदर्शन प्रक्षेपवक्र को तय करेगा।</p>
       <div style="margin: 24px 0;">
-        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">Prostarm Info शेयर से जुड़े मुख्य प्रश्न (FAQs)</div>
+        <div style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">Prostarm Info शेयर से जुड़े मुख्य प्रश्न (FAQs)</div>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Prostarm Info Systems Ltd ने अपने नवीनतम BSE तिमाही परिणामों में क्या रिपोर्ट किया?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Prostarm Info Systems Ltd ने सितंबर 2026 तिमाही का रेवेन्यू ₹120.01 Cr और नेट प्रॉफिट ₹6.07 Cr रिपोर्ट किया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Prostarm Info Systems Ltd का डेट-टू-इक्विटी रेश्यो और कुल कर्ज कितना है?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>कंपनी पर कुल कर्ज ₹114 Cr है, जो 0.38 के कंजर्वेटिव डेट-टू-इक्विटी रेश्यो को दर्शाता है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><div style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: अपने उद्योग के साथियों की तुलना में Prostarm Info Systems Ltd का वैरीएशन कैसा है?</div><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह स्टॉक 24.2 के P/E मल्टीपल पर ट्रेड करता है, जिसमें ROE 16.9% और प्रति शेयर बुक वैल्यू ₹50.6 है।</p></div>
       </div>
     </div>

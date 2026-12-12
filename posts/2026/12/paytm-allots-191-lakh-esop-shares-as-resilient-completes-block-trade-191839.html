@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-3b4a5c99 th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-3b4a5c99 td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-3b4a5c99 tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-3b4a5c99 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-3b4a5c99 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -304,12 +347,12 @@
 
   <div id="lang-3b4a5c99-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Key Filing Summary:</strong> Paytm's expanded equity base follows an ESOP allotment, alongside a major block market trade update involving Resilient Asset Management and Antfin.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Key Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Paytm allots 1,91,338 equity shares following the exercise of employee stock options.</li><li style='margin-bottom:9px; padding-left:4px;'>The Nomination and Remuneration Committee approved the allotment through circulation on December 2, 2026.</li><li style='margin-bottom:9px; padding-left:4px;'>Resilient Asset Management completed a 1.98 percent block market trade, reducing its shareholding to 5.21 percent.</li><li style='margin-bottom:9px; padding-left:4px;'>Antfin retains the economic value of the block trade under an optionally convertible debenture agreement.</li></ul>
     </div>
@@ -319,12 +362,12 @@
 
   <div id="lang-3b4a5c99-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ફાઈલિંગનો મુખ્ય સારાંશ:</strong> પેટ્ટીમે ESOP અંતર્ગત નવા ઇક્વિટી શેર ફાળવ્યા છે, જ્યારે બીજી તરફ રેઝિલિયન્ટ એસેટ મેનેજમેન્ટે બ્લોક ટ્રેડ પૂર્ણ કર્યો છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>એમ્પ્લોયી સ્ટોક ઓપ્શન્સના એક્સરસાઇઝ બાદ પેટ્ટીમે 1,91,338 ઇક્વિટી શેર ફાળવ્યા છે.</li><li style='margin-bottom:9px; padding-left:4px;'>નોમિનેશન એન્ડ રેમ્યુનરેશન કમિટીએ 2 ડિસેમ્બર, 2026 ના રોજ સર્ક્યુલેશન દ્વારા આ ફાળવણીને મંજૂરી આપી છે.</li><li style='margin-bottom:9px; padding-left:4px;'>રેઝિલિયન્ટ એસેટ મેનેજમેન્ટે 1.98 ટકાનો બ્લોક માર્કેટ ટ્રેડ પૂર્ણ કર્યો છે, જેથી તેનો હિસ્સો ઘટીને 5.21 ટકા થયો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>ઓપ્શનલી કન્વર્ટિબલ ડિબેન્ચર કરાર હેઠળ એન્ટફિન આ બ્લોક ટ્રેડનું આર્થિક મૂલ્ય જાળવી રાખશે.</li></ul>
     </div>
@@ -334,12 +377,12 @@
 
   <div id="lang-3b4a5c99-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">फाइलिंग का मुख्य सारांश:</strong> Paytm ने कर्मचारियों के लिए ESOP अलॉटमेंट के तहत नए शेयर जारी किए हैं, जबकि रेजिलिएंट एसेट मैनेजमेंट ने ब्लॉक डील के जरिए अपनी हिस्सेदारी कम कर ली है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Paytm की मूल कंपनी One 97 Communications Limited ने एंप्लॉयी स्टॉक ऑप्शन प्लान (ESOP) के तहत 1,91,338 नए इक्विटी शेयर जारी किए हैं।</li><li style='margin-bottom:9px; padding-left:4px;'>नॉमिनेशन एंड रेम्युनरेशन कमेटी ने सर्कुलेशन के जरिए 2 दिसंबर, 2026 को इस शेयर अलॉटमेंट को मंजूरी दी थी।</li><li style='margin-bottom:9px; padding-left:4px;'>रेजिलिएंट एसेट मैनेजमेंट ने एक ब्लॉक डील के जरिए कंपनी में अपनी 1.98% हिस्सेदारी बेची है, जिससे उसकी कुल होल्डिंग घटकर 5.21% रह गई है.</li><li style='margin-bottom:9px; padding-left:4px;'>ऑप्शली कन्वर्टिबल डिबेंचर एग्रीमेंट के तहत इस ब्लॉक ट्रेड का आर्थिक लाभ Antfin (Netherlands) Holding B.V. के पास ही रहेगा।</li></ul>
     </div>

@@ -168,7 +168,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -186,6 +186,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -287,7 +330,7 @@
     #mm-post-6ca38fc6-ta th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-6ca38fc6-ta td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-6ca38fc6-ta tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-6ca38fc6-ta h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-6ca38fc6-ta h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
     #mm-post-6ca38fc6-ta p { margin-bottom:14px; }
   </style>
 
@@ -313,7 +356,7 @@
   </nav>
   
   
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">முதலீட்டாளர்கள் அறிய வேண்டியவை</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>ஜிஎஸ்டி தவிர்த்து ரூ.53.2 கோடி மதிப்பில் 5,000 சோலார் ரூப்டாப் யூனிட்டுகளுக்கான ஆர்டரை Crompton கைப்பற்றியுள்ளது.</li><li style='margin-bottom:9px; padding-left:4px;'>பிரதான் மந்திரி சூர்யா கர் முஃப்த் பிஜ்லி யோஜனா திட்டத்தின் கீழ் இந்த ஒப்பந்தம் APEPDCL நிறுவனத்தால் வழங்கப்பட்டுள்ளது.</li><li style='margin-bottom:9px; padding-left:4px;'>2kW சோலார் ரூப்டாப் அமைப்புகளை வடிவமைப்பு செய்தல், விநியோகம், நிறுவுதல் மற்றும் பரிசோதனை செய்யும் பணிகள் இதில் அடங்கும்.</li><li style='margin-bottom:9px; padding-left:4px;'>இந்தத் திட்டம் ஆந்திராவில் மூன்று மாத காலத்திற்குள் செயல்படுத்தப்படும்.</li></ul>
     </div>
@@ -321,7 +364,7 @@
   <p>Crompton Greaves Consumer Electricals நிறுவனம், Eastern Power Distribution Company of AP Limited (APEPDCL) நிறுவனத்திடமிருந்து ஜிஎஸ்டி தவிர்த்து ரூ.53.2 கோடி மதிப்பிலான உள்நாட்டு ஆர்டரைப் பெற்றுள்ளது. ஆந்திரப் பிரதேசத்தில் உள்ள நுகர்வோருக்காக 5,000 சோலார் ரூப்டாப் யூனிட்டுகளை இந்நிறுவனம் வழங்கவுள்ளதாக பங்குச்சந்தை ஒழுங்குமுறை தாக்கல் தெரிவித்துள்ளது.</p><p>இந்த ஒப்பந்தம் மத்திய அரசின் முக்கியத் திட்டமான பிரதான் மந்திரி சூர்யா கர் முஃப்த் பிஜ்லி யோஜனா முன்முயற்சியின் கீழ் வருகிறது. இதன் மூலம் மாநிலத்தில் உள்ள நுகர்வோருக்குத் தேவையான சோலார் அமைப்புகளை நிர்மாணிக்கும் பணிகள் மேற்கொள்ளப்படவுள்ளன.</p><h2>இந்த ஆர்டர் எதை உள்ளடக்கியது மற்றும் எங்கு செயல்படுத்தப்படும்?</h2><p>திட்டத்தின் வடிவமைப்பு, விநியோகம், தளத்தில் நிறுவுதல், பரிசோதனை மற்றும் நிலையான சோலார் ரூப்டாப் அமைப்புகளை முழுமையாக இயக்குதல் ஆகியவற்றை பொறியியல் குழு கையாள வேண்டும். இந்த ஒப்பந்தம் வழங்கப்பட்டதிலிருந்து மூன்று மாதங்களுக்குள் முழுப் பணியும் முடிக்கப்பட வேண்டும் என்று ஒழுங்குமுறைத் தகவல் குறிப்பிடுகிறது.</p><p>இத்திட்டத்தின் மூலம் நிறுவனத்தின் செயல்பாடுகள் மேலும் விரிவடைந்து நிலையான வருவாயைப் பிரதிபலிக்க உதவுகின்றன.</p><h2>ஆந்திரப் பிரதேசத்தில் தரைமட்ட பணிகளை Crompton எவ்வாறு கையாண்டு முடிக்கப் போகிறது?</h2><p>மூன்று மாத காலக்கெடுவுக்குள் பணிகளை முடிக்க Crompton நிறுவனம் தனது விநியோகச் சங்கிலி மற்றும் களப்பணியாளர்களைத் தீவிரமாகத் தயாரித்து வருகிறது. வாடிக்கையாளர் ஒரு மாநில மின் பயன்பாட்டு நிறுவனம் என்பதால், கட்டணங்கள் மற்றும் பில்லிங் மைல்கற்கள் அரச டெண்டர் வழிகாட்டுதல்களின்படியே சீராக நடைபெறும். இதில் தொடர்புடைய தரப்பு பரிவர்த்தனைகளோ அல்லது ஊக்குவிப்பாளர் நலன்களோ இல்லை.</p><div class="mm-table-wrap"><table><thead><tr><th>விவரம்</th><th>தகவல்</th></tr></thead><tbody><tr><td>ஆர்டர் மதிப்பு</td><td>ரூ. 53.2 கோடி (ஜிஎஸ்டி தவிர்த்து)</td></tr><tr><td>வாடிக்கையாளர் / நிறுவனம்</td><td>Eastern Power Distribution Company of AP Limited (APEPDCL)</td></tr><tr><td>ஆர்டர் வகை</td><td>உள்நாட்டு</td></tr><tr><td>பணி விவரம்</td><td>5,000 யூனிட்டுகள் சோலார் ரூப்டாப் அமைப்புகளின் விநியோகம் மற்றும் நிறுவுதல்</td></tr><tr><td>நிறைவேற்றும் காலம்</td><td>3 மாதங்கள்</td></tr><tr><td>தொடர்புடைய தரப்பு அறிவிப்பு</td><td>இல்லை (புரொமோட்டர் தொடர்பு இல்லை)</td></tr></tbody></table></div><p>அடுத்த மூன்று மாதங்களில் களக் குழுக்கள் எவ்வாறு உள்ளூர் மின் வலை இணைப்புகள் மற்றும் வாடிக்கையாளர் தளத் தயாரிப்புகளை திறம்பட முடிக்கின்றன என்பதைப் பொறுத்து இதன் செயல்பாடு அமையும். இந்தத் தொடர்ச்சியான சோலார் திட்டங்கள் நிறுவனத்திற்கு கூடுதல் வருவாயை வழங்குகின்றன.</p>
   
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Crompton ஆர்டர் குறித்த சுருக்கமான கேள்வி-பதில்</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Crompton ஆர்டர் குறித்த சுருக்கமான கேள்வி-பதில்</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>கே: Crompton வென்ற புதிய ஆர்டரின் மதிப்பு என்ன?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>இந்த ஆர்டரின் மதிப்பு ஜிஎஸ்டி இல்லாமல் ரூ.53.2 கோடியாகும்.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>கே: Crompton நிறுவனத்திற்கு இந்த ஒப்பந்தத்தை வழங்கியவர் யார்?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>Eastern Power Distribution Company of AP Limited (APEPDCL) இந்த ஒப்பந்தத்தை ஆந்திரப் பிரதேசத்தில் வழங்கியுள்ளது.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>கே: இந்த ஆர்டரின் நிறைவேற்றும் காலம் மற்றும் தன்மை என்ன?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>இந்தத் திட்டம் மூன்று மாதங்களில் முடிக்கப்படும். மேலும், இது எந்தவொரு தொடர்புடைய தரப்பு பரிவர்த்தனைகளும் இல்லாத வழக்கமான உள்நாட்டு ஒப்பந்தமாகும்.</p></div>
     </div>
     

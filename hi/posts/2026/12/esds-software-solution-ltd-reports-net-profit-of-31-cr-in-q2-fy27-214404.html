@@ -168,7 +168,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -186,6 +186,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -297,7 +340,7 @@
         <strong>मुख्य सारांश:</strong> ESDS Software Solution Ltd ने सितंबर 2026 को समाप्त तिमाही के लिए ₹31 करोड़ का शुद्ध मुनाफा दर्ज किया है, जो पिछले साल की समान अवधि के ₹22 करोड़ से 40.9% की वृद्धि को दर्शाता है। क्लाउड और मैनेज्ड डेटा सेंटर सेवा प्रदाता की परिचालन आय इस दौरान ₹138 करोड़ रही। कंपनी के शेयर वर्तमान में ₹1,079 पर ट्रेड कर रहे हैं, जिन्हें 24.9% के ROE और 0.09 के कम कर्ज-इक्विटी अनुपात का समर्थन प्राप्त है।
       </p>
 
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <h2 style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">निवेशकों के लिए प्रमुख बिंदु</h2>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>सितंबर 2026 तिमाही में परिचालन आय बढ़कर ₹138 करोड़ हो गई, जो सितंबर 2025 में ₹94 करोड़ थी।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>पिछले वित्त वर्ष की समान अवधि के मुकाबले परिचालन मुनाफा बढ़कर ₹58 करोड़ हो गया।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>बैलेंस शीट पर कुल कर्ज ₹113 करोड़ है, जिससे 0.09 का रूढ़िवादी कर्ज-इक्विटी अनुपात बनता है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>यह शेयर 98.0 के P/E मल्टीपल पर ट्रेड कर रहा है और प्रति शेयर बुक वैल्यू ₹110 है।</li></ul>
       </div>
@@ -309,12 +352,12 @@
 
       
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px; margin-bottom: 24px; box-sizing: border-box;">
-      <h2 style="margin: 0 0 8px 0; font-size: 18px; color: #0f172a; border-left:4px solid #0f766e; padding-left:10px;">ESDS Software Q2 FY27 आधिकारिक BSE नतीजे (Consolidated)</h2>
+      <h2 style="margin: 0 0 8px 0; font-size: 18px; color: #0f172a; border-left:4px solid #b91c1c; padding-left:10px;">ESDS Software Q2 FY27 आधिकारिक BSE नतीजे (Consolidated)</h2>
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; color: #64748b; font-size: 12.5px; margin-bottom: 10px;">
         <span>December 08, 2026 | शेयर भाव: <strong style="color:#0f172a;">₹1,079</strong></span>
         <span>आंकड़े ₹ करोड़ में</span>
       </div>
-      <table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12.5px; text-align: right;">
+      <div class="mm-table-wrap"><table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12.5px; text-align: right;">
         <thead>
           <tr style="border-top: 1px solid #cbd5e1; border-bottom: 1px solid #cbd5e1; color: #0f172a; font-weight: 700; background: #f8fafc;">
             <th style="text-align: left; padding: 8px 4px; width: 28%;">विवरण</th>
@@ -343,7 +386,7 @@
             <td style="padding: 9px 4px; font-weight: 700; color: #0f766e;">+40.9%</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
 
     <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; margin-bottom: 22px; text-align: center;">
@@ -358,7 +401,7 @@
       
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 16px; margin-bottom: 24px; box-sizing: border-box;">
       <h2 style="margin: 0 0 12px 0; font-size: 18px; color: #0f172a; border-left:4px solid #1d4ed8; padding-left:10px;">ESDS Software वैल्यूएशन रेशियो और 52-सप्ताह की रेंज</h2>
-      <table style="width: 100%; border-collapse: collapse; font-size: 13px;">
+      <div class="mm-table-wrap"><table style="width: 100%; border-collapse: collapse; font-size: 13px;">
         <tbody>
           <tr style="border-bottom: 1px solid #e2e8f0;">
             <td style="padding: 8px 5px; color: #64748b;">शेयर भाव</td><td style="padding: 8px 5px; text-align: right; font-weight: 700; color: #0f172a;">₹1,079</td>
@@ -385,7 +428,7 @@
             <td style="padding: 8px 5px; color: #64748b; border-left: 1px solid #e2e8f0;">डिविडेंड / FV</td><td style="padding: 8px 5px; text-align: right; font-weight: 600; color: #0f172a;">N/A (₹1.00)</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
       <p style="margin: 11px 0 0 0; font-size: 14px; color: #334155; line-height:1.65;"><strong>फंडामेंटल नोट:</strong> कंपनी का शेयर अपने 52-सप्ताह के उच्चतम स्तर ₹1,864 से 42.1% नीचे और निचले स्तर ₹746 से 44.6% ऊपर ₹1,079 पर ट्रेड कर रहा है। ₹113 करोड़ के कुल कर्ज और 0.09 के रूढ़िवादी कर्ज-इक्विटी अनुपात के साथ बैलेंस शीट मजबूत स्थिति में है।</p>
     </div>
     
@@ -423,7 +466,7 @@
       <h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>ESDS Software Solution Ltd की Q2 FY27 में आय बढ़कर ₹138 करोड़ हुई</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>ESDS Software Solution Ltd ने सितंबर 2026 को समाप्त तिमाही के लिए ₹138 करोड़ की परिचालन आय दर्ज की, जो पिछले वित्त वर्ष की समान अवधि में ₹94 करोड़ थी। कंपनी ने ₹58 करोड़ का परिचालन मुनाफा दर्ज किया, जो इसके क्लाउड और डेटा सेंटर सेवा सेगमेंट में स्थिर परिचालन निष्पादन को दर्शाता है।</p><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>समीक्षाधीन अवधि के लिए शुद्ध मुनाफा ₹31 करोड़ रहा, जबकि सितंबर 2025 में यह ₹22 करोड़ था। टॉप-लाइन में यह विस्तार एंटरप्राइज ग्राहकों के बीच मैनेज्ड होस्टिंग और डिजिटल ट्रांसफॉर्मेशन समाधानों की निरंतर मांग को प्रदर्शित करता है।</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>ESDS Software Solution Ltd की बैलेंस शीट अनुशासन और मूल्यांकन मेट्रिक्स</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>कंपनी शेयरधारक इक्विटी के मुकाबले ₹113 करोड़ के कुल कर्ज के साथ एक रूढ़िवादी पूंजी संरचना बनाए रखती है, जिसके परिणामस्वरूप 0.09 का कम कर्ज-इक्विटी अनुपात है। यह वित्तीय स्थिति तरलता पर दबाव डाले बिना चल रहे परिचालन निवेश के लिए पर्याप्त गुंजाइश प्रदान करती है।</p><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>₹1,079 के वर्तमान बाजार मूल्य पर, यह शेयर 98.0 के प्राइस-टू-अर्निंग रेशियो पर ट्रेड कर रहा है। कंपनी ने प्रति शेयर बुक वैल्यू ₹110 और रिटर्न ऑन इक्विटी 24.9% रिपोर्ट की है, जो शेयरधारक फंड के कुशल उपयोग को दर्शाता है।</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>परिचालन मील के पत्थर और आगामी संस्थागत बातचीत</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>प्रबंधन एंटरप्राइज रिश्तों को गहरा करने और घरेलू तथा क्षेत्रीय बाजारों में अपनी उपस्थिति का विस्तार करने पर ध्यान केंद्रित कर रहा है। सिंगापुर और दुबई में निर्धारित आगामी संस्थागत निवेशक बैठकें चल रहे कॉर्पोरेट जुड़ाव के प्रयासों को उजागर करती हैं।</p><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>बड़े क्लाउड डिप्लॉयमेंट अनुबंधों पर निष्पादन समयसीमा की निगरानी करना और मार्जिन स्थिरता बनाए रखना आगामी तिमाहियों में फर्म के लिए मुख्य परिचालन बिंदु बने हुए हैं।</p>
 
       <div style="margin: 24px 0;">
-        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">अक्सर पूछे जाने वाले सवाल (FAQs) (ESDS Software)</h2>
+        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">अक्सर पूछे जाने वाले सवाल (FAQs) (ESDS Software)</h2>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: ESDS Software Solution Ltd ने अपने नवीनतम BSE तिमाही परिणामों में क्या रिपोर्ट किया?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ESDS Software Solution Ltd ने सितंबर 2026 को समाप्त तिमाही के लिए ₹138 करोड़ की परिचालन आय पर ₹31 करोड़ का शुद्ध मुनाफा दर्ज किया।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: ESDS Software Solution Ltd का कर्ज-इक्विटी अनुपात और कुल कर्ज कितना है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>कंपनी का कुल कर्ज ₹113 करोड़ है, जिसके परिणामस्वरूप 0.09 का रूढ़िवादी कर्ज-इक्विटी अनुपात है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: ESDS Software Solution Ltd का मूल्यांकन इसकी वित्तीय मेट्रिक्स के मुकाबले कैसा है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह शेयर 98.0 के प्राइस-टू-अर्निंग रेशियो पर ट्रेड कर रहा है, जिसकी प्रति शेयर बुक वैल्यू ₹110 और रिटर्न ऑन इक्विटी 24.9% है।</p></div>
       </div>
 

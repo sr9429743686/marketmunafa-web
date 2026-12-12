@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-cc1551ea th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-cc1551ea td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-cc1551ea tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-cc1551ea h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-cc1551ea h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -304,12 +347,12 @@
 
   <div id="lang-cc1551ea-en" class="mm-lang-pane" data-lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Key Filing Summary:</strong> Promoter group entity Raghuvir International Private Limited has disposed of 7,50,000 equity shares in Mercury Ev-Tech Limited through an open market transaction.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Key Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Promoter group entity Raghuvir International Private Limited sold 7,50,000 equity shares.</li><li style='margin-bottom:9px; padding-left:4px;'>The transaction took place in the open market on December 1, 2026.</li><li style='margin-bottom:9px; padding-left:4px;'>Promoter holding in Mercury Ev-Tech decreased from 21.5155% to 21.1207% following the sale.</li><li style='margin-bottom:9px; padding-left:4px;'>The company duly notified BSE and NSE under SEBI Insider Trading and SAST regulations.</li></ul>
     </div>
@@ -396,12 +439,12 @@
 
   <div id="lang-cc1551ea-gu" class="mm-lang-pane" data-lang="gu" style="display:none;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ફાઈલિંગનો મુખ્ય સારાંશ:</strong> Mercury Ev-Tech Limited ના પ્રમોટર ગ્રુપ યુનિટ રઘુવીર ઇન્ટરનેશનલ પ્રાઇવેટ લિમિટેડે ઓપન માર્કેટ ટ્રાન્ઝેક્શન દ્વારા 7,50,000 ઇક્વિટી શેર વેચી દીધા છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>પ્રમોટર ગ્રુપ યુનિટ રઘુવીર ઇન્ટરનેશનલ પ્રાઇવેટ લિમિટેડે 7,50,000 ઇક્વિટી શેરનું વેચાણ કર્યું છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ ટ્રાન્ઝેક્શન 1 ડિસેમ્બર, 2026ના રોજ ઓપન માર્કેટમાં થયું હતું.</li><li style='margin-bottom:9px; padding-left:4px;'>શેર વેચાણ બાદ Mercury Ev-Techમાં પ્રમોટર હોલ્ડિંગ 21.5155% થી ઘટીને 21.1207% થયું છે.</li><li style='margin-bottom:9px; padding-left:4px;'>કંપનીએ SEBI ઇનસાઇડર ટ્રેડિંગ અને SAST નિયમો હેઠળ BSE અને NSE ને નિયमानुसार જાણ કરી છે.</li></ul>
     </div>
@@ -410,13 +453,13 @@
 
 <p>આ ટ્રાન્ઝેક્શન 1 ડિસેમ્બર, 2026ના રોજ અમલમાં આવ્યું હતું, જેમાં Re. 1 ની ફેસ વેલ્યુ ધરાવતા 7,50,000 ઇક્વિટી શેરનું વેચાણ સામેલ છે. આ ફરજિયાત ડિસ્ક્લોઝર SEBI (Prohibition of Insider Trading) Regulations, 2015 ના રેગ્યુલેશન 7(2)(a) તેમજ SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 ના રેગ્યુલેશન 29(2) હેઠળ જરૂરી માહિતી અનુસાર કરવામાં આવ્યું છે.</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">ઓપન માર્કેટ ટ્રાન્ઝેક્શન દ્વારા પ્રમોટરે હિસ્સો ઘટાડ્યો</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">ઓપન માર્કેટ ટ્રાન્ઝેક્શન દ્વારા પ્રમોટરે હિસ્સો ઘટાડ્યો</div>
 
 <p>આ તાજેતરના વેચાણ પહેલાં, M/s. Raghuvir International Private Limited પાસે Mercury Ev-Tech Limited માં 4,08,73,820 ઇક્વિટી શેર હતા, જે કુલ વોટિંગ કેપિટલના 21.5155% જેટલા થતા હતા. કંપનીની કુલ ઇક્વિટી શેર કેપિટલના આશરે 0.3947% એટલે કે 7,50,000 શેર વેચ્યા બાદ, પ્રમોટર ગ્રુપની શેરહોલ્ડિંગ નીચે તરફ એડજસ્ટ થઈ છે.</p>
 
 <p>કંપનીના આ યુનિટનું સંશોધિત હોલ્ડિંગ હવે 4,01,23,820 ઇક્વિટી શેર પર પહોંચ્યું છે, જેના કારણે તેમનો કુલ વોટિંગ અને ડાયલુટેડ હિસ્સો ઘટીને 21.1207% થયો છે. Re. 1 ની ફેસ વેલ્યુ ધરાવતા 18,99,73,058 શેરની Mercury Ev-Tech ની કુલ ઇક્વિટી શેર કેપિટલ યથાવત છે. કંપનીએ પુષ્ટિ કરી છે કે આ ટ્રાન્ઝેક્શન સંપૂર્ણપણે ઓપન માર્કેટ ચેનલો દ્વારા કરવામાં આવ્યું હતું, જેમાં પ્રક્રિયા દરમિયાન કોઈ ગીરવે મૂકવાના કે વોરંટ્સ સામેલ નહોતા.</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">રેગ્યુલેટરી ફાઇલિંગ વિગતોનું વિશ્લેષણ</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">રેગ્યુલેટરી ફાઇલિંગ વિગતોનું વિશ્લેષણ</div>
 
 <p>એક્સચેન્જોને આપવામાં આવેલી સત્તાવાર જાણકારી પર Raghuvir International Private Limited ના ડિરેક્ટર જયેશ રાયચંદભાઈ ઠક્કર દ્વારા સહી કરવામાં આવી હતી અને તે રજૂ કરવામાં આવી હતી, જેઓ Mercury Ev-Tech માં મેનેજમેન્ટ ક્ષેત્રે પણ સેવા આપે છે. આ પાલન દસ્તાવેજીકરણ સ્મોલ-કેપ માર્કેટ ટ્રેકર્સ અને રોકાણકારો માટે પ્રમોટર કેટેગરીમાં શેરના હલનચલન અંગે સંપૂર્ણ પારદર્શિતા સુનિશ્ચિત કરે છે.</p>
 
@@ -479,7 +522,7 @@
 </tbody>
 </table></div>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">બજારની સ્થિતિ અને પાલન અંગેની ઝાંખી</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">બજારની સ્થિતિ અને પાલન અંગેની ઝાંખી</div>
 
 <p>જ્યારે કોઈ પ્રમુખ પ્રમોટર યુનિટ્સ તેમના પોર્ટફોલિયો હોલ્ડિંગ્સમાં એડજસ્ટમેન્ટ કરે છે ત્યારે સ્મોલ-કેપ શેરોમાં અવારનવાર વોલ્યુમ મૂવમેન્ટ જોવા મળે છે. સિક્યોરિટીઝ એન્ડ એક્સચેન્જ બોર્ડ ઓફ ઇન્ડિયા (SEBI) દ્વારા સ્થાપિત નિયમનકારી માળખાં ઇનસાઇડર્સ અને પ્રમોટર જૂથો દ્વારા નિર્ધારિત મર્યાદાઓ કરતાં વધુ થતા કોઈપણ ટ્રાન્ઝેક્શન માટે તાત્કાલિક ડિસ્ક્લોઝર ફરજિયાત બનાવે છે. બજારના સહભાગીઓ લિસ્ટેડ કંપનીઓમાં આંતરિક સેન્ટિમેન્ટ અને લિક્વિડિટી શિફ્ટને ટ્રેક કરવા માટે આ ફાઇલિંગ્સ પર નજર રાખતા હોય છે.</p>
 
@@ -488,12 +531,12 @@
 
   <div id="lang-cc1551ea-hi" class="mm-lang-pane" data-lang="hi" style="display:none;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">फाइलिंग का मुख्य सारांश:</strong> प्रमोटर ग्रुप एंटिटी रघुवीर इंटरनेशनल प्राइवेट लिमिटेड ने ओपन मार्केट ट्रांजैक्शन के जरिए Mercury Ev-Tech Limited में 7,50,000 इक्विटी शेयर बेच दिए हैं।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>प्रमोटर ग्रुप एंटिटी रघुवीर इंटरनेशनल प्राइवेट लिमिटेड ने 7,50,000 इक्विटी शेयर बेचे।</li><li style='margin-bottom:9px; padding-left:4px;'>यह ट्रांजैक्शन 1 दिसंबर, 2026 को ओपन मार्केट में हुआ।</li><li style='margin-bottom:9px; padding-left:4px;'>बिक्री के बाद Mercury Ev-Tech में प्रमोटर की हिस्सेदारी 21.5155% से घटकर 21.1207% हो गई।</li><li style='margin-bottom:9px; padding-left:4px;'>कंपनी ने SEBI इनसाइडर ट्रेडिंग और SAST नियमों के तहत BSE और NSE को विधिवत सूचित कर दिया है।</li></ul>
     </div>
@@ -502,13 +545,13 @@
 
 <p>यह ट्रांजैक्शन 1 दिसंबर, 2026 को निष्पादित किया गया था, जिसमें Re. 1 प्रत्येक अंकित मूल्य के 7,50,000 इक्विटी शेयरों की बिक्री शामिल है। यह अनिवार्य प्रकटीकरण SEBI (प्रिहिबिशन ऑफ इनसाइडर ट्रेडिंग) रेगुलेशंस, 2015 के रेगुलेशन 7(2)(a) के अनुपालन में आता है, साथ ही SEBI (सब्सेंशियल एक्विजिशन ऑफ शेयर्स एंड टेकओवर) रेगुलेशंस, 2011 के रेगुलेशन 29(2) के तहत आवश्यक खुलासे भी किए गए हैं।</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">ओपन मार्केट ट्रांजैक्शन के जरिए प्रमोटर ने घटाई हिस्सेदारी</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">ओपन मार्केट ट्रांजैक्शन के जरिए प्रमोटर ने घटाई हिस्सेदारी</div>
 
 <p>विचाराधीन नवीनतम बिक्री से पहले, M/s. Raghuvir International Private Limited के पास Mercury Ev-Tech Limited में 4,08,73,820 इक्विटी शेयर थे, जो कुल वोटिंग कैपिटल का 21.5155% बैठता है। 7,50,000 शेयरों की बिक्री के बाद—जो कंपनी की कुल इक्विटी शेयर पूंजी का लगभग 0.3947% है—प्रमोटर ग्रुप की शेयरधारिता नीचे की ओर समायोजित हो गई है।</p>
 
 <p>इस एंटिटी की संशोधित होल्डिंग अब 4,01,23,820 इक्विटी शेयरों पर खड़ी है, जिससे उनकी कुल वोटिंग और डिग्लूटेड हिस्सेदारी घटकर 21.1207% रह गई है। Mercury Ev-Tech की कुल इक्विटी शेयर पूंजी Re. 1 के फेस वैल्यू वाले 18,99,73,058 शेयरों पर अपरिवर्तित बनी हुई है। कंपनी ने पुष्टि की कि यह ट्रांजैक्शन पूरी तरह से ओपन मार्केट चैनलों के माध्यम से किया गया था, जिसमें प्रक्रिया में कोई भी एनकम्ब्रेन्स, गिरवी या वारंट शामिल नहीं थे।</p>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">रेगुलेटरी फाइलिंग विवरण का ब्रेकडाउन</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">रेगुलेटरी फाइलिंग विवरण का ब्रेकडाउन</div>
 
 <p>एक्सचेंजों को औपचारिक सूचना पर रघुवीर इंटरनेशनल प्राइवेट लिमिटेड के निदेशक जयेश रायचंदभाई ठाकर द्वारा हस्ताक्षर किए गए और प्रस्तुत किया गया, जो Mercury Ev-Tech में एक प्रबंधकीय क्षमता में भी कार्य करते हैं। अनुपालन प्रलेखन स्मॉल-कैप बाजार के निवेशकों के लिए प्रमोटर श्रेणी के भीतर शेयरों की आवाजाही के संबंध में पूरी पारदर्शिता सुनिश्चित करता है।</p>
 
@@ -571,7 +614,7 @@
 </tbody>
 </table></div>
 
-<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #0f766e; padding-left:10px;">मार्केट संदर्भ और अनुपालन अवलोकन</div>
+<div style="font-size:20px; font-weight:800; color:#0f172a; margin:22px 0 10px; border-left:4px solid #b91c1c; padding-left:10px;">मार्केट संदर्भ और अनुपालन अवलोकन</div>
 
 <p>जब प्रमुख प्रमोटर एंटिटीज अपनी पोर्टफोलियो होल्डिंग्स को समायोजित करती हैं, तो स्मॉल-कैप शेयरों में अक्सर उल्लेखनीय वॉल्यूम मूवमेंट देखने को मिलते हैं। भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) द्वारा स्थापित विनियामक ढांचे अंदरूनी सूत्रों और प्रमोटर समूहों द्वारा निर्दिष्ट सीमाओं से अधिक किसी भी ट्रांजैक्शन के लिए तत्काल खुलासे को अनिवार्य करते हैं। बाजार के प्रतिभागी सूचीबद्ध संस्थाओं के भीतर आंतरिक भावना और तरलता के बदलाव को ट्रैक करने के लिए इन फाइलिंग पर बारीकी से नजर रखते हैं।</p>
 

@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-61c83054 th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-61c83054 td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-61c83054 tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-61c83054 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-61c83054 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -305,12 +348,12 @@
 
   <div id="lang-61c83054-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Order Win Summary:</strong> GK Energy Limited has secured a domestic contract worth Rs 117.96 crore from MSEDCL for supplying 5,000 off-grid solar photovoltaic water pumping systems.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Order Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>GK Energy Limited received a Letter of Award from MSEDCL for 5,000 off-grid DC solar photovoltaic water pumping systems.</li><li style='margin-bottom:9px; padding-left:4px;'>The total value of the domestic order stands at Rs 117.96 crore inclusive of GST.</li><li style='margin-bottom:9px; padding-left:4px;'>The project involves conceptualizing, building, delivering, deploying, setting up, checking, and operationalizing 5 HP pumps.</li><li style='margin-bottom:9px; padding-left:4px;'>Execution must be completed within 60 days from the date of issuance of the work order or notice to proceed.</li></ul>
     </div>
@@ -385,7 +428,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Frequently Asked Questions (GK Energy Order)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Frequently Asked Questions (GK Energy Order)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the total value of the order received by GK Energy?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The total value of the order received from MSEDCL is Rs 117.96 crore, inclusive of GST.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the scope of work and client details for this contract?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The contract has been awarded by Maharashtra State Electricity Distribution Company Limited for supplying, installing, testing, and commissioning 5,000 off-grid DC solar photovoltaic water pumping systems of 5 HP.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the execution timeline specified for this project?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The project is required to be fully executed within 60 days from the date of issuance of the work order or notice to proceed.</p></div>
     </div>
     
@@ -393,12 +436,12 @@
 
   <div id="lang-61c83054-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ઓર્ડરનો મુખ્ય સારાંશ:</strong> GK Energy Limited ને MSEDCL તરફથી રૂ. 117.96 કરોડનો મોટો ડોમેસ્ટિક ઓર્ડર મળ્યો છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં ઓર્ડરની મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>GK Energy Limited ને MSEDCL તરફથી 5,000 ઓફ-ગ્રીડ DC સોલાર ફોટોવોલ્ટેઇક વોટર પંપિંગ સિસ્ટમ્સ માટે લેટર ઓફ અવોર્ડ મળ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>GST સહિત આ ડોમેસ્ટિક ઓર્ડરનું કુલ મૂલ્ય રૂ. 117.96 કરોડ છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ પ્રોજેક્ટમાં 5 HP ના પંપોની રૂપરેખા, નિર્માણ, પુરવઠો, પરિવહન, સ્થાપના, ચકાસણી અને શરૂઆત સામેલ છે.</li><li style='margin-bottom:9px; padding-left:4px;'>વર્ક ઓર્ડર અથવા કામ શરૂ કરવાના નોટિસ મળ્યા તારીખથી 60 દિવસની અંદર ઓર્ડર પૂરો કરવાનો રહેશે.</li></ul>
     </div>
@@ -473,7 +516,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">GK Energy ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">GK Energy ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: GK Energy ને મળેલા ઓર્ડરનું કુલ મૂલ્ય કેટલું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>MSEDCL તરફથી મળેલા ઓર્ડરનું કુલ મૂલ્ય GST સહિત રૂ. 117.96 કરોડ છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ કોન્ટ્રાક્ટ માટે કામનો વ્યાપ અને ક્લાયન્ટની વિગતો શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ કોન્ટ્રાક્ટ Maharashtra State Electricity Distribution Company Limited દ્વારા 5 HP ના 5,000 ઓફ-ગ્રીડ DC સોલાર પંપ સપ્લાય, ઇન્સ્ટોલ, ટેસ્ટ અને કમિશન કરવા માટે આપવામાં આવ્યો છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ પ્રોજેક્ટ માટે કઈ એક્ઝિક્યુશન સમયમર્યાદા નક્કી કરવામાં આવી છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ પ્રોજેક્ટ વર્ક ઓર્ડર અથવા કામ શરૂ કરવાના નોટિસ મળ્યા તારીખથી 60 દિવસની અંદર સંપૂર્ણપણે પૂરો કરવાનો રહેશે.</p></div>
     </div>
     
@@ -481,12 +524,12 @@
 
   <div id="lang-61c83054-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ऑर्डर का मुख्य सारांश:</strong> GK Energy Limited को MSEDCL से 5,000 ऑफ-ग्रिड सोलर वॉटर पंपिंग सिस्टम की आपूर्ति के लिए ₹117.96 करोड़ का घरेलू कॉन्ट्रैक्ट मिला है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में ऑर्डर की मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>GK Energy Limited को MSEDCL से 5,000 ऑफ-ग्रिड DC सोलर फोटोवोल्टिक वॉटर पंपिंग सिस्टम के लिए लेटर ऑफ अवॉर्ड (LoA) मिला है।</li><li style='margin-bottom:9px; padding-left:4px;'>GST सहित इस घरेलू ऑर्डर का कुल मूल्य ₹117.96 करोड़ है।</li><li style='margin-bottom:9px; padding-left:4px;'>इस प्रोजेक्ट में 5 HP के पंपों की रूपरेखा, निर्माण, आपूर्ति, परिवहन, स्थापना, परीक्षण और शुरुआत शामिल है।</li><li style='margin-bottom:9px; padding-left:4px;'>वर्क ऑर्डर या नोटिस टू प्रोसीड जारी होने की तारीख से 60 दिनों के भीतर इस प्रोजेक्ट को पूरा करना अनिवार्य है।</li></ul>
     </div>
@@ -561,7 +604,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">GK Energy ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">GK Energy ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: GK Energy को मिले ऑर्डर का कुल मूल्य कितना है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>MSEDCL से प्राप्त इस ऑर्डर का कुल मूल्य GST सहित ₹117.96 करोड़ है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: इस कॉन्ट्रैक्ट के लिए काम का दायरा और क्लाइंट का विवरण क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह कॉन्ट्रैक्ट महाराष्ट्र स्टेट इलेक्ट्रिसिटी डिस्ट्रीब्यूशन कंपनी Limited द्वारा 5 HP के 5,000 ऑफ-ग्रिड DC सोलर फोटोवोल्टिक वॉटर पंपिंग सिस्टम की आपूर्ति, इंस्टॉलेशन, टेस्टिंग और कमीशनिंग के लिए दिया गया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: इस प्रोजेक्ट के लिए निर्धारित निष्पादन समयसीमा क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>इस प्रोजेक्ट को वर्क ऑर्डर या नोटिस टू प्रोसीड जारी होने की तारीख से 60 दिनों के भीतर पूरी तरह से निष्पादित करना आवश्यक है।</p></div>
     </div>
     

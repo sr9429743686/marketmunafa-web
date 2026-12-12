@@ -168,7 +168,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -186,6 +186,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -297,7 +340,7 @@
         <strong>Executive Summary:</strong> ESDS Software Solution Ltd reported a net profit of ₹31 crore for the quarter ended September 2026, registering a 40.9% increase compared to ₹22 crore in the corresponding period last year. Operating revenue for the cloud and managed data center services provider stood at ₹138 crore. The company shares currently trade at ₹1,079, backed by an ROE of 24.9% and a low debt-to-equity ratio of 0.09.
       </p>
 
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <h2 style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">Key Financial Highlights</h2>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Operating revenue reached ₹138 crore for Sep 2026, up from ₹94 crore in Sep 2025.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Operating profit improved to ₹58 crore compared to ₹49 crore in the same period last fiscal year.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>Total debt on the balance sheet stands at ₹113 crore, yielding a conservative debt-to-equity ratio of 0.09.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>The stock trades at a price-to-earnings multiple of 98.0 with a book value of ₹110 per share.</li></ul>
       </div>
@@ -309,12 +352,12 @@
 
       
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px; margin-bottom: 24px; box-sizing: border-box;">
-      <h2 style="margin: 0 0 8px 0; font-size: 18px; color: #0f172a; border-left:4px solid #0f766e; padding-left:10px;">ESDS Software Q2 FY27 Official BSE Results (Consolidated)</h2>
+      <h2 style="margin: 0 0 8px 0; font-size: 18px; color: #0f172a; border-left:4px solid #b91c1c; padding-left:10px;">ESDS Software Q2 FY27 Official BSE Results (Consolidated)</h2>
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; color: #64748b; font-size: 12.5px; margin-bottom: 10px;">
         <span>December 08, 2026 | Price: <strong style="color:#0f172a;">₹1,079</strong></span>
         <span>Figures in ₹ Crore</span>
       </div>
-      <table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12.5px; text-align: right;">
+      <div class="mm-table-wrap"><table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12.5px; text-align: right;">
         <thead>
           <tr style="border-top: 1px solid #cbd5e1; border-bottom: 1px solid #cbd5e1; color: #0f172a; font-weight: 700; background: #f8fafc;">
             <th style="text-align: left; padding: 8px 4px; width: 28%;">Metric</th>
@@ -343,7 +386,7 @@
             <td style="padding: 9px 4px; font-weight: 700; color: #0f766e;">+40.9%</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
 
     <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; margin-bottom: 22px; text-align: center;">
@@ -358,7 +401,7 @@
       
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 16px; margin-bottom: 24px; box-sizing: border-box;">
       <h2 style="margin: 0 0 12px 0; font-size: 18px; color: #0f172a; border-left:4px solid #1d4ed8; padding-left:10px;">ESDS Software Valuation Ratios &amp; 52-Week Range</h2>
-      <table style="width: 100%; border-collapse: collapse; font-size: 13px;">
+      <div class="mm-table-wrap"><table style="width: 100%; border-collapse: collapse; font-size: 13px;">
         <tbody>
           <tr style="border-bottom: 1px solid #e2e8f0;">
             <td style="padding: 8px 5px; color: #64748b;">Share Price</td><td style="padding: 8px 5px; text-align: right; font-weight: 700; color: #0f172a;">₹1,079</td>
@@ -385,7 +428,7 @@
             <td style="padding: 8px 5px; color: #64748b; border-left: 1px solid #e2e8f0;">Div Yield / FV</td><td style="padding: 8px 5px; text-align: right; font-weight: 600; color: #0f172a;">N/A (₹1.00)</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
       <p style="margin: 11px 0 0 0; font-size: 14px; color: #334155; line-height:1.65;"><strong>Fundamental Overview:</strong> The stock trades at ₹1,079, down 42.1% from its 52-week high of ₹1,864 and up 44.6% from its 52-week low of ₹746. The company maintains a strong balance sheet with total debt standing at ₹113 crore and a modest debt-to-equity ratio of 0.09, supported by a return on equity of 24.9%.</p>
     </div>
     
@@ -423,7 +466,7 @@
       <h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>ESDS Software Solution Ltd Registers Revenue Growth to ₹138 Cr in Q2 FY27</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>ESDS Software Solution Ltd delivered operating revenue of ₹138 crore for the quarter ended September 2026, marking an increase from ₹94 crore reported in the corresponding period of the previous fiscal year. The firm recorded an operating profit of ₹58 crore, reflecting steady operational execution across its cloud and data center service segments.</p><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Net profit for the reporting period came in at ₹31 crore compared to ₹22 crore in September 2025. The top-line expansion demonstrates sustained demand for managed hosting and digital transformation solutions among enterprise clients.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Balance Sheet Discipline and Valuation Metrics for ESDS Software Solution Ltd</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>The company maintains a conservative capital structure with total debt recorded at ₹113 crore against shareholder equity, resulting in a low debt-to-equity ratio of 0.09. This financial positioning provides adequate room for ongoing operational investments without straining liquidity.</p><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>At the current market price of ₹1,079, the stock trades at a price-to-earnings ratio of 98.0. The company reports a book value of ₹110 per share and a return on equity of 24.9%, reflecting efficient utilization of shareholder funds.</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Operational Milestones and Upcoming Institutional Interactions</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Management continues to focus on deepening enterprise relationships and expanding its footprint in domestic and regional markets. Upcoming institutional investor meetings scheduled across Singapore and Dubai highlight ongoing corporate engagement efforts.</p><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Monitoring execution timelines on large cloud deployment contracts and maintaining margin stability remain key operational checkpoints for the firm in subsequent quarters.</p>
 
       <div style="margin: 24px 0;">
-        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">Frequently Asked Questions (ESDS Software)</h2>
+        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">Frequently Asked Questions (ESDS Software)</h2>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What did ESDS Software Solution Ltd report in its latest BSE quarterly results?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>ESDS Software Solution Ltd reported a net profit of ₹31 crore on operating revenue of ₹138 crore for the quarter ended September 2026.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the debt-to-equity ratio and total debt of ESDS Software Solution Ltd?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The company&#x27;s total debt stands at ₹113 crore, resulting in a conservative debt-to-equity ratio of 0.09.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: How is ESDS Software Solution Ltd valued compared to its financial metrics?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The stock trades at a price-to-earnings ratio of 98.0, with a book value of ₹110 per share and a return on equity of 24.9%.</p></div>
       </div>
 

@@ -168,7 +168,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -186,6 +186,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -297,7 +340,7 @@
         <strong>मुख्य सारांश:</strong> Crystal Crop Protection Ltd ने सितंबर 2026 को समाप्त तिमाही के लिए परिचालन से समेकित आय ₹976.74 करोड़ रिपोर्ट की है, जो पिछले साल की समान अवधि के ₹864.10 करोड़ से 13% की वृद्धि दर्शाती है। समीक्षाधीन तिमाही में कर पश्चात शुद्ध मुनाफा 58.2% सालाना आधार पर बढ़कर ₹35.67 करोड़ के मुकाबले ₹56.43 करोड़ पर पहुंच गया। यह एग्रो-इनपुट कंपनी ₹257 पर ट्रेड कर रही है, जिसे 8.75% के आरओई और ₹898 करोड़ के कुल कर्ज का समर्थन प्राप्त है, जिससे इसका डेट-टू-इक्विटी अनुपात 0.49 हो गया है।
       </p>
 
-      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #0f766e; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
+      <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius: 8px; padding: 15px 18px; margin-bottom: 18px;">
         <h2 style="margin: 0 0 10px 0; font-size: 18px; font-weight: 800; color: #0f172a;">निवेशकों के लिए प्रमुख बिंदु</h2>
         <ul style="margin: 0; padding-left: 20px; font-size: 15px;"><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>सितंबर 2026 तिमाही के लिए परिचालन से समेकित आय 13.0% बढ़कर ₹976.74 करोड़ हो गई।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>सितंबर 2025 में ₹35.67 करोड़ के मुकाबले कर पश्चात शुद्ध मुनाफा 58.2% उछलकर ₹56.43 करोड़ पहुंच गया.</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>कुल कर्ज ₹898 करोड़ है और रूढ़िवादी डेट-टू-इक्विटी अनुपात 0.49 पर बना हुआ है।</li><li style='margin-bottom:8px; color:#1e293b; line-height:1.7;'>मूल्यांकन मेट्रिक्स में स्टॉक P/E 29.7 और ROE 8.75% दर्ज किया गया है।</li></ul>
       </div>
@@ -309,12 +352,12 @@
 
       
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 14px; margin-bottom: 24px; box-sizing: border-box;">
-      <h2 style="margin: 0 0 8px 0; font-size: 18px; color: #0f172a; border-left:4px solid #0f766e; padding-left:10px;">Crystal Crop Q2 FY27 आधिकारिक BSE नतीजे (Consolidated)</h2>
+      <h2 style="margin: 0 0 8px 0; font-size: 18px; color: #0f172a; border-left:4px solid #b91c1c; padding-left:10px;">Crystal Crop Q2 FY27 आधिकारिक BSE नतीजे (Consolidated)</h2>
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; color: #64748b; font-size: 12.5px; margin-bottom: 10px;">
         <span>December 08, 2026 | शेयर भाव: <strong style="color:#0f172a;">₹257</strong></span>
         <span>आंकड़े ₹ करोड़ में</span>
       </div>
-      <table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12.5px; text-align: right;">
+      <div class="mm-table-wrap"><table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 12.5px; text-align: right;">
         <thead>
           <tr style="border-top: 1px solid #cbd5e1; border-bottom: 1px solid #cbd5e1; color: #0f172a; font-weight: 700; background: #f8fafc;">
             <th style="text-align: left; padding: 8px 4px; width: 28%;">विवरण</th>
@@ -343,7 +386,7 @@
             <td style="padding: 9px 4px; font-weight: 700; color: #0f766e;">+58.2%</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
 
     <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; margin-bottom: 22px; text-align: center;">
@@ -358,7 +401,7 @@
       
     <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 16px; margin-bottom: 24px; box-sizing: border-box;">
       <h2 style="margin: 0 0 12px 0; font-size: 18px; color: #0f172a; border-left:4px solid #1d4ed8; padding-left:10px;">Crystal Crop वैल्यूएशन रेशियो और 52-सप्ताह की रेंज</h2>
-      <table style="width: 100%; border-collapse: collapse; font-size: 13px;">
+      <div class="mm-table-wrap"><table style="width: 100%; border-collapse: collapse; font-size: 13px;">
         <tbody>
           <tr style="border-bottom: 1px solid #e2e8f0;">
             <td style="padding: 8px 5px; color: #64748b;">शेयर भाव</td><td style="padding: 8px 5px; text-align: right; font-weight: 700; color: #0f172a;">₹257</td>
@@ -385,7 +428,7 @@
             <td style="padding: 8px 5px; color: #64748b; border-left: 1px solid #e2e8f0;">डिविडेंड / FV</td><td style="padding: 8px 5px; text-align: right; font-weight: 600; color: #0f172a;">N/A (₹10.0)</td>
           </tr>
         </tbody>
-      </table>
+      </table></div>
       <p style="margin: 11px 0 0 0; font-size: 14px; color: #334155; line-height:1.65;"><strong>फंडामेंटल नोट:</strong> स्टॉक वर्तमान में ₹257 पर कारोबार कर रहा है, जो इसके 52-सप्ताह के उच्चतम स्तर ₹284 से 9.5% नीचे और 52-सप्ताह के न्यूनतम स्तर ₹243 से 5.8% ऊपर है। कंपनी का कुल कर्ज ₹898 करोड़ है और इसका डेट-टू-इक्विटी अनुपात 0.49 पर नियंत्रित बना हुआ है, जो इसके नवीनतम वित्तीय नतीजों के साथ पर्याप्त वित्तीय लचीलापन प्रदान करता है।</p>
     </div>
     
@@ -423,7 +466,7 @@
       <h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Crystal Crop Protection Ltd ने सितंबर 2026 तिमाही में मजबूत आय और PAT विस्तार दर्ज किया</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>Crystal Crop Protection Ltd ने सितंबर 2026 को समाप्त दूसरी तिमाही के लिए अपने टॉप और बॉटम लाइन में विस्तार दिखाया है। कंपनी ने परिचालन से समेकित आय ₹976.74 करोड़ दर्ज की, जो पिछले वित्त वर्ष की समान तिमाही में रिपोर्ट किए गए ₹864.10 करोड़ से 13% की वृद्धि को दर्शाती है। पिछले साल की समान अवधि के ₹35.67 करोड़ की तुलना में कर पश्चात शुद्ध मुनाफा 58.2% बढ़कर ₹56.43 करोड़ हो गया।</p><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>कोर इनपुट्स पर अनुशासित लागत प्रबंधन के कारण परिचालन प्रदर्शन को समर्थन मिला। तिमाही के लिए कुल खर्च ₹910.05 करोड़ रहा, जिससे सितंबर 2025 के ₹52.27 करोड़ से कर से पहले का लाभ मजबूत होकर ₹76.53 करोड़ हो गया। तिमाही के लिए बुनियादी प्रति शेयर आय (EPS) पिछले ₹2.80 की तुलना में बढ़कर ₹4.43 हो गई।</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>Crystal Crop Protection Ltd का बैलेंस शीट अनुशासन और मूल्यांकन ओवरव्यू</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>कंपनी की पूंजी संरचना कुल इक्विटी के मुकाबले ₹898 करोड़ का कुल कर्ज दर्शाती है, जिसके परिणामस्वरूप रूढ़िवादी डेट-टू-इक्विटी अनुपात 0.49 है। यह मध्यम उत्तोलन स्तर परिचालन हेडसूम प्रदान करता है क्योंकि कंपनी क्षमता वृद्धि और रणनीतिक विकास पहलों को आगे बढ़ा रही है।</p><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>मूल्यांकन के मोर्चे पर, स्टॉक ₹257 पर ट्रेड कर रहा है और इसका प्राइस-टू-अर्निंग्स मल्टीपल 29.7 है। कंपनी का रिटर्न ऑन इक्विटी 8.75% दर्ज किया गया है। बाजार की भागीदारी सक्रिय बनी हुई है क्योंकि शेयर अपने 52-सप्ताह के उच्चतम स्तर ₹284 के करीब ट्रेड कर रहा है जबकि अपने 52-सप्ताह के निचले स्तर ₹243 से ऊपर एक बफर बनाए हुए है।</p><h2 style='font-size:19px; font-weight:800; color:#0f172a; margin:24px 0 10px 0; border-left:4px solid #1d4ed8; padding-left:10px; line-height:1.4;'>भविष्य की रणनीतिक विस्तार योजनाएं और परिचालन प्राथमिकताएं</h2><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>प्रबंधन भविष्य की मांग आवश्यकताओं को पूरा करने के लिए अपनी विनिर्माण क्षमताओं को बढ़ाने पर ध्यान केंद्रित कर रहा है। बोर्ड ने आंतरिक स्रोतों और कर्ज के संयोजन के माध्यम से वित्तपोषित होने वाली झगड़िया, गुजरात में एक नई विनिर्माण सुविधा स्थापित करने के लिए मार्च 2027 तक ₹150 करोड़ तक के परिव्यय को मंजूरी दी है।</p><p style='color:#1e293b; font-size:15.5px; line-height:1.85; margin-bottom:14px;'>इसके अतिरिक्त, कंपनी FMC India के प्रस्तावित अधिग्रहण के लिए विनियामक चरणों के साथ आगे बढ़ रही है, जिसे भारतीय प्रतिस्पर्धा आयोग से मंजूरी मिल गई है। इन पूंजीगत व्यय के निष्पादन समयसीमा की निगरानी करना और कार्यशील पूंजी दक्षता बनाए रखना आगामी तिमाहियों के लिए मुख्य परिचालन चेकपॉइंट बने रहेंगे।</p>
 
       <div style="margin: 24px 0;">
-        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #0f766e; padding-left:10px;">अक्सर पूछे जाने वाले सवाल (FAQs) (Crystal Crop)</h2>
+        <h2 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 12px; border-left:4px solid #b91c1c; padding-left:10px;">अक्सर पूछे जाने वाले सवाल (FAQs) (Crystal Crop)</h2>
         <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: सितंबर 2026 के लिए Crystal Crop Protection Ltd की आय और शुद्ध मुनाफा कितना था?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>सितंबर 2026 को समाप्त तिमाही के लिए, Crystal Crop Protection Ltd ने ₹976.74 करोड़ की परिचालन से समेकित आय और ₹56.43 करोड़ का कर पश्चात शुद्ध मुनाफा रिपोर्ट किया।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Crystal Crop Protection Ltd की कर्ज स्थिति और डेट-टू-इक्विटी अनुपात क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>नवीनतम वित्तीय विवरणों के अनुसार, कंपनी पर कुल कर्ज ₹898 करोड़ है, जिसके परिणामस्वरूप रूढ़िवादी डेट-टू-इक्विटी अनुपात 0.49 है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Crystal Crop Protection Ltd के मूल्यांकन मल्टीपल और बाजार मूल्य क्या हैं?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>कंपनी के शेयर ₹257 पर ट्रेड कर रहे हैं, जिनका स्टॉक P/E मल्टीपल 29.7 है और यह 8.75% का रिटर्न ऑन इक्विटी प्रदान करता है।</p></div>
       </div>
 

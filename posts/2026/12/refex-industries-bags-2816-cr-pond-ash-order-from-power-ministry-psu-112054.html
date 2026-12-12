@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-67672e5d th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-67672e5d td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-67672e5d tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-67672e5d h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-67672e5d h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -305,12 +348,12 @@
 
   <div id="lang-67672e5d-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Order Win Summary:</strong> Refex Industries has secured a ₹28.16 crore domestic rate contract from a Maharatna PSU for pond ash transportation, reinforcing its operational order book.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Order Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Refex Industries Limited announced a major regulatory disclosure under Regulation 30 of SEBI Listing Regulations regarding a fresh order win.</li><li style='margin-bottom:9px; padding-left:4px;'>The contract involves a slab-wise rate agreement for pond ash transportation awarded by a Maharatna entity under the Ministry of Power.</li><li style='margin-bottom:9px; padding-left:4px;'>The cumulative maximum value of the contract stands at ₹28.16 crore, inclusive of applicable GST.</li><li style='margin-bottom:9px; padding-left:4px;'>The execution window is set for one year, with an optional provision for extension by another six months.</li></ul>
     </div>
@@ -356,7 +399,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Refex Industries Order)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Refex Industries Order)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the exact financial value of the order won by Refex Industries?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The cumulative maximum award value of the slab-wise rate contract is ₹28.16 crore, inclusive of applicable GST.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Who is the awarding client and what is the core scope of work?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The contract has been awarded by a Maharatna Public Sector Undertaking under the Ministry of Power, and involves the slab-wise transportation of pond ash.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the execution timeline and is it a related-party transaction?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The contract is valid for one year and is extendable by an additional six months. Refex Industries has confirmed that it is a domestic, arm&#x27;s length transaction with no promoter interest.</p></div>
     </div>
     
@@ -364,12 +407,12 @@
 
   <div id="lang-67672e5d-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ઓર્ડરનો મુખ્ય સારાંશ:</strong> Refex Industries Limited ને પાવર મંત્રાલય હેઠળ આવતી એક મહારત્ન PSU તરફથી પોન્ડ એશ ટ્રાન્સપોર્ટેશન માટે ₹28.16 કરોડનો ડોમેસ્ટિક રેટ કોન્ટ્રાક્ટ મળ્યો છે, જે કંપનીની ઓર્ડર બુકને મજબૂત બનાવે છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં ઓર્ડરની મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Refex Industries Limited એ SEBI લિસ્ટિંગ રેગ્યુલેશન્સના રેગ્યુલેશન 30 હેઠળ નવા ઓર્ડર મળવાની સત્તાવાર જાહેરાત કરી છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ કોન્ટ્રાક્ટ પાવર મંત્રાલય હેઠળની મહારત્ન કંપની દ્વારા પોન્ડ એશ ટ્રાન્સપોર્ટેશન માટે સ્લેબ-વાઈઝ રેટ એગ્રીમેન્ટના આધારે આપવામાં આવ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>જીએસટી સહિત આ કોન્ટ્રાક્ટનું કુલ મહત્તમ મૂલ્ય ₹28.16 કરોડ નક્કી કરવામાં આવ્યું છે.</li><li style='margin-bottom:9px; padding-left:4px;'>પ્રોજેક્ટનો અમલ કરવાનો સમયગાળો 1 વર્ષનો છે, જેમાં જરૂરિયાત મુજબ વધુ 6 મહિના સુધી વધારો કરવાની જોગવાઈ પણ રાખવામાં આવી છે.</li></ul>
     </div>
@@ -415,7 +458,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Refex Industries ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Refex Industries ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Refex Industries દ્વારા જીતવામાં આવેલા ઓર્ડરનું ચોક્કસ નાણાકીય મૂલ્ય કેટલું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>લાગુ પડતા જીએસટી સહિત સ્લેબ-વાઈઝ રેટ કોન્ટ્રાક્ટનું કુલ મહત્તમ એવોર્ડ મૂલ્ય ₹28.16 કરોડ છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: ઓર્ડર આપનાર ક્લાયન્ટ કોણ છે અને કામનો મુખ્ય વ્યાપ શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ કોન્ટ્રાક્ટ પાવર મંત્રાલય હેઠળની એક મહારત્ન પબ્લિક સેક્ટર અંડરટેકિંગ દ્વારા આપવામાં આવ્યો છે, જેમાં પોન્ડ એશનું સ્લેબ-વાઈઝ ટ્રાન્સપોર્ટેશન સામેલ છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: કોન્ટ્રાક્ટનો અમલ કરવાનો સમયગાળો શું છે અને શું તે સંબંધિત પક્ષકારનો વ્યવહાર છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ કોન્ટ્રાક્ટ એક વર્ષ માટે માન્ય છે અને તેને વધારાના છ મહિના માટે લંબાવી શકાય છે. Refex Industries એ પુષ્ટિ કરી છે કે તે ડોમેસ્ટિક અને વ્યાપારી ધોરણે થયેલું વ્યવહાર છે જેમાં કોઈ પ્રમોટર હિત સામેલ નથી.</p></div>
     </div>
     
@@ -423,12 +466,12 @@
 
   <div id="lang-67672e5d-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ऑर्डर का मुख्य सारांश:</strong> Refex Industries को पावर मंत्रालय के तहत आने वाली एक महारत्न PSU से पॉड ऐश ट्रांसपोर्टेशन के लिए ₹28.16 करोड़ का घरेलू रेट कॉन्ट्रैक्ट मिला है, जिससे कंपनी की ऑर्डर बुक को मजबूती मिली है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में ऑर्डर की मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Refex Industries Limited ने SEBI लिस्टिंग रेगुलेशन के नियम 30 के तहत एक नए ऑर्डर मिलने की बड़ी विनियामक जानकारी दी है।</li><li style='margin-bottom:9px; padding-left:4px;'>इस कॉन्ट्रैक्ट में पावर मंत्रालय के अधीन एक महारत्न इकाई द्वारा दिए गए पॉड ऐश ट्रांसपोर्टेशन के लिए स्लैब-वाइज रेट एग्रीमेंट शामिल है।</li><li style='margin-bottom:9px; padding-left:4px;'>लागू जीएसटी सहित इस कॉन्ट्रैक्ट की कुल अधिकतम वैल्यू ₹28.16 करोड़ तय की गई है।</li><li style='margin-bottom:9px; padding-left:4px;'>इसकी निष्पादन अवधि एक साल रखी गई है, जिसमें छह महीने और बढ़ाने का वैकल्पिक प्रावधान भी शामिल है।</li></ul>
     </div>
@@ -474,7 +517,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Refex Industries ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Refex Industries ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Refex Industries द्वारा जीते गए ऑर्डर की सटीक वित्तीय वैल्यू कितनी है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>लागू जीएसटी सहित स्लैब-वाइज रेट कॉन्ट्रैक्ट की कुल अधिकतम अवार्ड वैल्यू ₹28.16 करोड़ है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: ऑर्डर देने वाला क्लाइंट कौन है और काम का मुख्य दायरा क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह कॉन्ट्रैक्ट पावर मंत्रालय के तहत आने वाली एक महारत्न पब्लिक सेक्टर अंडरटेकिंग द्वारा दिया गया है, और इसमें पॉड ऐश का स्लैब-वाइज परिवहन शामिल है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: इसकी निष्पादन समयसीमा क्या है और क्या यह रिलेटेड-पार्टी ट्रांजैक्शन है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह कॉन्ट्रैक्ट एक साल के लिए वैध है और इसे अतिरिक्त छह महीने के लिए बढ़ाया जा सकता है। Refex Industries ने पुष्टि की है कि यह एक घरेलू और स्वतंत्र व्यावसायिक लेनदेन है जिसमें प्रमोटर की कोई हिस्सेदारी नहीं है।</p></div>
     </div>
     

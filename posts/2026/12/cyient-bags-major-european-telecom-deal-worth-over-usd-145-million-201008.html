@@ -158,7 +158,7 @@
     body.dark-mode .content h2, body.dark-mode .content h3, body.dark-mode .content strong { color: var(--ink) !important; }
     body.dark-mode .content div[style*="background:#fff"], body.dark-mode .content div[style*="background: #fff"], body.dark-mode .content div[style*="background:#f8fafc"], body.dark-mode .content div[style*="background: #f8fafc"] { background: var(--paper-alt) !important; border-color: var(--rule) !important; }
     body.dark-mode .content table tr { background: transparent !important; border-color: var(--rule) !important; }
-    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left:4px solid #b91c1c; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #ffffff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
 
     .news-footer { background: var(--paper-alt); border-top: 3px solid var(--rule-strong); margin-top: 30px; padding: 26px 16px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -176,6 +176,49 @@
       h1.article-h1 { font-size: 22px; line-height: 1.32; }
     }
   </style>
+<!-- MM_POST_POLISH_V1_START -->
+  <style id="mm-post-polish-style">
+    /* 1. Clean Newspaper Tables (Bordered, Dark Header, Zebra Striping, Mobile Scroll) */
+    .content .mm-table-wrap, article .mm-table-wrap {
+      width: 100% !important; overflow-x: auto !important; -webkit-overflow-scrolling: touch;
+      margin: 18px 0 22px 0 !important; border: 1px solid #cbd5e1 !important;
+      border-radius: 8px !important; background: var(--paper, #ffffff);
+    }
+    .content table, article table {
+      width: 100% !important; min-width: 460px; border-collapse: collapse !important;
+      font-size: 14px !important; margin: 0 !important; line-height: 1.5 !important;
+    }
+    .content th, article th {
+      background: #111827 !important; color: #ffffff !important;
+      padding: 10px 12px !important; border: 1px solid #334155 !important;
+      text-align: left !important; font-weight: 700 !important;
+    }
+    .content td, article td {
+      padding: 10px 12px !important; border: 1px solid #e2e8f0 !important;
+      color: var(--ink, #111827); vertical-align: top;
+    }
+    .content tbody tr:nth-child(even) td, article tbody tr:nth-child(even) td {
+      background: var(--paper-alt, #f8fafc) !important;
+    }
+    body.dark-mode .content td, body.dark-mode article td {
+      border-color: #253041 !important; color: #e5e7eb !important;
+    }
+    /* 2. Fix Clipped Numbered & Bullet Lists (1., 2., 3., 4.) on Mobile */
+    .content ol, .content ul, article ol, article ul {
+      margin: 0 0 18px 0 !important;
+      padding-left: 28px !important;
+      list-style-position: outside !important;
+    }
+    .content li, article li {
+      margin-bottom: 8px !important;
+      padding-left: 2px !important;
+    }
+    /* 3. Uniform Editorial Red (#b91c1c) Vertical Accent Bars */
+    .content h2, article h2 {
+      border-left-color: #b91c1c !important;
+    }
+  </style>
+<!-- MM_POST_POLISH_V1_END -->
 </head>
 <body>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -277,7 +320,7 @@
     #mm-post-440d1ab6 th { background:#0f172a; color:#ffffff; padding:10px 12px; border:1px solid #cbd5e1; text-align:left; font-weight:600; }
     #mm-post-440d1ab6 td { padding:10px 12px; border:1px solid #cbd5e1; background:#ffffff; word-break:break-word; }
     #mm-post-440d1ab6 tr:nth-child(even) td { background:#f8fafc; }
-    #mm-post-440d1ab6 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4; }
+    #mm-post-440d1ab6 h2 { color:#0f172a; font-size:20px; margin:24px 0 10px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4; }
   </style>
 
   <figure style="text-align:center; margin:0 0 16px 0;">
@@ -305,12 +348,12 @@
 
   <div id="lang-440d1ab6-en" class="mm-lang-pane" data-lang="en" lang="en" style="display:block;">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">Order Win Summary:</strong> Cyient Limited has secured a multi-year international contract valued at over USD 145 million from a major European telecommunications provider for mobile network transformation.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">Order Highlights at a Glance</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Cyient Limited announced an international order win exceeding USD 145 million from a European telecom services provider.</li><li style='margin-bottom:9px; padding-left:4px;'>The contract involves a multiyear outcome-based managed services engagement focused on mobile network transformation.</li><li style='margin-bottom:9px; padding-left:4px;'>The project scope includes the implementation of an AI-driven operating model with committed TCO savings.</li><li style='margin-bottom:9px; padding-left:4px;'>Execution is scheduled to commence on March 1, 2027, spanning a core period of five years with an optional two-year extension.</li></ul>
     </div>
@@ -356,7 +399,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Cyient Order)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Frequently Asked Questions (Cyient Order)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the financial value of the contract secured by Cyient Limited?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The contract is valued at over USD 145 million, translating to approximately Rs 1,348.09 crore based on the official exchange disclosure.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: Who is the client awarding this mobile network transformation project to Cyient?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The project has been awarded by a major telecommunications services provider located in Europe.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>Q: What is the execution timeline and scope of work for this agreement?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>The engagement spans a core period of five years with a two-year extendable option, commencing on March 1, 2027. The scope involves a strategic partnership for mobile network transformation and the implementation of an AI-driven operating model.</p></div>
     </div>
     
@@ -364,12 +407,12 @@
 
   <div id="lang-440d1ab6-gu" class="mm-lang-pane" data-lang="gu" lang="gu" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ઓર્ડરનો મુખ્ય સારાંશ:</strong> Cyient Limited ને યુરોપની મોટી ટેલિકોમ કંપની પાસેથી મોબાઈલ નેટવર્ક ટ્રાન્સફોર્મેશન માટે USD 145 મિલિયનથી વધુનો મોટો આંતરરાષ્ટ્રીય કોન્ટ્રાક્ટ મળ્યો છે.
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">એક નજરમાં ઓર્ડરની મુખ્ય બાબતો</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Cyient Limited ને યુરોપિયન ટેલિકોમ સર્વિસ પ્રોવાઈડર પાસેથી USD 145 મિલિયનથી વધુનો મોટો આંતરરાષ્ટ્રીય ઓર્ડર મળ્યો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ કોન્ટ્રાક્ટ મલ્ટી-ીયર આઉટકમ-બેઝ્ડ મેનેજ્ડ સર્વિસીસ હેઠળ મોબાઈલ નેટવર્ક ટ્રાન્સફોર્મેશન સાથે જોડાયેલો છે.</li><li style='margin-bottom:9px; padding-left:4px;'>પ્રોજેક્ટના વ્યાપમાં AI-ડ્રિવન ઓપરેટિંગ મોડેલની અમલવારી અને કિમતમાં નિશ્ચિત બચતનો સમાવેશ થાય છે.</li><li style='margin-bottom:9px; padding-left:4px;'>આ પ્રોજેક્ટનો અમલ 1 માર્ચ, 2027થી શરૂ થશે, જે 5 વર્ષના મુખ્ય સમયગાળા અને 2 વર્ષના વૈકલ્પિક વધારા સાથે રહેશે.</li></ul>
     </div>
@@ -415,7 +458,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Cyient ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Cyient ઓર્ડર વિશે વારંવાર પૂછાતા પ્રશ્નો (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Cyient Limited દ્વારા મેળવવામાં આવેલા કોન્ટ્રાક્ટનું નાણાકીય મૂલ્ય કેટલું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>સત્તાવાર એક્સચેન્જ ડિસ્ક્લોઝર મુજબ આ કોન્ટ્રાક્ટનું મૂલ્ય USD 145 મિલિયનથી વધુ છે, જે ભારતીય ચલણમાં અંદાજે રૂ. 1,348.09 કરોડ થાય છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: Cyient ને આ મોબાઈલ નેટવર્ક ટ્રાન્સફોર્મેશન પ્રોજેક્ટ કોણે આપ્યો છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ પ્રોજેક્ટ યુરોપમાં આવેલા એક મોટા ટેલિકોમ્યુનિકેશન્સ સર્વિસ પ્રોવાઈડર દ્વારા આપવામાં આવ્યો છે.</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>પ્ર: આ કરાર માટે અમલીકરણનો સમયગાળો અને કામનો વ્યાપ શું છે?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>આ જોડાણ 1 માર્ચ, 2027થી શરૂ થાય છે અને 5 વર્ષના મુખ્ય સમયગાળા સાથે 2 વર્ષના એક્સટેન્શનના વિકલ્પ સાથે છે. આના વ્યાપમાં મોબાઈલ નેટવર્ક ટ્રાન્સફોર્મેશન માટે વ્યૂહાત્મક ભાગીદારી અને AI-ડ્રિવન ઓપરેટિંગ મોડેલની અમલવારી સામેલ છે.</p></div>
     </div>
     
@@ -423,12 +466,12 @@
 
   <div id="lang-440d1ab6-hi" class="mm-lang-pane" data-lang="hi" lang="hi" style="display:none;" hidden="hidden">
     
-    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #0f766e; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
+    <div style="background:#ffffff; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; padding:13px 16px; border-radius:6px; margin-bottom:18px; font-size:15px; color:#1e293b;">
       <strong style="color:#0f172a;">ऑर्डर का मुख्य सारांश:</strong> Cyient Limited को एक प्रमुख यूरोपीय टेलीकॉम ऑपरेटर से मोबाइल नेटवर्क ट्रांसफॉर्मेशन के लिए USD 145 मिलियन से अधिक का बड़ा इंटरनेशनल कॉन्ट्रैक्ट मिला है।
     </div>
     
     
-    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #0f766e; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-left:4px solid #b91c1c; border-radius:8px; padding:16px 20px; margin-bottom:22px;">
       <div style="font-size:16.5px; font-weight:800; color:#0f172a; margin-bottom:10px; letter-spacing:0.2px;">एक नज़र में ऑर्डर की मुख्य बातें</div>
       <ul style="margin:0; padding-left:20px; font-size:15px; color:#1e293b; line-height:1.75;"><li style='margin-bottom:9px; padding-left:4px;'>Cyient Limited को यूरोपीय टेलीकॉम सेवा प्रदाता से USD 145 मिलियन से अधिक का इंटरनेशनल ऑर्डर मिला है।</li><li style='margin-bottom:9px; padding-left:4px;'>यह अनुबंध मोबाइल नेटवर्क ट्रांसफॉर्मेशन पर केंद्रित मल्टी-इयर आउटकम-बेस्ड मैनेज्ड सर्विसेज से जुड़ा है।</li><li style='margin-bottom:9px; padding-left:4px;'>परियोजना के दायरे में तयशुदा TCO बचत के साथ AI-ड्रिवन ऑपरेटिंग मॉडल को लागू करना शामिल है।</li><li style='margin-bottom:9px; padding-left:4px;'>इसकी शुरुआत 1 मार्च 2027 से तय है, जो मुख्य रूप से 5 साल की अवधि और 2 साल के वैकल्पिक विस्तार के साथ है।</li></ul>
     </div>
@@ -474,7 +517,7 @@
     
     
     <div style="margin:24px 0 18px 0;">
-      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #0f766e; padding-left:10px; line-height:1.4;">Cyient ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
+      <h2 style="color:#0f172a; font-size:20px; margin:0 0 12px 0; border-left:4px solid #b91c1c; padding-left:10px; line-height:1.4;">Cyient ऑर्डर से जुड़े मुख्य सवाल (FAQs)</h2>
       <div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Cyient Limited द्वारा हासिल किए गए कॉन्ट्रैक्ट की वित्तीय वैल्यू क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>इस कॉन्ट्रैक्ट की वैल्यू USD 145 मिलियन से अधिक है, जो आधिकारिक एक्सचेंज डिस्क्लोजर के अनुसार लगभग Rs 1,348.09 करोड़ बैठती है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: Cyient को यह मोबाइल नेटवर्क ट्रांसफॉर्मेशन प्रोजेक्ट देने वाला क्लाइंट कौन है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह प्रोजेक्ट यूरोप में स्थित एक प्रमुख टेलीकॉम सेवा प्रदाता द्वारा दिया गया है।</p></div><div style='background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:13px 15px; margin-bottom:11px;'><h3 style='margin:0 0 6px 0; font-size:15.5px; font-weight:700; color:#0f172a;'>प्र: इस समझौते के लिए निष्पादन समयसीमा और काम का दायरा क्या है?</h3><p style='margin:0; color:#334155; font-size:14.5px; line-height:1.7;'>यह जुड़ाव 1 मार्च 2027 से शुरू होकर 2 साल के विस्तार विकल्प के साथ 5 साल की मुख्य अवधि का है। इसके दायरे में मोबाइल नेटवर्क ट्रांसफॉर्मेशन के लिए रणनीतिक साझेदारी और AI-ड्रिवन ऑपरेटिंग मॉडल को लागू करना शामिल है।</p></div>
     </div>
     
