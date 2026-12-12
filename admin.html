@@ -361,11 +361,19 @@ const BANNED_AI_PHRASES = [
   "ever-evolving", "rollercoaster", "pivotal moment", "underscores the importance",
   "it is worth noting", "it is crucial to note", "paving the way", "all eyes are on",
   "only time will tell", "remains to be seen", "moreover,", "furthermore,", "additionally,",
-  "notably,", "crucially,", "guaranteed profit", "guaranteed return", "buy now", "strong buy",
+  "notably,", "crucially,", "in addition,", "let's dive", "let's break down", "let's examine",
+  "in this article", "in this report", "here is a look at", "without further ado",
+  "cautious optimism", "market participants", "showcasing", "demonstrating", "underscoring",
+  "artificial intelligence", "ai-generated", "ai generated", "automated bot", "chatgpt",
+  "guaranteed profit", "guaranteed return", "buy now", "strong buy",
   "sell now", "target price", "price target", "multibagger", "analysts say", "experts believe",
-  "sources say", "વધુમાં જણાવીએ તો", "ખાસ નોંધનીય છે કે", "અંતમાં કહીએ તો", "ગેરંટીડ નફો",
-  "ટાર્ગેટ પ્રાઇસ", "બૌર્સીસ", "इसके अलावा,", "यह ध्यान देने योग्य है कि", "निष्कर्ष के तौर पर",
-  "टारगेट प्राइस", "शेयर भागेगा"
+  "sources say", "વધુમાં જણાવીએ તો", "ખાસ નોંધનીય છે કે", "અંતમાં કહીએ તો", "એકંદરે જોઈએ તો",
+  "નોંધનીય બાબત એ છે કે", "આ લેખમાં આપણે", "ચાલો જાણીએ", "બોટ દ્વારા", "એઆઈ દ્વારા",
+  "ગેરંટીડ નફો", "ટાર્ગેટ પ્રાઇસ", "બૌર્સીસ",
+  "इसके अलावा,", "यह ध्यान देने योग्य है कि", "निष्कर्ष के तौर पर", "संक्षेप में कहें तो",
+  "महत्वपूर्ण बात यह है कि", "इस लेख में हम", "आइए जानते हैं", "बॉट द्वारा", "एआई द्वारा",
+  "टारगेट प्राइस", "शेयर भागेगा",
+  "முடிவாக கூறினால்", "இந்த கட்டுரையில்", "ముగింపులో", "ఈ వ్యాసంలో"
 ];
 const UNSAFE_KW_TERMS = ["target", "buy call", "sell call", "prediction", "multibagger", "forecast", "jackpot", "sure shot", "upper circuit"];
 
@@ -1183,7 +1191,9 @@ function runHardQualityGate(lc, obj) {
   if (ARABIC_URDU_RE.test(flat)) errs.push("Arabic/Urdu characters detected.");
   if (/\*\*|##/.test(flat)) errs.push("Raw markdown (** or ##) found.");
   const hitBanned = BANNED_AI_PHRASES.filter(p => flat.toLowerCase().includes(p));
-  if (hitBanned.length) errs.push(`Banned AI/SEBI-unsafe phrases: ${hitBanned.slice(0, 3).join(", ")}.`);
+  if (hitBanned.length) errs.push(`Banned AI/robotic/SEBI-unsafe phrases: ${hitBanned.slice(0, 3).join(", ")}.`);
+  const emCount = (stripHtml(body).match(/—/g) || []).length;
+  if (emCount > 3) errs.push(`Too many em-dashes (${emCount} '—' — AI tell). Use commas or full stops.`);
   if (concl.length < 35) errs.push("Conclusion (નિષ્કર્ષ) is missing or too short.");
   if (faqs.length < 3 || faqs.some(f => !f.q || !f.a)) errs.push("Must contain 3 complete FAQs (q & a).");
 
@@ -1284,7 +1294,12 @@ async function runFullAiNewsroomPipeline(silentForPublish = false) {
 Take the user's ${LANG_META[srcLang].name} draft/notes below and produce a polished, 100% HUMAN-WRITTEN article in ALL 5 languages: en (English), gu (Gujarati), hi (Hindi), ta (Tamil), te (Telugu).
 
 STRICT HUMAN-JOURNALISM & 200/200 QUALITY RULES:
-1. WRITE LIKE A REAL HUMAN REPORTER, NOT AN AI BOT: Plain everyday newspaper language, short 2-3 sentence paragraphs, natural story-specific <h2> headings. NEVER use AI clichés ("moreover,", "furthermore,", "additionally,", "notably,", "in conclusion", "in summary", "delve into", "testament to", "game-changer", "all eyes are on", "વધુમાં જણાવીએ તો", "અંતમાં કહીએ તો", "इसके अलावा,", "निष्कर्ष के तौर पर").
+1. STRICT 100% HUMAN-WRITTEN JOURNALISM MANDATE (NON-NEGOTIABLE):
+   - Write strictly as a real human Indian financial journalist — the reader must NEVER feel a bot or AI wrote this.
+   - Start directly with the sharpest fact; NEVER write meta-openers ("In this article...", "Let's explore...", "આ લેખમાં...", "ચાલો જાણીએ...", "इस लेख में...", "आइए जानते हैं...").
+   - Mix short 8-12 word sentences with medium 16-22 word sentences in crisp 2-3 sentence paragraphs. Avoid em-dash spam ("—").
+   - NEVER use AI clichés or machine-translated phrases ("moreover,", "furthermore,", "additionally,", "notably,", "in conclusion", "in summary", "delve into", "testament to", "game-changer", "all eyes are on", "cautious optimism", "market participants", "વધુમાં જણાવીએ તો", "ખાસ નોંધનીય છે કે", "અંતમાં કહીએ તો", "इसके अलावा,", "यह ध्यान देने योग्य है कि", "निष्कर्ष के तौर पर").
+   - NEVER mention AI, bots, or automation inside the article. Write Gujarati, Hindi, Tamil, and Telugu natively like real newspapers (Divya Bhaskar, Mint Hindi, Dinamalar, Eenadu), NEVER word-for-word translation.
 2. 0% NUMERIC ERROR & SEBI SAFETY: Keep every number from the user's draft 100% exact in English digits (0-9). Never invent unverified figures, price targets, or Buy/Sell tips.
 3. PURE NATIVE SCRIPT PER LANGUAGE: Zero cross-script leaks (no Hindi in Gujarati, no Urdu/Arabic, no untranslated English sentences). Keep official company names & acronyms (NSE, BSE, SEBI, IPO, PAT, EBITDA, ROE, P/E) in English.
 4. GOOGLE TRENDS & LIVE KEYWORDS: Naturally weave the live search keywords below into each language's title, meta description, headings, and FAQs (zero keyword stuffing):
@@ -1332,7 +1347,7 @@ ${JSON.stringify(auditFailures)}
 
 CHECKLIST:
 - Fix every single Hard Gate error above.
-- Eliminate ANY machine-translated feel, AI clichés, cross-script leaks, or markdown.
+- STRICT HUMAN-VOICE RULE: Rewrite ANY sentence that sounds even slightly robotic, stiff, textbook-like, or machine-translated so a human reader genuinely feels a real newspaper journalist wrote every word. Remove em-dash spam ('—'), meta-openers ('In this article...', 'ચાલો જાણીએ', 'आइए जानते हैं'), AI clichés, cross-script leaks, and markdown.
 - Keep all numbers 100% accurate in English digits (0-9) and SEBI-safe.
 - Return ONLY valid JSON with keys "en", "gu", "hi", "ta", "te" (each having title, description, body_html, conclusion, faqs, keywords) PLUS "editor_scores": {"en":100,"gu":100,"hi":100,"ta":100,"te":100}.
 
