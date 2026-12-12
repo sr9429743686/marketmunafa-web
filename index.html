@@ -358,6 +358,51 @@
       font-family: inherit;
     }
 
+    /* Live Nifty/Sensex Ticker Strip */
+    .mm-live-strip {
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-color);
+      padding: 7px 14px;
+    }
+    .mm-live-inner {
+      max-width: 1260px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .mm-live-inner::-webkit-scrollbar { display: none; }
+    .mm-live-pill {
+      background: var(--navy-main);
+      color: var(--brand-gold-lt);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: 5px;
+      white-space: nowrap;
+      letter-spacing: 0.4px;
+    }
+    .mm-idx-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 12.5px;
+      white-space: nowrap;
+      color: var(--text-heading);
+    }
+    .mm-idx-name { font-weight: 800; }
+    .mm-idx-price { font-weight: 700; }
+    .mm-idx-up { color: #16a34a; font-weight: 700; }
+    .mm-idx-dn { color: #dc2626; font-weight: 700; }
+    body.dark-mode .mm-idx-up { color: #4ade80; }
+    body.dark-mode .mm-idx-dn { color: #f87171; }
+
     /* Breaking Flash & Optional Live Indices Strip */
     .breaking-wrap { max-width: 1260px; margin: 14px auto 0; padding: 0 14px; }
     .breaking-bar {
@@ -1045,6 +1090,11 @@
     </div>
   </nav>
 
+  <!-- Live Nifty / Sensex / Bank Nifty Ticker Strip -->
+  <div class="mm-live-strip" id="mm-live-strip" style="display:none;">
+    <div class="mm-live-inner" id="mm-live-indices"></div>
+  </div>
+
   <!-- Breaking News Ticker -->
   <div class="breaking-wrap">
     <div class="breaking-bar">
@@ -1519,6 +1569,34 @@
     document.addEventListener("DOMContentLoaded", function() {
       updateDateAndStatus();
       setInterval(updateDateAndStatus, 60000);
+
+      // Live Nifty 50 / Sensex / Bank Nifty Cloudflare Worker Ticker
+      var TICKER_WORKER_URL = "https://mm-live-tracker.sr9429743686.workers.dev";
+      function fetchLiveIndices() {
+        fetch(TICKER_WORKER_URL)
+          .then(function(r) { return r.ok ? r.json() : null; })
+          .then(function(data) {
+            if (!data || !Array.isArray(data.indices) || !data.indices.length) return;
+            var strip = document.getElementById("mm-live-strip");
+            var box = document.getElementById("mm-live-indices");
+            if (!strip || !box) return;
+            var chips = data.indices.map(function(idx) {
+              var cls = idx.isUp ? "mm-idx-up" : "mm-idx-dn";
+              var arrow = idx.isUp ? "&#9650;" : "&#9660;";
+              return '<span class="mm-idx-chip">' +
+                '<span class="mm-idx-name">' + esc(idx.name) + '</span>' +
+                '<span class="mm-idx-price">' + esc(idx.priceStr) + '</span>' +
+                '<span class="' + cls + '">' + arrow + ' ' + esc(idx.changeStr) + ' (' + esc(idx.pctStr) + ')</span>' +
+              '</span>';
+            }).join("");
+            var upd = data.updated_ist ? ' • ' + esc(data.updated_ist) : '';
+            box.innerHTML = '<span class="mm-live-pill">LIVE INDICES' + upd + '</span>' + chips;
+            strip.style.display = "block";
+          })
+          .catch(function() {});
+      }
+      fetchLiveIndices();
+      setInterval(fetchLiveIndices, 60000);
 
       // Dark mode toggle (preserved from your setup)
       var darkBtn = document.getElementById("dark-mode-btn");
