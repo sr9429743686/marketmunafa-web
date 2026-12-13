@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T04:33:15+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T04:33:31+05:30</news:publication_date>
       <news:title>Anjali Labtech IPO Review: Business, Financials, Strengths &amp; Risks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/anjali-labtech-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T04:33:31+05:30</news:publication_date>
+      <news:title>અંજલી લેબટેક IPO રિવ્યૂ: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ</news:title>
     </news:news>
   </url>
   <url>
@@ -461,17 +472,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T23:27:58+05:30</news:publication_date>
       <news:title>Ujin Pharma IPO రివ్యూ: బిజినెస్, 3 సంవత్సరాల ఆర్థిక ఫలితాలు మరియు ముఖ్యమైన వివరాలు</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/anjali-labtech-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T23:26:25+05:30</news:publication_date>
-      <news:title>Anjali Labtech IPO રિવ્યૂ: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ</news:title>
     </news:news>
   </url>
   <url>
