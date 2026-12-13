@@ -765,10 +765,11 @@
     <div class="drawer-grp-title">News Sections</div>
     <ul class="drawer-links">
       <li><a onclick="selectCategory('ALL')">Top Headlines</a></li>
-      <li><a onclick="selectCategory('MARKET NEWS')">Order Wins</a></li>
+      <li><a onclick="selectCategory('ORDER WINS')">Order Wins</a></li>
       <li><a onclick="selectCategory('STOCKS RESULT')">Stocks Result (Q1/Q2/Q3/Q4)</a></li>
       <li><a onclick="selectCategory('INTRADAY')">Intraday &amp; Nifty Pivots</a></li>
       <li><a onclick="selectCategory('IPO')">IPO &amp; Listings</a></li>
+      <li><a onclick="selectCategory('BANK CREDIT CARDS')">Bank / Credit Cards</a></li>
       <li><a onclick="selectCategory('TOP 10 STOCKS')">Top 10 Stocks</a></li>
       <li><a onclick="selectCategory('DEBT FREE 10 STOCKS')">Debt-Free 10 Stocks</a></li>
       <li><a onclick="selectCategory('GOLD')">Gold Rates &amp; News</a></li>
@@ -829,10 +830,11 @@
   <nav class="section-strip" aria-label="News Sections">
     <div class="sec-nav-in" id="nav-list">
       <a class="active-cat" data-cat="ALL" onclick="selectCategory('ALL')">Top News</a>
-      <a data-cat="MARKET NEWS" onclick="selectCategory('MARKET NEWS')">Order Wins</a>
+      <a data-cat="ORDER WINS" onclick="selectCategory('ORDER WINS')">Order Wins</a>
       <a data-cat="STOCKS RESULT" onclick="selectCategory('STOCKS RESULT')">Results</a>
       <a data-cat="INTRADAY" onclick="selectCategory('INTRADAY')">Nifty &amp; Intraday</a>
       <a data-cat="IPO" onclick="selectCategory('IPO')">IPO</a>
+      <a data-cat="BANK CREDIT CARDS" onclick="selectCategory('BANK CREDIT CARDS')">Bank / Credit Cards</a>
       <a data-cat="DEBT FREE 10 STOCKS" onclick="selectCategory('DEBT FREE 10 STOCKS')">Debt-Free</a>
       <a data-cat="TOP 10 STOCKS" onclick="selectCategory('TOP 10 STOCKS')">Top 10</a>
       <a data-cat="GOLD" onclick="selectCategory('GOLD')">Gold</a>
@@ -870,7 +872,7 @@
       <div class="col-sep">
         <div class="sec-label">
           <span id="lbl-wire">Latest Filings &amp; Dispatches</span>
-          <a onclick="selectCategory('MARKET NEWS')">More &rsaquo;</a>
+          <a onclick="selectCategory('ORDER WINS')">More &rsaquo;</a>
         </div>
         <div id="wire-list-slot"></div>
       </div>
@@ -918,10 +920,11 @@
       <div>
         <div class="ftr-h">Sections</div>
         <ul class="ftr-ul">
-          <li><a onclick="selectCategory('MARKET NEWS')">Order Wins</a></li>
+          <li><a onclick="selectCategory('ORDER WINS')">Order Wins</a></li>
           <li><a onclick="selectCategory('STOCKS RESULT')">Quarterly Results</a></li>
           <li><a onclick="selectCategory('INTRADAY')">Intraday &amp; Nifty Pivots</a></li>
           <li><a onclick="selectCategory('IPO')">IPO Desk</a></li>
+          <li><a onclick="selectCategory('BANK CREDIT CARDS')">Bank / Credit Cards</a></li>
           <li><a onclick="selectCategory('DEBT FREE 10 STOCKS')">Debt-Free 10 Stocks</a></li>
           <li><a onclick="selectCategory('TOP 10 STOCKS')">Top 10 Stocks</a></li>
           <li><a onclick="selectCategory('GOLD')">Gold &amp; Silver</a></li>
@@ -947,7 +950,50 @@
   </footer>
 
   <script>
-    var SMART_ORDER = ["MARKET NEWS", "STOCKS RESULT", "INTRADAY", "DEBT FREE 10 STOCKS", "IPO", "TOP 10 STOCKS", "GOLD", "SILVER"];
+    var SMART_ORDER = ["ORDER WINS", "STOCKS RESULT", "BANK CREDIT CARDS", "INTRADAY", "DEBT FREE 10 STOCKS", "IPO", "TOP 10 STOCKS", "GOLD", "SILVER"];
+    var CAT_DISPLAY_NAMES = {
+      "BANK CREDIT CARDS": "Bank / Credit Cards",
+      "ORDER WINS": "Order Wins",
+      "STOCKS RESULT": "Quarterly Results",
+      "INTRADAY": "Nifty & Intraday",
+      "DEBT FREE 10 STOCKS": "Debt-Free 10 Stocks",
+      "TOP 10 STOCKS": "Top 10 Stocks",
+      "IPO": "IPO Desk",
+      "GOLD": "Gold",
+      "SILVER": "Silver"
+    };
+    function displayCatName(cat) {
+      var up = String(cat || "").toUpperCase().trim();
+      return CAT_DISPLAY_NAMES[up] || cat;
+    }
+    function normalizeTargetCat(cat) {
+      var up = String(cat || "ALL").toUpperCase().trim();
+      if (up === "BANK / CREDIT CARDS" || up === "BANKING & RBI" || up === "RBI & BANKING" || up === "BANKING" || up === "CREDIT CARDS") {
+        return "BANK CREDIT CARDS";
+      }
+      return up;
+    }
+    function matchesCategory(p, targetCat) {
+      var target = normalizeTargetCat(targetCat);
+      var lbls = (p.labels || []).map(function(x) { return String(x).toUpperCase().trim(); });
+      if (p.category) {
+        var cUp = String(p.category).toUpperCase().trim();
+        if (lbls.indexOf(cUp) === -1) lbls.push(cUp);
+      }
+      if (target === "BANK CREDIT CARDS") {
+        var bankSet = ["BANK CREDIT CARDS", "BANK / CREDIT CARDS", "BANKING & RBI", "RBI & BANKING", "BANKING", "CREDIT CARDS"];
+        return lbls.some(function(l) { return bankSet.indexOf(l) !== -1; });
+      }
+      if (target === "ORDER WINS") {
+        if (lbls.indexOf("ORDER WINS") !== -1) return true;
+        if (lbls.indexOf("MARKET NEWS") !== -1) {
+          var blob = (String(p.title || "") + " " + String(p.slug || "")).toLowerCase();
+          return !/(gold|silver|crude|bullion|pre-market|gift nifty|closing bell|fii|dii|bulk deal|dividend|bonus|stock split|buyback|\bipo\b|allotment|rbi|repo rate|credit card|home loan|bank merger|q[1-4]\s*fy\d{2}|quarterly result)/.test(blob);
+        }
+        return false;
+      }
+      return lbls.indexOf(target) !== -1;
+    }
     var UI_LABELS = {
       en: { wire: "Latest Filings & Dispatches", trending: "Top Market Stories", latest: "More From The Market Desk", loadMore: "Load More Stories", loading: "Loading older archive...", emptyTitle: "No reports available right now", emptyDesc: "Fresh NSE/BSE market updates will appear here shortly." },
       gu: { wire: "તાજા ફાઈલિંગ્સ અને સમાચાર", trending: "મુખ્ય માર્કેટ સ્ટોરીઝ", latest: "માર્કેટ ડેસ્કના વધુ સમાચાર", loadMore: "વધુ સમાચાર લોડ કરો", loading: "આર્કાઇવ લોડ થાય છે...", emptyTitle: "હમણાં કોઈ અહેવાલ ઉપલબ્ધ નથી", emptyDesc: "તાજા NSE/BSE અપડેટ્સ અહીં ટૂંક સમયમાં ઉપલબ્ધ થશે." },
@@ -1103,7 +1149,7 @@
       var html = "";
       SMART_ORDER.forEach(function(cat) {
         var matched = ALL_POSTS.filter(function(p) {
-          return (p.labels || []).map(function(x) { return String(x).toUpperCase(); }).indexOf(cat) !== -1;
+          return matchesCategory(p, cat);
         }).slice(0, 4);
         if (!matched.length) return;
         var first = locPost(matched[0]);
@@ -1116,7 +1162,7 @@
           return '<div class="news-row" style="padding:9px 0;"><div class="news-row-txt"><h4 class="news-row-title" style="font-size:13.8px;"><a href="' + esc(p.url) + '">' + esc(p.title) + '</a></h4><div class="byline">' + esc(p.date) + '</div></div></div>';
         }).join("");
         html += '<div class="cat-col">' +
-          '<div class="sec-label"><span>' + esc(cat) + '</span><a onclick="selectCategory(\'' + esc(cat) + '\')">View All &rsaquo;</a></div>' +
+          '<div class="sec-label"><span>' + esc(displayCatName(cat)) + '</span><a onclick="selectCategory(\'' + esc(cat) + '\')">View All &rsaquo;</a></div>' +
           leadBlock + listBlock +
         '</div>';
       });
@@ -1135,7 +1181,7 @@
       }
       if (ACTIVE_CAT !== "ALL") {
         return ALL_POSTS.filter(function(p) {
-          return (p.labels || []).map(function(x) { return String(x).toUpperCase(); }).indexOf(ACTIVE_CAT) !== -1;
+          return matchesCategory(p, ACTIVE_CAT);
         });
       }
       return ALL_POSTS.length > 9 ? ALL_POSTS.slice(9) : ALL_POSTS;
@@ -1214,10 +1260,10 @@
       SEARCH_QUERY = "";
       var sIn = document.getElementById("search-input");
       if (sIn) sIn.value = "";
-      ACTIVE_CAT = String(cat || "ALL").toUpperCase();
+      ACTIVE_CAT = normalizeTargetCat(cat);
 
       document.querySelectorAll("#nav-list a[data-cat]").forEach(function(a) {
-        a.classList.toggle("active-cat", (a.getAttribute("data-cat") || "").toUpperCase() === ACTIVE_CAT);
+        a.classList.toggle("active-cat", normalizeTargetCat(a.getAttribute("data-cat") || "") === ACTIVE_CAT);
       });
 
       var hdr = document.getElementById("archive-header");
@@ -1226,7 +1272,7 @@
       } else {
         var filtered = getFilteredList();
         hdr.style.display = "flex";
-        document.getElementById("archive-title").textContent = ACTIVE_CAT;
+        document.getElementById("archive-title").textContent = displayCatName(ACTIVE_CAT);
         document.getElementById("smart-cat-status").textContent = filtered.length + " Stories";
       }
       renderAllViews();
