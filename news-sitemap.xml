@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T18:49:19+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T18:49:35+05:30</news:publication_date>
       <news:title>Alps Digital Devices SME IPO Opens Dec 15: Price Band Rs 112 to Rs 118</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T18:49:19+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T18:49:35+05:30</news:publication_date>
       <news:title>Alps Digital Devices IPO 2026: ડેટા, પ્રાઇસ બેન્ડ અને ફાઇનાન્શિયલ રિવ્યૂ</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T18:49:19+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T18:49:35+05:30</news:publication_date>
       <news:title>Alps Digital Devices SME IPO: 15 दिसंबर से खुल रहा इश्यू, जानें प्राइस बैंड और पूरी डिटेल</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T18:49:19+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T18:49:35+05:30</news:publication_date>
       <news:title>Alps Digital Devices SME IPO 2026: விலை வரம்பு மற்றும் முழு விவரங்கள்</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/alps-digital-devices-upcoming-ipo-review-financials-debt-ris-2026-12-13</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T18:49:35+05:30</news:publication_date>
+      <news:title>ఆల్ప్స్ డిజిటల్ డివైసెస్ ఐపీఓ: ధరల శ్రేణి, తేదీలు మరియు పూర్తి ఆర్థిక వివరాలు</news:title>
     </news:news>
   </url>
   <url>
