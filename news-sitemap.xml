@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T15:15:43+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T15:15:59+05:30</news:publication_date>
       <news:title>RBI Keeps Repo Rate Unchanged at 5.25%; Yes Bank Raises Terminal Forecast to 6.5%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/rbi-banking-updates-loan-rates-credit-cards-india-2026-12-13</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:15:59+05:30</news:publication_date>
+      <news:title>RBI Repo Rate Update 2026: રેપો રેટ અને બેંક વ્યાજ દર પર મોટા સમાચાર</news:title>
     </news:news>
   </url>
   <url>
