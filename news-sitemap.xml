@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T23:27:17+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T23:27:58+05:30</news:publication_date>
       <news:title>Ujin Pharma IPO Review: Business Model, Strengths, Risks &amp; Complete Analysis</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T23:27:17+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T23:27:58+05:30</news:publication_date>
       <news:title>Ujin Pharma IPO રિવ્યૂ: ધંધો, પ્રોડક્ટ્સ અને ફાઇનાન્શિયલ ડિટેલ્સ</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T23:27:17+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T23:27:58+05:30</news:publication_date>
       <news:title>Ujin Pharma IPO रिव्यू: बिजनेस, उत्पाद और आईपीओ की पूरी जानकारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/ujin-pharma-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T23:27:58+05:30</news:publication_date>
+      <news:title>Ujin Pharma IPO రివ్యూ: బిజినెస్, 3 సంవత్సరాల ఆర్థిక ఫలితాలు మరియు ముఖ్యమైన వివరాలు</news:title>
     </news:news>
   </url>
   <url>
