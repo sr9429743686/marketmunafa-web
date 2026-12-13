@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T04:28:43+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T04:29:05+05:30</news:publication_date>
       <news:title>Oravel Stays IPO Review 2026: Business Model, 3-Year Results &amp; Verdict</news:title>
     </news:news>
   </url>
@@ -19,8 +19,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T04:28:43+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T04:29:05+05:30</news:publication_date>
       <news:title>Oravel Stays IPO રિવ્યૂ: ધંધો, 3 વર્ષના રિઝલ્ટ, સ્ટ્રેન્થ અને જોખમ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/oravel-stays-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T04:29:05+05:30</news:publication_date>
+      <news:title>Oravel Stays IPO रिव्यू: बिजनेस, 3 साल के नतीजे, जोखिम और वर्डिक्ट</news:title>
     </news:news>
   </url>
   <url>
@@ -164,17 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T23:48:04+05:30</news:publication_date>
       <news:title>ఆల్ప్స్ డిజిటల్ డివైసెస్ ఐపీఓ రివ్యూ: ధర, వ్యాపారం, 3 సంవత్సరాల ఫలితాలు</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/oravel-stays-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T23:45:36+05:30</news:publication_date>
-      <news:title>Oravel Stays IPO रिव्यू: बिजनेस, 3 साल के नतीजे और जोखिम</news:title>
     </news:news>
   </url>
   <url>
