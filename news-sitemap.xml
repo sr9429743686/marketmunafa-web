@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T22:20:08+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T22:20:23+05:30</news:publication_date>
       <news:title>Carlsberg India IPO Review: 3-Year Results, Business, Strengths &amp; Risks</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T22:20:08+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T22:20:23+05:30</news:publication_date>
       <news:title>Carlsberg India IPO Review: આવનારા IPO ડેટ અને ફાઇનાન્શિયલ રિપોર્ટ</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T22:20:08+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T22:20:23+05:30</news:publication_date>
       <news:title>Carlsberg India IPO Review 2026: जानिए बिजनेस, वित्तीय आंकड़े और जरूरी बातें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/carlsberg-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T22:20:23+05:30</news:publication_date>
+      <news:title>கார்ஸ்பெர்க் இந்தியா ஐபிஓ ஆய்வு: நிதி முடிவுகள் மற்றும் முக்கிய தேதிகள்</news:title>
     </news:news>
   </url>
   <url>
