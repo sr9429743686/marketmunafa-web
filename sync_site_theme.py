@@ -146,6 +146,7 @@ def build_unified_header_html(active_key=""):
       <li><a href="{SITE_BASE}/?cat=INTRADAY">Intraday &amp; Nifty Pivots</a></li>
       <li><a href="{SITE_BASE}/?cat=IPO">IPO &amp; Listings</a></li>
       <li><a href="{SITE_BASE}/?cat=GOLD">Gold &amp; Silver</a></li>
+      <li><a href="{SITE_BASE}/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a></li>
     </ul>
     <div class="mm-drawer-grp">Policies &amp; Info</div>
     <ul class="mm-drawer-links">
@@ -185,6 +186,7 @@ def build_unified_header_html(active_key=""):
       <a href="{SITE_BASE}/?cat=INTRADAY">Nifty &amp; Intraday</a>
       <a href="{SITE_BASE}/?cat=IPO">IPO</a>
       <a href="{SITE_BASE}/?cat=GOLD">Gold &amp; Silver</a>
+      <a href="{SITE_BASE}/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a>
       <a{cls("orders", True)} href="{SITE_BASE}/orders">Order Tracker &#8599;</a>
       <a{cls("results", True)} href="{SITE_BASE}/results">Results Hub &#8599;</a>
       <a{cls("tools", True)} href="{SITE_BASE}/tools">Calculators &#8599;</a>
@@ -351,12 +353,65 @@ def fix_homepage_index_html(filepath="index.html"):
             flags=re.I | re.S,
         )
 
+    # 4. Add "Bank / Credit Cards" option to index.html section strip (button or anchor) & side drawer
+    if 'BANK CREDIT CARDS' not in text and 'BANK%20CREDIT%20CARDS' not in text:
+        # 4a. Top section strip <button data-cat="GOLD"> or <button data-cat="IPO">
+        if re.search(r'<button\b[^>]*data-cat=["\']GOLD["\'][^>]*>.*?</button>', text, flags=re.I | re.S):
+            text = re.sub(
+                r'(<button\b[^>]*data-cat=["\']GOLD["\'][^>]*>.*?</button>)',
+                r'\1\n      <button type="button" data-cat="BANK CREDIT CARDS">Bank / Credit Cards</button>',
+                text,
+                count=1,
+                flags=re.I | re.S,
+            )
+        elif re.search(r'<button\b[^>]*data-cat=["\']IPO["\'][^>]*>.*?</button>', text, flags=re.I | re.S):
+            text = re.sub(
+                r'(<button\b[^>]*data-cat=["\']IPO["\'][^>]*>.*?</button>)',
+                r'\1\n      <button type="button" data-cat="BANK CREDIT CARDS">Bank / Credit Cards</button>',
+                text,
+                count=1,
+                flags=re.I | re.S,
+            )
+        elif re.search(r'<a\b[^>]*href=["\'][^"\']*\?cat=GOLD["\'][^>]*>.*?</a>', text, flags=re.I | re.S):
+            text = re.sub(
+                r'(<a\b[^>]*href=["\'][^"\']*\?cat=GOLD["\'][^>]*>.*?</a>)',
+                lambda m: m.group(1) + f'\n      <a href="{SITE_BASE}/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a>',
+                text,
+                count=1,
+                flags=re.I | re.S,
+            )
+
+        # 4b. Side drawer link (supports setCategory('GOLD'), setCategory('IPO'), or href="?cat=GOLD" / "?cat=IPO")
+        if re.search(r'<li[^>]*>\s*<a[^>]*setCategory\(\s*["\']GOLD["\']\s*\)[^>]*>.*?</a>\s*</li>', text, flags=re.I | re.S):
+            text = re.sub(
+                r'(<li[^>]*>\s*<a[^>]*setCategory\(\s*["\']GOLD["\']\s*\)[^>]*>.*?</a>\s*</li>)',
+                lambda m: m.group(1) + "\n      <li><a href=\"#feed\" onclick=\"setCategory('BANK CREDIT CARDS');return false;\">Bank / Credit Cards</a></li>",
+                text,
+                count=1,
+                flags=re.I | re.S,
+            )
+        elif re.search(r'<li[^>]*>\s*<a[^>]*setCategory\(\s*["\']IPO["\']\s*\)[^>]*>.*?</a>\s*</li>', text, flags=re.I | re.S):
+            text = re.sub(
+                r'(<li[^>]*>\s*<a[^>]*setCategory\(\s*["\']IPO["\']\s*\)[^>]*>.*?</a>\s*</li>)',
+                lambda m: m.group(1) + "\n      <li><a href=\"#feed\" onclick=\"setCategory('BANK CREDIT CARDS');return false;\">Bank / Credit Cards</a></li>",
+                text,
+                count=1,
+                flags=re.I | re.S,
+            )
+        elif re.search(r'<li[^>]*>\s*<a[^>]*href=["\'][^"\']*\?cat=(?:GOLD|IPO)["\'][^>]*>.*?</a>\s*</li>', text, flags=re.I | re.S):
+            text = re.sub(
+                r'(<li[^>]*>\s*<a[^>]*href=["\'][^"\']*\?cat=(?:GOLD|IPO)["\'][^>]*>.*?</a>\s*</li>)',
+                lambda m: m.group(1) + f'\n      <li><a href="{SITE_BASE}/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a></li>',
+                text,
+                count=1,
+                flags=re.I | re.S,
+            )
+
     if text != orig:
         with open(filepath, "w", encoding="utf-8") as f:
             f.write(text)
         return True
     return False
-
 
 def fix_posts_index_categories():
     """
@@ -364,6 +419,13 @@ def fix_posts_index_categories():
       - Gold/Silver/Crude/Macro/IPO/Wrap/FII-DII posts NEVER carry `"MARKET NEWS"` or `"ORDER WINS"`
       - True Corporate Order Win posts carry `"ORDER WINS"` as primary category/label
     """
+    banking_card_re = re.compile(
+        r"\b(rbi|reserve\s+bank|repo\s+rate|credit\s+card|home\s+loan|mclr|fd\s+rate|"
+        r"bank\s+merger|loan\s+waiver|banking\s+updates?|hdfc\s+bank|icici\s+bank|sbi\b|"
+        r"bank\s+of\s+baroda|pnb\b|union\s+bank|indian\s+bank|idfc\s+first|central\s+bank|"
+        r"axis\s+bank|kotak\s+mahindra\s+bank|gujarat\s+gramin\s+bank)\b",
+        flags=re.I,
+    )
     non_order_re = re.compile(
         r"\b(gold|silver|crude|bullion|usd/inr|pre-market|gift nifty|closing bell|"
         r"fii|dii|bulk deal|block deal|dividend|bonus|stock split|buyback|ipo|allotment|subscription|q[1-4]\s*fy\d{2}|quarterly results?)\b",
@@ -392,7 +454,15 @@ def fix_posts_index_categories():
             labels = [str(x).strip() for x in (p.get("labels") or []) if str(x).strip()]
             cat = str(p.get("category") or (labels[0] if labels else "")).strip()
 
-            if non_order_re.search(blob):
+            if banking_card_re.search(blob) and not order_win_re.search(blob):
+                new_labels = ["BANK CREDIT CARDS"] + [
+                    l for l in labels if l.upper() not in ("BANK CREDIT CARDS", "MARKET NEWS", "ORDER WINS")
+                ]
+                if new_labels != labels or cat.upper() != "BANK CREDIT CARDS":
+                    p["labels"] = new_labels[:4]
+                    p["category"] = "BANK CREDIT CARDS"
+                    changed = True
+            elif non_order_re.search(blob):
                 new_labels = [l for l in labels if l.upper() not in ("MARKET NEWS", "ORDER WINS")]
                 if not new_labels:
                     low = blob.lower()
@@ -523,6 +593,15 @@ def clean_existing_post_pages():
                 text = text.replace(
                     f'{SITE_BASE}/?cat=IPO">IPO</a>',
                     f'{SITE_BASE}/?cat=IPO">IPO</a>\n      <a href="{SITE_BASE}/?cat=GOLD">Gold &amp; Silver</a>',
+                )
+            if 'cat=BANK%20CREDIT%20CARDS' not in text:
+                text = text.replace(
+                    f'<a href="{SITE_BASE}/?cat=GOLD">Gold &amp; Silver</a>',
+                    f'<a href="{SITE_BASE}/?cat=GOLD">Gold &amp; Silver</a>\n      <a href="{SITE_BASE}/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a>',
+                )
+                text = text.replace(
+                    f'<li><a href="{SITE_BASE}/?cat=GOLD">Gold &amp; Silver</a>\n      <a href="{SITE_BASE}/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a></li>',
+                    f'<li><a href="{SITE_BASE}/?cat=GOLD">Gold &amp; Silver</a></li>\n      <li><a href="{SITE_BASE}/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a></li>',
                 )
 
             # 3. Unify ALL green/teal vertical accent bars (border-left) to Editorial Red (#b91c1c)
