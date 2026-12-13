@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T11:42:49+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T11:43:18+05:30</news:publication_date>
       <news:title>Corporate Actions Update: Bosch Stock Split, Buybacks and Dividends</news:title>
     </news:news>
   </url>
@@ -19,8 +19,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T11:42:49+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T11:43:18+05:30</news:publication_date>
       <news:title>Corporate Actions: Bosch Stock Split અને 10 બાયબેક અપડેટ્સ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-13</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T11:43:18+05:30</news:publication_date>
+      <news:title>டிவிடெண்ட் பங்குகள் மற்றும் பாஷ் பங்கு பிரிப்பு அறிவிப்புகள்: டிசம்பர் 13, 2026</news:title>
     </news:news>
   </url>
   <url>
