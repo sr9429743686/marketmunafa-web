@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T19:08:30+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T19:10:18+05:30</news:publication_date>
       <news:title>Dasra Healthcare SME IPO Opens Dec 15: Price Band, Dates, Objects</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T19:08:30+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T19:10:18+05:30</news:publication_date>
       <news:title>દસરા હેલ્થકેર SME IPO 2026: પ્રાઇસ બેન્ડ, તારીખો અને નાણાકીય સમીક્ષા</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T19:08:30+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T19:10:18+05:30</news:publication_date>
       <news:title>Dasra Healthcare SME IPO 2026: 184 से 194 रुपये प्राइस बैंड और तारीखें</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/dasra-healthcare-upcoming-ipo-review-financials-debt-risks-2026-12-13</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T19:10:18+05:30</news:publication_date>
+      <news:title>Dasra Healthcare SME IPO 2026: விலை விவரங்கள் மற்றும் முழுமையான ஆய்வு</news:title>
     </news:news>
   </url>
   <url>
