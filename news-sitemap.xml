@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T08:20:37+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T08:20:52+05:30</news:publication_date>
       <news:title>Stock Market Today India: Sensex at 84,605 as Global Markets Drop</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T08:20:37+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T08:20:52+05:30</news:publication_date>
       <news:title>આજનું શેરબજાર: Nifty 25,921.80 પર સ્થિર, જાણો ગ્લોબલ માર્કેટના આંકડા</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T08:20:37+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T08:20:52+05:30</news:publication_date>
       <news:title>आज का शेयर बाजार और ग्लोबल मार्केट्स: 13 Dec 2026 के ताजा आंकड़े</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T08:20:37+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T08:20:52+05:30</news:publication_date>
       <news:title>இன்றைய பங்குச்சந்தை நிலவரம்: நிஃப்டி 50 மற்றும் உலகளாவிய நிலவரங்கள்</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/gift-nifty-pre-market-outlook-nifty-sensex-cues-2026-12-13</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T08:20:52+05:30</news:publication_date>
+      <news:title>నేటి స్టాక్ మార్కెట్ ప్రిమార్కెట్ అంచనా: నిఫ్టీ 50 మరియు గ్లోబల్ క్యూస్</news:title>
     </news:news>
   </url>
   <url>
