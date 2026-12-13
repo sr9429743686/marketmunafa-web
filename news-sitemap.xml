@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T23:41:49+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T23:42:06+05:30</news:publication_date>
       <news:title>Lalbaba Engineering IPO Review 2026: Business, 3-Year Results &amp; Risks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/lalbaba-engineering-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T23:42:06+05:30</news:publication_date>
+      <news:title>લલબાબા ઇજિનિયરિંગ IPO રિવ્યૂ: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ</news:title>
     </news:news>
   </url>
   <url>
@@ -230,17 +241,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T23:24:49+05:30</news:publication_date>
       <news:title>NDR InvIT Trust IPO రివ్యూ: బిజినెస్, ఫైనాన్షియల్స్ మరియు పూర్తి వివరాలు</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/lalbaba-engineering-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T23:22:41+05:30</news:publication_date>
-      <news:title>Lalbaba Engineering IPO રિવ્યૂ: ધંધો, 3 વર્ષના રિઝર્લટ અને જોખમ</news:title>
     </news:news>
   </url>
   <url>
