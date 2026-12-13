@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T22:17:34+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T22:17:52+05:30</news:publication_date>
       <news:title>NDR InvIT Trust IPO Review: Business, 3-Year Results &amp; Key Details</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T22:17:34+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T22:17:52+05:30</news:publication_date>
       <news:title>NDR InvIT Trust IPO Review 2026: Dates, Size અને ફાઇનાન્શિયલ વિગતો</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T22:17:34+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T22:17:52+05:30</news:publication_date>
       <news:title>एनडीआर इनविट ट्रस्ट आईपीओ 2026: तारीख, साइज और वित्तीय विश्लेषण</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T22:17:34+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T22:17:52+05:30</news:publication_date>
       <news:title>NDR InvIT Trust IPO Review 2026: தேதி, அளவு மற்றும் முழு நிதி விபரங்கள்</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/ndr-invit-trust-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T22:17:52+05:30</news:publication_date>
+      <news:title>NDR InvIT Trust IPO సమీక్ష 2026: తేదీలు, సైజు, ఆర్థిక ఫలితాలు మరియు విశ్లేషణ</news:title>
     </news:news>
   </url>
   <url>
