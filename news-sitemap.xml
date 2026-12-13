@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T04:31:57+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T04:32:11+05:30</news:publication_date>
       <news:title>Dasra Healthcare IPO Review: Price Band, 3-Year Results &amp; Analysis</news:title>
     </news:news>
   </url>
@@ -19,8 +19,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T04:31:57+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T04:32:11+05:30</news:publication_date>
       <news:title>દાસરા હેલ્થકેર IPO રિવ્યૂ: પ્રાઈસ બેન્ડ, બિઝનેસ અને 3 વર્ષના નાણાકીય આંકડા</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/dasra-healthcare-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T04:32:11+05:30</news:publication_date>
+      <news:title>Dasra Healthcare IPO रिव्यू: बिजनेस, 3 साल के नतीजे और जोखिम</news:title>
     </news:news>
   </url>
   <url>
