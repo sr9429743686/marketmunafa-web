@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/rbi-banking-updates-loan-rates-credit-cards-india-2026-12-13</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:15:43+05:30</news:publication_date>
+      <news:title>RBI Keeps Repo Rate Unchanged at 5.25%; Yes Bank Raises Terminal Forecast to 6.5%</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-13</loc>
     <news:news>
       <news:publication>
@@ -274,61 +285,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T19:52:34+05:30</news:publication_date>
       <news:title>Cupid Limited: పశ్చిమ బెంగాల్‌లో కొత్త హెల్త్‌కేర్ యూనిట్ కోసం భూ కేటాయింపు</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/vinyas-innovative-wins-rs-6-07-crore-pcba-order-from-larsen-an-025cc1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:13:21+05:30</news:publication_date>
-      <news:title>Vinyas Innovative Wins Rs 6.07 Crore PCBA Order From Larsen and Toubro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/vinyas-innovative-wins-rs-6-07-crore-pcba-order-from-larsen-an-025cc1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:13:21+05:30</news:publication_date>
-      <news:title>Vinyas Innovative ને Larsen and Toubro પાસેથી મળ્યો ₹6.07 કરોડનો ઓર્ડર</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/vinyas-innovative-wins-rs-6-07-crore-pcba-order-from-larsen-an-025cc1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:13:21+05:30</news:publication_date>
-      <news:title>Vinyas Innovative को Larsen and Toubro से मिला ₹6.07 करोड़ का पीसीबीए ऑर्डर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/vinyas-innovative-wins-rs-6-07-crore-pcba-order-from-larsen-an-025cc1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:13:21+05:30</news:publication_date>
-      <news:title>Vinyas Innovative: L&amp;T நிறுவனத்திடம் இருந்து ரூ.0.06 கோடிக்கு ஆர்டர் பெற்றது!</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/vinyas-innovative-wins-rs-6-07-crore-pcba-order-from-larsen-an-025cc1</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:13:21+05:30</news:publication_date>
-      <news:title>లార్సన్ అండ్ టూబ్రో నుంచి రూ. 6.07 కోట్ల ఆర్డర్ పొందిన విన్యాస్ ఇన్నోవేటివ్</news:title>
     </news:news>
   </url>
 </urlset>
