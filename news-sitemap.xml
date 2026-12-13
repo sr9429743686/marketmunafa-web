@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T16:28:19+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T16:28:35+05:30</news:publication_date>
       <news:title>Gold Rate Today India &amp; Crude Markets Weekend Update 13 Dec 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/gold-silver-rates-crude-usd-inr-macro-update-2026-12-13</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T16:28:35+05:30</news:publication_date>
+      <news:title>સપ્તાહના અંતે સોના, ચાંદી અને ક્રૂડ ઓઈલના વૈશ્વિક બજારમાં મોટો ઘટાડો</news:title>
     </news:news>
   </url>
   <url>
