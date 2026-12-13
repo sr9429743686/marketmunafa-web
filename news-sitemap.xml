@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T23:42:47+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T23:43:06+05:30</news:publication_date>
       <news:title>Lalbaba Engineering IPO Review 2026: Business, 3-Year Results &amp; Risks</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T23:42:47+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T23:43:06+05:30</news:publication_date>
       <news:title>લલબાબા ઇજિનિયરિંગ IPO રિવ્યૂ: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T23:42:47+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T23:43:06+05:30</news:publication_date>
       <news:title>लालबाबा इंजीनियरिंग आईपीओ रिव्यू: बिजनेस, कमाई और वित्तीय नतीजे</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T23:42:47+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T23:43:06+05:30</news:publication_date>
       <news:title>Lalbaba Engineering IPO விவரங்கள்: பிசினஸ், 3 வருட ரிசல்ட் மற்றும் முழுமையான ஆய்வு</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/lalbaba-engineering-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T23:43:06+05:30</news:publication_date>
+      <news:title>లాల్బాబా ఇంజనీరింగ్ ఐపీఓ రివ్యూ: బిజినెస్, 3 సంవత్సరాల ఆర్థిక ఫలితాలు మరియు నష్టభయం</news:title>
     </news:news>
   </url>
   <url>
