@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T22:26:31+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T22:26:46+05:30</news:publication_date>
       <news:title>Corporate Actions Tracker: Patanjali Foods Buyback Meeting and Bluechip Tex Window</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-13</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T22:26:46+05:30</news:publication_date>
+      <news:title>કોર્પોરેટ એક્શન: Patanjali Foods ની બાયબેક મીટિંગ 16 ડિસેમ્બરે, Bluechip Tex ની વિન્ડો લાઇવ</news:title>
     </news:news>
   </url>
   <url>
@@ -340,17 +351,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T22:17:52+05:30</news:publication_date>
       <news:title>NDR InvIT Trust IPO సమీక్ష 2026: తేదీలు, సైజు, ఆర్థిక ఫలితాలు మరియు విశ్లేషణ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-13</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:31:33+05:30</news:publication_date>
-      <news:title>Corporate Actions: Bosch Stock Split અને 10 બાયબેક અપડેટ્સ</news:title>
     </news:news>
   </url>
   <url>
