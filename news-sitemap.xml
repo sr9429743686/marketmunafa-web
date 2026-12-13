@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T11:43:32+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T13:31:33+05:30</news:publication_date>
       <news:title>Corporate Actions Update: Bosch Stock Split, Buybacks and Dividends</news:title>
     </news:news>
   </url>
@@ -19,8 +19,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T11:43:32+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T13:31:33+05:30</news:publication_date>
       <news:title>Corporate Actions: Bosch Stock Split અને 10 બાયબેક અપડેટ્સ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-13</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:31:33+05:30</news:publication_date>
+      <news:title>बोश लिमिटेड स्टॉक स्प्लिट और दैनिक बायबैक अपडेट</news:title>
     </news:news>
   </url>
   <url>
@@ -30,7 +41,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T11:43:32+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T13:31:33+05:30</news:publication_date>
       <news:title>டிவிடெண்ட் பங்குகள் மற்றும் பாஷ் பங்கு பிரிப்பு அறிவிப்புகள்: டிசம்பர் 13, 2026</news:title>
     </news:news>
   </url>
@@ -41,7 +52,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>te</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T11:43:32+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T13:31:33+05:30</news:publication_date>
       <news:title>స్టాక్ మార్కెట్ కార్పొరేట్ యాక్షన్స్: డివిడెండ్, స్టాక్ స్ప్లిట్ మరియు బైబ్యాక్ అప్‌డేట్స్</news:title>
     </news:news>
   </url>
@@ -318,61 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T14:13:21+05:30</news:publication_date>
       <news:title>లార్సన్ అండ్ టూబ్రో నుంచి రూ. 6.07 కోట్ల ఆర్డర్ పొందిన విన్యాస్ ఇన్నోవేటివ్</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/appl-containers-ipo-review-apply-or-avoid-132911</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:29:11+05:30</news:publication_date>
-      <news:title>APPL Containers IPO Review: PAT Drops 70%, Promoter Pay Jumps 10x – Apply or Avoid?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/appl-containers-ipo-review-apply-or-avoid-132911</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:29:11+05:30</news:publication_date>
-      <news:title>APPL Containers IPO Review: નફો 70% ઘટ્યો, પ્રમોટરનો પગાર 10 ગણો વધ્યો – Apply કે Avoid?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/appl-containers-ipo-review-apply-or-avoid-132911</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:29:11+05:30</news:publication_date>
-      <news:title>APPL Containers IPO Review: मुनाफा 70% घटा, प्रमोटर की सैलरी 10 गुना बढ़ी – Apply करें या Avoid?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/appl-containers-ipo-review-apply-or-avoid-132911</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:29:11+05:30</news:publication_date>
-      <news:title>APPL Containers IPO Review: லாபம் 70% சரிவு, பிரமோட்டர் சம்பளம் 10 மடங்கு உயர்வு – Apply செய்யலாமா வேண்டாமா?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/appl-containers-ipo-review-apply-or-avoid-132911</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:29:11+05:30</news:publication_date>
-      <news:title>APPL Containers IPO Review: లాభం 70% పడిపోయింది, ప్రమోటర్ జీతం 10 రెట్లు పెరిగింది – Apply చేయాలా వద్దా?</news:title>
     </news:news>
   </url>
 </urlset>
