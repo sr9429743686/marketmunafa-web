@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T23:23:48+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T23:24:11+05:30</news:publication_date>
       <news:title>NDR InvIT Trust IPO Review: Business Model, Financials &amp; Verdict</news:title>
     </news:news>
   </url>
@@ -19,8 +19,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T23:23:48+05:30</news:publication_date>
+      <news:publication_date>2026-12-13T23:24:11+05:30</news:publication_date>
       <news:title>NDR InvIT Trust IPO રિવ્યૂ: વેરહાઉસિંગ ધંધો, રિઝલ્ટ અને જોખમ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/ndr-invit-trust-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T23:24:11+05:30</news:publication_date>
+      <news:title>एनडीआर इनविट ट्रस्ट आईपीओ रिव्यू: बिजनेस, वित्तीय नतीजे और जोखिम</news:title>
     </news:news>
   </url>
   <url>
