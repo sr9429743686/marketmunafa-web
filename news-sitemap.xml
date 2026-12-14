@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T19:09:05+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T19:09:21+05:30</news:publication_date>
       <news:title>FII DII Data: DIIs Pump In Rs 1272 Cr As Foreign Funds Pull Out Rs 444 Cr</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T19:09:05+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T19:09:21+05:30</news:publication_date>
       <news:title>FII DII Data 14 Dec 2026: FII ની વેચવાલી સામે DII નો ટેકો અને મોટા બ્લક ડીલ</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T19:09:05+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T19:09:21+05:30</news:publication_date>
       <news:title>fii dii डेटा आज: एफआईआई बिकवाली और डीआईआई खरीदारी के ताजा आंकड़े</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/fii-dii-data-bulk-block-deals-nse-bse-2026-12-14</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T19:09:21+05:30</news:publication_date>
+      <news:title>FII DII தரவு: வெளிநாட்டு முதலீட்டாளர்கள் விற்பனை மற்றும் பிளாக் டீல் நிலவரம்</news:title>
     </news:news>
   </url>
   <url>
