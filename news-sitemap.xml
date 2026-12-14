@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T11:23:38+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T11:24:36+05:30</news:publication_date>
       <news:title>Integris Medtech IPO Review: 3-Year Financials, Strengths &amp; Risks</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T11:23:38+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T11:24:36+05:30</news:publication_date>
       <news:title>ઇન્ટિગ્રિસ મેડટેક IPO રિવ્યૂ: બિઝનેસ, 3 વર્ષના આંકડા અને જોખમો</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T11:23:38+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T11:24:36+05:30</news:publication_date>
       <news:title>Integris Medtech IPO रिव्यू: बिजनेस, 3 साल के नतीजे और जोखिम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/integris-medtech-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:24:36+05:30</news:publication_date>
+      <news:title>ఇంటిగ్రిస్ మెడ్‌టెక్ ఐపీఓ రివ్యూ: బిజినెస్, ఆదాయం మరియు కీలక లెక్కలు</news:title>
     </news:news>
   </url>
   <url>
