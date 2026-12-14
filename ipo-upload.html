@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
   <title>Market Munafa — IPO PDF અપલોડર</title>
   <style>
     :root {
@@ -27,10 +28,11 @@
       line-height: 1.5;
     }
     .wrap { max-width: 620px; margin: 0 auto; }
-    .header {
-      text-align: center;
-      padding: 14px 8px 18px;
+    .lock-wrap {
+      max-width: 400px;
+      margin: 12vh auto 0;
     }
+    .header { text-align: center; padding: 14px 8px 18px; }
     .badge {
       display: inline-block;
       background: rgba(239, 68, 68, 0.16);
@@ -40,7 +42,6 @@
       border-radius: 999px;
       font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.4px;
       margin-bottom: 8px;
     }
     h1 { font-size: 22px; font-weight: 800; color: #fff; }
@@ -79,8 +80,23 @@
       color: #fff;
       font-size: 14.5px;
       outline: none;
+      margin-bottom: 8px;
     }
     input:focus { border-color: var(--accent); }
+    .pw-row { position: relative; }
+    .pw-row input { padding-right: 62px; margin-bottom: 0; }
+    .pw-toggle {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
     .file-box {
       border: 1.5px dashed #3b4b68;
       background: #0f172a;
@@ -99,7 +115,7 @@
       font-weight: 600;
       word-break: break-all;
     }
-    .hint { font-size: 12px; color: var(--muted); margin-top: 5px; }
+    .hint { font-size: 12px; color: var(--muted); margin-top: 4px; }
     .btn {
       width: 100%;
       border: none;
@@ -108,7 +124,7 @@
       font-size: 15px;
       font-weight: 700;
       cursor: pointer;
-      margin-top: 14px;
+      margin-top: 12px;
       transition: opacity 0.2s;
     }
     .btn:disabled { opacity: 0.55; cursor: not-allowed; }
@@ -121,14 +137,7 @@
       padding: 9px 14px;
       font-size: 13.5px;
     }
-    .btn-sm {
-      width: auto;
-      margin: 0;
-      padding: 6px 11px;
-      font-size: 12.5px;
-      border-radius: 8px;
-    }
-    .row { display: flex; gap: 8px; align-items: center; }
+    .btn-sm { width: auto; margin: 0; padding: 6px 11px; font-size: 12.5px; border-radius: 8px; }
     .status {
       margin-top: 12px;
       padding: 11px 13px;
@@ -150,12 +159,7 @@
       justify-content: space-between;
       align-items: center;
     }
-    .pill {
-      font-size: 11.5px;
-      padding: 2px 9px;
-      border-radius: 999px;
-      font-weight: 700;
-    }
+    .pill { font-size: 11.5px; padding: 2px 9px; border-radius: 999px; font-weight: 700; }
     .pill-ok { background: rgba(16,185,129,0.2); color: #6ee7b7; }
     .pill-warn { background: rgba(245,158,11,0.2); color: #fcd34d; }
     .q-item {
@@ -181,14 +185,44 @@
       cursor: pointer;
       flex-shrink: 0;
     }
+    .top-bar {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 4px;
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="header">
+  <!-- Password Lock Screen -->
+  <div id="lockScreen" class="lock-wrap">
+    <div class="card">
+      <div class="header" style="padding:4px 0 12px;">
+        <div class="badge">ADMIN LOCK • MARKET MUNAFA</div>
+        <h1>IPO અપલોડર લૉગિન</h1>
+        <div class="sub">આગળ વધવા માટે પાસવર્ડ દાખલ કરો</div>
+      </div>
+
+      <label for="unlockInput">પાસવર્ડ</label>
+      <div class="pw-row">
+        <input id="unlockInput" type="password" placeholder="પાસવર્ડ લખો..." autocomplete="current-password" />
+        <button type="button" class="pw-toggle" onclick="toggleUnlockPw()">જુઓ</button>
+      </div>
+
+      <button class="btn btn-primary" onclick="verifyPassword()">અનલૉક કરો</button>
+      <div id="lockErr" class="status err"></div>
+    </div>
+  </div>
+
+  <!-- Main Protected App -->
+  <div id="appWrap" class="wrap" style="display:none;">
+    <div class="top-bar">
+      <button class="btn btn-sec btn-sm" onclick="lockApp()">લૉક કરો</button>
+    </div>
+
+    <div class="header" style="padding-top:4px;">
       <div class="badge">MARKET MUNAFA • IPO DESK</div>
       <h1>IPO PDF અપલોડર</h1>
-      <div class="sub">માત્ર IPO નું નામ અને PDF મૂકો — બોટ 5 ભાષામાં જાતે પોસ્ટ કરી દેશે</div>
+      <div class="sub">IPO નું નામ અને 3 વર્ષની PDF ફાઈલ અથવા લિંક મૂકો — બોટ 5 ભાષામાં જાતે પોસ્ટ કરી દેશે</div>
     </div>
 
     <!-- GitHub Settings -->
@@ -219,18 +253,20 @@
       <div class="card-title"><span>નવો IPO અપલોડ કરો</span></div>
 
       <label for="companyInput">IPO / કંપનીનું નામ *</label>
-      <input id="companyInput" type="text" placeholder="દા.ત. Boat Imagine Marketing Limited" />
+      <input id="companyInput" type="text" placeholder="દા.ત. PGTPL Limited" />
 
-      <label>DRHP / RHP / Annual Report PDF ફાઈલ (20 MB સુધી)</label>
+      <label>વિક્લપ A: PDF ફાઈલો અપલોડ કરો (એકસાથે 3 PDF પસંદ કરી શકો છો)</label>
       <label class="file-box" for="pdfFile">
-        <div style="font-size:14px;font-weight:700;color:#e2e8f0;">PDF ફાઈલ પસંદ કરવા અહીં ટચ કરો</div>
-        <div class="hint">એક અથવા વધુ PDF ફાઈલ પસંદ કરી શકો છો</div>
+        <div style="font-size:14px;font-weight:700;color:#e2e8f0;">3 વર્ષની PDF ફાઈલો પસંદ કરવા અહીં ટચ કરો</div>
+        <div class="hint">મહત્તમ 3 PDF ફાઈલ (દરેક 24 MB સુધી)</div>
         <div id="fileList" class="file-name"></div>
         <input id="pdfFile" type="file" accept="application/pdf,.pdf" multiple />
       </label>
 
-      <label for="pdfUrlInput">અથવા ડાયરેક્ટ PDF લિંક (20 MB થી મોટી PDF હોય તો)</label>
-      <input id="pdfUrlInput" type="url" placeholder="https://.../rhp.pdf (વૈકલ્પિક)" />
+      <label>વિક્લપ B: ત્રણ વર્ષની અલગ-અલગ PDF લિંક (URL) પેસ્ટ કરો</label>
+      <input id="pdfUrl1" type="url" placeholder="PDF લિંક 1 (દા.ત. FY 2025-26 / RHP / Annual Report)" />
+      <input id="pdfUrl2" type="url" placeholder="PDF લિંક 2 (દા.ત. FY 2024-25 Annual Return / Report)" />
+      <input id="pdfUrl3" type="url" placeholder="PDF લિંક 3 (દા.ત. FY 2023-24 Annual Return / Report)" />
 
       <button id="uploadBtn" class="btn btn-primary" onclick="uploadIpo()">અપલોડ કરો અને બોટ ચલાવો</button>
       <div id="statusBox" class="status"></div>
@@ -247,10 +283,90 @@
   </div>
 
   <script>
+    const PASS_SHA256 = "2884bbca89afab8973bd02dfb88d531206fefb555348110f526ef56065d34e99";
+    const PASS_FALLBACK = "2f31bc7ae7b9af4f";
+    const SS_AUTH = "mm_ipo_unlocked_v1";
+
     const LS_REPO = "mm_ipo_repo";
     const LS_BRANCH = "mm_ipo_branch";
     const LS_TOKEN = "mm_ipo_token";
     const QUEUE_PATH = "ipo_queue.json";
+
+    function fallbackHash(str) {
+      let h1 = 0x811c9dc5 >>> 0;
+      let h2 = 0x01000193 >>> 0;
+      for (let i = 0; i < str.length; i++) {
+        const c = str.charCodeAt(i);
+        h1 = Math.imul((h1 ^ c) >>> 0, 0x01000193) >>> 0;
+        h2 = Math.imul((h2 ^ (c + 31)) >>> 0, 0x27d4eb2d) >>> 0;
+      }
+      return h1.toString(16).padStart(8, "0") + h2.toString(16).padStart(8, "0");
+    }
+
+    async function sha256Hex(str) {
+      const data = new TextEncoder().encode(str);
+      const buf = await crypto.subtle.digest("SHA-256", data);
+      return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+    }
+
+    function toggleUnlockPw() {
+      const inp = document.getElementById("unlockInput");
+      const btn = document.querySelector(".pw-toggle");
+      if (inp.type === "password") {
+        inp.type = "text";
+        btn.textContent = "છુપાવો";
+      } else {
+        inp.type = "password";
+        btn.textContent = "જુઓ";
+      }
+    }
+
+    async function verifyPassword() {
+      const val = document.getElementById("unlockInput").value;
+      const errBox = document.getElementById("lockErr");
+      errBox.style.display = "none";
+      if (!val) {
+        errBox.textContent = "કૃપા કરીને પાસવર્ડ લખો.";
+        errBox.style.display = "block";
+        return;
+      }
+      let ok = false;
+      try {
+        if (window.crypto && window.crypto.subtle) {
+          ok = (await sha256Hex(val)) === PASS_SHA256;
+        } else {
+          ok = fallbackHash("MM#2026:" + val) === PASS_FALLBACK;
+        }
+      } catch (_) {
+        ok = fallbackHash("MM#2026:" + val) === PASS_FALLBACK;
+      }
+
+      if (ok) {
+        sessionStorage.setItem(SS_AUTH, "1");
+        document.getElementById("unlockInput").value = "";
+        showMainApp();
+      } else {
+        errBox.textContent = "ખોટો પાસવર્ડ છે. ફરીથી પ્રયાસ કરો.";
+        errBox.style.display = "block";
+      }
+    }
+
+    function lockApp() {
+      sessionStorage.removeItem(SS_AUTH);
+      document.getElementById("appWrap").style.display = "none";
+      document.getElementById("lockScreen").style.display = "block";
+      document.getElementById("unlockInput").focus();
+    }
+
+    function showMainApp() {
+      document.getElementById("lockScreen").style.display = "none";
+      document.getElementById("appWrap").style.display = "block";
+      initApp();
+    }
+
+    document.getElementById("unlockInput").addEventListener("keydown", (e) => {
+      if (e.key === "Enter") verifyPassword();
+    });
 
     function b64EncodeUnicode(str) {
       const bytes = new TextEncoder().encode(str);
@@ -333,7 +449,7 @@
     async function ghFetch(path, opts = {}) {
       const { repo, token } = getCfg();
       if (!repo || !token) throw new Error("પહેલા GitHub સેટિંગ્સમાં Token સેવ કરો.");
-      const res = await fetch(`https://api.github.com/repos/${repo}/${path}`, {
+      return await fetch(`https://api.github.com/repos/${repo}/${path}`, {
         ...opts,
         headers: {
           "Accept": "application/vnd.github+json",
@@ -342,7 +458,6 @@
           ...(opts.headers || {}),
         },
       });
-      return res;
     }
 
     async function getFileIfExists(filePath) {
@@ -369,7 +484,7 @@
     }
 
     document.getElementById("pdfFile").addEventListener("change", (e) => {
-      const files = Array.from(e.target.files || []);
+      const files = Array.from(e.target.files || []).slice(0, 3);
       document.getElementById("fileList").textContent = files.length
         ? files.map(f => `${f.name} (${(f.size / (1024 * 1024)).toFixed(2)} MB)`).join(" • ")
         : "";
@@ -378,11 +493,15 @@
     async function uploadIpo() {
       const btn = document.getElementById("uploadBtn");
       const company = document.getElementById("companyInput").value.trim();
-      const files = Array.from(document.getElementById("pdfFile").files || []);
-      const pdfUrl = document.getElementById("pdfUrlInput").value.trim();
+      const files = Array.from(document.getElementById("pdfFile").files || []).slice(0, 3);
+      const pdfUrls = [
+        document.getElementById("pdfUrl1").value.trim(),
+        document.getElementById("pdfUrl2").value.trim(),
+        document.getElementById("pdfUrl3").value.trim(),
+      ].filter(u => u.startsWith("http"));
 
       if (!company) return setStatus("err", "કૃપા કરીને IPO / કંપનીનું નામ લખો.");
-      if (!files.length && !pdfUrl) return setStatus("err", "ઓછામાં ઓછી 1 PDF ફાઈલ અથવા ડાયરેક્ટ PDF લિંક આપો.");
+      if (!files.length && !pdfUrls.length) return setStatus("err", "ઓછામાં ઓછી 1 PDF ફાઈલ અથવા 1 PDF લિંક આપો.");
 
       for (const f of files) {
         if (f.size > 24 * 1024 * 1024) {
@@ -418,7 +537,7 @@
           company,
           slug,
           pdf_paths: uploadedPaths,
-          pdf_urls: pdfUrl ? [pdfUrl] : [],
+          pdf_urls: pdfUrls,
           status: "pending",
           added_at: new Date().toISOString(),
         };
@@ -432,9 +551,11 @@
         document.getElementById("companyInput").value = "";
         document.getElementById("pdfFile").value = "";
         document.getElementById("fileList").textContent = "";
-        document.getElementById("pdfUrlInput").value = "";
+        document.getElementById("pdfUrl1").value = "";
+        document.getElementById("pdfUrl2").value = "";
+        document.getElementById("pdfUrl3").value = "";
 
-        setStatus("ok", `સફળતાપૂર્વક અપલોડ થઈ ગયું!\nIPO: ${company}\nહવે GitHub Actions બોટ જાતે ચાલુ થઈને PDF વાંચી 5 ભાષામાં પોસ્ટ કરી દેશે.`);
+        setStatus("ok", `સફળતાપૂર્વક અપલોડ થઈ ગયું!\nIPO: ${company}\nકુલ PDF: ${uploadedPaths.length + pdfUrls.length} • બોટ જાતે ચાલુ થઈને 5 ભાષામાં પોસ્ટ કરી દેશે.`);
         loadQueue();
       } catch (err) {
         setStatus("err", "એરર: " + (err.message || err));
@@ -505,7 +626,10 @@
       return String(s || "").replace(/[^a-zA-Z0-9_-]/g, "");
     }
 
-    (function init() {
+    let appInited = false;
+    function initApp() {
+      if (appInited) return;
+      appInited = true;
       const r = localStorage.getItem(LS_REPO);
       const b = localStorage.getItem(LS_BRANCH);
       const t = localStorage.getItem(LS_TOKEN);
@@ -514,7 +638,11 @@
       if (t) document.getElementById("tokenInput").value = t;
       updateCfgBadge();
       if (r && t) loadQueue();
-    })();
+    }
+
+    if (sessionStorage.getItem(SS_AUTH) === "1") {
+      showMainApp();
+    }
   </script>
 </body>
 </html>
