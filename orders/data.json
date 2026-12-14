@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_998745ccbe",
+    "company_name": "Powerica Limited",
+    "order_value_cr": 0.0,
+    "order_value_display": "Undisclosed",
+    "client_name": "Gujarat Urja Vikas Nigam Limited (GUVNL)",
+    "execution_timeline": "24 Months",
+    "order_nature": "Domestic",
+    "scope_summary": "Powerica has secured a 50 MW wind power project contract from Gujarat Urja Vikas Nigam Limited to supply electricity over a 25-year period.",
+    "cap_category": "Mid Cap",
+    "market_cap_cr": 5570.0,
+    "cmp": 440.0,
+    "debt_to_equity": 0.02,
+    "is_debt_free": true,
+    "date": "14 Dec 2026",
+    "iso_date": "2026-12-14T18:47:15+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/powerica-wins-50-mw-wind-project-order-from-guvnl-in-gujarat-998745",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a560442e-25e2-4eae-a9e6-9354766aaba2.pdf",
+    "verified": false
+  },
+  {
     "id": "ord_08804a4b2d",
     "company_name": "Dynacons Systems & Solutions Limited",
     "order_value_cr": 122.07,
