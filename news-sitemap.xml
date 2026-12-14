@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T01:34:09+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T01:34:26+05:30</news:publication_date>
       <news:title>Nifty 50 at 25,931 &amp; Bank Nifty Pivots: 15 Dec 2026 Intraday Desk Brief</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T01:34:09+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T01:34:26+05:30</news:publication_date>
       <news:title>શેરબજાર 15 ડિસેમ્બર 2026: નિફ્ટી અને બેંક નિફ્ટી લેવલ અને પ્રી-ઓપન બાઇંગ</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T01:34:09+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T01:34:26+05:30</news:publication_date>
       <news:title>Nifty 50 और Bank Nifty लेवल्स: 15 दिसंबर 2026 मार्केट ब्रेथ और सेगमेंट पल्स रिपोर्ट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-15</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T01:34:26+05:30</news:publication_date>
+      <news:title>பங்குச்சந்தை நிலை நிலவரம் 15 Dec 2026: நிஃப்டி மற்றும் பேங்க் நிஃப்டி முழுக் கண்ணோட்டம்</news:title>
     </news:news>
   </url>
   <url>
