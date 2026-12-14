@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T08:56:42+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T08:56:59+05:30</news:publication_date>
       <news:title>Ujin Pharma IPO Review: Business Model, Financials &amp; Key Risks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/ujin-pharma-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:56:59+05:30</news:publication_date>
+      <news:title>Ujin Pharma IPO રિવ્યૂ: કેમિકલ ઇમ્પોર્ટ અને ડિસ્ટ્રિબ્યુશનનો ધંધો</news:title>
     </news:news>
   </url>
   <url>
@@ -527,17 +538,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T23:29:28+05:30</news:publication_date>
       <news:title>APPL Containers IPO రివ్యూ: బిజినెస్, 3 సంవత్సరాల ఫలితాలు మరియు ముఖ్యమైన వివరాలు</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/ujin-pharma-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T23:27:58+05:30</news:publication_date>
-      <news:title>Ujin Pharma IPO રિવ્યૂ: ધંધો, પ્રોડક્ટ્સ અને ફાઇનાન્શિયલ ડિટેલ્સ</news:title>
     </news:news>
   </url>
   <url>
