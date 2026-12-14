@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T18:47:37+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T18:47:54+05:30</news:publication_date>
       <news:title>Powerica Wins 50 MW Wind Project Order from GUVNL in Gujarat</news:title>
     </news:news>
   </url>
@@ -19,8 +19,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T18:47:37+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T18:47:54+05:30</news:publication_date>
       <news:title>Powerica ને ગુજરાતમાં GUVNL તરફથી મળ્યો 50 MW વિન્ડ પાવર પ્રોજેક્ટનો ઓર્ડર</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/powerica-wins-50-mw-wind-project-order-from-guvnl-in-gujarat-998745</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:47:54+05:30</news:publication_date>
+      <news:title>Powerica को गुजरात में 50 MW विंड पावर प्रोजेक्ट का मिला ऑर्डर, GUVNL से हुआ करार</news:title>
     </news:news>
   </url>
   <url>
