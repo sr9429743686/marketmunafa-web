@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T10:12:12+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T10:12:40+05:30</news:publication_date>
       <news:title>Veritas Finance IPO Review 2026: Business, Financial Results &amp; Risks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/veritas-finance-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T10:12:40+05:30</news:publication_date>
+      <news:title>વેરિતાસ ફાઇનાન્સ IPO રિવ્યૂ: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ</news:title>
     </news:news>
   </url>
   <url>
