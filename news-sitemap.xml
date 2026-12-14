@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T09:25:31+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T09:26:13+05:30</news:publication_date>
       <news:title>Nifty 50 and Bank Nifty Pivot Zones: 14 Dec 2026 Intraday Desk Briefing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-14</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:26:13+05:30</news:publication_date>
+      <news:title>Nifty 50 અને Bank Nifty પિવોટ ઝોન: 14 ડિસેમ્બર 2026 બજારનું લાઈવ વિશ્લેષણ</news:title>
     </news:news>
   </url>
   <url>
