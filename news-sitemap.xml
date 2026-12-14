@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T15:45:13+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T15:45:32+05:30</news:publication_date>
       <news:title>RITES Secures Rs 27.54 Cr Western Railway Deal</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T15:45:13+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T15:45:32+05:30</news:publication_date>
       <news:title>RITES ને Western Railway તરફથી મળ્યો ₹27.54 કરોડનો ઇન્સ્પેક્શન ઓર્ડર</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T15:45:13+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T15:45:32+05:30</news:publication_date>
       <news:title>RITES को Western Railway से मिला ₹27.54 करोड़ का घरेलू ऑर्डर</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T15:45:13+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T15:45:32+05:30</news:publication_date>
       <news:title>RITES நிறுவனம்: வெஸ்டர்ன் ரயில்வேயிடம் இருந்து ரூ.27.54 கோடி ஆய்வு ஆர்டர்!</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/rites-secures-rs-27-54-cr-western-railway-deal-5d51b8</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:45:32+05:30</news:publication_date>
+      <news:title>RITES: వెస్ట్రన్ రైల్వే నుంచి రూ. 27.54 కోట్ల ఆర్డర్ దక్కించుకున్న రైట్స్</news:title>
     </news:news>
   </url>
   <url>
