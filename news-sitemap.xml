@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T21:51:50+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T21:52:08+05:30</news:publication_date>
       <news:title>Asian Energy Bags Rs 80 Crore Onshore KG Basin Deal From LNG Bharat</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T21:51:50+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T21:52:08+05:30</news:publication_date>
       <news:title>Asian Energy ને મળી ₹ 80 કરોડની મોટી ઓનશોર KG Basin ડીલ</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T21:51:50+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T21:52:08+05:30</news:publication_date>
       <news:title>Asian Energy को LNG Bharat से मिला KG Basin का ₹80 करोड़ का ऑनशोर ऑर्डर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/asian-energy-bags-rs-80-crore-onshore-kg-basin-deal-from-lng-b-afc87c</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T21:52:08+05:30</news:publication_date>
+      <news:title>Asian Energy: கேஜி படுகை கள சேவைக்காக ரூ. 80 கோடி ஒப்பந்தம்</news:title>
     </news:news>
   </url>
   <url>
