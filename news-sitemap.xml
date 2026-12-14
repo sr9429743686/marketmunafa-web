@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T18:50:11+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T18:50:31+05:30</news:publication_date>
       <news:title>DCX Systems Bags ₹61.50 Crore Export and Domestic Orders for Kits and Cables</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T18:50:11+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T18:50:31+05:30</news:publication_date>
       <news:title>DCX Systems ને ₹61.50 કરોડના ઇલેક્ટ્રોનિક કિટ્સ અને કેબલ ઓર્ડર મળ્યા</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T18:50:11+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T18:50:31+05:30</news:publication_date>
       <news:title>DCX Systems को मिले ₹61.50 करोड़ के नए निर्यात और घरेलू ऑर्डर</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T18:50:11+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T18:50:31+05:30</news:publication_date>
       <news:title>DCX Systems: ரூ.61.50 கோடி உள்நாட்டு மற்றும் ஏற்றுமதி ஆர்டர்களைப் பெற்ற DCX Systems</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/dcx-systems-bags-61-50-crore-export-and-domestic-orders-for-ki-1cbe77</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:50:31+05:30</news:publication_date>
+      <news:title>DCX Systems: రూ. 61.50 కోట్ల దేశీయ, ఎగుమతి ఆర్డర్లు సాధించిన DCX Systems</news:title>
     </news:news>
   </url>
   <url>
