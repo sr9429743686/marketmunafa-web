@@ -1,7 +1,51 @@
 {
   "active_quarter": "Q2 FY27",
-  "updated_at": "14 Dec 2026, 06:46 AM IST",
+  "updated_at": "15 Dec 2026, 01:25 AM IST",
   "results": [
+    {
+      "company": "Veritas Finance Ltd",
+      "screener_slug": "/company/id/1286332/consolidated/",
+      "basis": "Consolidated",
+      "cmp": null,
+      "market_cap": 5508.0,
+      "roe": null,
+      "roce": null,
+      "debt_to_equity": null,
+      "fundamental_score": 0.0,
+      "is_debt_free": false,
+      "curr_q_label": "Sep 2026\n            \n            (S)",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026\n            \n            (S)",
+      "prev_yoy_label": "Prev Yr",
+      "rev_curr": 567.0,
+      "rev_qoq_prev": 527.0,
+      "rev_yoy_prev": null,
+      "gp_curr": 160.0,
+      "gp_qoq_prev": 133.0,
+      "gp_yoy_prev": null,
+      "np_curr": 114.0,
+      "np_qoq_prev": 95.0,
+      "np_yoy_prev": null,
+      "quarterly_history": [
+        {
+          "q": "Jun 26\n            \n            (S)",
+          "net_profit": 95.0
+        },
+        {
+          "q": "Sep 26\n            \n            (S)",
+          "net_profit": 114.0
+        }
+      ],
+      "rev_qoq": 7.6,
+      "rev_yoy": null,
+      "gp_qoq": 20.3,
+      "gp_yoy": null,
+      "net_profit_qoq": 20.0,
+      "net_profit_yoy": null,
+      "post_url": "https://marketmunafa.com/posts/2026/12/veritas-finance-ipo-review",
+      "date": "2026-12-14",
+      "date_display": "14 Dec 2026"
+    },
     {
       "company": "ESDS Software Solution Ltd",
       "screener_slug": "/company/esds/consolidated/",
