@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_1d10103976",
+    "company_name": "Black Box Limited",
+    "order_value_cr": 5000.0,
+    "order_value_display": "₹5,000.00 Cr",
+    "client_name": "Leading Global Hyperscaler",
+    "execution_timeline": "24 to 36 Months",
+    "order_nature": "International",
+    "scope_summary": "Black Box secured a record Rs 5,000 crore contract from a global hyperscaler for US data centre infrastructure, equal to roughly 24.4% of its market cap.",
+    "cap_category": "Large Cap",
+    "market_cap_cr": 20459.0,
+    "cmp": 1152.0,
+    "debt_to_equity": 1.12,
+    "is_debt_free": false,
+    "date": "14 Dec 2026",
+    "iso_date": "2026-12-14T09:22:49+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/black-box-bags-rs-5-000-crore-data-centre-order-from-global-hy-1d1010",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/BBOX_14122026025559_PR_Disclosure.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_2011f33950",
     "company_name": "Paras Healthcare Limited",
     "order_value_cr": 0.0,
