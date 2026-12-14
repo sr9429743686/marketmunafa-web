@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T05:41:27+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T05:41:44+05:30</news:publication_date>
       <news:title>Social Worth Technologies IPO Review 2026: Fibe Business, 3-Year Results &amp; Verdict</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/social-worth-technologies-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T05:41:44+05:30</news:publication_date>
+      <news:title>Social Worth Technologies IPO રિવ્યૂ: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ</news:title>
     </news:news>
   </url>
   <url>
@@ -208,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T04:29:48+05:30</news:publication_date>
       <news:title>Oravel Stays IPO రివ్యూ: బిజినెస్, 3 సంవత్సరాల ఆర్థిక ఫలితాలు మరియు ముఖ్యమైన వివరాలు</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/social-worth-technologies-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T04:27:56+05:30</news:publication_date>
-      <news:title>Social Worth Technologies IPO રિવ્યૂ: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ</news:title>
     </news:news>
   </url>
   <url>
