@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Market Munafa — IPO PDF અપલોડર</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --card2: #1e293b;
+      --border: #263248;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #ef4444;
+      --accent-h: #dc2626;
+      --green: #10b981;
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Gujarati", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 16px 12px 48px;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 620px; margin: 0 auto; }
+    .header {
+      text-align: center;
+      padding: 14px 8px 18px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(239, 68, 68, 0.16);
+      color: #fca5a5;
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-bottom: 8px;
+    }
+    h1 { font-size: 22px; font-weight: 800; color: #fff; }
+    .sub { font-size: 13.5px; color: var(--muted); margin-top: 4px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+    .card-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: #cbd5e1;
+      margin: 12px 0 6px;
+    }
+    input[type="text"],
+    input[type="password"],
+    input[type="url"] {
+      width: 100%;
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 13px;
+      color: #fff;
+      font-size: 14.5px;
+      outline: none;
+    }
+    input:focus { border-color: var(--accent); }
+    .file-box {
+      border: 1.5px dashed #3b4b68;
+      background: #0f172a;
+      border-radius: 12px;
+      padding: 18px 14px;
+      text-align: center;
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+    .file-box:hover { border-color: var(--accent); }
+    .file-box input { display: none; }
+    .file-name {
+      font-size: 13px;
+      color: var(--green);
+      margin-top: 6px;
+      font-weight: 600;
+      word-break: break-all;
+    }
+    .hint { font-size: 12px; color: var(--muted); margin-top: 5px; }
+    .btn {
+      width: 100%;
+      border: none;
+      border-radius: 10px;
+      padding: 13px 16px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 14px;
+      transition: opacity 0.2s;
+    }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover:not(:disabled) { background: var(--accent-h); }
+    .btn-sec {
+      background: var(--card2);
+      color: #e2e8f0;
+      border: 1px solid var(--border);
+      padding: 9px 14px;
+      font-size: 13.5px;
+    }
+    .btn-sm {
+      width: auto;
+      margin: 0;
+      padding: 6px 11px;
+      font-size: 12.5px;
+      border-radius: 8px;
+    }
+    .row { display: flex; gap: 8px; align-items: center; }
+    .status {
+      margin-top: 12px;
+      padding: 11px 13px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      display: none;
+      white-space: pre-line;
+    }
+    .status.ok { display: block; background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(16, 185, 129, 0.4); color: #6ee7b7; }
+    .status.err { display: block; background: rgba(239, 68, 68, 0.14); border: 1px solid rgba(239, 68, 68, 0.4); color: #fca5a5; }
+    .status.info { display: block; background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.4); color: #fcd34d; }
+    details summary {
+      cursor: pointer;
+      list-style: none;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .pill {
+      font-size: 11.5px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+    .pill-ok { background: rgba(16,185,129,0.2); color: #6ee7b7; }
+    .pill-warn { background: rgba(245,158,11,0.2); color: #fcd34d; }
+    .q-item {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 12px;
+      margin-top: 9px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .q-name { font-size: 14px; font-weight: 700; color: #fff; }
+    .q-meta { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .del-btn {
+      background: transparent;
+      border: 1px solid #475569;
+      color: #fca5a5;
+      border-radius: 7px;
+      padding: 5px 9px;
+      font-size: 12px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <div class="badge">MARKET MUNAFA • IPO DESK</div>
+      <h1>IPO PDF અપલોડર</h1>
+      <div class="sub">માત્ર IPO નું નામ અને PDF મૂકો — બોટ 5 ભાષામાં જાતે પોસ્ટ કરી દેશે</div>
+    </div>
+
+    <!-- GitHub Settings -->
+    <div class="card">
+      <details id="cfgDetails">
+        <summary>
+          <span>GitHub સેટિંગ્સ</span>
+          <span id="cfgBadge" class="pill pill-warn">સેટ નથી</span>
+        </summary>
+        <div style="margin-top:10px;">
+          <label for="repoInput">બોટ રિપોઝિટરી (owner/repo)</label>
+          <input id="repoInput" type="text" value="sr9429743686/SUPER_DADDY" />
+
+          <label for="branchInput">બ્રાંચ (Branch)</label>
+          <input id="branchInput" type="text" value="main" />
+
+          <label for="tokenInput">GitHub Token (repo + workflow પરમિશન)</label>
+          <input id="tokenInput" type="password" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx" />
+          <div class="hint">આ Token માત્ર તમારા ફોનના બ્રાઉઝરમાં જ સેવ રહેશે.</div>
+
+          <button class="btn btn-sec" onclick="saveSettings()">સેટિંગ્સ સેવ કરો</button>
+        </div>
+      </details>
+    </div>
+
+    <!-- Simple IPO Upload Form -->
+    <div class="card">
+      <div class="card-title"><span>નવો IPO અપલોડ કરો</span></div>
+
+      <label for="companyInput">IPO / કંપનીનું નામ *</label>
+      <input id="companyInput" type="text" placeholder="દા.ત. Boat Imagine Marketing Limited" />
+
+      <label>DRHP / RHP / Annual Report PDF ફાઈલ (20 MB સુધી)</label>
+      <label class="file-box" for="pdfFile">
+        <div style="font-size:14px;font-weight:700;color:#e2e8f0;">PDF ફાઈલ પસંદ કરવા અહીં ટચ કરો</div>
+        <div class="hint">એક અથવા વધુ PDF ફાઈલ પસંદ કરી શકો છો</div>
+        <div id="fileList" class="file-name"></div>
+        <input id="pdfFile" type="file" accept="application/pdf,.pdf" multiple />
+      </label>
+
+      <label for="pdfUrlInput">અથવા ડાયરેક્ટ PDF લિંક (20 MB થી મોટી PDF હોય તો)</label>
+      <input id="pdfUrlInput" type="url" placeholder="https://.../rhp.pdf (વૈકલ્પિક)" />
+
+      <button id="uploadBtn" class="btn btn-primary" onclick="uploadIpo()">અપલોડ કરો અને બોટ ચલાવો</button>
+      <div id="statusBox" class="status"></div>
+    </div>
+
+    <!-- Live Queue -->
+    <div class="card">
+      <div class="card-title">
+        <span>અપલોડ કરેલા IPO ની યાદી (Queue)</span>
+        <button class="btn btn-sec btn-sm" onclick="loadQueue()">રિફ્રેશ</button>
+      </div>
+      <div id="queueBox" class="hint">સેટિંગ્સ સેવ કરીને રિફ્રેશ દબાવો.</div>
+    </div>
+  </div>
+
+  <script>
+    const LS_REPO = "mm_ipo_repo";
+    const LS_BRANCH = "mm_ipo_branch";
+    const LS_TOKEN = "mm_ipo_token";
+    const QUEUE_PATH = "ipo_queue.json";
+
+    function b64EncodeUnicode(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = "";
+      for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      return btoa(bin);
+    }
+
+    function b64DecodeUnicode(b64) {
+      const bin = atob(b64.replace(/\n/g, ""));
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder().decode(bytes);
+    }
+
+    function fileToBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => {
+          const res = String(reader.result || "");
+          resolve(res.includes(",") ? res.split(",")[1] : res);
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function makeSlug(name) {
+      return String(name || "")
+        .toLowerCase()
+        .replace(/\b(limited|ltd|private|pvt|india)\b/g, " ")
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "")
+        .slice(0, 46) || ("ipo-" + Date.now());
+    }
+
+    function setStatus(type, msg) {
+      const box = document.getElementById("statusBox");
+      box.className = "status " + type;
+      box.textContent = msg;
+    }
+
+    function getCfg() {
+      return {
+        repo: (localStorage.getItem(LS_REPO) || document.getElementById("repoInput").value).trim(),
+        branch: (localStorage.getItem(LS_BRANCH) || document.getElementById("branchInput").value || "main").trim(),
+        token: (localStorage.getItem(LS_TOKEN) || document.getElementById("tokenInput").value).trim(),
+      };
+    }
+
+    function saveSettings() {
+      const repo = document.getElementById("repoInput").value.trim();
+      const branch = document.getElementById("branchInput").value.trim() || "main";
+      const token = document.getElementById("tokenInput").value.trim();
+      if (!repo || !token) {
+        alert("કૃપા કરીને Repository અને GitHub Token બંને નાખો.");
+        return;
+      }
+      localStorage.setItem(LS_REPO, repo);
+      localStorage.setItem(LS_BRANCH, branch);
+      localStorage.setItem(LS_TOKEN, token);
+      updateCfgBadge();
+      document.getElementById("cfgDetails").open = false;
+      loadQueue();
+    }
+
+    function updateCfgBadge() {
+      const cfg = getCfg();
+      const b = document.getElementById("cfgBadge");
+      if (cfg.repo && cfg.token) {
+        b.className = "pill pill-ok";
+        b.textContent = "સેવ છે";
+      } else {
+        b.className = "pill pill-warn";
+        b.textContent = "સેટ નથી";
+        document.getElementById("cfgDetails").open = true;
+      }
+    }
+
+    async function ghFetch(path, opts = {}) {
+      const { repo, token } = getCfg();
+      if (!repo || !token) throw new Error("પહેલા GitHub સેટિંગ્સમાં Token સેવ કરો.");
+      const res = await fetch(`https://api.github.com/repos/${repo}/${path}`, {
+        ...opts,
+        headers: {
+          "Accept": "application/vnd.github+json",
+          "Authorization": "Bearer " + token,
+          "Content-Type": "application/json",
+          ...(opts.headers || {}),
+        },
+      });
+      return res;
+    }
+
+    async function getFileIfExists(filePath) {
+      const { branch } = getCfg();
+      const res = await ghFetch(`contents/${filePath}?ref=${encodeURIComponent(branch)}`);
+      if (res.status === 404) return null;
+      if (!res.ok) throw new Error("GitHub રીડ એરર (" + res.status + ")");
+      return await res.json();
+    }
+
+    async function putFileBase64(filePath, contentB64, message, existingSha = null) {
+      const { branch } = getCfg();
+      const body = { message, content: contentB64, branch };
+      if (existingSha) body.sha = existingSha;
+      const res = await ghFetch(`contents/${filePath}`, {
+        method: "PUT",
+        body: JSON.stringify(body),
+      });
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        throw new Error(err.message || ("GitHub અપલોડ એરર (" + res.status + ")"));
+      }
+      return await res.json();
+    }
+
+    document.getElementById("pdfFile").addEventListener("change", (e) => {
+      const files = Array.from(e.target.files || []);
+      document.getElementById("fileList").textContent = files.length
+        ? files.map(f => `${f.name} (${(f.size / (1024 * 1024)).toFixed(2)} MB)`).join(" • ")
+        : "";
+    });
+
+    async function uploadIpo() {
+      const btn = document.getElementById("uploadBtn");
+      const company = document.getElementById("companyInput").value.trim();
+      const files = Array.from(document.getElementById("pdfFile").files || []);
+      const pdfUrl = document.getElementById("pdfUrlInput").value.trim();
+
+      if (!company) return setStatus("err", "કૃપા કરીને IPO / કંપનીનું નામ લખો.");
+      if (!files.length && !pdfUrl) return setStatus("err", "ઓછામાં ઓછી 1 PDF ફાઈલ અથવા ડાયરેક્ટ PDF લિંક આપો.");
+
+      for (const f of files) {
+        if (f.size > 24 * 1024 * 1024) {
+          return setStatus("err", `ફાઈલ '${f.name}' 24 MB થી મોટી છે. મોટી PDF માટે નીચે ડાયરેક્ટ PDF લિંક મૂકો.`);
+        }
+      }
+
+      btn.disabled = true;
+      try {
+        const slug = makeSlug(company);
+        const uploadedPaths = [];
+
+        for (let i = 0; i < files.length; i++) {
+          const f = files[i];
+          setStatus("info", `PDF અપલોડ થઈ રહી છે (${i + 1}/${files.length}): ${f.name}...`);
+          const safeName = f.name.replace(/[^a-zA-Z0-9._-]+/g, "_");
+          const repoPath = `ipo_pdfs/${slug}/${safeName}`;
+          const existing = await getFileIfExists(repoPath);
+          const b64 = await fileToBase64(f);
+          await putFileBase64(repoPath, b64, `chore: upload IPO PDF for ${company} [skip ci]`, existing ? existing.sha : null);
+          uploadedPaths.push(repoPath);
+        }
+
+        setStatus("info", "ipo_queue.json અપડેટ થઈ રહ્યું છે અને બોટ શરૂ થઈ રહ્યો છે...");
+        const qFile = await getFileIfExists(QUEUE_PATH);
+        let qArr = [];
+        if (qFile && qFile.content) {
+          try { qArr = JSON.parse(b64DecodeUnicode(qFile.content)); } catch (_) { qArr = []; }
+          if (!Array.isArray(qArr)) qArr = [];
+        }
+
+        const newEntry = {
+          company,
+          slug,
+          pdf_paths: uploadedPaths,
+          pdf_urls: pdfUrl ? [pdfUrl] : [],
+          status: "pending",
+          added_at: new Date().toISOString(),
+        };
+
+        qArr = qArr.filter(x => x && x.slug !== slug);
+        qArr.unshift(newEntry);
+
+        const qB64 = b64EncodeUnicode(JSON.stringify(qArr, null, 2));
+        await putFileBase64(QUEUE_PATH, qB64, `feat: queue IPO PDF review for ${company}`, qFile ? qFile.sha : null);
+
+        document.getElementById("companyInput").value = "";
+        document.getElementById("pdfFile").value = "";
+        document.getElementById("fileList").textContent = "";
+        document.getElementById("pdfUrlInput").value = "";
+
+        setStatus("ok", `સફળતાપૂર્વક અપલોડ થઈ ગયું!\nIPO: ${company}\nહવે GitHub Actions બોટ જાતે ચાલુ થઈને PDF વાંચી 5 ભાષામાં પોસ્ટ કરી દેશે.`);
+        loadQueue();
+      } catch (err) {
+        setStatus("err", "એરર: " + (err.message || err));
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    async function loadQueue() {
+      const box = document.getElementById("queueBox");
+      const cfg = getCfg();
+      if (!cfg.repo || !cfg.token) {
+        box.textContent = "પહેલા ઉપર GitHub સેટિંગ્સમાં Token સેવ કરો.";
+        return;
+      }
+      box.textContent = "લોડ થઈ રહ્યું છે...";
+      try {
+        const qFile = await getFileIfExists(QUEUE_PATH);
+        if (!qFile || !qFile.content) {
+          box.textContent = "હજુ કોઈ IPO અપલોડ કરેલ નથી.";
+          return;
+        }
+        const arr = JSON.parse(b64DecodeUnicode(qFile.content));
+        if (!Array.isArray(arr) || !arr.length) {
+          box.textContent = "ક્યૂ ખાલી છે.";
+          return;
+        }
+        box.innerHTML = "";
+        arr.slice(0, 15).forEach((it) => {
+          const div = document.createElement("div");
+          div.className = "q-item";
+          const st = String(it.status || "pending").toLowerCase();
+          const pillCls = st === "published" ? "pill-ok" : "pill-warn";
+          const pillTxt = st === "published" ? "પોસ્ટ થઈ ગઈ" : "બાકી (Pending)";
+          const pdfCnt = (it.pdf_paths || []).length + (it.pdf_urls || []).length;
+          div.innerHTML = `
+            <div>
+              <div class="q-name">${escapeHtml(it.company || it.slug)}</div>
+              <div class="q-meta">PDF: ${pdfCnt} • <span class="pill ${pillCls}">${pillTxt}</span></div>
+            </div>
+            <button class="del-btn" onclick="removeItem('${escapeAttr(it.slug)}')">હટાવો</button>
+          `;
+          box.appendChild(div);
+        });
+      } catch (err) {
+        box.textContent = "લોડ એરર: " + err.message;
+      }
+    }
+
+    async function removeItem(slug) {
+      if (!confirm("આ IPO એન્ટ્રી યાદીમાંથી હટાવવી છે?")) return;
+      try {
+        const qFile = await getFileIfExists(QUEUE_PATH);
+        if (!qFile || !qFile.content) return;
+        let arr = JSON.parse(b64DecodeUnicode(qFile.content));
+        arr = arr.filter(x => x && x.slug !== slug);
+        await putFileBase64(QUEUE_PATH, b64EncodeUnicode(JSON.stringify(arr, null, 2)), `chore: remove ${slug} from ipo_queue [skip ci]`, qFile.sha);
+        loadQueue();
+      } catch (err) {
+        alert("હટાવવામાં એરર: " + err.message);
+      }
+    }
+
+    function escapeHtml(s) {
+      return String(s || "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
+    }
+    function escapeAttr(s) {
+      return String(s || "").replace(/[^a-zA-Z0-9_-]/g, "");
+    }
+
+    (function init() {
+      const r = localStorage.getItem(LS_REPO);
+      const b = localStorage.getItem(LS_BRANCH);
+      const t = localStorage.getItem(LS_TOKEN);
+      if (r) document.getElementById("repoInput").value = r;
+      if (b) document.getElementById("branchInput").value = b;
+      if (t) document.getElementById("tokenInput").value = t;
+      updateCfgBadge();
+      if (r && t) loadQueue();
+    })();
+  </script>
+</body>
+</html>
