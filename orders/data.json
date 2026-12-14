@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_afc87ce47e",
+    "company_name": "Asian Energy Services Limited",
+    "order_value_cr": 80.0,
+    "order_value_display": "₹80.00 Cr",
+    "client_name": "LNG Bharat Private Limited",
+    "execution_timeline": "Initial period of three years",
+    "order_nature": "Domestic",
+    "scope_summary": "Asian Energy Services won a Rs 80 crore domestic contract from LNG Bharat Private Limited for well intervention and field services in the onshore KG Basin.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 1538.0,
+    "cmp": 314.0,
+    "debt_to_equity": 0.28,
+    "is_debt_free": false,
+    "date": "14 Dec 2026",
+    "iso_date": "2026-12-14T21:51:04+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/asian-energy-bags-rs-80-crore-onshore-kg-basin-deal-from-lng-b-afc87c",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a2357012-203e-4a81-879b-d37edb1d8daa.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_3bf8d97d6b",
     "company_name": "ACS Technologies Limited",
     "order_value_cr": 88.19,
