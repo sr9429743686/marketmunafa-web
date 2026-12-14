@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T09:23:46+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T09:24:12+05:30</news:publication_date>
       <news:title>Black Box Bags Rs 5,000 Crore Data Centre Order From Global Hyperscaler</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T09:23:46+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T09:24:12+05:30</news:publication_date>
       <news:title>Black Box ને ગ્લોબલ હાઇપરસ્કેલર તરફથી રૂ. 5,000 કરોડનો ડેટા સેન્ટર ઓર્ડર મળ્યો</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T09:23:46+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T09:24:12+05:30</news:publication_date>
       <news:title>Black Box को ग्लोबल हाइपरस्केलर से मिला ₹5,000 करोड़ का डेटा सेंटर ऑर्डर</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T09:23:46+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T09:24:12+05:30</news:publication_date>
       <news:title>Black Box நிறுவனம்: உலகளாவிய நிறுவனத்திடமிருந்து ₹5,000 கோடி டேட்டா சென்டர் ஆர்டர்</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/black-box-bags-rs-5-000-crore-data-centre-order-from-global-hy-1d1010</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:24:12+05:30</news:publication_date>
+      <news:title>బ్లాక్ బాక్స్ భారీ ఆర్డర్: గ్లోబల్ హైపర్‌స్కేలర్ నుంచి రూ. 5,000 కోట్ల డేటా సెంటర్ కాంట్రాక్ట్</news:title>
     </news:news>
   </url>
   <url>
