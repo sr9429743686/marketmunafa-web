@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T12:49:12+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T12:49:28+05:30</news:publication_date>
       <news:title>Pace Digitek Bags Rs 1,073.74 Crore Coal India Battery Energy Storage Order</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T12:49:12+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T12:49:28+05:30</news:publication_date>
       <news:title>Pace Digitek ને Coal India તરફથી મળ્યો ₹1,073.74 કરોડનો મોટો બેટરી એનર્જી સ્ટોરેજ ઓર્ડર</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T12:49:12+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T12:49:28+05:30</news:publication_date>
       <news:title>Pace Digitek को Coal India से मिला ₹1,073.74 करोड़ का बड़ा बैटरी स्टोरेज ऑर्डर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/pace-digitek-bags-rs-1-073-74-crore-coal-india-battery-energy-e02f90</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T12:49:28+05:30</news:publication_date>
+      <news:title>Pace Digitek: கோல் இந்தியாவிடமிருந்து ரூ.1,073.74 கோடி பேட்டரி சேமிப்பு ஆர்டர் பெறுகிறது</news:title>
     </news:news>
   </url>
   <url>
