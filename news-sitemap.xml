@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T19:29:06+05:30</news:publication_date>
+      <news:publication_date>2026-12-14T19:29:30+05:30</news:publication_date>
       <news:title>Parle Global IPO Review: Business Model, Three-Year Financials &amp; Key Risks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/parle-global-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T19:29:30+05:30</news:publication_date>
+      <news:title>પાર્લે ગ્લોબલ IPO રિવ્યૂ 2026: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ</news:title>
     </news:news>
   </url>
   <url>
