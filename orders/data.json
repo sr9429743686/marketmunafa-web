@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_c51a9257ad",
+    "company_name": "Sugs Lloyd Ltd",
+    "order_value_cr": 80.93,
+    "order_value_display": "₹80.93 Cr",
+    "client_name": "North Bihar Power Distribution Company Limited",
+    "execution_timeline": "Within original stipulated commissioning period of 9 months from PPA signing",
+    "order_nature": "Domestic",
+    "scope_summary": "Sugs Lloyd has bagged a ₹80.93 crore grid-connected rooftop solar contract enhancement from North Bihar Power Distribution Company Limited.",
+    "cap_category": "Listed",
+    "market_cap_cr": 510.0,
+    "cmp": 220.0,
+    "debt_to_equity": 1.22,
+    "is_debt_free": false,
+    "date": "15 Dec 2026",
+    "iso_date": "2026-12-15T20:17:10+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/sugs-lloyd-order-book",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6c9c2b8a-ee39-45c2-9186-819537191193.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_2861302024",
     "company_name": "L&T Technology Services Limited",
     "order_value_cr": 415.0,
