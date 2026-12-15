@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_357e8010b8",
+    "company_name": "GPT Infraprojects Limited",
+    "order_value_cr": 120.95,
+    "order_value_display": "₹120.95 Cr",
+    "client_name": "S&T, North Eastern Railway",
+    "execution_timeline": "18 months",
+    "order_nature": "Domestic",
+    "scope_summary": "GPT Infraprojects has secured a domestic railway signalling contract worth Rs 120.95 crore from North Eastern Railway, equal to about 8.42% of its market capitalization.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 1437.0,
+    "cmp": 114.0,
+    "debt_to_equity": 0.64,
+    "is_debt_free": false,
+    "date": "15 Dec 2026",
+    "iso_date": "2026-12-15T14:56:39+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/gpt-infraprojects-rs-120-95-crore-railway-signalling-contract-357e80",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_14012_WebXMLFile_20261215_144827923.xml",
+    "verified": true
+  },
+  {
     "id": "ord_3255817fd5",
     "company_name": "Kalpataru Projects International Limited",
     "order_value_cr": 2534.0,
