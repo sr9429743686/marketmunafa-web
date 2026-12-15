@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_3255817fd5",
+    "company_name": "Kalpataru Projects International Limited",
+    "order_value_cr": 2534.0,
+    "order_value_display": "₹2,534.00 Cr",
+    "client_name": "Various Clients (Including International T&D and Indian B&F)",
+    "execution_timeline": "Varies by project",
+    "order_nature": "International",
+    "scope_summary": "KPIL secured new orders worth ₹2,534 crores across international power transmission networks and domestic building projects, boosting its cumulative order inflows past ₹29,000 crores for FY27.",
+    "cap_category": "Large Cap",
+    "market_cap_cr": 22206.0,
+    "cmp": 1300.0,
+    "debt_to_equity": 0.35,
+    "is_debt_free": false,
+    "date": "15 Dec 2026",
+    "iso_date": "2026-12-15T09:09:19+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/kpil-bags-2-534-crore-new-orders-in-t-d-and-building-sectors-325581",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/KALPATPOWR_15122026084626_SEIntimationPR15122026.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_afc87ce47e",
     "company_name": "Asian Energy Services Limited",
     "order_value_cr": 80.0,
