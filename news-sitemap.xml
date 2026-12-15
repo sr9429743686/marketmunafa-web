@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T20:21:35+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T20:22:03+05:30</news:publication_date>
       <news:title>Deep Industries Bags ₹208 Crore ONGC Contract for Gas Compression</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T20:21:35+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T20:22:03+05:30</news:publication_date>
       <news:title>Deep Industries ને મળી ₹208 કરોડની ONGC કોન્ટ્રાક્ટ ઓર્ડર</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T20:21:35+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T20:22:03+05:30</news:publication_date>
       <news:title>Deep Industries को ONGC से मिला ₹208 करोड़ का गैस कंप्रेशन कॉन्ट्रैक्ट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/new-order-deep-cuts</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:22:03+05:30</news:publication_date>
+      <news:title>தீப் இண்டஸ்ட்ரீஸ் ஓஎன்ஜிசி ஒப்பந்தம்: காவிரியாறு பகுதியில் ₹208 கோடி ஆர்டர்</news:title>
     </news:news>
   </url>
   <url>
