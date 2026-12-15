@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IPO Fundamental Analysis &amp; Scorecard — Mainboard &amp; SME IPOs | Market Munafa</title>
+  <meta name="description" content="Compare Mainboard and SME IPO fundamentals on Market Munafa: 100-Point Scorecard, P/E vs Peers, ROE, PAT Margin, Debt-to-Equity, Price Band, and Live, Upcoming &amp; Closed IPO reviews." />
+  <link rel="canonical" href="https://marketmunafa.com/ipo-fundamental" />
+  <meta property="og:title" content="IPO Fundamental Analysis &amp; Scorecard — Mainboard &amp; SME IPOs | Market Munafa" />
+  <meta property="og:description" content="Filter Live, Upcoming &amp; Closed Mainboard and SME IPOs with Python-verified P/E, ROE, Debt-to-Equity, Cash Flow &amp; Fundamental Scorecards." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://marketmunafa.com/ipo-fundamental" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@500;700;800&family=Noto+Sans+Gujarati:wght@500;700;800&family=Noto+Sans+Tamil:wght@500;700&family=Noto+Sans+Telugu:wght@500;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Market Munafa IPO Fundamental Hub",
+    "url": "https://marketmunafa.com/ipo-fundamental",
+    "description": "Data-driven Mainboard and SME IPO Fundamental Scorecards, Valuation P/E vs Peers, ROE, Debt-to-Equity and 3-year financial reviews.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Market Munafa",
+      "url": "https://marketmunafa.com"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --soft: #64748b;
+      --border: #e2e8f0;
+      --brand: #b91c1c;
+      --brand-dark: #991b1b;
+      --brand-soft: #fef2f2;
+      --green: #047857;
+      --green-bg: #ecfdf5;
+      --amber: #b45309;
+      --amber-bg: #fffbeb;
+      --blue: #1d4ed8;
+      --blue-bg: #eff6ff;
+      --slate-bg: #f1f5f9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', 'Noto Sans Gujarati', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', sans-serif;
+      line-height: 1.55;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* Top Header & Navbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: #0f172a;
+      color: #fff;
+      border-bottom: 3px solid var(--brand);
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.14);
+    }
+    .topbar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 900;
+      font-size: 19px;
+      letter-spacing: -0.02em;
+    }
+    .brand-dot {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--brand);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 900;
+      color: #fff;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .nav-links a {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #cbd5e1;
+      padding: 7px 11px;
+      border-radius: 7px;
+      transition: background 0.15s, color 0.15s;
+    }
+    .nav-links a:hover { background: rgba(255,255,255,0.1); color: #fff; }
+    .nav-links a.active { background: var(--brand); color: #fff; }
+
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .lang-btn {
+      background: rgba(255,255,255,0.08);
+      color: #e2e8f0;
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 6px;
+      padding: 5px 9px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .lang-btn.active {
+      background: #fff;
+      color: #0f172a;
+      border-color: #fff;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 62%, #7f1d1d 100%);
+      color: #fff;
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+    }
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 25px;
+      font-weight: 900;
+      line-height: 1.25;
+    }
+    .hero p {
+      margin: 0;
+      font-size: 14px;
+      color: #cbd5e1;
+      max-width: 720px;
+    }
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(128px, 1fr));
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .kpi-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 10px 13px;
+    }
+    .kpi-val { font-size: 21px; font-weight: 900; color: #fff; line-height: 1.15; }
+    .kpi-lbl { font-size: 11.8px; color: #cbd5e1; font-weight: 600; margin-top: 2px; }
+
+    /* Filter Panel */
+    .filter-panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .filter-row + .filter-row {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid #f1f5f9;
+    }
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+    }
+    .group-lbl {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--soft);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-right: 4px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: #fff;
+      color: #334155;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.14s;
+    }
+    .pill:hover { border-color: #94a3b8; background: #f8fafc; }
+    .pill.active {
+      background: #0f172a;
+      color: #fff;
+      border-color: #0f172a;
+    }
+    .pill.active-brand {
+      background: var(--brand);
+      color: #fff;
+      border-color: var(--brand);
+    }
+    .pill .cnt {
+      background: rgba(15, 23, 42, 0.08);
+      color: inherit;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
+    .pill.active .cnt, .pill.active-brand .cnt {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .controls-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      flex: 1;
+      justify-content: flex-end;
+      min-width: 240px;
+    }
+    .search-inp {
+      flex: 1;
+      min-width: 190px;
+      max-width: 310px;
+      padding: 8px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      font-size: 13.5px;
+      font-family: inherit;
+      color: var(--ink);
+    }
+    .search-inp:focus { outline: none; border-color: var(--brand); }
+    .sort-sel {
+      padding: 8px 11px;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      font-family: inherit;
+      background: #fff;
+      color: var(--ink);
+    }
+    .view-toggle {
+      display: inline-flex;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      overflow: hidden;
+    }
+    .view-btn {
+      padding: 7px 11px;
+      border: none;
+      background: #fff;
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .view-btn.active { background: #0f172a; color: #fff; }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 16px;
+    }
+    .ipo-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--brand);
+      border-radius: 14px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+    .ipo-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+    }
+    .card-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .badge-row-left { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.2px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .tag-mainboard { background: #e0e7ff; color: #3730a3; }
+    .tag-sme { background: #fef3c7; color: #92400e; }
+    .tag-live { background: #dcfce7; color: #166534; }
+    .tag-upcoming { background: #dbeafe; color: #1e40af; }
+    .tag-closed { background: #f1f5f9; color: #475569; }
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #16a34a;
+      display: inline-block;
+    }
+
+    .verdict-pill {
+      font-size: 11.2px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+    .v-strong { background: #ecfdf5; color: #065f46; border-color: #a7f3d0; }
+    .v-balanced { background: #eff6ff; color: #1e40af; border-color: #bfdbfe; }
+    .v-caution { background: #fffbeb; color: #92400e; border-color: #fde68a; }
+    .v-risk { background: #fef2f2; color: #991b1b; border-color: #fecaca; }
+    .v-neutral { background: #f8fafc; color: #475569; border-color: #cbd5e1; }
+
+    .comp-title {
+      margin: 0 0 4px;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+    .comp-sub {
+      font-size: 12.6px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    /* Score Bar */
+    .score-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 12px;
+    }
+    .score-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+    .score-bar-track {
+      height: 7px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .score-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--green);
+      transition: width 0.3s ease;
+    }
+
+    /* Metrics Mini Grid */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .m-cell {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 7px 8px;
+    }
+    .m-lbl { font-size: 10.8px; color: var(--soft); font-weight: 700; text-transform: uppercase; }
+    .m-val { font-size: 13.2px; font-weight: 800; color: var(--ink); margin-top: 2px; word-break: break-word; }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 8px;
+      border-top: 1px dashed #e2e8f0;
+      margin-bottom: 12px;
+    }
+    .meta-chip {
+      background: #f1f5f9;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .card-cta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 9px;
+      background: var(--brand);
+      color: #fff;
+      font-size: 13.5px;
+      font-weight: 800;
+      transition: background 0.15s;
+    }
+    .card-cta:hover { background: var(--brand-dark); }
+
+    /* Table View */
+    .table-wrap {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow-x: auto;
+      box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+      display: none;
+    }
+    table.cmp-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 920px;
+      font-size: 13.2px;
+    }
+    table.cmp-table th {
+      background: #0f172a;
+      color: #fff;
+      text-align: left;
+      padding: 12px 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    table.cmp-table td {
+      padding: 11px 12px;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: middle;
+    }
+    table.cmp-table tr:hover td { background: #f8fafc; }
+    .tbl-link {
+      display: inline-block;
+      background: var(--brand);
+      color: #fff;
+      padding: 6px 11px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .tbl-link:hover { background: var(--brand-dark); }
+
+    .empty-box {
+      text-align: center;
+      padding: 46px 20px;
+      background: #fff;
+      border: 1px dashed #cbd5e1;
+      border-radius: 14px;
+      color: var(--muted);
+      font-size: 14.5px;
+      font-weight: 600;
+    }
+
+    .disclaimer {
+      margin-top: 28px;
+      padding: 14px 16px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-left: 4px solid #64748b;
+      border-radius: 10px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 18px 16px; }
+      .hero h1 { font-size: 20px; }
+      .cards-grid { grid-template-columns: 1fr; }
+      .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="brand">
+        <span class="brand-dot">MM</span>
+        <span>Market Munafa</span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="/" id="navHome">Home</a>
+        <a href="/ipo-fundamental" class="active" id="navIpoHub">IPO Fundamental</a>
+        <a href="/orders" id="navOrders">Orders</a>
+        <a href="/results" id="navResults">Results</a>
+        <a href="/tools" id="navTools">Tools</a>
+      </nav>
+      <div class="lang-bar" role="group" aria-label="Language Switcher">
+        <button class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" data-lang="gu" onclick="setLang('gu')">ગુજરાતી</button>
+        <button class="lang-btn" data-lang="hi" onclick="setLang('hi')">हिन्दी</button>
+        <button class="lang-btn" data-lang="ta" onclick="setLang('ta')">தமிழ்</button>
+        <button class="lang-btn" data-lang="te" onclick="setLang('te')">తెలుగు</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-top">
+        <div>
+          <h1 id="heroTitle">IPO Fundamental Scorecard &amp; Review Hub</h1>
+          <p id="heroSub">All Mainboard &amp; SME IPO reviews published on Market Munafa — compare verified P/E vs Peers, ROE, PAT Margin, Debt-to-Equity, Price Band, and 100-Point Fundamental Scores in one place.</p>
+        </div>
+      </div>
+      <div class="kpi-strip">
+        <div class="kpi-box"><div class="kpi-val" id="kpiTotal">0</div><div class="kpi-lbl" id="lblKpiTotal">Total IPO Reviews</div></div>
+        <div class="kpi-box"><div class="kpi-val" id="kpiLive">0</div><div class="kpi-lbl" id="lblKpiLive">Live (Open Now)</div></div>
+        <div class="kpi-box"><div class="kpi-val" id="kpiUpcoming">0</div><div class="kpi-lbl" id="lblKpiUpcoming">Upcoming IPOs</div></div>
+        <div class="kpi-box"><div class="kpi-val" id="kpiMainboard">0</div><div class="kpi-lbl" id="lblKpiMainboard">Mainboard</div></div>
+        <div class="kpi-box"><div class="kpi-val" id="kpiSme">0</div><div class="kpi-lbl" id="lblKpiSme">SME IPOs</div></div>
+      </div>
+    </section>
+
+    <section class="filter-panel" aria-label="IPO Filters">
+      <div class="filter-row">
+        <div class="pill-group">
+          <span class="group-lbl" id="lblSegment">Segment:</span>
+          <button class="pill active-brand" data-seg="all" onclick="setSeg('all')"><span id="tSegAll">All</span> <span class="cnt" id="cSegAll">0</span></button>
+          <button class="pill" data-seg="Mainboard" onclick="setSeg('Mainboard')"><span id="tSegMain">Mainboard</span> <span class="cnt" id="cSegMain">0</span></button>
+          <button class="pill" data-seg="SME" onclick="setSeg('SME')"><span id="tSegSme">SME</span> <span class="cnt" id="cSegSme">0</span></button>
+        </div>
+
+        <div class="pill-group">
+          <span class="group-lbl" id="lblStatus">Status:</span>
+          <button class="pill active" data-status="all" onclick="setStatus('all')"><span id="tStAll">All</span> <span class="cnt" id="cStAll">0</span></button>
+          <button class="pill" data-status="live" onclick="setStatus('live')"><span class="pulse-dot"></span> <span id="tStLive">Live</span> <span class="cnt" id="cStLive">0</span></button>
+          <button class="pill" data-status="upcoming" onclick="setStatus('upcoming')"><span id="tStUp">Upcoming</span> <span class="cnt" id="cStUp">0</span></button>
+          <button class="pill" data-status="closed" onclick="setStatus('closed')"><span id="tStClosed">Closed</span> <span class="cnt" id="cStClosed">0</span></button>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div style="font-size:12.8px; color:#475569; font-weight:600;" id="resultCounter">Loading IPO reviews...</div>
+        <div class="controls-right">
+          <input type="search" id="searchBox" class="search-inp" placeholder="Search IPO company..." oninput="render()" />
+          <select id="sortSelect" class="sort-sel" onchange="render()">
+            <option value="latest" id="optLatest">Sort: Latest Updated</option>
+            <option value="score_desc" id="optScore">Sort: Highest Score</option>
+            <option value="pe_asc" id="optPe">Sort: Lowest P/E</option>
+            <option value="roe_desc" id="optRoe">Sort: Highest ROE %</option>
+            <option value="de_asc" id="optDe">Sort: Lowest Debt/Equity</option>
+          </select>
+          <div class="view-toggle">
+            <button class="view-btn active" id="btnViewCards" onclick="setView('cards')">Cards</button>
+            <button class="view-btn" id="btnViewTable" onclick="setView('table')">Table</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cardsContainer" class="cards-grid"></section>
+
+    <section id="tableContainer" class="table-wrap">
+      <table class="cmp-table">
+        <thead>
+          <tr>
+            <th id="thCompany">IPO Company</th>
+            <th id="thSeg">Segment</th>
+            <th id="thStatus">Status</th>
+            <th id="thBand">Price Band</th>
+            <th id="thDates">Open – Close</th>
+            <th id="thScore">Score</th>
+            <th id="thPe">P/E</th>
+            <th id="thRoe">ROE</th>
+            <th id="thDe">Debt/Eq</th>
+            <th id="thAction">Review</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </section>
+
+    <div id="emptyState" class="empty-box" style="display:none;"></div>
+
+    <footer class="disclaimer" id="disclaimerBox">
+      <strong>Disclaimer:</strong> All IPO Fundamental Scorecards, P/E, ROE, Debt-to-Equity, and 3-year financial numbers on Market Munafa are compiled strictly from official DRHP/RHP, Audited Annual Reports, and NSE/BSE filings for educational and informational purposes only. This is not SEBI-registered investment advice.
+    </footer>
+  </main>
+
+  <script>
+    const I18N = {
+      en: {
+        heroTitle: "IPO Fundamental Scorecard & Review Hub",
+        heroSub: "All Mainboard & SME IPO reviews published on Market Munafa — filter Live, Upcoming & Closed IPOs and compare verified P/E, ROE, PAT Margin, Debt-to-Equity & Fundamental Scores.",
+        kpiTotal: "Total IPO Reviews", kpiLive: "Live (Open Now)", kpiUpcoming: "Upcoming IPOs", kpiMainboard: "Mainboard", kpiSme: "SME IPOs",
+        lblSegment: "Segment:", lblStatus: "Status:",
+        all: "All", mainboard: "Mainboard", sme: "SME", live: "Live", upcoming: "Upcoming", closed: "Closed",
+        searchPh: "Search IPO company...",
+        optLatest: "Sort: Latest Updated", optScore: "Sort: Highest Score", optPe: "Sort: Lowest P/E", optRoe: "Sort: Highest ROE %", optDe: "Sort: Lowest Debt/Equity",
+        btnCards: "Cards", btnTable: "Table",
+        readBtn: "Read Full IPO Review →",
+        scoreLbl: "Fundamental Score",
+        mBand: "Price Band", mPe: "IPO P/E", mRoe: "ROE %", mMargin: "PAT Margin", mDe: "Debt / Equity", mGrowth: "Rev YoY",
+        datesLbl: "Dates", lotLbl: "Lot", issueLbl: "Fresh/OFS",
+        noScore: "Full review available (open post for details)",
+        showing: (n) => `Showing ${n} IPO review${n === 1 ? "" : "s"}`,
+        empty: "No IPO reviews match this filter right now. Try switching Segment or Status to 'All'.",
+        verdicts: { strong: "Strong Fundamentals", balanced: "Balanced Profile", caution: "Needs Caution", high_risk: "High Risk", insufficient_data: "Review Live" },
+        disclaimer: "<strong>Disclaimer:</strong> All IPO Fundamental Scorecards, P/E, ROE, Debt-to-Equity, and 3-year financial figures on Market Munafa are compiled strictly from official DRHP/RHP, Audited Annual Reports, and NSE/BSE filings for educational and informational purposes only. This is not SEBI-registered investment advice."
+      },
+      gu: {
+        heroTitle: "IPO ફંડામેન્ટલ સ્કોરકાર્ડ અને રિવ્યૂ હબ",
+        heroSub: "Market Munafa પર પબ્લિશ થયેલા તમામ Mainboard અને SME IPO રિવ્યૂ એક જ જગ્યાએ — Live, Upcoming અને Closed ફિલ્ટર સાથે P/E, ROE, Debt/Equity અને ફંડામેન્ટલ સ્કોર સરખાવો.",
+        kpiTotal: "કુલ IPO રિવ્યૂ", kpiLive: "લાઈવ (ખુલ્લા IPO)", kpiUpcoming: "આવનારા (Upcoming)", kpiMainboard: "Mainboard", kpiSme: "SME IPO",
+        lblSegment: "સેગમેન્ટ:", lblStatus: "સ્થિતિ:",
+        all: "બધા", mainboard: "Mainboard", sme: "SME", live: "Live", upcoming: "Upcoming", closed: "Closed",
+        searchPh: "કંપનીનું નામ શોધો...",
+        optLatest: "ક્રમ: તાજા અપડેટ", optScore: "ક્રમ: સૌથી વધુ સ્કોર", optPe: "ક્રમ: સૌથી ઓછો P/E", optRoe: "ક્રમ: સૌથી વધુ ROE %", optDe: "ક્રમ: સૌથી ઓછું દેવું (D/E)",
+        btnCards: "કાર્ડ", btnTable: "ટેબલ",
+        readBtn: "સંપૂર્ણ IPO રિવ્યૂ વાંચો →",
+        scoreLbl: "ફંડામેન્ટલ સ્કોર",
+        mBand: "પ્રાઈસ બેન્ડ", mPe: "IPO P/E", mRoe: "ROE %", mMargin: "PAT માર્જિન", mDe: "દેવું / ઇક્વિટી", mGrowth: "આવક વૃદ્ધિ",
+        datesLbl: "તારીખ", lotLbl: "લોટ", issueLbl: "Fresh/OFS",
+        noScore: "સંપૂર્ણ 7-પોઈન્ટ રિવ્યૂ ઉપલબ્ધ છે",
+        showing: (n) => `કુલ ${n} IPO રિવ્યૂ દેખાય છે`,
+        empty: "આ ફિલ્ટરમાં હાલ કોઈ IPO મળ્યો નથી. ઉપરથી 'બધા' પસંદ કરીને જુઓ.",
+        verdicts: { strong: "મજબૂત ફંડામેન્ટલ્સ", balanced: "સંતુલિત ચિત્ર", caution: "સાવચેતી જરૂરી", high_risk: "ઊંચું જોખમ", insufficient_data: "રિવ્યૂ લાઈવ" },
+        disclaimer: "<strong>ડિસ્ક્લેમર:</strong> Market Munafa પરના તમામ IPO ફંડામેન્ટલ સ્કોરકાર્ડ, P/E, ROE, Debt/Equity અને 3 વર્ષના નાણાકીય આંકડા માત્ર શૈક્ષણિક અને માહિતીના હેતુ માટે સત્તાવાર DRHP/RHP, ઓડિટેડ વાર્ષિક રિપોર્ટ અને NSE/BSE ફાઈલિંગ પરથી લેવાયા છે. આ કોઈ SEBI રોકાણ સલાહ નથી."
+      },
+      hi: {
+        heroTitle: "IPO फंडामेंटल स्कोरकार्ड और रिव्यू हब",
+        heroSub: "Market Munafa पर पब्लिश सभी Mainboard और SME IPO रिव्यू एक ही जगह — Live, Upcoming और Closed फिल्टर के साथ P/E, ROE, Debt/Equity और फंडामेंटल स्कोर देखें।",
+        kpiTotal: "कुल IPO रिव्यू", kpiLive: "लाइव (अभी खुले)", kpiUpcoming: "आगामी (Upcoming)", kpiMainboard: "Mainboard", kpiSme: "SME IPO",
+        lblSegment: "सेगमेंट:", lblStatus: "स्टेटस:",
+        all: "सभी", mainboard: "Mainboard", sme: "SME", live: "Live", upcoming: "Upcoming", closed: "Closed",
+        searchPh: "IPO कंपनी खोजें...",
+        optLatest: "क्रम: नवीनतम अपडेट", optScore: "क्रम: सर्वाधिक स्कोर", optPe: "क्रम: सबसे कम P/E", optRoe: "क्रम: सर्वाधिक ROE %", optDe: "क्रम: सबसे कम कर्ज (D/E)",
+        btnCards: "कार्ड", btnTable: "टेबल",
+        readBtn: "पूरा IPO रिव्यू पढ़ें →",
+        scoreLbl: "फंडामेंटल स्कोर",
+        mBand: "प्राइस बैंड", mPe: "IPO P/E", mRoe: "ROE %", mMargin: "PAT मार्जिन", mDe: "कर्ज / इक्विटी", mGrowth: "रेवेन्यू ग्रोथ",
+        datesLbl: "तिथि", lotLbl: "लॉट", issueLbl: "Fresh/OFS",
+        noScore: "पूरा 7-पॉइंट रिव्यू उपलब्ध है",
+        showing: (n) => `कुल ${n} IPO रिव्यू दिख रहे हैं`,
+        empty: "इस फिल्टर में अभी कोई IPO नहीं मिला। कृपया 'सभी' चुनकर देखें।",
+        verdicts: { strong: "मजबूत फंडामेंटल्स", balanced: "संतुलित प्रोफ़ाइल", caution: "सावधानी जरूरी", high_risk: "उच्च जोखिम", insufficient_data: "रिव्यू लाइव" },
+        disclaimer: "<strong>डिस्क्लेमर:</strong> Market Munafa पर सभी IPO फंडामेंटल स्कोरकार्ड, P/E, ROE, कर्ज और 3 साल के वित्तीय आंकड़े केवल शैक्षणिक और जानकारी के उद्देश्य से आधिकारिक DRHP/RHP, ऑडिटेड रिपोर्ट और NSE/BSE फाइलिंग पर आधारित हैं। यह कोई SEBI निवेश सलाह नहीं है।"
+      },
+      ta: {
+        heroTitle: "IPO அடிப்படை மதிப்பீட்டு அட்டை & ஆய்வு மையம்",
+        heroSub: "Market Munafa-வில் வெளியான அனைத்து Mainboard & SME IPO ஆய்வுகளும் ஒரே இடத்தில் — Live, Upcoming, Closed வடிகட்டிகளுடன் P/E, ROE மற்றும் கடன் விகிதத்தை ஒப்பிடுங்கள்.",
+        kpiTotal: "மொத்த IPO ஆய்வுகள்", kpiLive: "நேரலை (Live)", kpiUpcoming: "வரவிருக்கும்", kpiMainboard: "Mainboard", kpiSme: "SME IPO",
+        lblSegment: "பிரிவு:", lblStatus: "நிலை:",
+        all: "அனைத்தும்", mainboard: "Mainboard", sme: "SME", live: "Live", upcoming: "Upcoming", closed: "Closed",
+        searchPh: "IPO நிறுவனத்தைத் தேடுங்கள்...",
+        optLatest: "வரிசை: சமீபத்தியது", optScore: "வரிசை: அதிக மதிப்பெண்", optPe: "வரிசை: குறைந்த P/E", optRoe: "வரிசை: அதிக ROE %", optDe: "வரிசை: குறைந்த கடன்",
+        btnCards: "அட்டை", btnTable: "அட்டவணை",
+        readBtn: "முழு IPO ஆய்வைப் படிக்க →",
+        scoreLbl: "அடிப்படை மதிப்பெண்",
+        mBand: "விலை வரம்பு", mPe: "IPO P/E", mRoe: "ROE %", mMargin: "PAT லாப வரம்பு", mDe: "கடன் / பங்கு", mGrowth: "வருவாய் வளர்ச்சி",
+        datesLbl: "தேதிகள்", lotLbl: "லாட்", issueLbl: "Fresh/OFS",
+        noScore: "முழு ஆய்வு கட்டுரை உள்ளது",
+        showing: (n) => `${n} IPO ஆய்வுகள் காட்டப்படுகின்றன`,
+        empty: "இந்த வடிகட்டியில் IPO எதுவும் இல்லை.",
+        verdicts: { strong: "வலுவான அடிப்படைகள்", balanced: "சமநிலையான நிலை", caution: "கவனம் தேவை", high_risk: "அதிக ஆபத்து", insufficient_data: "ஆய்வு நேரலை" },
+        disclaimer: "<strong>பொறுப்புத் துறப்பு:</strong> Market Munafa-வின் அனைத்து IPO மதிப்பீடுகளும் அதிகாரப்பூர்வ DRHP/RHP மற்றும் NSE/BSE தரவுகளின் அடிப்படையில் கல்வி நோக்கத்திற்காக மட்டுமே."
+      },
+      te: {
+        heroTitle: "IPO ఫండమెంటల్ స్కోర్‌కార్డ్ & రివ్యూ హబ్",
+        heroSub: "Market Munafa లోని అన్ని Mainboard & SME IPO రివ్యూలు ఒకే చోట — Live, Upcoming & Closed ఫిల్టర్లతో P/E, ROE, Debt/Equity మరియు స్కోర్‌లను పోల్చండి.",
+        kpiTotal: "మొత్తం IPO రివ్యూలు", kpiLive: "లైవ్ (Live)", kpiUpcoming: "రాబోయేవి", kpiMainboard: "Mainboard", kpiSme: "SME IPO",
+        lblSegment: "సెగ్మెంట్:", lblStatus: "స్థితి:",
+        all: "అన్నీ", mainboard: "Mainboard", sme: "SME", live: "Live", upcoming: "Upcoming", closed: "Closed",
+        searchPh: "IPO కంపెనీని వెతకండి...",
+        optLatest: "క్రమం: తాజావి", optScore: "క్రమం: అత్యధిక స్కోర్", optPe: "క్రమం: తక్కువ P/E", optRoe: "క్రమం: అధిక ROE %", optDe: "క్రమం: తక్కువ అప్పు",
+        btnCards: "కార్డులు", btnTable: "టేబుల్",
+        readBtn: "పూర్తి IPO రివ్యూ చదవండి →",
+        scoreLbl: "ఫండమెంటల్ స్కోర్",
+        mBand: "ప్రైస్ బ్యాండ్", mPe: "IPO P/E", mRoe: "ROE %", mMargin: "PAT మార్జిన్", mDe: "అప్పు / ఈక్విటీ", mGrowth: "ఆదాయ వృద్ధి",
+        datesLbl: "తేదీలు", lotLbl: "లాట్", issueLbl: "Fresh/OFS",
+        noScore: "పూర్తి 7-పాయింట్ రివ్యూ అందుబాటులో ఉంది",
+        showing: (n) => `${n} IPO రివ్యూలు చూపించబడుతున్నాయి`,
+        empty: "ఈ ఫిల్టర్‌లో IPO ఏదీ కనపడలేదు.",
+        verdicts: { strong: "బలమైన ఫండమెంటల్స్", balanced: "సమతుల్య స్థితి", caution: "జాగ్రత్త అవసరం", high_risk: "అధిక రిస్క్", insufficient_data: "రివ్యూ లైవ్" },
+        disclaimer: "<strong>గమనిక:</strong> Market Munafa లోని IPO స్కోర్‌కార్డులు మరియు ఆర్థిక గణాంకాలు అధికారిక DRHP/RHP మరియు NSE/BSE ఫైలింగ్స్ ఆధారంగా కేవలం అవగాహన కోసం మాత్రమే."
+      }
+    };
+
+    let state = {
+      lang: (new URLSearchParams(location.search).get("lang") || localStorage.getItem("mm_ipo_hub_lang") || "gu"),
+      seg: "all",
+      status: "all",
+      view: "cards",
+      items: []
+    };
+    if (!I18N[state.lang]) state.lang = "en";
+
+    function escapeHtml(s) {
+      return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+
+    function getTodayIstYmd() {
+      const now = new Date();
+      const istMs = now.getTime() + (now.getTimezoneOffset() * 60000) + (5.5 * 3600000);
+      const d = new Date(istMs);
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day}`;
+    }
+
+    function parseIpoDateToYmd(raw) {
+      const s = String(raw || "").replace(/,/g, " ").replace(/\s+/g, " ").trim();
+      if (!s || /^(tba|-|n\/a|null|none|upcoming)$/i.test(s)) return null;
+      const iso = s.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})/);
+      if (iso) return `${iso[1]}-${iso[2].padStart(2, "0")}-${iso[3].padStart(2, "0")}`;
+      const months = { jan:"01", feb:"02", mar:"03", apr:"04", may:"05", jun:"06", jul:"07", aug:"08", sep:"09", oct:"10", nov:"11", dec:"12" };
+      const dmy = s.match(/^(\d{1,2})[\s\-/]([a-z]{3,9})[\s\-/](\d{4})/i);
+      if (dmy) {
+        const mm = months[dmy[2].slice(0, 3).toLowerCase()];
+        if (mm) return `${dmy[3]}-${mm}-${dmy[1].padStart(2, "0")}`;
+      }
+      const mdy = s.match(/^([a-z]{3,9})\s+(\d{1,2})\s+(\d{4})/i);
+      if (mdy) {
+        const mm = months[mdy[1].slice(0, 3).toLowerCase()];
+        if (mm) return `${mdy[3]}-${mm}-${mdy[2].padStart(2, "0")}`;
+      }
+      return null;
+    }
+
+    function computeLiveStatus(item) {
+      const ov = String(item.status_override || "").trim().toLowerCase();
+      if (ov === "live" || ov === "upcoming" || ov === "closed") return ov;
+      const today = getTodayIstYmd();
+      const openYmd = parseIpoDateToYmd(item.open_date);
+      const closeYmd = parseIpoDateToYmd(item.close_date);
+      if (openYmd && closeYmd) {
+        if (today < openYmd) return "upcoming";
+        if (today > closeYmd) return "closed";
+        return "live";
+      }
+      if (openYmd && !closeYmd) {
+        if (today < openYmd) return "upcoming";
+        return "live";
+      }
+      if (closeYmd && today > closeYmd) return "closed";
+      const hint = String(item.status_hint || item.status || "").toLowerCase();
+      if (/\b(live|open|bidding)\b/.test(hint) && !/upcoming/.test(hint)) return "live";
+      if (/\b(closed|allotment|listed|past)\b/.test(hint)) return "closed";
+      return "upcoming";
+    }
+
+    function normalizeSegment(raw, titleHint) {
+      const blob = `${raw || ""} ${titleHint || ""}`.toLowerCase();
+      return /\bsme\b/.test(blob) ? "SME" : "Mainboard";
+    }
+
+    function cleanCompanyFromTitle(title, slug) {
+      let t = String(title || "").trim();
+      const m = t.match(/^(.+?)\s+IPO\b/i);
+      if (m && m[1].length >= 2 && m[1].length <= 52) return m[1].trim();
+      const s = String(slug || "").replace(/-ipo-review$|-ipo-.*$/, "").replace(/-/g, " ").trim();
+      return s ? s.replace(/\b\w/g, c => c.toUpperCase()) : (t.slice(0, 44) || "IPO Review");
+    }
+
+    function normalizePostToItem(p) {
+      if (!p || typeof p !== "object") return null;
+      const rawUrl = String(p.url || p.slug || "");
+      const slug = rawUrl.replace(/\/+$/, "").split("/").pop().replace(/\.html?$/i, "").toLowerCase();
+      const title = String(p.title || "");
+      const labels = (p.labels || p.tags || []).join(" ").toLowerCase();
+      const isIpo = slug.includes("ipo") || /\bipo\b/i.test(title) || labels.includes("ipo");
+      if (!isIpo) return null;
+      // Exclude non-company generic pages if any
+      if (slug === "ipo-fundamental") return null;
+
+      const urls = {};
+      const titles = {};
+      if (p.langs && typeof p.langs === "object") {
+        for (const [lc, obj] of Object.entries(p.langs)) {
+          if (obj && typeof obj === "object") {
+            if (obj.url) urls[lc.toLowerCase()] = obj.url;
+            if (obj.title) titles[lc.toLowerCase()] = obj.title;
+          }
+        }
+      }
+      if (!urls.en && p.url) urls.en = p.url;
+      if (!titles.en && title) titles.en = title;
+
+      return {
+        slug,
+        company: cleanCompanyFromTitle(title, slug),
+        segment: normalizeSegment(labels, title),
+        status_hint: /\b(allotment|closed|listed)\b/i.test(title) ? "closed" : (/\b(live|day\s*[123])\b/i.test(title) ? "live" : "upcoming"),
+        price_band: "Check Review",
+        open_date: "TBA",
+        close_date: "TBA",
+        lot_size: 0,
+        issue_size: "-",
+        urls,
+        titles,
+        thumbnail: p.thumbnail || p.image || "",
+        updated_at: p.updated || p.date || p.published_at || "",
+        scorecard: null,
+        from_posts_fallback: true
+      };
+    }
+
+    async function fetchJsonSafe(url) {
+      try {
+        const r = await fetch(url + (url.includes("?") ? "&" : "?") + "_t=" + Math.floor(Date.now() / 60000));
+        if (!r.ok) return null;
+        return await r.json();
+      } catch (e) {
+        return null;
+      }
+    }
+
+    async function loadAllIpos() {
+      const [hubData, postsIdx, postsRoot] = await Promise.all([
+        fetchJsonSafe("/data/ipo-fundamentals.json"),
+        fetchJsonSafe("/posts/index.json"),
+        fetchJsonSafe("/posts.json")
+      ]);
+
+      const merged = new Map();
+
+      // Deleted/Hidden slugs managed via `ipo-fundamental-admin.html`
+      const hiddenSet = new Set(
+        ((hubData && Array.isArray(hubData.hidden_slugs)) ? hubData.hidden_slugs : [])
+          .map(s => String(s || "").trim().toLowerCase())
+          .filter(Boolean)
+      );
+
+      // 1. Primary rich dataset from `market_pulse_bot.py` & Admin (`data/ipo-fundamentals.json`)
+      const hubArr = Array.isArray(hubData) ? hubData : (hubData && Array.isArray(hubData.items) ? hubData.items : []);
+      for (const it of hubArr) {
+        if (!it || !it.slug) continue;
+        const k = String(it.slug).toLowerCase();
+        if (hiddenSet.has(k)) continue;
+        it.segment = normalizeSegment(it.segment, (it.titles && it.titles.en) || it.company);
+        merged.set(k, it);
+      }
+
+      // 2. Backfill any older published IPO reviews from `posts/index.json` or `posts.json`
+      const postList = Array.isArray(postsIdx)
+        ? postsIdx
+        : (postsIdx && Array.isArray(postsIdx.posts) ? postsIdx.posts : (Array.isArray(postsRoot) ? postsRoot : (postsRoot && Array.isArray(postsRoot.posts) ? postsRoot.posts : [])));
+
+      for (const p of postList) {
+        const norm = normalizePostToItem(p);
+        if (!norm || !norm.slug) continue;
+        if (hiddenSet.has(norm.slug)) continue;
+        if (!merged.has(norm.slug)) {
+          merged.set(norm.slug, norm);
+        } else {
+          // Enrich missing language URLs if any
+          const ex = merged.get(norm.slug);
+          ex.urls = { ...(norm.urls || {}), ...(ex.urls || {}) };
+          ex.titles = { ...(norm.titles || {}), ...(ex.titles || {}) };
+        }
+      }
+
+      state.items = Array.from(merged.values()).map(it => ({
+        ...it,
+        live_status: computeLiveStatus(it)
+      }));
+
+      applyI18n();
+      render();
+    }
+
+    function setLang(lc) {
+      if (!I18N[lc]) return;
+      state.lang = lc;
+      localStorage.setItem("mm_ipo_hub_lang", lc);
+      applyI18n();
+      render();
+    }
+
+    function setSeg(seg) {
+      state.seg = seg;
+      document.querySelectorAll("[data-seg]").forEach(b => {
+        b.classList.toggle("active-brand", b.dataset.seg === seg);
+      });
+      render();
+    }
+
+    function setStatus(st) {
+      state.status = st;
+      document.querySelectorAll("[data-status]").forEach(b => {
+        b.classList.toggle("active", b.dataset.status === st);
+      });
+      render();
+    }
+
+    function setView(v) {
+      state.view = v;
+      document.getElementById("btnViewCards").classList.toggle("active", v === "cards");
+      document.getElementById("btnViewTable").classList.toggle("active", v === "table");
+      render();
+    }
+
+    function applyI18n() {
+      const t = I18N[state.lang] || I18N.en;
+      document.documentElement.lang = state.lang;
+      document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === state.lang));
+      document.getElementById("heroTitle").textContent = t.heroTitle;
+      document.getElementById("heroSub").textContent = t.heroSub;
+      document.getElementById("lblKpiTotal").textContent = t.kpiTotal;
+      document.getElementById("lblKpiLive").textContent = t.kpiLive;
+      document.getElementById("lblKpiUpcoming").textContent = t.kpiUpcoming;
+      document.getElementById("lblKpiMainboard").textContent = t.kpiMainboard;
+      document.getElementById("lblKpiSme").textContent = t.kpiSme;
+      document.getElementById("lblSegment").textContent = t.lblSegment;
+      document.getElementById("lblStatus").textContent = t.lblStatus;
+      document.getElementById("tSegAll").textContent = t.all;
+      document.getElementById("tSegMain").textContent = t.mainboard;
+      document.getElementById("tSegSme").textContent = t.sme;
+      document.getElementById("tStAll").textContent = t.all;
+      document.getElementById("tStLive").textContent = t.live;
+      document.getElementById("tStUp").textContent = t.upcoming;
+      document.getElementById("tStClosed").textContent = t.closed;
+      document.getElementById("searchBox").placeholder = t.searchPh;
+      document.getElementById("optLatest").textContent = t.optLatest;
+      document.getElementById("optScore").textContent = t.optScore;
+      document.getElementById("optPe").textContent = t.optPe;
+      document.getElementById("optRoe").textContent = t.optRoe;
+      document.getElementById("optDe").textContent = t.optDe;
+      document.getElementById("btnViewCards").textContent = t.btnCards;
+      document.getElementById("btnViewTable").textContent = t.btnTable;
+      document.getElementById("disclaimerBox").innerHTML = t.disclaimer;
+    }
+
+    function getTargetUrl(it) {
+      const u = it.urls || {};
+      const pick = u[state.lang] || u.en || (it.slug ? `/${it.slug}` : "/");
+      return pick.startsWith("http") || pick.startsWith("/") ? pick : `/${pick}`;
+    }
+
+    function getDisplayTitle(it) {
+      const ts = it.titles || {};
+      return ts[state.lang] || ts.en || `${it.company} IPO Review`;
+    }
+
+    function verdictBadge(vc, t) {
+      const map = {
+        strong: ["v-strong", t.verdicts.strong],
+        balanced: ["v-balanced", t.verdicts.balanced],
+        caution: ["v-caution", t.verdicts.caution],
+        high_risk: ["v-risk", t.verdicts.high_risk],
+      };
+      return map[vc] || ["v-neutral", t.verdicts.insufficient_data];
+    }
+
+    function scoreBarColor(pct) {
+      if (pct == null) return "#94a3b8";
+      if (pct >= 75) return "#047857";
+      if (pct >= 58) return "#1d4ed8";
+      if (pct >= 42) return "#d97706";
+      return "#b91c1c";
+    }
+
+    function updateCounts() {
+      const all = state.items;
+      const bySeg = (s) => s === "all" ? all : all.filter(x => x.segment === s);
+      const bySt = (st) => st === "all" ? all : all.filter(x => x.live_status === st);
+
+      document.getElementById("kpiTotal").textContent = all.length;
+      document.getElementById("kpiLive").textContent = bySt("live").length;
+      document.getElementById("kpiUpcoming").textContent = bySt("upcoming").length;
+      document.getElementById("kpiMainboard").textContent = bySeg("Mainboard").length;
+      document.getElementById("kpiSme").textContent = bySeg("SME").length;
+
+      // Cross-filtered counts for pills
+      const stPool = state.status === "all" ? all : all.filter(x => x.live_status === state.status);
+      document.getElementById("cSegAll").textContent = stPool.length;
+      document.getElementById("cSegMain").textContent = stPool.filter(x => x.segment === "Mainboard").length;
+      document.getElementById("cSegSme").textContent = stPool.filter(x => x.segment === "SME").length;
+
+      const segPool = state.seg === "all" ? all : all.filter(x => x.segment === state.seg);
+      document.getElementById("cStAll").textContent = segPool.length;
+      document.getElementById("cStLive").textContent = segPool.filter(x => x.live_status === "live").length;
+      document.getElementById("cStUp").textContent = segPool.filter(x => x.live_status === "upcoming").length;
+      document.getElementById("cStClosed").textContent = segPool.filter(x => x.live_status === "closed").length;
+    }
+
+    function render() {
+      const t = I18N[state.lang] || I18N.en;
+      updateCounts();
+
+      const q = (document.getElementById("searchBox").value || "").trim().toLowerCase();
+      const sortBy = document.getElementById("sortSelect").value;
+
+      let list = state.items.filter(it => {
+        if (state.seg !== "all" && it.segment !== state.seg) return false;
+        if (state.status !== "all" && it.live_status !== state.status) return false;
+        if (q) {
+          const hay = `${it.company} ${it.slug} ${getDisplayTitle(it)} ${it.price_band || ""}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const numOr = (v, fb) => (typeof v === "number" && !isNaN(v) ? v : fb);
+      list.sort((a, b) => {
+        const sa = a.scorecard || {};
+        const sb = b.scorecard || {};
+        if (sortBy === "score_desc") return numOr(sb.normalized_pct, -1) - numOr(sa.normalized_pct, -1);
+        if (sortBy === "pe_asc") return numOr(sa.ipo_pe, 99999) - numOr(sb.ipo_pe, 99999);
+        if (sortBy === "roe_desc") return numOr(sb.roe_pct, -999) - numOr(sa.roe_pct, -999);
+        if (sortBy === "de_asc") return numOr(sa.debt_to_equity, 999) - numOr(sb.debt_to_equity, 999);
+        // Latest updated (prioritize Live first if tie, then updated_at desc)
+        return String(b.updated_at || "").localeCompare(String(a.updated_at || ""));
+      });
+
+      document.getElementById("resultCounter").textContent = t.showing(list.length);
+      const cardsEl = document.getElementById("cardsContainer");
+      const tableWrap = document.getElementById("tableContainer");
+      const tbody = document.getElementById("tableBody");
+      const emptyEl = document.getElementById("emptyState");
+
+      if (!list.length) {
+        cardsEl.style.display = "none";
+        tableWrap.style.display = "none";
+        emptyEl.textContent = t.empty;
+        emptyEl.style.display = "block";
+        return;
+      }
+      emptyEl.style.display = "none";
+
+      if (state.view === "table") {
+        cardsEl.style.display = "none";
+        tableWrap.style.display = "block";
+        tbody.innerHTML = list.map(it => {
+          const sc = it.scorecard || {};
+          const url = getTargetUrl(it);
+          const segCls = it.segment === "SME" ? "tag-sme" : "tag-mainboard";
+          const stCls = it.live_status === "live" ? "tag-live" : (it.live_status === "upcoming" ? "tag-upcoming" : "tag-closed");
+          const stLbl = it.live_status === "live" ? t.live : (it.live_status === "upcoming" ? t.upcoming : t.closed);
+          const datesStr = it.open_date && it.open_date !== "TBA" ? `${it.open_date} – ${it.close_date || "TBA"}` : "TBA";
+          const scoreTxt = sc.score_display && sc.normalized_pct != null ? `<strong>${escapeHtml(sc.score_display)}</strong> (${sc.normalized_pct}%)` : "—";
+          const peTxt = sc.ipo_pe != null ? `${sc.ipo_pe}x` : "TBA";
+          const roeTxt = sc.roe_pct != null ? `${sc.roe_pct}%` : "—";
+          const deTxt = sc.debt_to_equity != null ? `${sc.debt_to_equity}` : "—";
+          return `
+            <tr>
+              <td><strong>${escapeHtml(it.company)}</strong></td>
+              <td><span class="tag ${segCls}">${escapeHtml(it.segment)}</span></td>
+              <td><span class="tag ${stCls}">${escapeHtml(stLbl)}</span></td>
+              <td>${escapeHtml(it.price_band || "TBA")}</td>
+              <td>${escapeHtml(datesStr)}</td>
+              <td>${scoreTxt}</td>
+              <td>${escapeHtml(peTxt)}</td>
+              <td>${escapeHtml(roeTxt)}</td>
+              <td>${escapeHtml(deTxt)}</td>
+              <td><a class="tbl-link" href="${escapeHtml(url)}">${escapeHtml(t.readBtn)}</a></td>
+            </tr>
+          `;
+        }).join("");
+        return;
+      }
+
+      tableWrap.style.display = "none";
+      cardsEl.style.display = "grid";
+      cardsEl.innerHTML = list.map(it => {
+        const sc = it.scorecard || null;
+        const url = getTargetUrl(it);
+        const segCls = it.segment === "SME" ? "tag-sme" : "tag-mainboard";
+        const stCls = it.live_status === "live" ? "tag-live" : (it.live_status === "upcoming" ? "tag-upcoming" : "tag-closed");
+        const stLbl = it.live_status === "live" ? t.live : (it.live_status === "upcoming" ? t.upcoming : t.closed);
+        const [vCls, vLbl] = verdictBadge(sc ? sc.verdict_code : "insufficient_data", t);
+        const datesStr = it.open_date && it.open_date !== "TBA" ? `${it.open_date} – ${it.close_date || "TBA"}` : "Dates TBA";
+        const peDisp = sc && sc.ipo_pe != null ? `${sc.ipo_pe}x${sc.peer_median_pe ? ` (Peer ${sc.peer_median_pe}x)` : ""}` : "TBA";
+        const roeDisp = sc && sc.roe_pct != null ? `${sc.roe_pct}%` : "—";
+        const marginDisp = sc && sc.pat_margin_pct != null ? `${sc.pat_margin_pct}%` : "—";
+        const deDisp = sc && sc.debt_to_equity != null ? `${sc.debt_to_equity}` : "—";
+        const revGrDisp = sc && sc.rev_growth_yoy_pct != null ? `${sc.rev_growth_yoy_pct >= 0 ? "+" : ""}${sc.rev_growth_yoy_pct}%` : "—";
+        const pctVal = sc && sc.normalized_pct != null ? sc.normalized_pct : null;
+
+        const scoreSection = pctVal != null
+          ? `<div class="score-box">
+               <div class="score-head">
+                 <span>${escapeHtml(t.scoreLbl)}</span>
+                 <span style="color:${scoreBarColor(pctVal)};">${escapeHtml(sc.score_display)} (${pctVal}%)</span>
+               </div>
+               <div class="score-bar-track">
+                 <div class="score-bar-fill" style="width:${Math.min(100, Math.max(4, pctVal))}%; background:${scoreBarColor(pctVal)};"></div>
+               </div>
+             </div>`
+          : `<div class="score-box" style="font-size:12.4px; color:#475569; font-weight:600;">${escapeHtml(t.noScore)}</div>`;
+
+        const chips = [];
+        chips.push(`<span class="meta-chip">${escapeHtml(t.datesLbl)}: ${escapeHtml(datesStr)}</span>`);
+        if (it.lot_size && Number(it.lot_size) > 0) chips.push(`<span class="meta-chip">${escapeHtml(t.lotLbl)}: ${it.lot_size} sh</span>`);
+        if (sc && sc.fresh_issue_pct != null) chips.push(`<span class="meta-chip">${escapeHtml(t.issueLbl)}: ${Math.round(sc.fresh_issue_pct)}% / ${Math.round(sc.ofs_pct || 0)}%</span>`);
+        if (it.revenue && it.revenue !== "-") chips.push(`<span class="meta-chip">${escapeHtml(it.latest_period || "Rev")}: ${escapeHtml(it.revenue)}</span>`);
+
+        return `
+          <article class="ipo-card">
+            <div>
+              <div class="card-badges">
+                <div class="badge-row-left">
+                  <span class="tag ${segCls}">${escapeHtml(it.segment)}</span>
+                  <span class="tag ${stCls}">${it.live_status === "live" ? '<span class="pulse-dot"></span>' : ""}${escapeHtml(stLbl)}</span>
+                </div>
+                <span class="verdict-pill ${vCls}">${escapeHtml(vLbl)}</span>
+              </div>
+              <h2 class="comp-title">${escapeHtml(it.company)}</h2>
+              <div class="comp-sub">${escapeHtml(getDisplayTitle(it))}</div>
+              ${scoreSection}
+              <div class="metrics-grid">
+                <div class="m-cell"><div class="m-lbl">${escapeHtml(t.mBand)}</div><div class="m-val">${escapeHtml(it.price_band || "TBA")}</div></div>
+                <div class="m-cell"><div class="m-lbl">${escapeHtml(t.mPe)}</div><div class="m-val">${escapeHtml(peDisp)}</div></div>
+                <div class="m-cell"><div class="m-lbl">${escapeHtml(t.mRoe)}</div><div class="m-val">${escapeHtml(roeDisp)}</div></div>
+                <div class="m-cell"><div class="m-lbl">${escapeHtml(t.mMargin)}</div><div class="m-val">${escapeHtml(marginDisp)}</div></div>
+                <div class="m-cell"><div class="m-lbl">${escapeHtml(t.mDe)}</div><div class="m-val">${escapeHtml(deDisp)}</div></div>
+                <div class="m-cell"><div class="m-lbl">${escapeHtml(t.mGrowth)}</div><div class="m-val">${escapeHtml(revGrDisp)}</div></div>
+              </div>
+              <div class="meta-strip">${chips.join("")}</div>
+            </div>
+            <a class="card-cta" href="${escapeHtml(url)}">
+              <span>${escapeHtml(t.readBtn)}</span>
+              <span>↗</span>
+            </a>
+          </article>
+        `;
+      }).join("");
+    }
+
+    loadAllIpos();
+  </script>
+</body>
+</html>
