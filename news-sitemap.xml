@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T14:59:13+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T14:59:31+05:30</news:publication_date>
       <news:title>Refex Industries Bags ₹243.58 Cr Ash Handling Order From PSU Power Utility</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T14:59:13+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T14:59:31+05:30</news:publication_date>
       <news:title>Refex Industries ને મળી રૂ. 243.58 કરોડની મોટી ઓર્ડર જીત, પાવર યુટિલિટી સાથે કરાર</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T14:59:13+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T14:59:31+05:30</news:publication_date>
       <news:title>Refex Industries को मिला ₹243.58 करोड़ का ऑर्डर, PSU पावर यूटिलिटी से बड़ी डील</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T14:59:13+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T14:59:31+05:30</news:publication_date>
       <news:title>Refex Industries: PSU நிறுவனத்திடம் இருந்து ₹243.58 கோடி மதிப்பிலான புதிய ஆர்டர் பெற்ற Refex</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/refex-industries-bags-243-58-cr-ash-handling-order-from-psu-po-544757</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T14:59:31+05:30</news:publication_date>
+      <news:title>Refex Industries: ప్రభుత్వ విద్యుత్ సంస్థ నుంచి రూ.243.58 కోట్ల యాష్ హ్యాండ్లింగ్ ఆర్డర్</news:title>
     </news:news>
   </url>
   <url>
