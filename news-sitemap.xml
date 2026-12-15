@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T20:17:33+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T20:17:49+05:30</news:publication_date>
       <news:title>Sugs Lloyd Bags ₹80.93 Crore Solar Contract from North Bihar Power</news:title>
     </news:news>
   </url>
@@ -19,8 +19,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T20:17:33+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T20:17:49+05:30</news:publication_date>
       <news:title>Sugs Lloyd ને મળી ₹80.93 કરોડની સોલાર કોન્ટ્રાક્ટ વૃદ્ધિ, નોર્થ બિહાર પાવર તરફથી ઓર્ડર</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/sugs-lloyd-order-book</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:17:49+05:30</news:publication_date>
+      <news:title>Sugs Lloyd को North Bihar Power से मिला ₹80.93 करोड़ का सोलर कॉन्ट्रैक्ट</news:title>
     </news:news>
   </url>
   <url>
