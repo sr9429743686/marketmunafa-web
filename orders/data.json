@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_baef0a2ae4",
+    "company_name": "Sical Logistics Limited",
+    "order_value_cr": 115.04,
+    "order_value_display": "₹115.04 Cr",
+    "client_name": "Mahanadi Coalfield Limited",
+    "execution_timeline": "3 Years (1095 Days)",
+    "order_nature": "Domestic",
+    "scope_summary": "Sical Logistics secured a domestic contract worth Rs 115.04 crore from Mahanadi Coalfield Limited to provide heavy machinery and transport services over a three-year period.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 621.0,
+    "cmp": 77.9,
+    "debt_to_equity": 9.28,
+    "is_debt_free": false,
+    "date": "15 Dec 2026",
+    "iso_date": "2026-12-15T18:09:31+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/sical-logistics-bags-rs-115-crore-coal-transport-contract-from-baef0a",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/SICALLOG_15122026154148_SUBMISSION.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_a477f7ca14",
     "company_name": "H.G. Infra Engineering Limited",
     "order_value_cr": 747.0,
