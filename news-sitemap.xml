@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/anjali-labtech-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T23:04:52+05:30</news:publication_date>
+      <news:title>Anjali Labtech IPO Review: ₹1,100 Cr Issue, FY26 Revenue ₹615 Cr &amp; PAT ₹200 Cr</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/anjali-labtech-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T23:04:52+05:30</news:publication_date>
+      <news:title>અંજલિ લેબટેક IPO રિવ્યૂ: FY26 માં રેવન્યુ વધીને ₹615.51 Cr અને PAT ₹200.92 Cr થયો</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/anjali-labtech-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T23:04:52+05:30</news:publication_date>
+      <news:title>अंजली लैबटेक आईपीओ रिव्यू: बिज़नेस, 3 साल के वित्तीय नतीजे और फंडामेंटल स्कोर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/new-order-deep-cuts</loc>
     <news:news>
       <news:publication>
@@ -2158,39 +2191,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://marketmunafa.com/posts/2026/12/anjali-labtech-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T04:34:17+05:30</news:publication_date>
-      <news:title>Anjali Labtech IPO Review: Business, Financials, Strengths &amp; Risks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/anjali-labtech-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T04:34:17+05:30</news:publication_date>
-      <news:title>અંજલી લેબટેક IPO રિવ્યૂ: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/anjali-labtech-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T04:34:17+05:30</news:publication_date>
-      <news:title>Anjali Labtech IPO रिव्यू: बिजनेस, 3 साल के नतीजे और जोखिम</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/anjali-labtech-ipo-review</loc>
     <news:news>
       <news:publication>
@@ -2573,50 +2573,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T23:13:39+05:30</news:publication_date>
       <news:title>ఆటోంబర్గ్, లాల్బాబా ఇంజనీరింగ్ ఐపీఓ లైవ్ సబ్‌స్క్రిప్షన్ మరియు అలాట్‌మెంట్ వివరాలు</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-13</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T22:27:32+05:30</news:publication_date>
-      <news:title>Corporate Actions Tracker: Patanjali Foods Buyback Meeting and Bluechip Tex Window</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-13</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T22:27:32+05:30</news:publication_date>
-      <news:title>કોર્પોરેટ એક્શન: Patanjali Foods ની બાયબેક મીટિંગ 16 ડિસેમ્બરે, Bluechip Tex ની વિન્ડો લાઇવ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-13</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T22:27:32+05:30</news:publication_date>
-      <news:title>Buyback News Today: Patanjali Foods और Bluechip Tex Industries पर कॉर्पोरेट एक्शन अपडेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-13</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T22:27:32+05:30</news:publication_date>
-      <news:title>పతంజలి ఫుడ్స్ బైబ్యాక్: డిసెంబర్ 16న బోర్డు మీటింగ్, బ్లూచిప్ టెక్స్ విండో అప్డేట్</news:title>
     </news:news>
   </url>
 </urlset>
