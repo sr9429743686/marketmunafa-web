@@ -458,6 +458,65 @@
         </div>
       </div>
 
+      <div class="sec-title">વધારાના વેરિફિકેશન પેરામીટર (EPS, Promoter Holding, CFO, Margin Jump &amp; Data Source)</div>
+      <div class="grid-4">
+        <div>
+          <label for="fEps">Post-IPO EPS (₹)</label>
+          <input type="number" step="0.01" id="fEps" placeholder="21.25" />
+        </div>
+        <div>
+          <label for="fFairVal">Peer Fair Value (₹)</label>
+          <input type="number" step="0.01" id="fFairVal" placeholder="Auto (EPS × Peer P/E)" />
+        </div>
+        <div>
+          <label for="fPromPre">Promoter Pre-IPO (%)</label>
+          <input type="number" step="0.01" id="fPromPre" placeholder="82.5" />
+        </div>
+        <div>
+          <label for="fPromPost">Promoter Post-IPO (%)</label>
+          <input type="number" step="0.01" id="fPromPost" placeholder="61.8" />
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:9px;">
+        <div>
+          <label for="fCfoStatus">Operating Cash Flow (CFO) Status</label>
+          <select id="fCfoStatus">
+            <option value="not_disclosed">Not Disclosed</option>
+            <option value="positive">Positive CFO (સારો કેશ ફ્લો)</option>
+            <option value="mixed">Mixed CFO (મિશ્ર)</option>
+            <option value="negative">Negative CFO (ચેતવણી)</option>
+          </select>
+        </div>
+        <div>
+          <label for="fDocSource">Verified Data Source</label>
+          <input type="text" id="fDocSource" placeholder="DRHP / RHP PDF / Audited Annual Report (FY24-FY26)" />
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:9px;">
+        <div>
+          <label for="fCfoSummary">Operating Cash Flow (CFO) Summary</label>
+          <input type="text" id="fCfoSummary" placeholder="Positive Operating Cash Flow across all 3 reported periods..." />
+        </div>
+        <div>
+          <label for="fMarginAlert">Pre-IPO Margin Jump Alert (Optional)</label>
+          <input type="text" id="fMarginAlert" placeholder="PAT margin jumped sharply in FY26 — track sustainability..." />
+        </div>
+      </div>
+
+      <div class="sec-title">તમામ 6 ફંડામેન્ટલ સ્કોરકાર્ડ પેરામીટર અને માર્ક્સ (કુલ 100 માર્ક્સ: 25+20+20+15+10+10)</div>
+      <div id="scRowsEditor" style="display:flex;flex-direction:column;gap:8px;margin-bottom:10px;"></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+        <button type="button" class="btn btn-outline btn-sm" onclick="resetAll6DefaultRows()">તમામ 6 સ્ટાન્ડર્ડ પેરામીટર લોડ કરો</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="addScorecardRow()">+ વધારાની લાઈન ઉમેરો</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="recalcTotalFromRows()">માર્ક્સનો કુલ સરવાળો ગણો</button>
+      </div>
+
+      <div class="sec-title">Listed Peer Comparison (લિસ્ટેડ હરીફ કંપનીઓ — Optional)</div>
+      <div id="peersEditor" style="display:flex;flex-direction:column;gap:8px;margin-bottom:10px;"></div>
+      <div style="margin-bottom:12px;">
+        <button type="button" class="btn btn-outline btn-sm" onclick="addPeerRow()">+ હરીફ કંપની (Peer) ઉમેરો</button>
+      </div>
+
       <div class="sec-title">રિવ્યૂ લિંક (URL)</div>
       <div class="grid-2">
         <div>
@@ -833,15 +892,112 @@
       }
     }
 
+    const DEFAULT_PARAM_KEYS = [
+      ["valuation", "Valuation (P/E vs Peers)", 25],
+      ["growth", "Revenue & PAT Growth (YoY)", 20],
+      ["profitability", "Profitability (ROE & Margin)", 20],
+      ["debt_cfo", "Debt & Cash Flow Check", 15],
+      ["issue_structure", "Issue Structure (Fresh vs OFS)", 10],
+      ["quality_balance", "Earnings Consistency", 10],
+    ];
+    let modalScRows = [];
+    let modalPeers = [];
+
+    function resetAll6DefaultRows() {
+      const existingByKey = new Map(modalScRows.map(r => [r.key, r]));
+      modalScRows = DEFAULT_PARAM_KEYS.map(([k, lbl, mx]) => {
+        if (existingByKey.has(k)) {
+          const ex = existingByKey.get(k);
+          return { ...ex, label: ex.label || lbl, max: ex.max != null ? ex.max : mx };
+        }
+        return { key: k, label: lbl, metric: "TBA", reading: "", score: null, max: mx };
+      });
+      renderScorecardRowsEditor();
+    }
+
+    function renderPeersEditor() {
+      const box = document.getElementById("peersEditor");
+      if (!modalPeers.length) {
+        box.innerHTML = "<div style='font-size:12.5px;color:#64748b;'>કોઈ હરીફ કંપની ઉમેરેલી નથી.</div>";
+        return;
+      }
+      box.innerHTML = modalPeers.map((p, i) => `
+        <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:8px;display:grid;grid-template-columns:1.6fr 85px 85px 1.1fr 34px;gap:6px;align-items:center;">
+          <input type="text" value="${escapeHtml(p.name || "")}" placeholder="Peer Company Name" oninput="modalPeers[${i}].name=this.value" />
+          <input type="number" step="0.01" value="${p.pe != null ? p.pe : ""}" placeholder="P/E" oninput="modalPeers[${i}].pe=this.value===''?null:Number(this.value)" />
+          <input type="number" step="0.01" value="${p.roe != null ? p.roe : ""}" placeholder="ROE %" oninput="modalPeers[${i}].roe=this.value===''?null:Number(this.value)" />
+          <input type="text" value="${escapeHtml(p.revenue || "")}" placeholder="Revenue e.g. ₹8,900 Cr" oninput="modalPeers[${i}].revenue=this.value" />
+          <button type="button" class="btn btn-danger btn-sm" style="padding:6px;" onclick="removePeerRow(${i})">✕</button>
+        </div>
+      `).join("");
+    }
+
+    function addPeerRow() {
+      modalPeers.push({ name: "", pe: null, roe: null, revenue: "" });
+      renderPeersEditor();
+    }
+
+    function removePeerRow(i) {
+      modalPeers.splice(i, 1);
+      renderPeersEditor();
+    }
+
+    function renderScorecardRowsEditor() {
+      const box = document.getElementById("scRowsEditor");
+      if (!modalScRows.length) {
+        box.innerHTML = "<div style='font-size:12.5px;color:#64748b;'>કોઈ પેરામીટર લાઈન નથી. નીચે '+ નવી લાઈન ઉમેરો' દબાવો.</div>";
+        return;
+      }
+      box.innerHTML = modalScRows.map((r, i) => `
+        <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:9px;display:grid;grid-template-columns:1.2fr 1.2fr 1.3fr 68px 68px 34px;gap:6px;align-items:center;">
+          <input type="text" value="${escapeHtml(r.label || r.key || "")}" placeholder="Parameter" oninput="modalScRows[${i}].label=this.value" />
+          <input type="text" value="${escapeHtml(r.metric || "")}" placeholder="Verified Figure" oninput="modalScRows[${i}].metric=this.value" />
+          <input type="text" value="${escapeHtml(r.reading || "")}" placeholder="Reading" oninput="modalScRows[${i}].reading=this.value" />
+          <input type="number" value="${r.score != null ? r.score : ""}" placeholder="Score" oninput="modalScRows[${i}].score=this.value===''?null:Number(this.value)" />
+          <input type="number" value="${r.max != null ? r.max : ""}" placeholder="Max" oninput="modalScRows[${i}].max=this.value===''?null:Number(this.value)" />
+          <button type="button" class="btn btn-danger btn-sm" style="padding:6px;" onclick="removeScorecardRow(${i})">✕</button>
+        </div>
+      `).join("");
+    }
+
+    function addScorecardRow() {
+      modalScRows.push({ key: "custom", label: "", metric: "", reading: "", score: null, max: 20 });
+      renderScorecardRowsEditor();
+    }
+
+    function removeScorecardRow(i) {
+      modalScRows.splice(i, 1);
+      renderScorecardRowsEditor();
+    }
+
+    function recalcTotalFromRows() {
+      let sum = 0, mx = 0;
+      for (const r of modalScRows) {
+        if (r.score != null && r.max != null && !isNaN(r.score) && !isNaN(r.max) && r.max > 0) {
+          sum += Number(r.score);
+          mx += Number(r.max);
+        }
+      }
+      if (mx > 0) {
+        document.getElementById("fScore").value = sum;
+        document.getElementById("fMaxScore").value = mx;
+      }
+    }
+
     function openAddModal() {
       document.getElementById("modalTitle").textContent = "+ નવો IPO ઉમેરો";
       document.getElementById("editIdx").value = "-1";
-      ["fCompany","fSlug","fPriceBand","fOpenDate","fCloseDate","fLotSize","fIssueSize","fScore","fMaxScore","fPe","fPeerPe","fRoe","fPatMargin","fDe","fRevGrowth","fFreshPct","fOfsPct","fRevenue","fUrlEn","fUrlGu","fUrlHi","fUrlTa","fUrlTe"].forEach(id => {
+      ["fCompany","fSlug","fPriceBand","fOpenDate","fCloseDate","fLotSize","fIssueSize","fScore","fMaxScore","fPe","fPeerPe","fRoe","fPatMargin","fDe","fRevGrowth","fFreshPct","fOfsPct","fRevenue","fEps","fFairVal","fPromPre","fPromPost","fDocSource","fCfoSummary","fMarginAlert","fUrlEn","fUrlGu","fUrlHi","fUrlTa","fUrlTe"].forEach(id => {
         document.getElementById(id).value = "";
       });
       document.getElementById("fSegment").value = "Mainboard";
       document.getElementById("fStatusOverride").value = "";
       document.getElementById("fVerdict").value = "auto";
+      document.getElementById("fCfoStatus").value = "not_disclosed";
+      modalScRows = DEFAULT_PARAM_KEYS.map(([k, lbl, mx]) => ({ key: k, label: lbl, metric: "TBA", reading: "", score: null, max: mx }));
+      modalPeers = [];
+      renderScorecardRowsEditor();
+      renderPeersEditor();
       document.getElementById("editModal").classList.add("open");
     }
 
@@ -879,7 +1035,32 @@
       document.getElementById("fUrlGu").value = urls.gu || "";
       document.getElementById("fUrlHi").value = urls.hi || "";
       document.getElementById("fUrlTa").value = urls.ta || "";
+      document.getElementById("fEps").value = sc.post_ipo_eps != null ? sc.post_ipo_eps : "";
+      document.getElementById("fFairVal").value = sc.implied_fair_value_inr != null ? sc.implied_fair_value_inr : "";
+      document.getElementById("fPromPre").value = sc.promoter_holding_pre_pct != null ? sc.promoter_holding_pre_pct : "";
+      document.getElementById("fPromPost").value = sc.promoter_holding_post_pct != null ? sc.promoter_holding_post_pct : "";
+      document.getElementById("fCfoStatus").value = sc.cfo_status_code || "not_disclosed";
+      document.getElementById("fDocSource").value = sc.document_source_label || "";
+      document.getElementById("fCfoSummary").value = sc.cfo_summary || "";
+      document.getElementById("fMarginAlert").value = sc.pre_ipo_margin_jump_alert || "";
       document.getElementById("fUrlTe").value = urls.te || "";
+
+      const existingMap = new Map((Array.isArray(sc.rows) ? sc.rows : []).map(r => [r.key, r]));
+      modalScRows = DEFAULT_PARAM_KEYS.map(([k, lbl, mx]) => {
+        if (existingMap.has(k)) {
+          const r = existingMap.get(k);
+          return { key: k, label: r.label || lbl, metric: r.metric || "TBA", reading: r.reading || "", score: r.score != null ? r.score : null, max: r.max != null ? r.max : mx };
+        }
+        return { key: k, label: lbl, metric: "TBA", reading: "", score: null, max: mx };
+      });
+      for (const r of (Array.isArray(sc.rows) ? sc.rows : [])) {
+        if (!DEFAULT_PARAM_KEYS.some(([k]) => k === r.key)) {
+          modalScRows.push({ key: r.key || "custom", label: r.label || r.key || "", metric: r.metric || "", reading: r.reading || "", score: r.score != null ? r.score : null, max: r.max != null ? r.max : 10 });
+        }
+      }
+      modalPeers = Array.isArray(sc.listed_peers) ? sc.listed_peers.map(p => ({ name: p.name || "", pe: p.pe != null ? p.pe : null, roe: p.roe != null ? p.roe : null, revenue: p.revenue || "" })) : [];
+      renderScorecardRowsEditor();
+      renderPeersEditor();
 
       document.getElementById("editModal").classList.add("open");
     }
@@ -929,22 +1110,51 @@
       const freshPct = numOrNull("fFreshPct");
       const ofsPct = numOrNull("fOfsPct");
 
-      const hasAnySc = [score, ipoPe, roe, patMargin, de, revGrowth, freshPct].some(v => v != null) || verdict !== "insufficient_data";
+      const postEps = numOrNull("fEps");
+      let fairVal = numOrNull("fFairVal");
+      if (fairVal == null && postEps != null && peerPe != null && postEps > 0 && peerPe > 0) {
+        fairVal = Math.round(postEps * peerPe * 100) / 100;
+      }
+      const promPre = numOrNull("fPromPre");
+      const promPost = numOrNull("fPromPost");
+      const cfoStatus = document.getElementById("fCfoStatus").value;
+      const docSource = document.getElementById("fDocSource").value.trim();
+      const cfoSummary = document.getElementById("fCfoSummary").value.trim();
+      const marginAlert = document.getElementById("fMarginAlert").value.trim();
+      const cleanPeers = modalPeers.filter(p => (p.name || "").trim().length >= 2).map(p => ({
+        name: p.name.trim(),
+        pe: p.pe != null ? Number(p.pe) : null,
+        roe: p.roe != null ? Number(p.roe) : null,
+        revenue: (p.revenue || "-").trim()
+      }));
+
+      const cleanRows = modalScRows.filter(r => (r.label || r.metric || r.reading).trim() !== "").map(r => ({ key: r.key || "custom", label: (r.label || "").trim(), metric: (r.metric || "TBA").trim(), reading: (r.reading || "").trim(), score: r.score != null ? Number(r.score) : null, max: r.max != null ? Number(r.max) : null }));
+      const hasAnySc = cleanRows.length > 0 || [score, ipoPe, roe, patMargin, de, revGrowth, freshPct, postEps].some(v => v != null) || verdict !== "insufficient_data";
       const scorecard = hasAnySc ? {
         ...prevSc,
+        rows: cleanRows,
         score,
         max_score: maxScore,
         score_display: (score != null && maxScore != null) ? `${score} / ${maxScore}` : (prevSc.score_display || null),
         normalized_pct: normPct,
         verdict_code: verdict,
         ipo_pe: ipoPe,
+        post_ipo_eps: postEps,
         peer_median_pe: peerPe,
+        implied_fair_value_inr: fairVal,
         roe_pct: roe,
         pat_margin_pct: patMargin,
         debt_to_equity: de,
         rev_growth_yoy_pct: revGrowth,
         fresh_issue_pct: freshPct,
         ofs_pct: ofsPct,
+        promoter_holding_pre_pct: promPre,
+        promoter_holding_post_pct: promPost,
+        cfo_status_code: cfoStatus,
+        cfo_summary: cfoSummary || null,
+        pre_ipo_margin_jump_alert: marginAlert || null,
+        listed_peers: cleanPeers,
+        document_source_label: docSource || prevSc.document_source_label || "Official Company Filing / RHP",
       } : null;
 
       const urls = {};
