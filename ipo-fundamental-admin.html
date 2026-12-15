@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>IPO Fundamental Admin — Edit &amp; Delete | Market Munafa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+Gujarati:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --soft: #64748b;
+      --border: #cbd5e1;
+      --brand: #b91c1c;
+      --brand-dark: #991b1b;
+      --green: #047857;
+      --blue: #1d4ed8;
+      --amber: #b45309;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 16px 14px 64px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', 'Noto Sans Gujarati', sans-serif;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 65%, #7f1d1d 100%);
+      color: #fff;
+      border-radius: 14px;
+      padding: 18px 22px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .hero h1 { margin: 0 0 4px; font-size: 20px; font-weight: 900; }
+    .hero p { margin: 0; font-size: 13px; color: #cbd5e1; }
+    .hero-links { display: flex; gap: 8px; flex-wrap: wrap; }
+    .hero-links a {
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      text-decoration: none;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      border: 1px solid rgba(255,255,255,0.22);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 16px;
+      font-weight: 800;
+      border-left: 4px solid var(--brand);
+      padding-left: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+
+    label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 4px;
+    }
+    input[type="text"], input[type="password"], input[type="number"], input[type="search"], select {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-family: inherit;
+      color: var(--ink);
+      background: #fff;
+    }
+    input:focus, select:focus { outline: none; border-color: var(--brand); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      border: none;
+      border-radius: 8px;
+      padding: 9px 14px;
+      font-size: 13px;
+      font-weight: 800;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-primary { background: var(--brand); color: #fff; }
+    .btn-primary:hover { background: var(--brand-dark); }
+    .btn-dark { background: #0f172a; color: #fff; }
+    .btn-green { background: var(--green); color: #fff; }
+    .btn-outline { background: #fff; color: var(--ink); border: 1.5px solid var(--border); }
+    .btn-outline:hover { background: #f8fafc; }
+    .btn-danger { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+    .btn-danger:hover { background: #fecaca; }
+    .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 6px; }
+
+    .status {
+      margin-top: 10px;
+      padding: 10px 13px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      display: none;
+      white-space: pre-wrap;
+    }
+    .status.ok { background: #ecfdf5; border: 1px solid #6ee7b7; color: #065f46; display: block; }
+    .status.err { background: #fef2f2; border: 1px solid #fca5a5; color: #991b1b; display: block; }
+    .status.info { background: #eff6ff; border: 1px solid #93c5fd; color: #1e3a8a; display: block; }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .toolbar-left { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; flex: 1; }
+    .toolbar-left input[type="search"] { max-width: 260px; }
+    .toolbar-left select { width: auto; min-width: 130px; }
+
+    .ipo-row {
+      border: 1px solid #e2e8f0;
+      border-left: 4px solid var(--brand);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      background: #f8fafc;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .ipo-info { flex: 1; min-width: 240px; }
+    .ipo-name { font-size: 15.5px; font-weight: 800; color: var(--ink); display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .ipo-meta { font-size: 12.4px; color: var(--muted); margin-top: 4px; }
+    .tag {
+      font-size: 10.8px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .t-main { background: #e0e7ff; color: #3730a3; }
+    .t-sme { background: #fef3c7; color: #92400e; }
+    .t-live { background: #dcfce7; color: #166534; }
+    .t-up { background: #dbeafe; color: #1e40af; }
+    .t-closed { background: #e2e8f0; color: #334155; }
+    .t-src { background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; }
+
+    .ipo-actions { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+
+    .dirty-bar {
+      position: sticky;
+      bottom: 14px;
+      z-index: 50;
+      background: #0f172a;
+      color: #fff;
+      border: 2px solid #f59e0b;
+      border-radius: 12px;
+      padding: 12px 16px;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.28);
+      margin-top: 14px;
+    }
+
+    /* Edit Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.62);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #fff;
+      border-radius: 14px;
+      max-width: 780px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 18px 20px;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.35);
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+    .modal-head h3 { margin: 0; font-size: 17px; font-weight: 900; }
+    .sec-title {
+      margin: 14px 0 8px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--brand);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      border-bottom: 1px dashed #fecaca;
+      padding-bottom: 4px;
+    }
+    .hidden-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <h1>IPO Fundamental Admin — Edit &amp; Delete Panel</h1>
+        <p>Market Munafa ના <strong>/ipo-fundamental</strong> પેજમાંથી કોઈપણ IPO ને Edit, Live/Upcoming/Closed સેટ, નવો IPO ઉમેરો અથવા Delete કરો — સીધું <code>data/ipo-fundamentals.json</code> માં સેવ થશે.</p>
+      </div>
+      <div class="hero-links">
+        <a href="/ipo-fundamental" target="_blank">લાઈવ પેજ જુઓ ↗</a>
+        <a href="/" target="_blank">હોમપેજ</a>
+      </div>
+    </div>
+
+    <!-- 1. GitHub Connection -->
+    <div class="card">
+      <h2>1. GitHub કનેક્શન (`marketmunafa-web`)</h2>
+      <div class="grid-3">
+        <div>
+          <label for="ghRepo">Website Repository</label>
+          <input type="text" id="ghRepo" value="sr9429743686/marketmunafa-web" />
+        </div>
+        <div>
+          <label for="ghBranch">Branch</label>
+          <input type="text" id="ghBranch" value="main" />
+        </div>
+        <div>
+          <label for="ghToken">GitHub Token (PAT — repo access)</label>
+          <input type="password" id="ghToken" placeholder="ghp_xxxxxxxxxxxx" />
+        </div>
+      </div>
+      <div style="margin-top:10px; display:flex; gap:8px; flex-wrap:wrap;">
+        <button class="btn btn-outline btn-sm" onclick="saveSettings()">સેટિંગ સેવ કરો</button>
+        <button class="btn btn-dark btn-sm" onclick="loadData()">તમામ IPO લોડ કરો (JSON + જૂના Posts)</button>
+        <button class="btn btn-primary btn-sm" onclick="openAddModal()">+ નવો IPO ઉમેરો</button>
+        <button class="btn btn-green btn-sm" id="topSaveBtn" onclick="saveToGitHub()">GitHub પર સેવ &amp; લાઈવ કરો</button>
+      </div>
+      <div id="statusBox" class="status"></div>
+    </div>
+
+    <!-- 2. IPO List with Quick Edit & Delete -->
+    <div class="card">
+      <h2>
+        <span>2. તમામ IPO લિસ્ટ (<span id="totalCount">0</span>)</span>
+      </h2>
+      <div class="toolbar">
+        <div class="toolbar-left">
+          <input type="search" id="filterSearch" placeholder="કંપની કે slug શોધો..." oninput="renderList()" />
+          <select id="filterSeg" onchange="renderList()">
+            <option value="all">બધા Segment</option>
+            <option value="Mainboard">Mainboard</option>
+            <option value="SME">SME</option>
+          </select>
+          <select id="filterStatus" onchange="renderList()">
+            <option value="all">બધા Status</option>
+            <option value="live">Live</option>
+            <option value="upcoming">Upcoming</option>
+            <option value="closed">Closed</option>
+          </select>
+        </div>
+      </div>
+      <div id="ipoListContainer" style="font-size:13.5px; color:#475569;">
+        ઉપર <strong>"તમામ IPO લોડ કરો"</strong> બટન દબાવો.
+      </div>
+    </div>
+
+    <!-- 3. Hidden / Deleted IPOs (Restore anytime) -->
+    <div class="card">
+      <h2>3. Delete / Hide કરેલા IPO (<span id="hiddenCount">0</span>) — જરૂર પડે તો Restore કરો</h2>
+      <div id="hiddenContainer" style="font-size:13px; color:#64748b;">હાલ કોઈ IPO Delete/Hide નથી.</div>
+    </div>
+
+    <!-- Sticky Unsaved Changes Bar -->
+    <div class="dirty-bar" id="dirtyBar">
+      <div><strong>⚠️ ફેરફાર હજુ GitHub પર સેવ નથી થયા!</strong> નીચેના બટન પર ક્લિક કરતાં જ વેબસાઇટ અપડેટ થઈ જશે.</div>
+      <button class="btn btn-green" onclick="saveToGitHub()">હમણાં જ સેવ &amp; લાઈવ કરો</button>
+    </div>
+  </div>
+
+  <!-- Edit / Add Modal -->
+  <div class="modal-backdrop" id="editModal">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="modalTitle">IPO વિગત Edit કરો</h3>
+        <button class="btn btn-outline btn-sm" onclick="closeModal()">✕ બંધ કરો</button>
+      </div>
+      <input type="hidden" id="editIdx" value="-1" />
+
+      <div class="sec-title">મૂળભૂત માહિતી, Segment અને Status</div>
+      <div class="grid-2">
+        <div>
+          <label for="fCompany">કંપનીનું નામ *</label>
+          <input type="text" id="fCompany" placeholder="દા.ત. Carlsberg India Limited" oninput="autoFillSlugIfNew()" />
+        </div>
+        <div>
+          <label for="fSlug">URL Slug *</label>
+          <input type="text" id="fSlug" placeholder="carlsberg-ipo-review" />
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:9px;">
+        <div>
+          <label for="fSegment">Segment</label>
+          <select id="fSegment">
+            <option value="Mainboard">Mainboard</option>
+            <option value="SME">SME</option>
+          </select>
+        </div>
+        <div>
+          <label for="fStatusOverride">Status (Live / Upcoming / Closed)</label>
+          <select id="fStatusOverride">
+            <option value="">Auto (તારીખ મુજબ)</option>
+            <option value="live">Live (ખુલ્લો છે)</option>
+            <option value="upcoming">Upcoming (આવનારો)</option>
+            <option value="closed">Closed (બંધ થયો)</option>
+          </select>
+        </div>
+        <div>
+          <label for="fPriceBand">IPO Price Band (₹)</label>
+          <input type="text" id="fPriceBand" placeholder="₹404 - ₹425" />
+        </div>
+      </div>
+
+      <div class="grid-4" style="margin-top:9px;">
+        <div>
+          <label for="fOpenDate">Open Date</label>
+          <input type="text" id="fOpenDate" placeholder="18 Dec 2026" />
+        </div>
+        <div>
+          <label for="fCloseDate">Close Date</label>
+          <input type="text" id="fCloseDate" placeholder="20 Dec 2026" />
+        </div>
+        <div>
+          <label for="fLotSize">Lot Size</label>
+          <input type="number" id="fLotSize" min="0" placeholder="35" />
+        </div>
+        <div>
+          <label for="fIssueSize">Issue Size</label>
+          <input type="text" id="fIssueSize" placeholder="₹1,500 Cr" />
+        </div>
+      </div>
+
+      <div class="sec-title">Fundamental Scorecard આંકડા</div>
+      <div class="grid-4">
+        <div>
+          <label for="fScore">Score (મળેલ માર્ક્સ)</label>
+          <input type="number" id="fScore" min="0" max="100" placeholder="78" />
+        </div>
+        <div>
+          <label for="fMaxScore">Max Score (50 / 75 / 100)</label>
+          <input type="number" id="fMaxScore" min="0" max="100" placeholder="100" />
+        </div>
+        <div>
+          <label for="fVerdict">Verdict Badge</label>
+          <select id="fVerdict">
+            <option value="auto">Auto (Score % મુજબ)</option>
+            <option value="strong">Strong Fundamentals</option>
+            <option value="balanced">Balanced Profile</option>
+            <option value="caution">Needs Caution</option>
+            <option value="high_risk">High Risk</option>
+            <option value="insufficient_data">Review Live</option>
+          </select>
+        </div>
+        <div>
+          <label for="fPe">IPO P/E (x)</label>
+          <input type="number" step="0.01" id="fPe" placeholder="21.03" />
+        </div>
+      </div>
+      <div class="grid-4" style="margin-top:9px;">
+        <div>
+          <label for="fPeerPe">Peer Median P/E (x)</label>
+          <input type="number" step="0.01" id="fPeerPe" placeholder="26.5" />
+        </div>
+        <div>
+          <label for="fRoe">ROE (%)</label>
+          <input type="number" step="0.01" id="fRoe" placeholder="38.72" />
+        </div>
+        <div>
+          <label for="fPatMargin">PAT Margin (%)</label>
+          <input type="number" step="0.01" id="fPatMargin" placeholder="32.64" />
+        </div>
+        <div>
+          <label for="fDe">Debt / Equity</label>
+          <input type="number" step="0.01" id="fDe" placeholder="0.26" />
+        </div>
+      </div>
+      <div class="grid-4" style="margin-top:9px;">
+        <div>
+          <label for="fRevGrowth">Rev YoY Growth (%)</label>
+          <input type="number" step="0.1" id="fRevGrowth" placeholder="30.3" />
+        </div>
+        <div>
+          <label for="fFreshPct">Fresh Issue (%)</label>
+          <input type="number" step="0.1" id="fFreshPct" placeholder="80" />
+        </div>
+        <div>
+          <label for="fOfsPct">OFS (%)</label>
+          <input type="number" step="0.1" id="fOfsPct" placeholder="20" />
+        </div>
+        <div>
+          <label for="fRevenue">Latest Revenue</label>
+          <input type="text" id="fRevenue" placeholder="₹54.20 Cr" />
+        </div>
+      </div>
+
+      <div class="sec-title">રિવ્યૂ લિંક (URL)</div>
+      <div class="grid-2">
+        <div>
+          <label for="fUrlEn">English Post URL</label>
+          <input type="text" id="fUrlEn" placeholder="https://marketmunafa.com/carlsberg-ipo-review" />
+        </div>
+        <div>
+          <label for="fUrlGu">Gujarati Post URL</label>
+          <input type="text" id="fUrlGu" placeholder="https://marketmunafa.com/gu/carlsberg-ipo-review" />
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:9px;">
+        <div>
+          <label for="fUrlHi">Hindi Post URL</label>
+          <input type="text" id="fUrlHi" placeholder="https://marketmunafa.com/hi/..." />
+        </div>
+        <div>
+          <label for="fUrlTa">Tamil Post URL</label>
+          <input type="text" id="fUrlTa" placeholder="https://marketmunafa.com/ta/..." />
+        </div>
+        <div>
+          <label for="fUrlTe">Telugu Post URL</label>
+          <input type="text" id="fUrlTe" placeholder="https://marketmunafa.com/te/..." />
+        </div>
+      </div>
+
+      <div style="margin-top:16px; display:flex; gap:10px; justify-content:flex-end; flex-wrap:wrap;">
+        <button class="btn btn-outline" onclick="closeModal()">રદ કરો</button>
+        <button class="btn btn-primary" onclick="applyModalSave()">ફેરફાર લાગુ કરો (Apply)</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const LS_KEY = "mm_ipo_hub_admin_cfg_v1";
+    let hubItems = [];
+    let hiddenSlugs = [];
+    let currentSha = null;
+    let isDirty = false;
+
+    function init() {
+      try {
+        const s = JSON.parse(localStorage.getItem(LS_KEY) || "{}");
+        if (s.repo) document.getElementById("ghRepo").value = s.repo;
+        if (s.branch) document.getElementById("ghBranch").value = s.branch;
+        if (s.token) document.getElementById("ghToken").value = s.token;
+      } catch (e) {}
+    }
+
+    function saveSettings() {
+      const cfg = getCfg();
+      localStorage.setItem(LS_KEY, JSON.stringify(cfg));
+      setStatus("ok", "GitHub સેટિંગ સેવ થઈ ગયું છે.");
+    }
+
+    function getCfg() {
+      return {
+        repo: document.getElementById("ghRepo").value.trim(),
+        branch: document.getElementById("ghBranch").value.trim() || "main",
+        token: document.getElementById("ghToken").value.trim(),
+      };
+    }
+
+    function setStatus(type, msg) {
+      const el = document.getElementById("statusBox");
+      el.className = "status " + type;
+      el.textContent = msg;
+    }
+
+    function markDirty(val = true) {
+      isDirty = val;
+      document.getElementById("dirtyBar").style.display = val ? "flex" : "none";
+    }
+
+    function escapeHtml(s) {
+      return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+
+    function toBase64Utf8(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = "";
+      for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      return btoa(bin);
+    }
+
+    function fromBase64Utf8(b64) {
+      const raw = atob(String(b64 || "").replace(/\n/g, ""));
+      const bytes = Uint8Array.from(raw, c => c.charCodeAt(0));
+      return new TextDecoder("utf-8").decode(bytes);
+    }
+
+    async function ghApi(path, method = "GET", body = null) {
+      const { repo, token } = getCfg();
+      if (!repo || !token) throw new Error("પહેલા Website Repo અને GitHub Token દાખલ કરો.");
+      const opts = {
+        method,
+        headers: {
+          "Authorization": "token " + token,
+          "Accept": "application/vnd.github+json",
+          "Content-Type": "application/json",
+        },
+      };
+      if (body) opts.body = JSON.stringify(body);
+      const r = await fetch(`https://api.github.com/repos/${repo}/${path}`, opts);
+      if (r.status === 404 && method === "GET") return null;
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(j.message || `GitHub API Error (${r.status})`);
+      return j;
+    }
+
+    function getTodayIstYmd() {
+      const now = new Date();
+      const istMs = now.getTime() + (now.getTimezoneOffset() * 60000) + (5.5 * 3600000);
+      const d = new Date(istMs);
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    }
+
+    function parseIpoDateToYmd(raw) {
+      const s = String(raw || "").replace(/,/g, " ").replace(/\s+/g, " ").trim();
+      if (!s || /^(tba|-|n\/a|null|none|upcoming)$/i.test(s)) return null;
+      const iso = s.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})/);
+      if (iso) return `${iso[1]}-${iso[2].padStart(2, "0")}-${iso[3].padStart(2, "0")}`;
+      const months = { jan:"01", feb:"02", mar:"03", apr:"04", may:"05", jun:"06", jul:"07", aug:"08", sep:"09", oct:"10", nov:"11", dec:"12" };
+      const dmy = s.match(/^(\d{1,2})[\s\-/]([a-z]{3,9})[\s\-/](\d{4})/i);
+      if (dmy) {
+        const mm = months[dmy[2].slice(0, 3).toLowerCase()];
+        if (mm) return `${dmy[3]}-${mm}-${dmy[1].padStart(2, "0")}`;
+      }
+      return null;
+    }
+
+    function effectiveStatus(it) {
+      const ov = String(it.status_override || "").toLowerCase();
+      if (ov === "live" || ov === "upcoming" || ov === "closed") return ov;
+      const today = getTodayIstYmd();
+      const o = parseIpoDateToYmd(it.open_date);
+      const c = parseIpoDateToYmd(it.close_date);
+      if (o && c) return today < o ? "upcoming" : (today > c ? "closed" : "live");
+      if (o && !c) return today < o ? "upcoming" : "live";
+      if (c && today > c) return "closed";
+      const h = String(it.status_hint || "").toLowerCase();
+      if (h === "live" || h === "closed" || h === "upcoming") return h;
+      return "upcoming";
+    }
+
+    function normalizePostToHub(p) {
+      if (!p || typeof p !== "object") return null;
+      const rawUrl = String(p.url || p.slug || "");
+      const slug = rawUrl.replace(/\/+$/, "").split("/").pop().replace(/\.html?$/i, "").toLowerCase();
+      const title = String(p.title || "");
+      const labels = (p.labels || p.tags || []).join(" ").toLowerCase();
+      if (!(slug.includes("ipo") || /\bipo\b/i.test(title) || labels.includes("ipo"))) return null;
+      if (slug === "ipo-fundamental") return null;
+
+      const urls = {};
+      const titles = {};
+      if (p.langs && typeof p.langs === "object") {
+        for (const [lc, obj] of Object.entries(p.langs)) {
+          if (obj && typeof obj === "object") {
+            if (obj.url) urls[lc.toLowerCase()] = obj.url;
+            if (obj.title) titles[lc.toLowerCase()] = obj.title;
+          }
+        }
+      }
+      if (!urls.en && p.url) urls.en = p.url;
+      if (!titles.en && title) titles.en = title;
+
+      const m = title.match(/^(.+?)\s+IPO\b/i);
+      const comp = (m && m[1].length >= 2) ? m[1].trim() : slug.replace(/-ipo-review$|-ipo-.*$/, "").replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+      return {
+        slug,
+        company: comp,
+        segment: /\bsme\b/i.test(`${labels} ${title}`) ? "SME" : "Mainboard",
+        status_hint: /\b(allotment|closed|listed)\b/i.test(title) ? "closed" : (/\b(live|day\s*[123])\b/i.test(title) ? "live" : "upcoming"),
+        price_band: "To Be Announced",
+        issue_size: "-",
+        lot_size: 0,
+        open_date: "TBA",
+        close_date: "TBA",
+        latest_period: "",
+        revenue: "-",
+        scorecard: null,
+        urls,
+        titles,
+        thumbnail: p.thumbnail || p.image || "",
+        updated_at: p.updated || p.date || p.published_at || "",
+        _from_posts: true
+      };
+    }
+
+    async function loadData() {
+      try {
+        saveSettings();
+        setStatus("info", "GitHub પરથી data/ipo-fundamentals.json અને જૂના IPO posts લોડ થઈ રહ્યા છે...");
+        const { branch } = getCfg();
+
+        const [hubRes, idxRes, rootRes] = await Promise.all([
+          ghApi(`contents/data/ipo-fundamentals.json?ref=${encodeURIComponent(branch)}`),
+          ghApi(`contents/posts/index.json?ref=${encodeURIComponent(branch)}`),
+          ghApi(`contents/posts.json?ref=${encodeURIComponent(branch)}`)
+        ]);
+
+        const map = new Map();
+        hiddenSlugs = [];
+        currentSha = hubRes ? hubRes.sha : null;
+
+        if (hubRes && hubRes.content) {
+          const parsed = JSON.parse(fromBase64Utf8(hubRes.content));
+          const arr = Array.isArray(parsed) ? parsed : (Array.isArray(parsed.items) ? parsed.items : []);
+          if (parsed && Array.isArray(parsed.hidden_slugs)) {
+            hiddenSlugs = Array.from(new Set(parsed.hidden_slugs.map(x => String(x || "").trim().toLowerCase()).filter(Boolean)));
+          }
+          for (const it of arr) {
+            if (!it || !it.slug) continue;
+            const k = String(it.slug).toLowerCase();
+            if (!hiddenSlugs.includes(k)) map.set(k, it);
+          }
+        }
+
+        // Also pull older published IPO posts from posts/index.json or posts.json so user can edit or delete them too!
+        const postFile = idxRes || rootRes;
+        if (postFile && postFile.content) {
+          try {
+            const pParsed = JSON.parse(fromBase64Utf8(postFile.content));
+            const pArr = Array.isArray(pParsed) ? pParsed : (Array.isArray(pParsed.posts) ? pParsed.posts : []);
+            for (const p of pArr) {
+              const norm = normalizePostToHub(p);
+              if (!norm || !norm.slug || hiddenSlugs.includes(norm.slug)) continue;
+              if (!map.has(norm.slug)) map.set(norm.slug, norm);
+            }
+          } catch (e) {}
+        }
+
+        hubItems = Array.from(map.values());
+        markDirty(false);
+        renderList();
+        renderHidden();
+        setStatus("ok", `✅ કુલ ${hubItems.length} IPO લોડ થયા (અને ${hiddenSlugs.length} Delete/Hide લિસ્ટમાં છે).`);
+      } catch (e) {
+        setStatus("err", "❌ લોડ કરવામાં ભૂલ: " + e.message);
+      }
+    }
+
+    function renderList() {
+      const el = document.getElementById("ipoListContainer");
+      const q = (document.getElementById("filterSearch").value || "").trim().toLowerCase();
+      const segF = document.getElementById("filterSeg").value;
+      const stF = document.getElementById("filterStatus").value;
+      document.getElementById("totalCount").textContent = hubItems.length;
+
+      const filtered = hubItems
+        .map((it, idx) => ({ it, idx, st: effectiveStatus(it) }))
+        .filter(({ it, st }) => {
+          if (segF !== "all" && (it.segment || "Mainboard") !== segF) return false;
+          if (stF !== "all" && st !== stF) return false;
+          if (q && !`${it.company} ${it.slug} ${it.price_band || ""}`.toLowerCase().includes(q)) return false;
+          return true;
+        });
+
+      if (!filtered.length) {
+        el.innerHTML = "<div style='padding:18px;text-align:center;color:#64748b;'>આ ફિલ્ટરમાં કોઈ IPO નથી.</div>";
+        return;
+      }
+
+      el.innerHTML = filtered.map(({ it, idx, st }) => {
+        const seg = it.segment === "SME" ? "SME" : "Mainboard";
+        const segCls = seg === "SME" ? "t-sme" : "t-main";
+        const stCls = st === "live" ? "t-live" : (st === "upcoming" ? "t-up" : "t-closed");
+        const sc = it.scorecard || {};
+        const scoreStr = sc.score_display ? `Score: <strong>${escapeHtml(sc.score_display)}</strong>` : "Score: —";
+        const peStr = sc.ipo_pe != null ? `P/E: <strong>${sc.ipo_pe}x</strong>` : "P/E: TBA";
+        const roeStr = sc.roe_pct != null ? `ROE: ${sc.roe_pct}%` : "";
+        const deStr = sc.debt_to_equity != null ? `D/E: ${sc.debt_to_equity}` : "";
+        const dates = it.open_date && it.open_date !== "TBA" ? `${it.open_date} – ${it.close_date || "TBA"}` : "Dates TBA";
+        const srcTag = it._from_posts ? `<span class="tag t-src">Old Post</span>` : "";
+        const ovTag = it.status_override ? ` (Manual)` : "";
+
+        return `
+          <div class="ipo-row">
+            <div class="ipo-info">
+              <div class="ipo-name">
+                <span>${escapeHtml(it.company)}</span>
+                <span class="tag ${segCls}">${seg}</span>
+                <span class="tag ${stCls}">${st.toUpperCase()}${ovTag}</span>
+                ${srcTag}
+              </div>
+              <div class="ipo-meta">
+                ભાવ: <strong>${escapeHtml(it.price_band || "TBA")}</strong> | ${escapeHtml(dates)} | ${scoreStr} | ${peStr} ${roeStr ? "| " + escapeHtml(roeStr) : ""} ${deStr ? "| " + escapeHtml(deStr) : ""}
+              </div>
+              <div class="ipo-meta" style="color:#64748b;">Slug: <code>${escapeHtml(it.slug)}</code></div>
+            </div>
+            <div class="ipo-actions">
+              <button class="btn btn-outline btn-sm" title="Live સેટ કરો" onclick="quickStatus(${idx}, 'live')">Live</button>
+              <button class="btn btn-outline btn-sm" title="Upcoming સેટ કરો" onclick="quickStatus(${idx}, 'upcoming')">Upcoming</button>
+              <button class="btn btn-outline btn-sm" title="Closed સેટ કરો" onclick="quickStatus(${idx}, 'closed')">Closed</button>
+              <button class="btn btn-outline btn-sm" title="Mainboard/SME બદલો" onclick="toggleSeg(${idx})">${seg === "SME" ? "→ Mainboard" : "→ SME"}</button>
+              <button class="btn btn-dark btn-sm" onclick="openEditModal(${idx})">✏️ Edit</button>
+              <button class="btn btn-danger btn-sm" onclick="deleteIpo(${idx})">🗑️ Delete</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderHidden() {
+      const el = document.getElementById("hiddenContainer");
+      document.getElementById("hiddenCount").textContent = hiddenSlugs.length;
+      if (!hiddenSlugs.length) {
+        el.textContent = "હાલ કોઈ IPO Delete/Hide નથી.";
+        return;
+      }
+      el.innerHTML = hiddenSlugs.map((sl, i) => `
+        <span class="hidden-chip">
+          <span>${escapeHtml(sl)}</span>
+          <button class="btn btn-outline btn-sm" style="padding:2px 8px;font-size:11px;" onclick="restoreHidden(${i})">Restore</button>
+        </span>
+      `).join("");
+    }
+
+    function quickStatus(idx, newSt) {
+      if (!hubItems[idx]) return;
+      hubItems[idx].status_override = newSt;
+      hubItems[idx].status_hint = newSt;
+      delete hubItems[idx]._from_posts;
+      markDirty(true);
+      renderList();
+      setStatus("info", `${hubItems[idx].company} નું Status '${newSt.toUpperCase()}' સેટ કર્યું છે. લાઈવ કરવા "સેવ & લાઈવ કરો" દબાવો.`);
+    }
+
+    function toggleSeg(idx) {
+      if (!hubItems[idx]) return;
+      hubItems[idx].segment = hubItems[idx].segment === "SME" ? "Mainboard" : "SME";
+      delete hubItems[idx]._from_posts;
+      markDirty(true);
+      renderList();
+      setStatus("info", `${hubItems[idx].company} હવે '${hubItems[idx].segment}' સેટ કર્યું છે. લાઈવ કરવા "સેવ & લાઈવ કરો" દબાવો.`);
+    }
+
+    function deleteIpo(idx) {
+      const it = hubItems[idx];
+      if (!it) return;
+      if (!confirm(`શું તમે "${it.company}" (${it.slug}) ને /ipo-fundamental પેજ પરથી હટાવવા (Delete) માંગો છો?\n(જરૂર પડે તો નીચેથી ફરી Restore કરી શકાશે.)`)) return;
+      const sl = String(it.slug || "").toLowerCase();
+      hubItems.splice(idx, 1);
+      if (sl && !hiddenSlugs.includes(sl)) hiddenSlugs.push(sl);
+      markDirty(true);
+      renderList();
+      renderHidden();
+      setStatus("info", `🗑️ "${it.company}" લિસ્ટમાંથી હટાવ્યું છે. વેબસાઇટ પર અપડેટ કરવા "સેવ & લાઈવ કરો" બટન દબાવો.`);
+    }
+
+    function restoreHidden(hIdx) {
+      const sl = hiddenSlugs[hIdx];
+      if (!sl) return;
+      hiddenSlugs.splice(hIdx, 1);
+      markDirty(true);
+      renderHidden();
+      setStatus("info", `♻️ "${sl}" Restore લિસ્ટમાંથી હટાવ્યું છે — સેવ કરીને ફરી લોડ કરશો એટલે પાછું દેખાશે.`);
+    }
+
+    function autoFillSlugIfNew() {
+      if (document.getElementById("editIdx").value !== "-1") return;
+      const comp = document.getElementById("fCompany").value || "";
+      const sl = comp.toLowerCase().replace(/\b(limited|ltd|india|private|pvt)\b/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 46);
+      const fullSlug = sl ? (sl + "-ipo-review") : "";
+      document.getElementById("fSlug").value = fullSlug;
+      if (fullSlug) {
+        document.getElementById("fUrlEn").value = `https://marketmunafa.com/${fullSlug}`;
+        document.getElementById("fUrlGu").value = `https://marketmunafa.com/gu/${fullSlug}`;
+        document.getElementById("fUrlHi").value = `https://marketmunafa.com/hi/${fullSlug}`;
+        document.getElementById("fUrlTa").value = `https://marketmunafa.com/ta/${fullSlug}`;
+        document.getElementById("fUrlTe").value = `https://marketmunafa.com/te/${fullSlug}`;
+      }
+    }
+
+    function openAddModal() {
+      document.getElementById("modalTitle").textContent = "+ નવો IPO ઉમેરો";
+      document.getElementById("editIdx").value = "-1";
+      ["fCompany","fSlug","fPriceBand","fOpenDate","fCloseDate","fLotSize","fIssueSize","fScore","fMaxScore","fPe","fPeerPe","fRoe","fPatMargin","fDe","fRevGrowth","fFreshPct","fOfsPct","fRevenue","fUrlEn","fUrlGu","fUrlHi","fUrlTa","fUrlTe"].forEach(id => {
+        document.getElementById(id).value = "";
+      });
+      document.getElementById("fSegment").value = "Mainboard";
+      document.getElementById("fStatusOverride").value = "";
+      document.getElementById("fVerdict").value = "auto";
+      document.getElementById("editModal").classList.add("open");
+    }
+
+    function openEditModal(idx) {
+      const it = hubItems[idx];
+      if (!it) return;
+      const sc = it.scorecard || {};
+      const urls = it.urls || {};
+      document.getElementById("modalTitle").textContent = `✏️ Edit: ${it.company}`;
+      document.getElementById("editIdx").value = String(idx);
+      document.getElementById("fCompany").value = it.company || "";
+      document.getElementById("fSlug").value = it.slug || "";
+      document.getElementById("fSegment").value = it.segment === "SME" ? "SME" : "Mainboard";
+      document.getElementById("fStatusOverride").value = it.status_override || "";
+      document.getElementById("fPriceBand").value = it.price_band || "";
+      document.getElementById("fOpenDate").value = it.open_date && it.open_date !== "TBA" ? it.open_date : "";
+      document.getElementById("fCloseDate").value = it.close_date && it.close_date !== "TBA" ? it.close_date : "";
+      document.getElementById("fLotSize").value = it.lot_size || "";
+      document.getElementById("fIssueSize").value = it.issue_size && it.issue_size !== "-" ? it.issue_size : "";
+
+      document.getElementById("fScore").value = sc.score != null ? sc.score : "";
+      document.getElementById("fMaxScore").value = sc.max_score != null ? sc.max_score : "";
+      document.getElementById("fVerdict").value = sc.verdict_code || "auto";
+      document.getElementById("fPe").value = sc.ipo_pe != null ? sc.ipo_pe : "";
+      document.getElementById("fPeerPe").value = sc.peer_median_pe != null ? sc.peer_median_pe : "";
+      document.getElementById("fRoe").value = sc.roe_pct != null ? sc.roe_pct : "";
+      document.getElementById("fPatMargin").value = sc.pat_margin_pct != null ? sc.pat_margin_pct : "";
+      document.getElementById("fDe").value = sc.debt_to_equity != null ? sc.debt_to_equity : "";
+      document.getElementById("fRevGrowth").value = sc.rev_growth_yoy_pct != null ? sc.rev_growth_yoy_pct : "";
+      document.getElementById("fFreshPct").value = sc.fresh_issue_pct != null ? sc.fresh_issue_pct : "";
+      document.getElementById("fOfsPct").value = sc.ofs_pct != null ? sc.ofs_pct : "";
+      document.getElementById("fRevenue").value = it.revenue && it.revenue !== "-" ? it.revenue : "";
+
+      document.getElementById("fUrlEn").value = urls.en || (it.slug ? `https://marketmunafa.com/${it.slug}` : "");
+      document.getElementById("fUrlGu").value = urls.gu || "";
+      document.getElementById("fUrlHi").value = urls.hi || "";
+      document.getElementById("fUrlTa").value = urls.ta || "";
+      document.getElementById("fUrlTe").value = urls.te || "";
+
+      document.getElementById("editModal").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("editModal").classList.remove("open");
+    }
+
+    function numOrNull(id) {
+      const v = document.getElementById(id).value.trim();
+      if (v === "") return null;
+      const n = parseFloat(v);
+      return isNaN(n) ? null : n;
+    }
+
+    function applyModalSave() {
+      const idx = parseInt(document.getElementById("editIdx").value, 10);
+      const company = document.getElementById("fCompany").value.trim();
+      const slug = document.getElementById("fSlug").value.trim().toLowerCase();
+      if (!company || !slug) {
+        alert("કંપનીનું નામ અને Slug ફરજિયાત છે.");
+        return;
+      }
+
+      const prev = idx >= 0 ? hubItems[idx] : {};
+      const prevSc = (prev && prev.scorecard) ? prev.scorecard : {};
+
+      const score = numOrNull("fScore");
+      const maxScore = numOrNull("fMaxScore");
+      const normPct = (score != null && maxScore != null && maxScore > 0) ? Math.round((score / maxScore) * 100) : null;
+
+      let verdict = document.getElementById("fVerdict").value;
+      if (verdict === "auto") {
+        if (normPct == null) verdict = "insufficient_data";
+        else if (normPct >= 78) verdict = "strong";
+        else if (normPct >= 60) verdict = "balanced";
+        else if (normPct >= 42) verdict = "caution";
+        else verdict = "high_risk";
+      }
+
+      const ipoPe = numOrNull("fPe");
+      const peerPe = numOrNull("fPeerPe");
+      const roe = numOrNull("fRoe");
+      const patMargin = numOrNull("fPatMargin");
+      const de = numOrNull("fDe");
+      const revGrowth = numOrNull("fRevGrowth");
+      const freshPct = numOrNull("fFreshPct");
+      const ofsPct = numOrNull("fOfsPct");
+
+      const hasAnySc = [score, ipoPe, roe, patMargin, de, revGrowth, freshPct].some(v => v != null) || verdict !== "insufficient_data";
+      const scorecard = hasAnySc ? {
+        ...prevSc,
+        score,
+        max_score: maxScore,
+        score_display: (score != null && maxScore != null) ? `${score} / ${maxScore}` : (prevSc.score_display || null),
+        normalized_pct: normPct,
+        verdict_code: verdict,
+        ipo_pe: ipoPe,
+        peer_median_pe: peerPe,
+        roe_pct: roe,
+        pat_margin_pct: patMargin,
+        debt_to_equity: de,
+        rev_growth_yoy_pct: revGrowth,
+        fresh_issue_pct: freshPct,
+        ofs_pct: ofsPct,
+      } : null;
+
+      const urls = {};
+      [["en","fUrlEn"],["gu","fUrlGu"],["hi","fUrlHi"],["ta","fUrlTa"],["te","fUrlTe"]].forEach(([lc, id]) => {
+        const u = document.getElementById(id).value.trim();
+        if (u) urls[lc] = u;
+      });
+
+      const statusOverride = document.getElementById("fStatusOverride").value;
+      const updated = {
+        ...prev,
+        slug,
+        company,
+        segment: document.getElementById("fSegment").value,
+        status_override: statusOverride || undefined,
+        status_hint: statusOverride || prev.status_hint || "upcoming",
+        price_band: document.getElementById("fPriceBand").value.trim() || "To Be Announced",
+        open_date: document.getElementById("fOpenDate").value.trim() || "TBA",
+        close_date: document.getElementById("fCloseDate").value.trim() || "TBA",
+        lot_size: parseInt(document.getElementById("fLotSize").value || "0", 10) || 0,
+        issue_size: document.getElementById("fIssueSize").value.trim() || "-",
+        revenue: document.getElementById("fRevenue").value.trim() || prev.revenue || "-",
+        scorecard,
+        urls: Object.keys(urls).length ? urls : (prev.urls || { en: `/${slug}` }),
+        titles: prev.titles || { en: `${company} IPO Review` },
+        updated_at: new Date().toISOString(),
+      };
+      delete updated._from_posts;
+      if (!statusOverride) delete updated.status_override;
+
+      // Remove from hiddenSlugs if re-added
+      hiddenSlugs = hiddenSlugs.filter(x => x !== slug);
+
+      if (idx >= 0) {
+        hubItems[idx] = updated;
+      } else {
+        const dupIdx = hubItems.findIndex(x => String(x.slug || "").toLowerCase() === slug);
+        if (dupIdx >= 0) hubItems[dupIdx] = updated;
+        else hubItems.unshift(updated);
+      }
+
+      closeModal();
+      markDirty(true);
+      renderList();
+      renderHidden();
+      setStatus("info", `✏️ "${company}" અપડેટ થઈ ગયું છે. વેબસાઇટ પર લાઈવ કરવા "સેવ & લાઈવ કરો" દબાવો.`);
+    }
+
+    async function saveToGitHub() {
+      const btn = document.getElementById("topSaveBtn");
+      try {
+        btn.disabled = true;
+        saveSettings();
+        setStatus("info", "GitHub પર data/ipo-fundamentals.json અપડેટ થઈ રહ્યું છે...");
+        const { branch } = getCfg();
+
+        // Fetch fresh SHA right before PUT to avoid 409 conflicts
+        const latest = await ghApi(`contents/data/ipo-fundamentals.json?ref=${encodeURIComponent(branch)}`);
+        const sha = latest ? latest.sha : currentSha;
+
+        const cleanItems = hubItems.map(x => {
+          const copy = { ...x };
+          delete copy._from_posts;
+          return copy;
+        });
+
+        const payloadObj = {
+          updated_at: new Date().toISOString(),
+          total: cleanItems.length,
+          hidden_slugs: Array.from(new Set(hiddenSlugs)),
+          items: cleanItems,
+        };
+
+        const body = {
+          message: `ipo-hub admin: save ${cleanItems.length} IPOs (${hiddenSlugs.length} hidden)`,
+          content: toBase64Utf8(JSON.stringify(payloadObj, null, 2)),
+          branch,
+        };
+        if (sha) body.sha = sha;
+
+        const res = await ghApi("contents/data/ipo-fundamentals.json", "PUT", body);
+        currentSha = res && res.content ? res.content.sha : sha;
+        markDirty(false);
+        setStatus("ok", `✅ સફળતાપૂર્વક સેવ થઈ ગયું! (${cleanItems.length} IPOs લાઈવ | ${hiddenSlugs.length} Delete/Hide).\nથોડી જ સેકન્ડમાં https://marketmunafa.com/ipo-fundamental અપડેટ થઈ જશે.`);
+      } catch (e) {
+        setStatus("err", "❌ સેવ કરવામાં ભૂલ: " + e.message);
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
