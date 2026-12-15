@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_eacc9819ee",
+    "company_name": "Saatvik Green Energy Ltd",
+    "order_value_cr": 0.0,
+    "order_value_display": "Undisclosed",
+    "client_name": "Leading renewable energy player",
+    "execution_timeline": "12 months from NTP",
+    "order_nature": "Domestic",
+    "scope_summary": "Saatvik Green subsidiary secured a 100 MW solar EPC work order in Maharashtra from a leading renewable energy player, expanding its order book.",
+    "cap_category": "Mid Cap",
+    "market_cap_cr": 5393.0,
+    "cmp": 424.0,
+    "debt_to_equity": 1.44,
+    "is_debt_free": false,
+    "date": "15 Dec 2026",
+    "iso_date": "2026-12-15T20:19:02+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/saatvik-green-order-book",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/54fcfa1a-78e6-40fc-a02d-f7d3bd17b092.pdf",
+    "verified": false
+  },
+  {
     "id": "ord_c51a9257ad",
     "company_name": "Sugs Lloyd Ltd",
     "order_value_cr": 80.93,
