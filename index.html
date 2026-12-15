@@ -854,6 +854,171 @@
 
   <!-- 5. Main Newspaper Canvas -->
   <main class="page-wrap">
+<!-- MM_HOME_IPO_HUB_START -->
+<section id="mm-home-ipo-hub" data-lang="en" style="max-width:1120px;margin:18px auto 22px;padding:16px;background:#ffffff;border:1px solid #e2e8f0;border-top:4px solid #b91c1c;border-radius:14px;box-shadow:0 4px 16px rgba(15,23,42,0.06);font-family:'Inter','Noto Sans Gujarati','Noto Sans Devanagari',sans-serif;">
+  <style>
+    #mm-home-ipo-hub * { box-sizing:border-box; }
+    .mm-hih-head { display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px; }
+    .mm-hih-badge { display:inline-block;background:#fef2f2;color:#b91c1c;border:1px solid #fecaca;font-size:10.5px;font-weight:800;padding:2px 9px;border-radius:999px;letter-spacing:.04em;margin-bottom:4px; }
+    .mm-hih-title { margin:0;font-size:19px;font-weight:900;color:#0f172a;line-height:1.25; }
+    .mm-hih-sub { margin:2px 0 0;font-size:12.8px;color:#475569; }
+    .mm-hih-all { display:inline-flex;align-items:center;background:#b91c1c;color:#fff !important;text-decoration:none;font-size:13px;font-weight:800;padding:9px 14px;border-radius:9px;white-space:nowrap; }
+    .mm-hih-tabs { display:flex;flex-wrap:wrap;gap:6px;margin-bottom:13px; }
+    .mm-hih-tab { border:1.5px solid #e2e8f0;background:#f8fafc;color:#334155;font-size:12.2px;font-weight:700;padding:5px 11px;border-radius:999px;cursor:pointer;font-family:inherit; }
+    .mm-hih-tab.active { background:#0f172a;color:#fff;border-color:#0f172a; }
+    .mm-hih-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px; }
+    .mm-hih-card { border:1px solid #e2e8f0;border-radius:11px;padding:13px;background:#ffffff;display:flex;flex-direction:column;gap:9px; }
+    .mm-hih-tags { display:flex;flex-wrap:wrap;gap:5px;align-items:center;justify-content:space-between; }
+    .mm-hih-pill { font-size:10.5px;font-weight:800;padding:2px 8px;border-radius:999px;text-transform:uppercase; }
+    .mm-hih-main { background:#e0e7ff;color:#3730a3; }
+    .mm-hih-sme { background:#fef3c7;color:#92400e; }
+    .mm-hih-live { background:#dcfce7;color:#166534; }
+    .mm-hih-up { background:#dbeafe;color:#1e40af; }
+    .mm-hih-closed { background:#f1f5f9;color:#475569; }
+    .mm-hih-comp { margin:0;font-size:15.5px;font-weight:800;color:#0f172a;line-height:1.3; }
+    .mm-hih-score { display:flex;align-items:center;justify-content:space-between;padding:8px 10px;border-radius:8px;font-weight:800;font-size:13px; }
+    .mm-hih-metrics { display:grid;grid-template-columns:repeat(2,1fr);gap:6px; }
+    .mm-hih-m { background:#f8fafc;border:1px solid #e2e8f0;border-radius:7px;padding:6px 8px; }
+    .mm-hih-ml { font-size:10.5px;color:#64748b;font-weight:700;text-transform:uppercase; }
+    .mm-hih-mv { font-size:12.8px;color:#0f172a;font-weight:800;margin-top:1px; }
+    .mm-hih-foot { display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:6px;border-top:1px solid #f1f5f9;font-size:12px;color:#475569; }
+    .mm-hih-btn { color:#b91c1c !important;font-weight:800;text-decoration:none;white-space:nowrap; }
+  </style>
+  <div class="mm-hih-head">
+    <div>
+      <span class="mm-hih-badge">IPO FUNDAMENTAL SCORECARDS</span>
+      <h2 class="mm-hih-title">Live & Upcoming IPO Scorecards</h2>
+      <p class="mm-hih-sub">Compare Mainboard & SME IPO marks, P/E, ROE & Debt at a glance</p>
+    </div>
+    <a class="mm-hih-all" href="/ipo-fundamental">View All Scorecards →</a>
+  </div>
+  <div class="mm-hih-tabs">
+    <button type="button" class="mm-hih-tab active" data-f="all">All</button>
+    <button type="button" class="mm-hih-tab" data-f="live">● Live</button>
+    <button type="button" class="mm-hih-tab" data-f="upcoming">Upcoming</button>
+    <button type="button" class="mm-hih-tab" data-f="Mainboard">Mainboard</button>
+    <button type="button" class="mm-hih-tab" data-f="SME">SME</button>
+  </div>
+  <div id="mm-hih-grid" class="mm-hih-grid">
+    <div style="font-size:13px;color:#64748b;padding:8px 0;">Loading IPO scorecards...</div>
+  </div>
+  <script>
+  (function(){
+    var root = document.getElementById("mm-home-ipo-hub");
+    if (!root || root.dataset.init === "1") return;
+    root.dataset.init = "1";
+    var lc = root.dataset.lang || "en";
+    var readLbl = "Read Review →";
+    var allItems = [];
+    var curFilter = "all";
+
+    function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){ return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]; }); }
+    function istYmd(){
+      var n = new Date();
+      var d = new Date(n.getTime() + n.getTimezoneOffset()*60000 + 5.5*3600000);
+      return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+    }
+    function parseYmd(raw){
+      var s = String(raw||"").replace(/,/g," ").replace(/\s+/g," ").trim();
+      if (!s || /^(tba|-|n\/a|null|none|upcoming)$/i.test(s)) return null;
+      var iso = s.match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})/);
+      if (iso) return iso[1]+"-"+iso[2].padStart(2,"0")+"-"+iso[3].padStart(2,"0");
+      var mo = {jan:"01",feb:"02",mar:"03",apr:"04",may:"05",jun:"06",jul:"07",aug:"08",sep:"09",oct:"10",nov:"11",dec:"12"};
+      var dm = s.match(/^(\d{1,2})[\s\-/]([a-z]{3,9})[\s\-/](\d{4})/i);
+      if (dm && mo[dm[2].slice(0,3).toLowerCase()]) return dm[3]+"-"+mo[dm[2].slice(0,3).toLowerCase()]+"-"+dm[1].padStart(2,"0");
+      return null;
+    }
+    function liveStatus(it){
+      var ov = String(it.status_override||"").toLowerCase();
+      if (ov==="live"||ov==="upcoming"||ov==="closed") return ov;
+      var td = istYmd(), o = parseYmd(it.open_date), c = parseYmd(it.close_date);
+      if (o && c) return td < o ? "upcoming" : (td > c ? "closed" : "live");
+      if (o && !c) return td < o ? "upcoming" : "live";
+      if (c && td > c) return "closed";
+      var h = String(it.status_hint||"").toLowerCase();
+      if (/live|open/.test(h) && !/upcoming/.test(h)) return "live";
+      if (/closed|allotment|listed/.test(h)) return "closed";
+      return "upcoming";
+    }
+    function verdictStyle(v){
+      if (v==="strong") return ["Strong Fundamentals","#047857","#ecfdf5"];
+      if (v==="balanced") return ["Balanced Fundamentals","#1d4ed8","#eff6ff"];
+      if (v==="caution") return ["Watch Valuation / Risks","#b45309","#fffbeb"];
+      if (v==="high_risk") return ["High Risk","#b91c1c","#fef2f2"];
+      return ["IPO Review Live","#475569","#f8fafc"];
+    }
+    function renderGrid(){
+      var grid = document.getElementById("mm-hih-grid");
+      var list = allItems.filter(function(it){
+        if (curFilter==="live"||curFilter==="upcoming") return it._st === curFilter;
+        if (curFilter==="Mainboard"||curFilter==="SME") return it._seg === curFilter;
+        return true;
+      }).slice(0, 6);
+      if (!list.length){
+        grid.innerHTML = '<div style="font-size:13px;color:#64748b;padding:8px 0;">No IPOs in this filter right now. <a href="/ipo-fundamental" style="color:#b91c1c;font-weight:800;">Open Full IPO Hub →</a></div>';
+        return;
+      }
+      grid.innerHTML = list.map(function(it){
+        var sc = it.scorecard || {};
+        var vs = verdictStyle(sc.verdict_code);
+        var scoreTxt = (sc.score_display && sc.normalized_pct != null) ? (sc.score_display + " (" + sc.normalized_pct + "%)") : (sc.score_display || "Review Live");
+        var u = (it.urls && (it.urls[lc] || it.urls.en)) || ("/" + it.slug);
+        var stCls = it._st==="live" ? "mm-hih-live" : (it._st==="upcoming" ? "mm-hih-up" : "mm-hih-closed");
+        var segCls = it._seg==="SME" ? "mm-hih-sme" : "mm-hih-main";
+        var pb = (it.price_band && it.price_band !== "Check Review") ? it.price_band : "TBA";
+        var dt = (it.open_date && it.open_date !== "TBA") ? (it.open_date + " – " + (it.close_date||"TBA")) : "Dates TBA";
+        return '<div class="mm-hih-card">' +
+          '<div class="mm-hih-tags">' +
+            '<div><span class="mm-hih-pill '+segCls+'">'+esc(it._seg)+'</span> <span class="mm-hih-pill '+stCls+'">'+esc(it._st)+'</span></div>' +
+            '<span style="font-size:11.5px;font-weight:800;color:'+vs[1]+';">'+esc(vs[0])+'</span>' +
+          '</div>' +
+          '<h3 class="mm-hih-comp">'+esc(it.company)+'</h3>' +
+          '<div class="mm-hih-score" style="background:'+vs[2]+';color:'+vs[1]+';border:1px solid '+vs[1]+'33;">' +
+            '<span>Fundamental Score</span><span>'+esc(scoreTxt)+'</span>' +
+          '</div>' +
+          '<div class="mm-hih-metrics">' +
+            '<div class="mm-hih-m"><div class="mm-hih-ml">Price Band</div><div class="mm-hih-mv">'+esc(pb)+'</div></div>' +
+            '<div class="mm-hih-m"><div class="mm-hih-ml">IPO P/E</div><div class="mm-hih-mv">'+(sc.ipo_pe!=null?esc(sc.ipo_pe+"x"):"TBA")+'</div></div>' +
+            '<div class="mm-hih-m"><div class="mm-hih-ml">ROE %</div><div class="mm-hih-mv">'+(sc.roe_pct!=null?esc(sc.roe_pct+"%"):"—")+'</div></div>' +
+            '<div class="mm-hih-m"><div class="mm-hih-ml">Debt / Eq</div><div class="mm-hih-mv">'+(sc.debt_to_equity!=null?esc(String(sc.debt_to_equity)):"—")+'</div></div>' +
+          '</div>' +
+          '<div class="mm-hih-foot"><span>'+esc(dt)+'</span><a class="mm-hih-btn" href="'+esc(u)+'">'+esc(readLbl)+'</a></div>' +
+        '</div>';
+      }).join("");
+    }
+    root.querySelectorAll(".mm-hih-tab").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        curFilter = btn.dataset.f || "all";
+        root.querySelectorAll(".mm-hih-tab").forEach(function(b){ b.classList.toggle("active", b===btn); });
+        renderGrid();
+      });
+    });
+    fetch("/data/ipo-fundamentals.json?_t=" + Math.floor(Date.now()/60000))
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(d){
+        var arr = Array.isArray(d) ? d : (d && Array.isArray(d.items) ? d.items : []);
+        var hidden = new Set(((d && Array.isArray(d.hidden_slugs)) ? d.hidden_slugs : []).map(function(x){ return String(x).toLowerCase(); }));
+        allItems = arr.filter(function(it){ return it && it.slug && !hidden.has(String(it.slug).toLowerCase()); }).map(function(it){
+          it._st = liveStatus(it);
+          it._seg = /sme/i.test(String(it.segment||"")) ? "SME" : "Mainboard";
+          return it;
+        });
+        allItems.sort(function(a,b){
+          var sa = (a.scorecard && a.scorecard.score!=null) ? 1 : 0;
+          var sb = (b.scorecard && b.scorecard.score!=null) ? 1 : 0;
+          if (sb !== sa) return sb - sa;
+          return String(b.updated_at||"").localeCompare(String(a.updated_at||""));
+        });
+        renderGrid();
+      })
+      .catch(function(){
+        document.getElementById("mm-hih-grid").innerHTML = '<a href="/ipo-fundamental" style="color:#b91c1c;font-weight:800;">Open IPO Fundamental Scorecards →</a>';
+      });
+  })();
+  </script>
+</section>
+<!-- MM_HOME_IPO_HUB_END -->
+
     <div class="archive-banner" id="archive-header">
       <h2 id="archive-title">Section</h2>
       <div>

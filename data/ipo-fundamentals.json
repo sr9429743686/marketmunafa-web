@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T00:46:04+05:30",
-  "total": 2,
+  "updated_at": "2026-12-16T01:04:39+05:30",
+  "total": 12,
   "hidden_slugs": [],
   "items": [
     {
@@ -183,6 +183,956 @@
         "en": "Anjali Labtech IPO Review: ₹1,100 Cr Issue, FY26 Revenue ₹615 Cr & PAT ₹200 Cr"
       },
       "updated_at": "2026-12-15T23:06:46+05:30"
+    },
+    {
+      "slug": "jswone-ipo-review",
+      "company": "JSWONE",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "scorecard": {
+        "score": 41,
+        "max_score": 65,
+        "score_display": "41 / 65",
+        "normalized_pct": 63,
+        "verdict_code": "balanced",
+        "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
+        "ipo_pe": null,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 5.29,
+        "pat_margin_pct": 70.42,
+        "rev_growth_yoy_pct": 0.0,
+        "pat_growth_yoy_pct": 0.0,
+        "debt_to_equity": 0.0,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": null,
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Official Company Filing / Audited 3-Year Financials",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Rev +0.0% YoY | PAT +0.0% YoY",
+            "reading": "Moderate / mixed growth",
+            "score": 10,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "ROE 5.29% | PAT Margin 70.42%",
+            "reading": "Low return on equity",
+            "score": 8,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "Debt/Equity 0.00 (FY26)",
+            "reading": "Nearly debt-free balance sheet",
+            "score": 15,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/jswone-ipo-review"
+      },
+      "titles": {
+        "en": "JSWONE IPO Review: Business Model, 3-Year Results, Strengths & Risks"
+      },
+      "updated_at": "2026-12-15T13:12:59+05:30"
+    },
+    {
+      "slug": "phonepe-ipo-review",
+      "company": "PhonePe",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "scorecard": {
+        "score": 59,
+        "max_score": 65,
+        "score_display": "59 / 65",
+        "normalized_pct": 91,
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
+        "ipo_pe": null,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 28.76,
+        "pat_margin_pct": 35.25,
+        "rev_growth_yoy_pct": 11.5,
+        "pat_growth_yoy_pct": 61.6,
+        "debt_to_equity": 0.0,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": null,
+        "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +10.94 percentage points (24.31% in FY25 to 35.25% in FY26); track post-listing sustainability.",
+        "listed_peers": [],
+        "document_source_label": "Official Company Filing / Audited 3-Year Financials",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Rev +11.5% YoY | PAT +61.6% YoY",
+            "reading": "Consistent growth",
+            "score": 18,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "ROE 28.76% | PAT Margin 35.25%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "Debt/Equity 0.00 (FY26)",
+            "reading": "Nearly debt-free balance sheet",
+            "score": 15,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Mixed signals — review risks carefully",
+            "score": 6,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/phonepe-ipo-review"
+      },
+      "titles": {
+        "en": "PhonePe IPO Review 2026: 3-Year Financial Results, H1 FY27 Profit, Strengths & Risks"
+      },
+      "updated_at": "2026-12-14T22:09:09+05:30"
+    },
+    {
+      "slug": "integris-medtech-ipo-review",
+      "company": "Integris Medtech",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "scorecard": {
+        "score": 39,
+        "max_score": 50,
+        "score_display": "39 / 50",
+        "normalized_pct": 78,
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
+        "ipo_pe": null,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": null,
+        "pat_margin_pct": 11.31,
+        "rev_growth_yoy_pct": 35.5,
+        "pat_growth_yoy_pct": 312.6,
+        "debt_to_equity": null,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": null,
+        "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +7.59 percentage points (3.72% in FY25 to 11.31% in FY26); track post-listing sustainability.",
+        "listed_peers": [],
+        "document_source_label": "Official Company Filing / Audited 3-Year Financials",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Rev +35.5% YoY | PAT +312.6% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "PAT Margin 11.31%",
+            "reading": "Moderate net profit margin",
+            "score": 13,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "TBA",
+            "reading": "Borrowings & Operating Cash Flow awaited from Balance Sheet / RHP",
+            "score": null,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Mixed signals — review risks carefully",
+            "score": 6,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/integris-medtech-ipo-review"
+      },
+      "titles": {
+        "en": "Integris Medtech IPO Review: 3-Year Financials, Strengths & Risks"
+      },
+      "updated_at": "2026-12-14T11:24:36+05:30"
+    },
+    {
+      "slug": "veritas-finance-ipo-review",
+      "company": "Veritas Finance",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "scorecard": {
+        "score": 36,
+        "max_score": 50,
+        "score_display": "36 / 50",
+        "normalized_pct": 72,
+        "verdict_code": "balanced",
+        "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
+        "ipo_pe": null,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 10.54,
+        "pat_margin_pct": null,
+        "rev_growth_yoy_pct": null,
+        "pat_growth_yoy_pct": 40.5,
+        "debt_to_equity": null,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": null,
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Official Company Filing / Audited 3-Year Financials",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "PAT +40.5% YoY",
+            "reading": "Consistent growth",
+            "score": 15,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "ROE 10.54%",
+            "reading": "Moderate return on equity",
+            "score": 13,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "TBA",
+            "reading": "Borrowings & Operating Cash Flow awaited from Balance Sheet / RHP",
+            "score": null,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/veritas-finance-ipo-review"
+      },
+      "titles": {
+        "en": "Veritas Finance IPO Review 2026: Business, Financial Results & Risks"
+      },
+      "updated_at": "2026-12-14T10:13:55+05:30"
+    },
+    {
+      "slug": "alps-digital-devices-ipo-review",
+      "company": "Alps Digital Devices",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "Rs.112 to Rs.118",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "scorecard": {
+        "score": 52,
+        "max_score": 65,
+        "score_display": "52 / 65",
+        "normalized_pct": 80,
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
+        "ipo_pe": null,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 45.63,
+        "pat_margin_pct": 1.42,
+        "rev_growth_yoy_pct": 69.3,
+        "pat_growth_yoy_pct": 111.5,
+        "debt_to_equity": 1.17,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": null,
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Official Company Filing / Audited 3-Year Financials",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Rev +69.3% YoY | PAT +111.5% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "ROE 45.63% | PAT Margin 1.42%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "Debt/Equity 1.17 (FY26)",
+            "reading": "High leverage (Debt > Net Worth)",
+            "score": 4,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/alps-digital-devices-ipo-review"
+      },
+      "titles": {
+        "en": "Alps Digital Devices IPO Review 2026: Business, 3-Year Results & Risks"
+      },
+      "updated_at": "2026-12-14T08:13:43+05:30"
+    },
+    {
+      "slug": "oravel-stays-ipo-review",
+      "company": "Oravel Stays",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "Rs 12 to Rs.13",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "scorecard": {
+        "score": 39,
+        "max_score": 50,
+        "score_display": "39 / 50",
+        "normalized_pct": 78,
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
+        "ipo_pe": null,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": null,
+        "pat_margin_pct": 10.25,
+        "rev_growth_yoy_pct": 53.3,
+        "pat_growth_yoy_pct": 306.1,
+        "debt_to_equity": null,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": null,
+        "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +6.38 percentage points (3.87% in FY2024-25 to 10.25% in FY2025-26); track post-listing sustainability.",
+        "listed_peers": [],
+        "document_source_label": "Official Company Filing / Audited 3-Year Financials",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Rev +53.3% YoY | PAT +306.1% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "PAT Margin 10.25%",
+            "reading": "Moderate net profit margin",
+            "score": 13,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "TBA",
+            "reading": "Borrowings & Operating Cash Flow awaited from Balance Sheet / RHP",
+            "score": null,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Mixed signals — review risks carefully",
+            "score": 6,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/oravel-stays-ipo-review"
+      },
+      "titles": {
+        "en": "Oravel Stays IPO Review 2026: Business, 3-Year Results, Strengths & Risks"
+      },
+      "updated_at": "2026-12-14T08:12:04+05:30"
+    },
+    {
+      "slug": "social-worth-technologies-ipo-review",
+      "company": "Social Worth Technologies",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "Rs.170 to Rs.179",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "scorecard": {
+        "score": 43,
+        "max_score": 65,
+        "score_display": "43 / 65",
+        "normalized_pct": 66,
+        "verdict_code": "balanced",
+        "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
+        "ipo_pe": null,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 10.2,
+        "pat_margin_pct": 16.24,
+        "rev_growth_yoy_pct": 31.1,
+        "pat_growth_yoy_pct": 126.4,
+        "debt_to_equity": 1.69,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": null,
+        "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +6.83 percentage points (9.41% in FY25 to 16.24% in FY26); track post-listing sustainability.",
+        "listed_peers": [],
+        "document_source_label": "Official Company Filing / Audited 3-Year Financials",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Rev +31.1% YoY | PAT +126.4% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "ROE 10.20% | PAT Margin 16.24%",
+            "reading": "Moderate return on equity",
+            "score": 13,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "Debt/Equity 1.69 (FY26)",
+            "reading": "High leverage (Debt > Net Worth)",
+            "score": 4,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Mixed signals — review risks carefully",
+            "score": 6,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/social-worth-technologies-ipo-review"
+      },
+      "titles": {
+        "en": "Social Worth Technologies IPO Review 2026: Fibe Business, 3-Year Results & Verdict"
+      },
+      "updated_at": "2026-12-14T05:41:25+05:30"
+    },
+    {
+      "slug": "dasra-healthcare-ipo-review",
+      "company": "Dasra Healthcare",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "Rs.184 to Rs.194",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "scorecard": {
+        "score": 45,
+        "max_score": 50,
+        "score_display": "45 / 50",
+        "normalized_pct": 90,
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
+        "ipo_pe": null,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": null,
+        "pat_margin_pct": 24.44,
+        "rev_growth_yoy_pct": 21.7,
+        "pat_growth_yoy_pct": 34.5,
+        "debt_to_equity": null,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": null,
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Official Company Filing / Audited 3-Year Financials",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Rev +21.7% YoY | PAT +34.5% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "PAT Margin 24.44%",
+            "reading": "Healthy net profit margin",
+            "score": 17,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "TBA",
+            "reading": "Borrowings & Operating Cash Flow awaited from Balance Sheet / RHP",
+            "score": null,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "2/2 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/dasra-healthcare-ipo-review"
+      },
+      "titles": {
+        "en": "Dasra Healthcare IPO Review: Price Band, 3-Year Results & Analysis"
+      },
+      "updated_at": "2026-12-14T04:31:37+05:30"
+    },
+    {
+      "slug": "atomberg-technologies-ipo-review",
+      "company": "Atomberg Technologies",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "Rs.120 to Rs.127",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "scorecard": {
+        "score": 52,
+        "max_score": 65,
+        "score_display": "52 / 65",
+        "normalized_pct": 80,
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
+        "ipo_pe": null,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 79.99,
+        "pat_margin_pct": 11.51,
+        "rev_growth_yoy_pct": 34.8,
+        "pat_growth_yoy_pct": 26.8,
+        "debt_to_equity": 1.38,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": null,
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Official Company Filing / Audited 3-Year Financials",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Rev +34.8% YoY | PAT +26.8% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "ROE 79.99% | PAT Margin 11.51%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "Debt/Equity 1.38 (FY26)",
+            "reading": "High leverage (Debt > Net Worth)",
+            "score": 4,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/atomberg-technologies-ipo-review"
+      },
+      "titles": {
+        "en": "Atomberg Technologies IPO Review 2026: Business, 3-Year Results & Verdict"
+      },
+      "updated_at": "2026-12-13T23:43:24+05:30"
+    },
+    {
+      "slug": "lalbaba-engineering-ipo-review",
+      "company": "Lalbaba Engineering",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "Rs.400 to Rs.422",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "scorecard": {
+        "score": 52,
+        "max_score": 65,
+        "score_display": "52 / 65",
+        "normalized_pct": 80,
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
+        "ipo_pe": null,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 29.59,
+        "pat_margin_pct": 6.52,
+        "rev_growth_yoy_pct": 41.7,
+        "pat_growth_yoy_pct": 68.1,
+        "debt_to_equity": 1.53,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": null,
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Official Company Filing / Audited 3-Year Financials",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Rev +41.7% YoY | PAT +68.1% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "ROE 29.59% | PAT Margin 6.52%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "Debt/Equity 1.53 (FY26)",
+            "reading": "High leverage (Debt > Net Worth)",
+            "score": 4,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/lalbaba-engineering-ipo-review"
+      },
+      "titles": {
+        "en": "Lalbaba Engineering IPO Review 2026: Business, 3-Year Results & Risks"
+      },
+      "updated_at": "2026-12-13T23:41:47+05:30"
     }
   ]
 }
