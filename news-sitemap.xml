@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T20:20:58+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T20:21:19+05:30</news:publication_date>
       <news:title>Deep Industries Bags ₹208 Crore ONGC Contract for Gas Compression</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/new-order-deep-cuts</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:21:19+05:30</news:publication_date>
+      <news:title>Deep Industries ને મળી ₹208 કરોડની ONGC કોન્ટ્રાક્ટ ઓર્ડર</news:title>
     </news:news>
   </url>
   <url>
