@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T18:11:54+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T18:12:16+05:30</news:publication_date>
       <news:title>LTTS Bags ₹415 Cr ($50M) Cybersecurity Contract from Global Tech Giant</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T18:11:54+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T18:12:16+05:30</news:publication_date>
       <news:title>LTTS ને મળ્યો ₹415 કરોડનો સાયબર સિક્યોરિટી કોન્ટ્રાક્ટ, જાણો ખાસ વિગતો</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T18:11:54+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T18:12:16+05:30</news:publication_date>
       <news:title>LTTS को मिला ₹415 करोड़ ($50M) का बड़ा अंतरराष्ट्रीय साइबर सुरक्षा ऑर्डर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/ltts-bags-415-cr-50m-cybersecurity-contract-from-global-tech-g-286130</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:12:16+05:30</news:publication_date>
+      <news:title>LTTS நிறுவனத்திற்கு ₹415 கோடி சைபர் பாதுகாப்பு ஒப்பந்தம்! உலகளாவிய ஆர்டர் விவரம்</news:title>
     </news:news>
   </url>
   <url>
