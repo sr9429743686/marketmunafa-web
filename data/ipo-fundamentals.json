@@ -1,0 +1,188 @@
+{
+  "updated_at": "2026-12-16T00:46:04+05:30",
+  "total": 2,
+  "hidden_slugs": [],
+  "items": [
+    {
+      "slug": "carlsberg-ipo-review",
+      "company": "Carlsberg India",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "₹404 - ₹425",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "scorecard": {
+        "score": 86,
+        "max_score": 100,
+        "score_display": "86 / 100",
+        "normalized_pct": 86,
+        "verdict_code": "strong",
+        "valuation_code": "reasonable_standalone",
+        "valuation_text": "Reasonable Standalone P/E",
+        "ipo_pe": 12.88,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 24.01,
+        "pat_margin_pct": 13.73,
+        "rev_growth_yoy_pct": 13.2,
+        "pat_growth_yoy_pct": 22.1,
+        "debt_to_equity": null,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "positive",
+        "cfo_summary": "Positive Operating Cash Flow across all 4 reported period(s) (Latest: ₹621.53 Cr).",
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "United Breweries Limited",
+            "pe": null,
+            "roe": null,
+            "revenue": "₹9,239.94 Cr"
+          }
+        ],
+        "document_source_label": "RHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "P/E 12.88x (Upper Band ₹425, EPS ₹33.00)",
+            "reading": "Standalone P/E (Listed peers not disclosed in PDF)",
+            "score": 21,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Rev +13.2% YoY | PAT +22.1% YoY",
+            "reading": "Consistent growth",
+            "score": 18,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "ROE 24.01% | PAT Margin 13.73%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "Debt/Equity 0.00 (FY26)",
+            "reading": "Nearly debt-free balance sheet | Positive CFO",
+            "score": 15,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "Fresh 0% | OFS 100%",
+            "reading": "100% OFS (no proceeds enter company)",
+            "score": 2,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 10,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/carlsberg-ipo-review"
+      },
+      "titles": {
+        "en": "Carlsberg India IPO Review 2026: ₹3,891 Cr Revenue, P/E 12.88 & 3-Year Results"
+      },
+      "updated_at": "2026-12-16T00:03:34+05:30"
+    },
+    {
+      "slug": "anjali-labtech-ipo-review",
+      "company": "Anjali Labtech",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "₹512 - ₹539",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "scorecard": {
+        "score": 48,
+        "max_score": 50,
+        "score_display": "48 / 50",
+        "normalized_pct": 96,
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
+        "ipo_pe": null,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 38.72,
+        "pat_margin_pct": 32.64,
+        "rev_growth_yoy_pct": 30.3,
+        "pat_growth_yoy_pct": 36.9,
+        "debt_to_equity": null,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": null,
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Audited Annual Report (FY24-FY26)",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": null
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Rev +30.3% YoY | PAT +36.9% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "ROE 38.72% | PAT Margin 32.64%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/anjali-labtech-ipo-review"
+      },
+      "titles": {
+        "en": "Anjali Labtech IPO Review: ₹1,100 Cr Issue, FY26 Revenue ₹615 Cr & PAT ₹200 Cr"
+      },
+      "updated_at": "2026-12-15T23:06:46+05:30"
+    }
+  ]
+}
