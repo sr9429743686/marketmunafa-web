@@ -3,400 +3,412 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="noindex, nofollow" />
-  <title>Market Munafa — IPO PDF અપલોડર</title>
+  <title>Market Munafa — IPO PDF &amp; Price Band Uploader</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Gujarati:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0b1120;
-      --card: #111827;
-      --card2: #1e293b;
-      --border: #263248;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --accent: #ef4444;
-      --accent-h: #dc2626;
-      --green: #10b981;
-      --amber: #f59e0b;
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --brand: #b91c1c;
+      --brand-dark: #991b1b;
+      --ok: #047857;
+      --warn: #b45309;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * { box-sizing: border-box; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Gujarati", sans-serif;
+      margin: 0;
+      padding: 18px 14px 48px;
       background: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
-      padding: 16px 12px 48px;
-      line-height: 1.5;
+      color: var(--ink);
+      font-family: 'Inter', 'Noto Sans Gujarati', sans-serif;
+      line-height: 1.55;
     }
-    .wrap { max-width: 620px; margin: 0 auto; }
-    .lock-wrap { max-width: 400px; margin: 12vh auto 0; }
-    .header { text-align: center; padding: 14px 8px 18px; }
-    .badge {
-      display: inline-block;
-      background: rgba(239, 68, 68, 0.16);
-      color: #fca5a5;
-      border: 1px solid rgba(239, 68, 68, 0.35);
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
-      margin-bottom: 8px;
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 65%, #7f1d1d 100%);
+      color: #fff;
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.14);
     }
-    h1 { font-size: 22px; font-weight: 800; color: #fff; }
-    .sub { font-size: 13.5px; color: var(--muted); margin-top: 4px; }
+    .hero h1 { margin: 0 0 6px; font-size: 21px; font-weight: 800; }
+    .hero p { margin: 0; font-size: 13.5px; color: #e2e8f0; }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
-      margin-bottom: 14px;
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
     }
-    .card-title {
-      font-size: 15px;
-      font-weight: 700;
-      color: #fff;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-bottom: 12px;
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 16.5px;
+      font-weight: 800;
+      border-left: 4px solid var(--brand);
+      padding-left: 10px;
     }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
     label {
       display: block;
       font-size: 13px;
-      font-weight: 600;
-      color: #cbd5e1;
-      margin: 12px 0 6px;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 5px;
     }
-    input[type="text"],
-    input[type="password"],
-    input[type="url"] {
+    .hint { font-size: 11.8px; color: var(--muted); font-weight: 400; margin-top: 3px; }
+    input[type="text"], input[type="password"], input[type="number"], select, textarea {
       width: 100%;
-      background: #0f172a;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 11px 13px;
-      color: #fff;
-      font-size: 14.5px;
+      padding: 10px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-size: 14px;
+      font-family: inherit;
+      color: var(--ink);
+      background: #fff;
+      transition: border-color .15s;
+    }
+    input:focus, select:focus, textarea:focus {
       outline: none;
-      margin-bottom: 8px;
+      border-color: var(--brand);
     }
-    input:focus { border-color: var(--accent); }
-    .pw-row { position: relative; }
-    .pw-row input { padding-right: 62px; margin-bottom: 0; }
-    .pw-toggle {
-      position: absolute;
-      right: 10px;
-      top: 50%;
-      transform: translateY(-50%);
-      background: transparent;
-      border: none;
-      color: var(--muted);
-      font-size: 12.5px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .file-box {
-      border: 1.5px dashed #3b4b68;
-      background: #0f172a;
-      border-radius: 12px;
-      padding: 18px 14px;
-      text-align: center;
-      cursor: pointer;
-      transition: border-color 0.2s;
-    }
-    .file-box:hover { border-color: var(--accent); }
-    .file-box input { display: none; }
-    .file-name {
-      font-size: 13px;
-      color: var(--green);
-      margin-top: 6px;
-      font-weight: 600;
-      word-break: break-all;
-    }
-    .hint { font-size: 12px; color: var(--muted); margin-top: 4px; }
-    .btn {
-      width: 100%;
-      border: none;
+    .price-highlight {
+      background: #fffafa;
+      border: 1.5px solid #fecaca;
       border-radius: 10px;
-      padding: 13px 16px;
-      font-size: 15px;
+      padding: 14px;
+      margin: 14px 0;
+    }
+    .price-highlight h3 {
+      margin: 0 0 10px;
+      font-size: 14.5px;
+      color: var(--brand);
+      font-weight: 800;
+    }
+    .pe-preview {
+      margin-top: 10px;
+      padding: 9px 12px;
+      border-radius: 8px;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      color: #065f46;
+      font-size: 13px;
       font-weight: 700;
+      display: none;
+    }
+    .dropzone {
+      border: 2px dashed #94a3b8;
+      border-radius: 10px;
+      padding: 16px;
+      text-align: center;
+      background: #f8fafc;
+      margin-top: 8px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border: none;
+      border-radius: 9px;
+      padding: 11px 18px;
+      font-size: 14.5px;
+      font-weight: 800;
+      font-family: inherit;
       cursor: pointer;
-      margin-top: 12px;
-      transition: opacity 0.2s;
     }
-    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
-    .btn-primary { background: var(--accent); color: #fff; }
-    .btn-primary:hover:not(:disabled) { background: var(--accent-h); }
-    .btn-green { background: #059669; color: #fff; }
-    .btn-sec {
-      background: var(--card2);
-      color: #e2e8f0;
-      border: 1px solid var(--border);
-      padding: 9px 14px;
-      font-size: 13.5px;
-    }
-    .btn-sm { width: auto; margin: 0; padding: 6px 11px; font-size: 12.5px; border-radius: 8px; }
+    .btn-primary { background: var(--brand); color: #fff; width: 100%; }
+    .btn-primary:hover { background: var(--brand-dark); }
+    .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+    .btn-sm { padding: 6px 11px; font-size: 12.5px; border-radius: 6px; }
+    .btn-outline { background: #fff; color: #0f172a; border: 1.5px solid var(--border); }
+    .btn-outline:hover { background: #f8fafc; }
     .status {
       margin-top: 12px;
-      padding: 11px 13px;
-      border-radius: 10px;
+      padding: 11px 14px;
+      border-radius: 8px;
       font-size: 13.5px;
+      font-weight: 600;
       display: none;
-      white-space: pre-line;
+      white-space: pre-wrap;
     }
-    .status.ok { display: block; background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(16, 185, 129, 0.4); color: #6ee7b7; }
-    .status.err { display: block; background: rgba(239, 68, 68, 0.14); border: 1px solid rgba(239, 68, 68, 0.4); color: #fca5a5; }
-    .status.info { display: block; background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.4); color: #fcd34d; }
-    details summary {
-      cursor: pointer;
-      list-style: none;
-      font-size: 14.5px;
-      font-weight: 700;
-      color: #e2e8f0;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .pill { font-size: 11.5px; padding: 2px 9px; border-radius: 999px; font-weight: 700; display: inline-block; }
-    .pill-ok { background: rgba(16,185,129,0.2); color: #6ee7b7; }
-    .pill-warn { background: rgba(245,158,11,0.2); color: #fcd34d; }
-    .pill-err { background: rgba(239,68,68,0.2); color: #fca5a5; }
-    .q-item {
-      background: #0f172a;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 11px 12px;
-      margin-top: 9px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-    .q-name { font-size: 14px; font-weight: 700; color: #fff; }
-    .q-meta { font-size: 12px; color: var(--muted); margin-top: 2px; }
-    .del-btn {
-      background: transparent;
-      border: 1px solid #475569;
-      color: #fca5a5;
-      border-radius: 7px;
-      padding: 5px 9px;
-      font-size: 12px;
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-    .run-box {
-      background: #0f172a;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px 12px;
+    .status.ok { background: #ecfdf5; border: 1px solid #6ee7b7; color: #065f46; display: block; }
+    .status.err { background: #fef2f2; border: 1px solid #fca5a5; color: #991b1b; display: block; }
+    .status.info { background: #eff6ff; border: 1px solid #93c5fd; color: #1e3a8a; display: block; }
+    .queue-item {
+      border: 1px solid #e2e8f0;
+      border-radius: 9px;
+      padding: 12px 14px;
       margin-bottom: 10px;
-      font-size: 12.5px;
-      color: #cbd5e1;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
+      background: #f8fafc;
     }
-    .run-box a { color: #93c5fd; text-decoration: none; font-weight: 700; }
-    .top-bar { display: flex; justify-content: flex-end; margin-bottom: 4px; }
+    .queue-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+    .badge {
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .badge-pending { background: #fef3c7; color: #92400e; }
+    .badge-published { background: #dcfce7; color: #166534; }
+    .meta-line { font-size: 12.8px; color: #334155; margin-top: 5px; }
+    .file-list { margin: 8px 0 0; padding-left: 18px; font-size: 12.8px; color: #1e293b; text-align: left; }
+    details summary { cursor: pointer; font-weight: 700; font-size: 13.5px; color: #0f172a; }
   </style>
 </head>
 <body>
-  <!-- Password Lock Screen -->
-  <div id="lockScreen" class="lock-wrap">
+  <div class="wrap">
+    <div class="hero">
+      <h1>Market Munafa — IPO PDF &amp; Price Band Uploader</h1>
+      <p>DRHP / RHP / Annual Report PDF અપલોડ કરો અને IPO નો સાચો ભાવ (Price Band) જાતે નાખો — બોટ 100% ચોક્કસ P/E, ROE, Debt અને Fundamental Scorecard સાથે 5 ભાષામાં પોસ્ટ પબ્લિશ કરશે.</p>
+    </div>
+
+    <!-- 1. GitHub Connection -->
     <div class="card">
-      <div class="header" style="padding:4px 0 12px;">
-        <div class="badge">ADMIN LOCK • MARKET MUNAFA</div>
-        <h1>IPO અપલોડર લૉગિન</h1>
-        <div class="sub">આગળ વધવા માટે પાસવર્ડ દાખલ કરો</div>
-      </div>
-
-      <label for="unlockInput">પાસવર્ડ</label>
-      <div class="pw-row">
-        <input id="unlockInput" type="password" placeholder="પાસવર્ડ લખો..." autocomplete="current-password" />
-        <button type="button" class="pw-toggle" onclick="toggleUnlockPw()">જુઓ</button>
-      </div>
-
-      <button class="btn btn-primary" onclick="verifyPassword()">અનલૉક કરો</button>
-      <div id="lockErr" class="status err"></div>
-    </div>
-  </div>
-
-  <!-- Main Protected App -->
-  <div id="appWrap" class="wrap" style="display:none;">
-    <div class="top-bar">
-      <button class="btn btn-sec btn-sm" onclick="lockApp()">લૉક કરો</button>
-    </div>
-
-    <div class="header" style="padding-top:4px;">
-      <div class="badge">MARKET MUNAFA • IPO DESK</div>
-      <h1>IPO PDF અપલોડર</h1>
-      <div class="sub">IPO નું નામ અને 3 વર્ષની PDF ફાઈલ અથવા લિંક મૂકો — બોટ 5 ભાષામાં જાતે પોસ્ટ કરી દેશે</div>
-    </div>
-
-    <!-- GitHub Settings -->
-    <div class="card">
-      <details id="cfgDetails">
-        <summary>
-          <span>GitHub સેટિંગ્સ</span>
-          <span id="cfgBadge" class="pill pill-warn">સેટ નથી</span>
-        </summary>
-        <div style="margin-top:10px;">
-          <label for="repoInput">બોટ રિપોઝિટરી (owner/repo)</label>
-          <input id="repoInput" type="text" value="sr9429743686/SUPER_DADDY" />
-
-          <label for="branchInput">બ્રાંચ (Branch)</label>
-          <input id="branchInput" type="text" value="main" />
-
-          <label for="tokenInput">GitHub Token (repo + workflow પરમિશન)</label>
-          <input id="tokenInput" type="password" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx" />
-          <div class="hint">આ Token માત્ર તમારા ફોનના બ્રાઉઝરમાં જ સેવ રહેશે.</div>
-
-          <button class="btn btn-sec" onclick="saveSettings()">સેટિંગ્સ સેવ કરો</button>
+      <h2>1. GitHub કનેક્શન સેટિંગ (એકવાર સેવ કરી દો)</h2>
+      <div class="grid-3">
+        <div>
+          <label for="ghRepo">Repository (owner/repo)</label>
+          <input type="text" id="ghRepo" value="sr9429743686/SUPER_DADDY" />
         </div>
-      </details>
+        <div>
+          <label for="ghBranch">Branch</label>
+          <input type="text" id="ghBranch" value="main" />
+        </div>
+        <div>
+          <label for="ghToken">GitHub Token (PAT)</label>
+          <input type="password" id="ghToken" placeholder="ghp_xxxxxxxxxxxx" />
+        </div>
+      </div>
+      <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap;">
+        <button type="button" class="btn btn-outline btn-sm" onclick="saveSettings()">સેટિંગ સેવ કરો</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="loadQueue()">લાઈવ Queue લોડ કરો</button>
+      </div>
     </div>
 
-    <!-- Simple IPO Upload Form -->
+    <!-- 2. IPO Details + Manual Price Band + PDF Upload -->
     <div class="card">
-      <div class="card-title"><span>નવો IPO અપલોડ કરો</span></div>
+      <h2>2. નવો IPO ઉમેરો / PDF &amp; ભાવ અપલોડ કરો</h2>
+      <div class="grid-3">
+        <div>
+          <label for="companyName">કંપનીનું નામ (English) *</label>
+          <input type="text" id="companyName" placeholder="દા.ત. ABC Engineering Limited" oninput="autoSlug()" />
+        </div>
+        <div>
+          <label for="ipoSlug">SEO URL Slug</label>
+          <input type="text" id="ipoSlug" placeholder="abc-engineering-ipo-review" />
+        </div>
+        <div>
+          <label for="ipoSegment">સેગમેન્ટ (Segment)</label>
+          <select id="ipoSegment">
+            <option value="Mainboard">Mainboard</option>
+            <option value="SME">SME</option>
+          </select>
+        </div>
+      </div>
 
-      <label for="companyInput">IPO / કંપનીનું નામ *</label>
-      <input id="companyInput" type="text" placeholder="દા.ત. PGTPL Limited" />
+      <!-- Highlighted Manual Price Band & Valuation Inputs -->
+      <div class="price-highlight">
+        <h3>IPO ભાવ (Price Band) અને ફંડામેન્ટલ વિગતો — તમે જોઈને નાખી શકો</h3>
+        <div class="grid-3">
+          <div>
+            <label for="priceBand">IPO Price Band (₹)</label>
+            <input type="text" id="priceBand" placeholder="દા.ત. ₹400 - ₹420 અથવા 420" oninput="updatePePreview()" />
+            <div class="hint">ખાલી રાખશો તો બોટ PDF / NSE-BSE માંથી જાતે શોધશે.</div>
+          </div>
+          <div>
+            <label for="lotSize">Lot Size (શેર)</label>
+            <input type="number" id="lotSize" min="0" placeholder="દા.ત. 35" oninput="updatePePreview()" />
+          </div>
+          <div>
+            <label for="issueSize">Issue Size (₹ Cr)</label>
+            <input type="text" id="issueSize" placeholder="દા.ત. ₹500 Cr" />
+          </div>
+        </div>
+        <div class="grid-2" style="margin-top:10px;">
+          <div>
+            <label for="openDate">Open Date</label>
+            <input type="text" id="openDate" placeholder="દા.ત. 18 Dec 2026" />
+          </div>
+          <div>
+            <label for="closeDate">Close Date</label>
+            <input type="text" id="closeDate" placeholder="દા.ત. 20 Dec 2026" />
+          </div>
+        </div>
 
-      <label>વિક્લપ A: PDF ફાઈલો અપલોડ કરો (એકસાથે 3 PDF પસંદ કરી શકો છો)</label>
-      <label class="file-box" for="pdfFile">
-        <div style="font-size:14px;font-weight:700;color:#e2e8f0;">3 વર્ષની PDF ફાઈલો પસંદ કરવા અહીં ટચ કરો</div>
-        <div class="hint">મહત્તમ 3 PDF ફાઈલ (દરેક 24 MB સુધી)</div>
-        <div id="fileList" class="file-name"></div>
-        <input id="pdfFile" type="file" accept="application/pdf,.pdf" multiple />
-      </label>
+        <details style="margin-top:12px;">
+          <summary>વધારાના ફંડામેન્ટલ આંકડા (Optional — EPS, Fresh Issue %, OFS %, Registrar)</summary>
+          <div class="grid-3" style="margin-top:10px;">
+            <div>
+              <label for="postIpoEps">Post-IPO EPS (₹)</label>
+              <input type="number" step="0.01" id="postIpoEps" placeholder="દા.ત. 20.00" oninput="updatePePreview()" />
+              <div class="hint">નાખશો તો P/E સીધું Python થી ગણાશે.</div>
+            </div>
+            <div>
+              <label for="freshPct">Fresh Issue (%)</label>
+              <input type="number" step="0.1" min="0" max="100" id="freshPct" placeholder="દા.ત. 70" oninput="syncOfsFromFresh()" />
+            </div>
+            <div>
+              <label for="ofsPct">OFS (%)</label>
+              <input type="number" step="0.1" min="0" max="100" id="ofsPct" placeholder="દા.ત. 30" />
+            </div>
+          </div>
+          <div style="margin-top:10px;">
+            <label for="registrarName">Official Registrar</label>
+            <input type="text" id="registrarName" placeholder="દા.ત. KFin Technologies / MUFG Intime / Bigshare" />
+          </div>
+        </details>
 
-      <label>વિક્લપ B: ત્રણ વર્ષની અલગ-અલગ PDF લિંક (URL) પેસ્ટ કરો</label>
-      <input id="pdfUrl1" type="url" placeholder="PDF લિંક 1 (દા.ત. FY 2025-26 / RHP / Annual Report)" />
-      <input id="pdfUrl2" type="url" placeholder="PDF લિંક 2 (દા.ત. FY 2024-25 Annual Return / Report)" />
-      <input id="pdfUrl3" type="url" placeholder="PDF લિંક 3 (દા.ત. FY 2023-24 Annual Return / Report)" />
+        <div id="pePreview" class="pe-preview"></div>
+      </div>
 
-      <button id="uploadBtn" class="btn btn-primary" onclick="uploadIpo()">અપલોડ કરો અને બોટ ચલાવો</button>
+      <!-- PDF Upload / URLs -->
+      <div class="dropzone">
+        <label for="pdfFiles" style="margin-bottom:6px;">PDF ફાઈલો પસંદ કરો (1 DRHP/RHP અથવા 3 વર્ષની Annual Report / Form MGT-7 PDF)</label>
+        <input type="file" id="pdfFiles" accept="application/pdf,.pdf" multiple onchange="renderSelectedFiles()" />
+        <ul id="selectedFileList" class="file-list"></ul>
+      </div>
+
+      <div style="margin-top:12px;">
+        <label for="pdfUrls">અથવા Direct PDF લિંક પેસ્ટ કરો (દરેક લિંક નવી લાઇનમાં — Optional)</label>
+        <textarea id="pdfUrls" rows="2" placeholder="https://company.com/investors/annual-report-fy26.pdf"></textarea>
+      </div>
+
+      <div style="margin-top:12px; display:flex; align-items:center; gap:8px;">
+        <input type="checkbox" id="forceRepublish" style="width:auto;" />
+        <label for="forceRepublish" style="margin:0; font-weight:600;">Force Republish (જો આ IPO પહેલાં પબ્લિશ થઈ ગયો હોય અને નવા ભાવ સાથે ફરી અપડેટ કરવો હોય તો ટિક કરો)</label>
+      </div>
+
+      <div style="margin-top:16px;">
+        <button type="button" id="submitBtn" class="btn btn-primary" onclick="uploadAndQueue()">GitHub પર અપલોડ કરો અને ઓટો-પબ્લિશ શરૂ કરો</button>
+      </div>
       <div id="statusBox" class="status"></div>
     </div>
 
-    <!-- Live Queue & Bot Status -->
+    <!-- 3. Existing Queue + One-Click Price Band Edit -->
     <div class="card">
-      <div class="card-title">
-        <span>અપલોડ કરેલા IPO ની યાદી (Queue)</span>
-        <div style="display:flex;gap:6px;">
-          <button id="runNowBtn" class="btn btn-green btn-sm" onclick="triggerWorkflowNow()">બોટ હમણાં ચલાવો</button>
-          <button class="btn btn-sec btn-sm" onclick="loadQueue()">રિફ્રેશ</button>
-        </div>
-      </div>
-      <div id="botRunBox" class="run-box" style="display:none;"></div>
-      <div id="queueBox" class="hint">સેટિંગ્સ સેવ કરીને રિફ્રેશ દબાવો.</div>
+      <h2>3. હાલની IPO Queue (`ipo_queue.json`) — જૂના IPO માં પણ ભાવ ઉમેરી શકો</h2>
+      <div id="queueList" style="font-size:13.5px; color:#475569;">લાઈવ Queue જોવા માટે ઉપર "લાઈવ Queue લોડ કરો" બટન દબાવો.</div>
     </div>
   </div>
 
   <script>
-    const PASS_SHA256 = "2884bbca89afab8973bd02dfb88d531206fefb555348110f526ef56065d34e99";
-    const PASS_FALLBACK = "2f31bc7ae7b9af4f";
-    const SS_AUTH = "mm_ipo_unlocked_v1";
+    const LS_KEY = "mm_ipo_uploader_cfg_v2";
+    let currentQueue = [];
+    let currentQueueSha = null;
 
-    const LS_REPO = "mm_ipo_repo";
-    const LS_BRANCH = "mm_ipo_branch";
-    const LS_TOKEN = "mm_ipo_token";
-    const QUEUE_PATH = "ipo_queue.json";
-    const WORKFLOW_FILE = "market-pulse-bot.yml";
-
-    function fallbackHash(str) {
-      let h1 = 0x811c9dc5 >>> 0;
-      let h2 = 0x01000193 >>> 0;
-      for (let i = 0; i < str.length; i++) {
-        const c = str.charCodeAt(i);
-        h1 = Math.imul((h1 ^ c) >>> 0, 0x01000193) >>> 0;
-        h2 = Math.imul((h2 ^ (c + 31)) >>> 0, 0x27d4eb2d) >>> 0;
-      }
-      return h1.toString(16).padStart(8, "0") + h2.toString(16).padStart(8, "0");
-    }
-
-    async function sha256Hex(str) {
-      const data = new TextEncoder().encode(str);
-      const buf = await crypto.subtle.digest("SHA-256", data);
-      return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
-    }
-
-    function toggleUnlockPw() {
-      const inp = document.getElementById("unlockInput");
-      const btn = document.querySelector(".pw-toggle");
-      if (inp.type === "password") {
-        inp.type = "text";
-        btn.textContent = "છુપાવો";
-      } else {
-        inp.type = "password";
-        btn.textContent = "જુઓ";
-      }
-    }
-
-    async function verifyPassword() {
-      const val = document.getElementById("unlockInput").value;
-      const errBox = document.getElementById("lockErr");
-      errBox.style.display = "none";
-      if (!val) {
-        errBox.textContent = "કૃપા કરીને પાસવર્ડ લખો.";
-        errBox.style.display = "block";
-        return;
-      }
-      let ok = false;
+    function init() {
       try {
-        if (window.crypto && window.crypto.subtle) {
-          ok = (await sha256Hex(val)) === PASS_SHA256;
-        } else {
-          ok = fallbackHash("MM#2026:" + val) === PASS_FALLBACK;
-        }
-      } catch (_) {
-        ok = fallbackHash("MM#2026:" + val) === PASS_FALLBACK;
-      }
+        const saved = JSON.parse(localStorage.getItem(LS_KEY) || "{}");
+        if (saved.repo) document.getElementById("ghRepo").value = saved.repo;
+        if (saved.branch) document.getElementById("ghBranch").value = saved.branch;
+        if (saved.token) document.getElementById("ghToken").value = saved.token;
+      } catch (e) {}
+    }
 
-      if (ok) {
-        sessionStorage.setItem(SS_AUTH, "1");
-        document.getElementById("unlockInput").value = "";
-        showMainApp();
+    function saveSettings() {
+      const cfg = {
+        repo: document.getElementById("ghRepo").value.trim(),
+        branch: document.getElementById("ghBranch").value.trim() || "main",
+        token: document.getElementById("ghToken").value.trim(),
+      };
+      localStorage.setItem(LS_KEY, JSON.stringify(cfg));
+      setStatus("ok", "GitHub સેટિંગ આ બ્રાઉઝરમાં સુરક્ષિત રીતે સેવ થઈ ગયું છે.");
+    }
+
+    function getCfg() {
+      return {
+        repo: document.getElementById("ghRepo").value.trim(),
+        branch: document.getElementById("ghBranch").value.trim() || "main",
+        token: document.getElementById("ghToken").value.trim(),
+      };
+    }
+
+    function setStatus(type, msg) {
+      const box = document.getElementById("statusBox");
+      box.className = "status " + type;
+      box.textContent = msg;
+    }
+
+    function slugify(str) {
+      return String(str || "")
+        .toLowerCase()
+        .replace(/\b(limited|ltd|india|private|pvt)\b/g, "")
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "")
+        .slice(0, 46);
+    }
+
+    function autoSlug() {
+      const name = document.getElementById("companyName").value;
+      const base = slugify(name);
+      document.getElementById("ipoSlug").value = base ? (base + "-ipo-review") : "";
+    }
+
+    function syncOfsFromFresh() {
+      const f = parseFloat(document.getElementById("freshPct").value);
+      if (!isNaN(f) && f >= 0 && f <= 100) {
+        document.getElementById("ofsPct").value = (Math.round((100 - f) * 10) / 10).toString();
+      }
+    }
+
+    function parseUpperPrice(bandStr) {
+      const nums = (String(bandStr || "").match(/\d+(?:,\d+)*(?:\.\d+)?/g) || [])
+        .map(s => parseFloat(s.replace(/,/g, "")))
+        .filter(n => !isNaN(n) && n > 0);
+      return nums.length ? Math.max(...nums) : 0;
+    }
+
+    function formatPriceBand(raw) {
+      const s = String(raw || "").trim();
+      if (!s) return "";
+      if (/^\d+(?:\.\d+)?$/.test(s)) return "₹" + s;
+      const m = s.match(/^₹?\s*(\d+(?:\.\d+)?)\s*[-–to]+\s*₹?\s*(\d+(?:\.\d+)?)$/i);
+      if (m) return "₹" + m[1] + " - ₹" + m[2];
+      return s;
+    }
+
+    function updatePePreview() {
+      const box = document.getElementById("pePreview");
+      const upper = parseUpperPrice(document.getElementById("priceBand").value);
+      const lot = parseInt(document.getElementById("lotSize").value || "0", 10);
+      const eps = parseFloat(document.getElementById("postIpoEps").value);
+      const bits = [];
+      if (upper > 0) bits.push("ઉપલો ભાવ (Upper Band): ₹" + upper.toLocaleString("en-IN"));
+      if (upper > 0 && lot > 0) bits.push("1 Lot રોકાણ: ₹" + Math.round(upper * lot).toLocaleString("en-IN"));
+      if (upper > 0 && !isNaN(eps) && eps > 0) bits.push("IPO P/E: " + (upper / eps).toFixed(2) + "x");
+      if (bits.length) {
+        box.textContent = "લાઈવ ગણતરી પ્રિવ્યુ: " + bits.join("  |  ");
+        box.style.display = "block";
       } else {
-        errBox.textContent = "ખોટો પાસવર્ડ છે. ફરીથી પ્રયાસ કરો.";
-        errBox.style.display = "block";
+        box.style.display = "none";
       }
     }
 
-    function lockApp() {
-      sessionStorage.removeItem(SS_AUTH);
-      document.getElementById("appWrap").style.display = "none";
-      document.getElementById("lockScreen").style.display = "block";
-      document.getElementById("unlockInput").focus();
+    function renderSelectedFiles() {
+      const ul = document.getElementById("selectedFileList");
+      ul.innerHTML = "";
+      const files = Array.from(document.getElementById("pdfFiles").files || []);
+      for (const f of files) {
+        const li = document.createElement("li");
+        li.textContent = `${f.name} (${(f.size / (1024 * 1024)).toFixed(2)} MB)`;
+        ul.appendChild(li);
+      }
     }
 
-    function showMainApp() {
-      document.getElementById("lockScreen").style.display = "none";
-      document.getElementById("appWrap").style.display = "block";
-      initApp();
-    }
-
-    document.getElementById("unlockInput").addEventListener("keydown", (e) => {
-      if (e.key === "Enter") verifyPassword();
-    });
-
-    function b64EncodeUnicode(str) {
+    function toBase64Utf8(str) {
       const bytes = new TextEncoder().encode(str);
       let bin = "";
       for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
       return btoa(bin);
-    }
-
-    function b64DecodeUnicode(b64) {
-      const bin = atob(b64.replace(/\n/g, ""));
-      const bytes = new Uint8Array(bin.length);
-      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-      return new TextDecoder().decode(bytes);
     }
 
     function fileToBase64(file) {
@@ -411,325 +423,219 @@
       });
     }
 
-    function makeSlug(name) {
-      return String(name || "")
-        .toLowerCase()
-        .replace(/\b(limited|ltd|private|pvt|india)\b/g, " ")
-        .replace(/[^a-z0-9]+/g, "-")
-        .replace(/^-+|-+$/g, "")
-        .slice(0, 46) || ("ipo-" + Date.now());
-    }
-
-    function setStatus(type, msg) {
-      const box = document.getElementById("statusBox");
-      box.className = "status " + type;
-      box.textContent = msg;
-    }
-
-    function getCfg() {
-      return {
-        repo: (localStorage.getItem(LS_REPO) || document.getElementById("repoInput").value).trim(),
-        branch: (localStorage.getItem(LS_BRANCH) || document.getElementById("branchInput").value || "main").trim(),
-        token: (localStorage.getItem(LS_TOKEN) || document.getElementById("tokenInput").value).trim(),
-      };
-    }
-
-    function saveSettings() {
-      const repo = document.getElementById("repoInput").value.trim();
-      const branch = document.getElementById("branchInput").value.trim() || "main";
-      const token = document.getElementById("tokenInput").value.trim();
-      if (!repo || !token) {
-        alert("કૃપા કરીને Repository અને GitHub Token બંને નાખો.");
-        return;
-      }
-      localStorage.setItem(LS_REPO, repo);
-      localStorage.setItem(LS_BRANCH, branch);
-      localStorage.setItem(LS_TOKEN, token);
-      updateCfgBadge();
-      document.getElementById("cfgDetails").open = false;
-      loadQueue();
-    }
-
-    function updateCfgBadge() {
-      const cfg = getCfg();
-      const b = document.getElementById("cfgBadge");
-      if (cfg.repo && cfg.token) {
-        b.className = "pill pill-ok";
-        b.textContent = "સેવ છે";
-      } else {
-        b.className = "pill pill-warn";
-        b.textContent = "સેટ નથી";
-        document.getElementById("cfgDetails").open = true;
-      }
-    }
-
-    async function ghFetch(path, opts = {}) {
+    async function ghApi(path, method = "GET", body = null) {
       const { repo, token } = getCfg();
-      if (!repo || !token) throw new Error("પહેલા GitHub સેટિંગ્સમાં Token સેવ કરો.");
-      return await fetch(`https://api.github.com/repos/${repo}/${path}`, {
-        ...opts,
+      if (!repo || !token) throw new Error("પહેલા GitHub Repo અને Token દાખલ કરો.");
+      const opts = {
+        method,
         headers: {
+          "Authorization": "token " + token,
           "Accept": "application/vnd.github+json",
-          "Authorization": "Bearer " + token,
           "Content-Type": "application/json",
-          ...(opts.headers || {}),
         },
-      });
+      };
+      if (body) opts.body = JSON.stringify(body);
+      const resp = await fetch(`https://api.github.com/repos/${repo}/${path}`, opts);
+      if (resp.status === 404 && method === "GET") return null;
+      const data = await resp.json().catch(() => ({}));
+      if (!resp.ok) throw new Error(data.message || `GitHub API Error (${resp.status})`);
+      return data;
     }
 
-    async function getFileIfExists(filePath) {
+    async function putRepoFile(filePath, b64Content, commitMsg) {
       const { branch } = getCfg();
-      const res = await ghFetch(`contents/${filePath}?ref=${encodeURIComponent(branch)}`);
-      if (res.status === 404) return null;
-      if (!res.ok) throw new Error("GitHub રીડ એરર (" + res.status + ")");
-      return await res.json();
+      const existing = await ghApi(`contents/${filePath}?ref=${encodeURIComponent(branch)}`, "GET");
+      const payload = { message: commitMsg, content: b64Content, branch };
+      if (existing && existing.sha) payload.sha = existing.sha;
+      return ghApi(`contents/${filePath}`, "PUT", payload);
     }
 
-    async function putFileBase64(filePath, contentB64, message, existingSha = null) {
+    async function fetchQueueFromGitHub() {
       const { branch } = getCfg();
-      const body = { message, content: contentB64, branch };
-      if (existingSha) body.sha = existingSha;
-      const res = await ghFetch(`contents/${filePath}`, {
-        method: "PUT",
-        body: JSON.stringify(body),
-      });
-      if (!res.ok) {
-        const err = await res.json().catch(() => ({}));
-        throw new Error(err.message || ("GitHub અપલોડ એરર (" + res.status + ")"));
+      const res = await ghApi(`contents/ipo_queue.json?ref=${encodeURIComponent(branch)}`, "GET");
+      if (!res || !res.content) {
+        currentQueue = [];
+        currentQueueSha = null;
+        return [];
       }
-      return await res.json();
-    }
-
-    async function dispatchIpoWorkflow(silent = false) {
-      const { branch } = getCfg();
-      const res = await ghFetch(`actions/workflows/${WORKFLOW_FILE}/dispatches`, {
-        method: "POST",
-        body: JSON.stringify({
-          ref: branch,
-          inputs: { mode: "upcoming_ipo_review" },
-        }),
-      });
-      if (res.status === 204 || res.ok) return true;
-      if (!silent) {
-        const err = await res.json().catch(() => ({}));
-        throw new Error(
-          err.message ||
-          `Workflow ટ્રિગર એરર (${res.status}) — ખાતરી કરો કે '${WORKFLOW_FILE}' ફાઈલ '.github/workflows/' ફોલ્ડરમાં છે.`
-        );
-      }
-      return false;
-    }
-
-    async function triggerWorkflowNow() {
-      const btn = document.getElementById("runNowBtn");
-      btn.disabled = true;
-      try {
-        setStatus("info", "GitHub Actions IPO રિવ્યૂ બોટ શરૂ થઈ રહ્યો છે...");
-        await dispatchIpoWorkflow(false);
-        setStatus("ok", "બોટ સફળતાપૂર્વક શરૂ થઈ ગયો છે! 2–3 મિનિટ પછી 'રિફ્રેશ' દબાવો.");
-        setTimeout(loadQueue, 4000);
-      } catch (err) {
-        setStatus("err", "એરર: " + (err.message || err));
-      } finally {
-        btn.disabled = false;
-      }
-    }
-
-    async function refreshBotRunStatus() {
-      const runBox = document.getElementById("botRunBox");
-      try {
-        const res = await ghFetch(`actions/runs?per_page=2`);
-        if (!res.ok) {
-          runBox.style.display = "none";
-          return;
-        }
-        const data = await res.json();
-        const run = (data.workflow_runs || [])[0];
-        if (!run) {
-          runBox.style.display = "none";
-          return;
-        }
-        const st = run.status; // queued, in_progress, completed
-        const conc = run.conclusion; // success, failure, cancelled
-        let pill = `<span class="pill pill-warn">ચાલુ છે (${st})</span>`;
-        if (st === "completed" && conc === "success") {
-          pill = `<span class="pill pill-ok">પૂર્ણ (Success)</span>`;
-        } else if (st === "completed") {
-          pill = `<span class="pill pill-err">ફેલ (${conc || "error"})</span>`;
-        }
-        const dt = new Date(run.updated_at || run.created_at).toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit" });
-        runBox.style.display = "flex";
-        runBox.innerHTML = `
-          <div>છેલ્લો બોટ રન (${dt}): ${pill}</div>
-          <a href="${escapeHtml(run.html_url)}" target="_blank" rel="noopener">લોગ જુઓ &#8599;</a>
-        `;
-      } catch (_) {
-        runBox.style.display = "none";
-      }
-    }
-
-    document.getElementById("pdfFile").addEventListener("change", (e) => {
-      const files = Array.from(e.target.files || []).slice(0, 3);
-      document.getElementById("fileList").textContent = files.length
-        ? files.map(f => `${f.name} (${(f.size / (1024 * 1024)).toFixed(2)} MB)`).join(" • ")
-        : "";
-    });
-
-    async function uploadIpo() {
-      const btn = document.getElementById("uploadBtn");
-      const company = document.getElementById("companyInput").value.trim();
-      const files = Array.from(document.getElementById("pdfFile").files || []).slice(0, 3);
-      const pdfUrls = [
-        document.getElementById("pdfUrl1").value.trim(),
-        document.getElementById("pdfUrl2").value.trim(),
-        document.getElementById("pdfUrl3").value.trim(),
-      ].filter(u => u.startsWith("http"));
-
-      if (!company) return setStatus("err", "કૃપા કરીને IPO / કંપનીનું નામ લખો.");
-      if (!files.length && !pdfUrls.length) return setStatus("err", "ઓછામાં ઓછી 1 PDF ફાઈલ અથવા 1 PDF લિંક આપો.");
-
-      for (const f of files) {
-        if (f.size > 24 * 1024 * 1024) {
-          return setStatus("err", `ફાઈલ '${f.name}' 24 MB થી મોટી છે. મોટી PDF માટે નીચે ડાયરેક્ટ PDF લિંક મૂકો.`);
-        }
-      }
-
-      btn.disabled = true;
-      try {
-        const slug = makeSlug(company);
-        const uploadedPaths = [];
-
-        for (let i = 0; i < files.length; i++) {
-          const f = files[i];
-          setStatus("info", `PDF અપલોડ થઈ રહી છે (${i + 1}/${files.length}): ${f.name}...`);
-          const safeName = f.name.replace(/[^a-zA-Z0-9._-]+/g, "_");
-          const repoPath = `ipo_pdfs/${slug}/${safeName}`;
-          const existing = await getFileIfExists(repoPath);
-          const b64 = await fileToBase64(f);
-          await putFileBase64(repoPath, b64, `chore: upload IPO PDF for ${company} [skip ci]`, existing ? existing.sha : null);
-          uploadedPaths.push(repoPath);
-        }
-
-        setStatus("info", "ipo_queue.json અપડેટ થઈ રહ્યું છે અને બોટ શરૂ થઈ રહ્યો છે...");
-        const qFile = await getFileIfExists(QUEUE_PATH);
-        let qArr = [];
-        if (qFile && qFile.content) {
-          try { qArr = JSON.parse(b64DecodeUnicode(qFile.content)); } catch (_) { qArr = []; }
-          if (!Array.isArray(qArr)) qArr = [];
-        }
-
-        const newEntry = {
-          company,
-          slug,
-          pdf_paths: uploadedPaths,
-          pdf_urls: pdfUrls,
-          status: "pending",
-          added_at: new Date().toISOString(),
-        };
-
-        qArr = qArr.filter(x => x && x.slug !== slug);
-        qArr.unshift(newEntry);
-
-        const qB64 = b64EncodeUnicode(JSON.stringify(qArr, null, 2));
-        await putFileBase64(QUEUE_PATH, qB64, `feat: queue IPO PDF review for ${company}`, qFile ? qFile.sha : null);
-        await dispatchIpoWorkflow(true);
-
-        document.getElementById("companyInput").value = "";
-        document.getElementById("pdfFile").value = "";
-        document.getElementById("fileList").textContent = "";
-        document.getElementById("pdfUrl1").value = "";
-        document.getElementById("pdfUrl2").value = "";
-        document.getElementById("pdfUrl3").value = "";
-
-        setStatus("ok", `સફળતાપૂર્વક અપલોડ થઈ ગયું!\nIPO: ${company}\nકુલ PDF: ${uploadedPaths.length + pdfUrls.length} • બોટ શરૂ થઈ ગયો છે.`);
-        setTimeout(loadQueue, 3000);
-      } catch (err) {
-        setStatus("err", "એરર: " + (err.message || err));
-      } finally {
-        btn.disabled = false;
-      }
+      const raw = atob(res.content.replace(/\n/g, ""));
+      const bytes = Uint8Array.from(raw, c => c.charCodeAt(0));
+      const text = new TextDecoder("utf-8").decode(bytes);
+      const parsed = JSON.parse(text);
+      currentQueue = Array.isArray(parsed) ? parsed : (Array.isArray(parsed.items) ? parsed.items : []);
+      currentQueueSha = res.sha;
+      return currentQueue;
     }
 
     async function loadQueue() {
-      const box = document.getElementById("queueBox");
-      const cfg = getCfg();
-      if (!cfg.repo || !cfg.token) {
-        box.textContent = "પહેલા ઉપર GitHub સેટિંગ્સમાં Token સેવ કરો.";
-        return;
-      }
-      refreshBotRunStatus();
-      box.textContent = "લોડ થઈ રહ્યું છે...";
       try {
-        const qFile = await getFileIfExists(QUEUE_PATH);
-        if (!qFile || !qFile.content) {
-          box.textContent = "હજુ કોઈ IPO અપલોડ કરેલ નથી.";
-          return;
-        }
-        const arr = JSON.parse(b64DecodeUnicode(qFile.content));
-        if (!Array.isArray(arr) || !arr.length) {
-          box.textContent = "ક્યૂ ખાલી છે.";
-          return;
-        }
-        box.innerHTML = "";
-        arr.slice(0, 15).forEach((it) => {
-          const div = document.createElement("div");
-          div.className = "q-item";
-          const st = String(it.status || "pending").toLowerCase();
-          const pillCls = st === "published" ? "pill-ok" : "pill-warn";
-          const pillTxt = st === "published" ? "પોસ્ટ થઈ ગઈ" : "બાકી (Pending)";
-          const pdfCnt = (it.pdf_paths || []).length + (it.pdf_urls || []).length;
-          div.innerHTML = `
-            <div>
-              <div class="q-name">${escapeHtml(it.company || it.slug)}</div>
-              <div class="q-meta">PDF: ${pdfCnt} • <span class="pill ${pillCls}">${pillTxt}</span></div>
-            </div>
-            <button class="del-btn" onclick="removeItem('${escapeAttr(it.slug)}')">હટાવો</button>
-          `;
-          box.appendChild(div);
-        });
-      } catch (err) {
-        box.textContent = "લોડ એરર: " + err.message;
+        setStatus("info", "GitHub પરથી ipo_queue.json લોડ થઈ રહ્યું છે...");
+        const list = await fetchQueueFromGitHub();
+        renderQueue(list);
+        setStatus("ok", `કુલ ${list.length} IPO એન્ટ્રી લોડ થઈ ગઈ છે.`);
+      } catch (e) {
+        setStatus("err", "Queue લોડ કરવામાં ભૂલ: " + e.message);
       }
     }
 
-    async function removeItem(slug) {
-      if (!confirm("આ IPO એન્ટ્રી યાદીમાંથી હટાવવી છે?")) return;
-      try {
-        const qFile = await getFileIfExists(QUEUE_PATH);
-        if (!qFile || !qFile.content) return;
-        let arr = JSON.parse(b64DecodeUnicode(qFile.content));
-        arr = arr.filter(x => x && x.slug !== slug);
-        await putFileBase64(QUEUE_PATH, b64EncodeUnicode(JSON.stringify(arr, null, 2)), `chore: remove ${slug} from ipo_queue [skip ci]`, qFile.sha);
-        loadQueue();
-      } catch (err) {
-        alert("હટાવવામાં એરર: " + err.message);
+    function renderQueue(list) {
+      const el = document.getElementById("queueList");
+      if (!list.length) {
+        el.textContent = "હાલ ipo_queue.json ખાલી છે.";
+        return;
       }
+      el.innerHTML = "";
+      list.slice().reverse().forEach((it, revIdx) => {
+        const origIdx = list.length - 1 - revIdx;
+        const div = document.createElement("div");
+        div.className = "queue-item";
+        const st = (it.status || "pending").toLowerCase();
+        const badgeCls = st === "published" ? "badge-published" : "badge-pending";
+        const pb = it.price_band ? `ભાવ: <strong>${escapeHtml(it.price_band)}</strong>` : "ભાવ: TBA";
+        const dt = it.open_date ? ` | તારીખ: ${escapeHtml(it.open_date)} – ${escapeHtml(it.close_date || "TBA")}` : "";
+        const lot = it.lot_size ? ` | Lot: ${it.lot_size}` : "";
+        const eps = it.post_ipo_eps ? ` | EPS: ₹${it.post_ipo_eps}` : "";
+        div.innerHTML = `
+          <div class="queue-top">
+            <div><strong>${escapeHtml(it.company || "Unnamed")}</strong> <span style="color:#64748b;font-size:12px;">(${escapeHtml(it.segment || "Mainboard")})</span></div>
+            <span class="badge ${badgeCls}">${escapeHtml(st)}</span>
+          </div>
+          <div class="meta-line">${pb}${lot}${eps}${dt}</div>
+          <div class="meta-line" style="color:#64748b;">Slug: ${escapeHtml(it.slug || "-")} | PDFs: ${(it.pdf_paths || []).length + (it.pdf_urls || []).length}</div>
+          <div style="margin-top:8px; display:flex; gap:8px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-sm" onclick="quickEditPrice(${origIdx})">ભાવ / વિગત અપડેટ કરી Republish કરો</button>
+          </div>
+        `;
+        el.appendChild(div);
+      });
     }
 
     function escapeHtml(s) {
-      return String(s || "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
-    }
-    function escapeAttr(s) {
-      return String(s || "").replace(/[^a-zA-Z0-9_-]/g, "");
+      return String(s || "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     }
 
-    let appInited = false;
-    function initApp() {
-      if (appInited) return;
-      appInited = true;
-      const r = localStorage.getItem(LS_REPO);
-      const b = localStorage.getItem(LS_BRANCH);
-      const t = localStorage.getItem(LS_TOKEN);
-      if (r) document.getElementById("repoInput").value = r;
-      if (b) document.getElementById("branchInput").value = b;
-      if (t) document.getElementById("tokenInput").value = t;
-      updateCfgBadge();
-      if (r && t) loadQueue();
+    async function quickEditPrice(idx) {
+      const it = currentQueue[idx];
+      if (!it) return;
+      const newPb = prompt(`${it.company} માટે નવો IPO Price Band નાખો (દા.ત. ₹400 - ₹420):`, it.price_band || "");
+      if (newPb === null) return;
+      const newEps = prompt(`${it.company} નો Post-IPO EPS (₹) નાખો (Optional — ન હોય તો ખાલી રાખો):`, it.post_ipo_eps || "");
+      const newLot = prompt(`${it.company} ની Lot Size (શેર) નાખો (Optional):`, it.lot_size || "");
+      try {
+        setStatus("info", `${it.company} નો નવો ભાવ ipo_queue.json માં અપડેટ થઈ રહ્યો છે...`);
+        const list = await fetchQueueFromGitHub();
+        const target = list[idx];
+        if (!target) throw new Error("એન્ટ્રી મળી નથી.");
+        if (newPb.trim()) target.price_band = formatPriceBand(newPb);
+        if (newEps !== null && newEps.trim() && !isNaN(parseFloat(newEps))) target.post_ipo_eps = parseFloat(newEps);
+        if (newLot !== null && newLot.trim() && !isNaN(parseInt(newLot, 10))) target.lot_size = parseInt(newLot, 10);
+        target.status = "pending";
+        target.force = true;
+        target.updated_at = new Date().toISOString();
+        await putRepoFile(
+          "ipo_queue.json",
+          toBase64Utf8(JSON.stringify(list, null, 2)),
+          `ipo: update price band for ${target.company}`
+        );
+        renderQueue(list);
+        setStatus("ok", `✅ ${target.company} નો ભાવ (${target.price_band || "TBA"}) અપડેટ થઈ ગયો છે — GitHub Actions બોટ હવે નવા સ્કોરકાર્ડ સાથે પોસ્ટ Republish કરી દેશે!`);
+      } catch (e) {
+        setStatus("err", "અપડેટમાં ભૂલ: " + e.message);
+      }
     }
 
-    if (sessionStorage.getItem(SS_AUTH) === "1") {
-      showMainApp();
+    async function uploadAndQueue() {
+      const btn = document.getElementById("submitBtn");
+      try {
+        const company = document.getElementById("companyName").value.trim();
+        if (!company) throw new Error("કૃપા કરીને કંપનીનું નામ લખો.");
+        const slugRaw = document.getElementById("ipoSlug").value.trim() || (slugify(company) + "-ipo-review");
+        const slugFolder = slugRaw.replace(/-ipo-review$/, "") || slugify(company);
+        const segment = document.getElementById("ipoSegment").value;
+        const priceBand = formatPriceBand(document.getElementById("priceBand").value);
+        const lotSize = parseInt(document.getElementById("lotSize").value || "0", 10) || 0;
+        const issueSize = document.getElementById("issueSize").value.trim();
+        const openDate = document.getElementById("openDate").value.trim();
+        const closeDate = document.getElementById("closeDate").value.trim();
+        const epsRaw = document.getElementById("postIpoEps").value.trim();
+        const freshRaw = document.getElementById("freshPct").value.trim();
+        const ofsRaw = document.getElementById("ofsPct").value.trim();
+        const registrar = document.getElementById("registrarName").value.trim();
+        const forceRepub = document.getElementById("forceRepublish").checked;
+
+        const files = Array.from(document.getElementById("pdfFiles").files || []);
+        const urlLines = document.getElementById("pdfUrls").value
+          .split(/\r?\n/)
+          .map(s => s.trim())
+          .filter(s => s.startsWith("http"));
+
+        if (!files.length && !urlLines.length) {
+          throw new Error("ઓછામાં ઓછી 1 PDF ફાઈલ પસંદ કરો અથવા Direct PDF લિંક નાખો.");
+        }
+
+        btn.disabled = true;
+        saveSettings();
+
+        const uploadedPaths = [];
+        for (let i = 0; i < files.length; i++) {
+          const f = files[i];
+          setStatus("info", `PDF અપલોડ થઈ રહી છે (${i + 1}/${files.length}): ${f.name}...`);
+          const safeName = f.name.replace(/[^A-Za-z0-9._-]+/g, "_");
+          const repoPath = `ipo_pdfs/${slugFolder}/${safeName}`;
+          const b64 = await fileToBase64(f);
+          await putRepoFile(repoPath, b64, `ipo: upload pdf ${safeName} for ${company}`);
+          uploadedPaths.push(repoPath);
+        }
+
+        setStatus("info", "ipo_queue.json અપડેટ થઈ રહ્યું છે...");
+        const list = await fetchQueueFromGitHub();
+
+        const entry = {
+          company,
+          slug: slugRaw,
+          segment,
+          pdf_paths: uploadedPaths,
+          pdf_urls: urlLines,
+          status: "pending",
+          added_at: new Date().toISOString(),
+        };
+        if (priceBand) entry.price_band = priceBand;
+        if (lotSize > 0) entry.lot_size = lotSize;
+        if (issueSize) entry.issue_size = issueSize;
+        if (openDate) entry.open_date = openDate;
+        if (closeDate) entry.close_date = closeDate;
+        if (epsRaw !== "" && !isNaN(parseFloat(epsRaw))) entry.post_ipo_eps = parseFloat(epsRaw);
+        if (freshRaw !== "" && !isNaN(parseFloat(freshRaw))) entry.fresh_issue_pct = parseFloat(freshRaw);
+        if (ofsRaw !== "" && !isNaN(parseFloat(ofsRaw))) entry.ofs_pct = parseFloat(ofsRaw);
+        if (registrar) entry.registrar = registrar;
+        if (forceRepub) entry.force = true;
+
+        const existingIdx = list.findIndex(x => (x.slug || "").toLowerCase() === slugRaw.toLowerCase());
+        if (existingIdx >= 0) {
+          const prev = list[existingIdx];
+          entry.pdf_paths = Array.from(new Set([...(prev.pdf_paths || []), ...uploadedPaths]));
+          entry.pdf_urls = Array.from(new Set([...(prev.pdf_urls || []), ...urlLines]));
+          list[existingIdx] = { ...prev, ...entry };
+        } else {
+          list.push(entry);
+        }
+
+        await putRepoFile(
+          "ipo_queue.json",
+          toBase64Utf8(JSON.stringify(list, null, 2)),
+          `ipo: queue ${company} (${priceBand || "TBA"})`
+        );
+
+        renderQueue(list);
+        setStatus("ok", `✅ સફળતાપૂર્વક અપલોડ થયું!\nકંપની: ${company}\nભાવ (Price Band): ${priceBand || "PDF/NSE માંથી ઓટો-ચેક"}\nPDFs: ${uploadedPaths.length + urlLines.length}\nહવે GitHub Actions ઓટોમેટિક 5 ભાષામાં IPO રિવ્યૂ અને Fundamental Scorecard પબ્લિશ કરી દેશે.`);
+      } catch (e) {
+        setStatus("err", "❌ ભૂલ: " + e.message);
+      } finally {
+        btn.disabled = false;
+      }
     }
+
+    init();
   </script>
 </body>
 </html>
