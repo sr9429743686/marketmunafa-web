@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/jswone-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:53:32+05:30</news:publication_date>
+      <news:title>JSWone IPO Review 2026: Business, 3-Year Results, Strengths &amp; Risks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/jswone-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:53:32+05:30</news:publication_date>
+      <news:title>JSWONE IPO Review 2026: बिजनेस, 3 साल के नतीजे और पूरी जानकारी</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/jswone-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:53:32+05:30</news:publication_date>
+      <news:title>JSWONE IPO రివ్యూ 2026: వ్యాపారం, 3 సంవత్సరాల ఫలితాలు &amp; రిస్కులు</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/rbi-banking-updates-loan-rates-credit-cards-india-2026-12-15</loc>
     <news:news>
       <news:publication>
