@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T15:00:18+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T15:00:33+05:30</news:publication_date>
       <news:title>Advait Energy Bags USD 45,672 Order From Ducab Aluminium Company</news:title>
     </news:news>
   </url>
@@ -19,8 +19,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T15:00:18+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T15:00:33+05:30</news:publication_date>
       <news:title>Advait Energy ને Ducab Aluminium પાસેથી મળ્યો USD 45,672 નો નવો ઇન્ટરનેશનલ ઓર્ડર</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/advait-energy-bags-usd-45-672-order-from-ducab-aluminium-compa-253a60</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:00:33+05:30</news:publication_date>
+      <news:title>Advait Energy को Ducab Aluminium से मिला USD 45,672 का नया इंटरनेशनल ऑर्डर</news:title>
     </news:news>
   </url>
   <url>
