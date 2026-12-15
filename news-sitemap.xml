@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T20:20:06+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T20:20:31+05:30</news:publication_date>
       <news:title>Saatvik Green Energy Secures 100 MW Solar EPC Contract in Maharashtra</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T20:20:06+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T20:20:31+05:30</news:publication_date>
       <news:title>Saatvik Green Energy: મહારાષ્ટ્રમાં 100 MW સોલાર EPC ઓર્ડર મળ્યો</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T20:20:06+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T20:20:31+05:30</news:publication_date>
       <news:title>Saatvik Green Energy: महाराष्ट्र में 100 MW सोलर प्रोजेक्ट का EPC ऑर्डर मिला</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T20:20:06+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T20:20:31+05:30</news:publication_date>
       <news:title>Saatvik Green Energy: மகாராஷ்டிராவில் 100 MW சோலார் EPC ஆர்டர் வெற்றி</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/saatvik-green-order-book</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:20:31+05:30</news:publication_date>
+      <news:title>Saatvik Green Energy: మహారాష్ట్రలో 100 MW సోలార్ EPC కాంట్రాక్ట్ దక్కించుకున్న సంస్థ</news:title>
     </news:news>
   </url>
   <url>
