@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T23:04:52+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T23:06:46+05:30</news:publication_date>
       <news:title>Anjali Labtech IPO Review: ₹1,100 Cr Issue, FY26 Revenue ₹615 Cr &amp; PAT ₹200 Cr</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T23:04:52+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T23:06:46+05:30</news:publication_date>
       <news:title>અંજલિ લેબટેક IPO રિવ્યૂ: FY26 માં રેવન્યુ વધીને ₹615.51 Cr અને PAT ₹200.92 Cr થયો</news:title>
     </news:news>
   </url>
@@ -30,8 +30,30 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T23:04:52+05:30</news:publication_date>
+      <news:publication_date>2026-12-15T23:06:46+05:30</news:publication_date>
       <news:title>अंजली लैबटेक आईपीओ रिव्यू: बिज़नेस, 3 साल के वित्तीय नतीजे और फंडामेंटल स्कोर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/anjali-labtech-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T23:06:46+05:30</news:publication_date>
+      <news:title>அஞ்சலி லேப்டெக் ஐபிஓ விமர்சனம் 2026: வணிகம், வருவாய் மற்றும் நிதி முடிவுகள்</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/anjali-labtech-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T23:06:46+05:30</news:publication_date>
+      <news:title>అంజలి లాబ్‌టెక్ ఐపీఓ రివ్యూ 2026: వ్యాపారం, ఆర్థిక ఫలితాలు మరియు ముఖ్య విశేషాలు</news:title>
     </news:news>
   </url>
   <url>
@@ -2188,28 +2210,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T05:42:32+05:30</news:publication_date>
       <news:title>సొషల్ వర్త్ టెక్నాలజీస్ IPO: బిజినెస్, 3 సంవత్సరాల ఆర్థిక ఫలితాలు మరియు పూర్తి రివ్యూ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/anjali-labtech-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T04:34:17+05:30</news:publication_date>
-      <news:title>அஞ்சலி லேப்டெக் IPO ரிவ்யூ: வரவிருக்கும் IPO விவரங்கள், பிசினஸ் மற்றும் 3 வருட லாப விவரங்கள்</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/anjali-labtech-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T04:34:17+05:30</news:publication_date>
-      <news:title>అంజలి లాబ్టెక్ IPO రివ్యూ: బిజినెస్, 3 సంవత్సరాల ఫలితాలు మరియు నష్టభయం</news:title>
     </news:news>
   </url>
   <url>
