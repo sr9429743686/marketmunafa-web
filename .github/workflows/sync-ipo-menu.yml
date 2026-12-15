@@ -1,0 +1,548 @@
+name: Sync IPO Fundamental Menu & Scorecards
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.html'
+
+permissions:
+  contents: write
+
+jobs:
+  sync-ipo-fundamental-links:
+    runs-on: ubuntu-latest
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    steps:
+      - name: Checkout marketmunafa-web
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Update Main Menu, IPO Post Banners & Sync Scorecards JSON
+        run: |
+          python3 - <<'PYEOF'
+          import html as _html
+          import json
+          import os
+          import re
+          from datetime import datetime, timezone, timedelta
+          from pathlib import Path
+
+          SKIP_NAMES = {"ipo-fundamental.html", "ipo-fundamental-admin.html", "orders-admin.html", "ipo-upload.html"}
+          SKIP_DIRS = {".git", ".github", "node_modules", "data", "images", "thumbs", "assets"}
+          IST_TZ = timezone(timedelta(hours=5, minutes=30))
+
+          BANNER_COPY = {
+              "en": (
+                  "IPO FUNDAMENTAL HUB",
+                  "Compare All Mainboard &amp; SME IPO Fundamentals",
+                  "Filter Live, Upcoming &amp; Closed IPOs — check 100-Point Scorecards, P/E vs Peers, ROE &amp; Debt in one place.",
+                  "Open IPO Fundamental Hub &rarr;",
+              ),
+              "gu": (
+                  "IPO ફંડામેન્ટલ હબ",
+                  "તમામ Mainboard અને SME IPO ના ફંડામેન્ટલ્સ એકસાથે જુઓ",
+                  "Live, Upcoming અને Closed ફિલ્ટર સાથે દરેક IPO નો સ્કોરકાર્ડ, P/E, ROE અને દેવું સરખાવો.",
+                  "IPO Fundamental પેજ ખોલો &rarr;",
+              ),
+              "hi": (
+                  "IPO फंडामेंटल हब",
+                  "सभी Mainboard और SME IPO के फंडामेंटल्स एक साथ देखें",
+                  "Live, Upcoming और Closed फिल्टर के साथ हर IPO का स्कोरकार्ड, P/E, ROE और कर्ज तुलना करें।",
+                  "IPO Fundamental पेज खोलें &rarr;",
+              ),
+              "ta": (
+                  "IPO அடிப்படை மையம்",
+                  "அனைத்து Mainboard &amp; SME IPO அடிப்படைகளையும் ஒப்பிடுங்கள்",
+                  "Live, Upcoming &amp; Closed வடிகட்டிகளுடன் P/E, ROE மற்றும் 100-புள்ளி மதிப்பீட்டைப் பாருங்கள்.",
+                  "IPO Fundamental பக்கம் &rarr;",
+              ),
+              "te": (
+                  "IPO ఫండమెంటల్ హబ్",
+                  "అన్ని Mainboard &amp; SME IPO ఫండమెంటల్స్ ఒకే చోట చూడండి",
+                  "Live, Upcoming &amp; Closed ఫిల్టర్లతో స్కోర్‌కార్డ్, P/E, ROE మరియు అప్పు వివరాలు పోల్చండి.",
+                  "IPO Fundamental పేజీ &rarr;",
+              ),
+          }
+
+
+          def strip_tags(s: str) -> str:
+              return " ".join(_html.unescape(re.sub(r"<[^>]+>", " ", str(s or ""))).split()).strip()
+
+
+          def detect_lang(rel_path: str) -> str:
+              parts = [p.lower() for p in Path(rel_path).parts]
+              for lc in ("gu", "hi", "ta", "te"):
+                  if lc in parts:
+                      return lc
+              return "en"
+
+
+          def build_banner(lc: str) -> str:
+              badge, hl, sub, btn = BANNER_COPY.get(lc, BANNER_COPY["en"])
+              return (
+                  f'\n<div class="mm-ipo-hub-banner" style="background:linear-gradient(135deg,#0f172a 0%,#1e293b 65%,#7f1d1d 100%);'
+                  f'color:#ffffff;border-radius:10px;padding:15px 18px;margin:16px 0 20px 0;'
+                  f'display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;'
+                  f'box-shadow:0 4px 14px rgba(15,23,42,0.12);">'
+                  f'<div style="flex:1;min-width:220px;">'
+                  f'<span style="display:inline-block;background:#dc2626;color:#fff;font-size:10.5px;font-weight:800;'
+                  f'padding:2px 8px;border-radius:999px;letter-spacing:0.04em;margin-bottom:6px;">{badge}</span>'
+                  f'<div style="font-size:16px;font-weight:800;line-height:1.3;margin-bottom:3px;color:#ffffff;">{hl}</div>'
+                  f'<div style="font-size:12.8px;color:#cbd5e1;line-height:1.45;">{sub}</div>'
+                  f'</div>'
+                  f'<a href="/ipo-fundamental?lang={lc}" style="display:inline-block;background:#ffffff;color:#b91c1c;'
+                  f'font-weight:800;font-size:13.5px;padding:10px 16px;border-radius:8px;text-decoration:none;white-space:nowrap;">'
+                  f'{btn}</a>'
+                  f'</div>\n'
+              )
+
+
+          def inject_menu_link(html_txt: str) -> tuple[str, bool]:
+              menu_check = re.search(
+                  r'<(?:header|nav|aside)[^>]*>.*?href=["\'](?:https?://marketmunafa\.com)?/ipo-fundamental(?:\.html)?["\'].*?</(?:header|nav|aside)>',
+                  html_txt,
+                  flags=re.I | re.S,
+              )
+              if menu_check:
+                  return html_txt, False
+
+              def _clone_anchor_for_ipo(anchor_html: str) -> str:
+                  out = re.sub(r'\bactive\b', '', anchor_html, flags=re.I)
+                  out = re.sub(
+                      r'href=(["\'])(?:https?://marketmunafa\.com)?/(?:orders|results|tools)(?:\.html)?\1',
+                      r'href=\1/ipo-fundamental\1',
+                      out,
+                      count=1,
+                      flags=re.I,
+                  )
+                  out = re.sub(r'\bid=(["\'])[^"\']*\1', '', out, flags=re.I)
+                  out = re.sub(r'(>)([^<]*)(</a>)', r'\1IPO Fundamental\3', out, count=1, flags=re.I | re.S)
+                  return out
+
+              changed = False
+
+              def _patch_region(m_reg):
+                  nonlocal changed
+                  region = m_reg.group(0)
+                  if re.search(r'/ipo-fundamental', region, flags=re.I):
+                      return region
+
+                  li_pat = re.compile(
+                      r'(<li\b[^>]*>\s*<a\b[^>]*href=(["\'])(?:https?://marketmunafa\.com)?/(?:orders|results)(?:\.html)?\2[^>]*>.*?</a>\s*</li>)',
+                      flags=re.I | re.S,
+                  )
+                  if li_pat.search(region):
+                      def _rep_li(m):
+                          nonlocal changed
+                          orig = m.group(1)
+                          cloned = _clone_anchor_for_ipo(orig)
+                          if cloned != orig:
+                              changed = True
+                              return orig + "\n" + cloned
+                          return orig
+                      return li_pat.sub(_rep_li, region, count=1)
+
+                  a_pat = re.compile(
+                      r'(<a\b[^>]*href=(["\'])(?:https?://marketmunafa\.com)?/(?:orders|results)(?:\.html)?\2[^>]*>.*?</a>)',
+                      flags=re.I | re.S,
+                  )
+                  if a_pat.search(region):
+                      def _rep_a(m):
+                          nonlocal changed
+                          orig = m.group(1)
+                          cloned = _clone_anchor_for_ipo(orig)
+                          if cloned != orig:
+                              changed = True
+                              return orig + "\n" + cloned
+                          return orig
+                      return a_pat.sub(_rep_a, region, count=1)
+                  return region
+
+              new_html = re.sub(r'<(header|nav|aside)\b[^>]*>.*?</\1>', _patch_region, html_txt, flags=re.I | re.S)
+              return new_html, changed
+
+
+          def inject_ipo_post_banner(html_txt: str, rel_path: str) -> tuple[str, bool]:
+              if "ipo" not in rel_path.lower() or "mm-ipo-hub-banner" in html_txt:
+                  return html_txt, False
+              lc = detect_lang(rel_path)
+              banner = build_banner(lc)
+              for pat in (
+                  r'(<nav\b[^>]*class=["\'][^"\']*mm-langbar[^"\']*["\'][^>]*>.*?</nav>)',
+                  r'(<article\b[^>]*>.*?</figure>)',
+                  r'(<article\b[^>]*>)',
+              ):
+                  m = re.search(pat, html_txt, flags=re.I | re.S)
+                  if m:
+                      pos = m.end()
+                      return html_txt[:pos] + banner + html_txt[pos:], True
+              return html_txt, False
+
+
+          def _map_param_key(label: str) -> str:
+              low = label.lower()
+              if "valuation" in low or "p/e" in low:
+                  return "valuation"
+              if "growth" in low or "revenue" in low:
+                  return "growth"
+              if "profit" in low or "roe" in low or "margin" in low:
+                  return "profitability"
+              if "debt" in low or "cash flow" in low or "cfo" in low:
+                  return "debt_cfo"
+              if "issue structure" in low or "fresh" in low or "ofs" in low:
+                  return "issue_structure"
+              if "consistency" in low or "earnings" in low:
+                  return "quality_balance"
+              return re.sub(r"[^a-z0-9]+", "_", low).strip("_")[:28]
+
+
+          def _map_verdict_code(text: str, pct) -> str:
+              low = str(text or "").lower()
+              if "strong" in low:
+                  return "strong"
+              if "balanced" in low:
+                  return "balanced"
+              if "caution" in low:
+                  return "caution"
+              if "high risk" in low or "risk" in low:
+                  return "high_risk"
+              if pct is not None:
+                  if pct >= 78: return "strong"
+                  if pct >= 60: return "balanced"
+                  if pct >= 42: return "caution"
+                  return "high_risk"
+              return "insufficient_data"
+
+
+          def _map_valuation_code(text: str) -> str:
+              low = str(text or "").lower()
+              if "undervalued" in low: return "undervalued"
+              if "fairly valued" in low: return "fair"
+              if "reasonable" in low: return "reasonable_standalone"
+              if "moderately expensive" in low: return "moderate_expensive"
+              if "expensive" in low or "overvalued" in low: return "expensive"
+              if "loss" in low or "negative" in low: return "loss_making"
+              return "price_band_awaited"
+
+
+          def extract_scorecard_from_post_html(html_txt: str, rel_path: str):
+              """Extracts the exact Fundamental & Valuation Scorecard table (with marks!) from any published English IPO HTML post."""
+              if detect_lang(rel_path) != "en":
+                  return None
+              if "Fundamental &amp; Valuation Scorecard" not in html_txt and "Fundamental & Valuation Scorecard" not in html_txt:
+                  return None
+
+              m_title = re.search(r"<h[23][^>]*>([^<]*?(?:—|&mdash;|-)\s*Fundamental\s*(?:&amp;|&)\s*Valuation\s*Scorecard)</h[23]>", html_txt, flags=re.I)
+              if not m_title:
+                  return None
+              full_h = strip_tags(m_title.group(1))
+              company = re.split(r"\s*(?:—|-)\s*Fundamental", full_h, maxsplit=1, flags=re.I)[0].strip()
+              if len(company) < 2:
+                  return None
+
+              # Locate the scorecard table right after the heading
+              after_h = html_txt[m_title.end(): m_title.end() + 18000]
+              m_tbl = re.search(r"<table\b[^>]*>(.*?)</table>", after_h, flags=re.I | re.S)
+              if not m_tbl:
+                  return None
+
+              rows_out = []
+              total_score = max_score = norm_pct = None
+              score_display = None
+              verdict_txt = ""
+              val_meter_txt = ""
+              ipo_pe = peer_pe = roe_pct = pat_margin = debt_eq = rev_gr = pat_gr = fresh_pct = ofs_pct = None
+
+              for tr in re.findall(r"<tr\b[^>]*>(.*?)</tr>", m_tbl.group(1), flags=re.I | re.S):
+                  tds = [strip_tags(c) for c in re.findall(r"<td\b[^>]*>(.*?)</td>", tr, flags=re.I | re.S)]
+                  if len(tds) < 4:
+                      continue
+                  p_lbl, fig, read, sc_cell = tds[0], tds[1], tds[2], tds[3]
+                  if "total fundamental score" in p_lbl.lower():
+                      val_meter_txt = re.sub(r"^Valuation\s*Meter\s*:\s*", "", fig, flags=re.I).strip()
+                      verdict_txt = read
+                      m_tot = re.search(r"(\d+)\s*/\s*(\d+)(?:\s*\((\d+)%\))?", sc_cell)
+                      if m_tot:
+                          total_score = int(m_tot.group(1))
+                          max_score = int(m_tot.group(2))
+                          norm_pct = int(m_tot.group(3)) if m_tot.group(3) else round((total_score / max_score) * 100)
+                          score_display = f"{total_score} / {max_score}"
+                      continue
+
+                  m_sc = re.search(r"(\d+)\s*/\s*(\d+)", sc_cell)
+                  r_key = _map_param_key(p_lbl)
+                  rows_out.append({
+                      "key": r_key,
+                      "label": p_lbl,
+                      "metric": fig,
+                      "reading": read,
+                      "score": int(m_sc.group(1)) if m_sc else None,
+                      "max": int(m_sc.group(2)) if m_sc else None,
+                  })
+                  # Extract key scalar ratios for sorting/filtering
+                  if r_key == "valuation":
+                      m_pe = re.search(r"P/E\s*([0-9]+(?:\.[0-9]+)?)x", fig, flags=re.I)
+                      if m_pe: ipo_pe = float(m_pe.group(1))
+                      m_ppe = re.search(r"Peer\s*([0-9]+(?:\.[0-9]+)?)x", fig, flags=re.I)
+                      if m_ppe: peer_pe = float(m_ppe.group(1))
+                  elif r_key == "growth":
+                      m_rg = re.search(r"Rev\s*([+-]?[0-9]+(?:\.[0-9]+)?)%", fig, flags=re.I)
+                      if m_rg: rev_gr = float(m_rg.group(1))
+                      m_pg = re.search(r"PAT\s*([+-]?[0-9]+(?:\.[0-9]+)?)%", fig, flags=re.I)
+                      if m_pg: pat_gr = float(m_pg.group(1))
+                  elif r_key == "profitability":
+                      m_roe = re.search(r"ROE\s*([+-]?[0-9]+(?:\.[0-9]+)?)%", fig, flags=re.I)
+                      if m_roe: roe_pct = float(m_roe.group(1))
+                      m_pm = re.search(r"Margin\s*([+-]?[0-9]+(?:\.[0-9]+)?)%", fig, flags=re.I)
+                      if m_pm: pat_margin = float(m_pm.group(1))
+                  elif r_key == "debt_cfo":
+                      m_de = re.search(r"D/E\s*([0-9]+(?:\.[0-9]+)?)", fig, flags=re.I)
+                      if m_de: debt_eq = float(m_de.group(1))
+                  elif r_key == "issue_structure":
+                      m_fr = re.search(r"([0-9]+(?:\.[0-9]+)?)%\s*Fresh", fig, flags=re.I)
+                      if m_fr: fresh_pct = float(m_fr.group(1))
+                      m_of = re.search(r"([0-9]+(?:\.[0-9]+)?)%\s*OFS", fig, flags=re.I)
+                      if m_of: ofs_pct = float(m_of.group(1))
+
+              if not rows_out:
+                  return None
+
+              m_src = re.search(r"Verified\s+Data\s+Source:\s*</strong>\s*([^<]+)", after_h, flags=re.I)
+              doc_src = strip_tags(m_src.group(1)) if m_src else "Official Company Filing / Annual Report"
+
+              # Extract ALL 5 extra verification blocks (Peer Fair Value, CFO, Margin Jump, Promoter Holding, Listed Peers)
+              post_eps = implied_fv = prom_pre = prom_post = None
+              cfo_summary = margin_alert = None
+              cfo_status = "not_disclosed"
+              listed_peers = []
+
+              m_fv = re.search(r"Peer\s+Median\s+P/E\s+Mathematical\s+Reference:\s*</strong>\s*([^<]+)", after_h, flags=re.I)
+              if m_fv:
+                  fv_txt = strip_tags(m_fv.group(1))
+                  m_fv_n = re.search(r"₹\s*([0-9,]+(?:\.[0-9]+)?)", fv_txt)
+                  if m_fv_n: implied_fv = float(m_fv_n.group(1).replace(",", ""))
+                  m_ep_n = re.search(r"EPS\s*₹\s*([0-9,]+(?:\.[0-9]+)?)", fv_txt, flags=re.I)
+                  if m_ep_n: post_eps = float(m_ep_n.group(1).replace(",", ""))
+                  m_pp_n = re.search(r"Peer\s+Median\s+P/E\s*([0-9]+(?:\.[0-9]+)?)x", fv_txt, flags=re.I)
+                  if m_pp_n and peer_pe is None: peer_pe = float(m_pp_n.group(1))
+
+              m_cfo = re.search(r"Operating\s+Cash\s+Flow\s+Check:\s*</strong>\s*([^<]+)", after_h, flags=re.I)
+              if m_cfo:
+                  cfo_summary = strip_tags(m_cfo.group(1))
+                  cl = cfo_summary.lower()
+                  cfo_status = "positive" if "positive" in cl else ("negative" if "negative" in cl else "mixed")
+
+              m_ma = re.search(r"Pre-IPO\s+Margin\s+Jump\s+Watch:\s*</strong>\s*([^<]+)", after_h, flags=re.I)
+              if m_ma:
+                  margin_alert = strip_tags(m_ma.group(1))
+
+              m_pr = re.search(r"Promoter\s+Holding:\s*</strong>\s*([^<]+)", after_h, flags=re.I)
+              if m_pr:
+                  pr_txt = strip_tags(m_pr.group(1))
+                  m_p1 = re.search(r"Pre-IPO:\s*([0-9]+(?:\.[0-9]+)?)%", pr_txt, flags=re.I)
+                  m_p2 = re.search(r"Post-IPO:\s*([0-9]+(?:\.[0-9]+)?)%", pr_txt, flags=re.I)
+                  if m_p1: prom_pre = float(m_p1.group(1))
+                  if m_p2: prom_post = float(m_p2.group(1))
+
+              m_peer_h = re.search(r"Listed\s+Peer\s+Comparison[^<]*</h[234]>.*?<table\b[^>]*>(.*?)</table>", after_h, flags=re.I | re.S)
+              if m_peer_h:
+                  for ptr in re.findall(r"<tr\b[^>]*>(.*?)</tr>", m_peer_h.group(1), flags=re.I | re.S):
+                      ptds = [strip_tags(c) for c in re.findall(r"<td\b[^>]*>(.*?)</td>", ptr, flags=re.I | re.S)]
+                      if len(ptds) >= 4 and len(ptds[0]) >= 2:
+                          p_pe_m = re.search(r"([0-9]+(?:\.[0-9]+)?)", ptds[1])
+                          p_roe_m = re.search(r"(-?[0-9]+(?:\.[0-9]+)?)", ptds[2])
+                          listed_peers.append({
+                              "name": ptds[0],
+                              "pe": float(p_pe_m.group(1)) if p_pe_m else None,
+                              "roe": float(p_roe_m.group(1)) if p_roe_m else None,
+                              "revenue": ptds[3] or "-",
+                          })
+
+              # Extract Price Band, Segment & Dates from the IPO Snapshot table if present
+              pb = "To Be Announced"
+              m_pb = re.search(r"Price\s*Band\s*</t[hd]>\s*<td[^>]*>(.*?)</td>", html_txt, flags=re.I | re.S)
+              if m_pb:
+                  cand_pb = strip_tags(m_pb.group(1))
+                  if cand_pb and cand_pb not in ("-", "TBA"):
+                      pb = cand_pb
+
+              open_d, close_d = "TBA", "TBA"
+              m_dt = re.search(r"(?:IPO\s*Dates|Open\s*[–-]\s*Close)\s*</t[hd]>\s*<td[^>]*>(.*?)</td>", html_txt, flags=re.I | re.S)
+              if m_dt:
+                  dt_txt = strip_tags(m_dt.group(1))
+                  m_rng = re.search(r"(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})\s*(?:to|–|-)\s*(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})", dt_txt, flags=re.I)
+                  if m_rng:
+                      open_d, close_d = m_rng.group(1), m_rng.group(2)
+
+              seg = "SME" if re.search(r"\bSME\s+IPO\b|Segment\s*</t[hd]>\s*<td[^>]*>\s*SME\b", html_txt, flags=re.I | re.S) else "Mainboard"
+              slug = Path(rel_path).stem.lower()
+              if slug == "index":
+                  slug = Path(rel_path).parent.name.lower()
+
+              urls = {"en": f"https://marketmunafa.com/{slug}"}
+              for lc in ("gu", "hi", "ta", "te"):
+                  if os.path.exists(f"{lc}/{slug}.html") or os.path.exists(f"{lc}/{slug}/index.html"):
+                      urls[lc] = f"https://marketmunafa.com/{lc}/{slug}"
+
+              m_pt = re.search(r"<title[^>]*>(.*?)</title>", html_txt, flags=re.I | re.S)
+              en_title = strip_tags(m_pt.group(1)).split("|")[0].strip() if m_pt else f"{company} IPO Review"
+              m_mod = re.search(r'"dateModified"\s*:\s*"([^"]+)"', html_txt)
+              upd_at = m_mod.group(1) if m_mod else datetime.now(IST_TZ).isoformat(timespec="seconds")
+
+              return {
+                  "slug": slug,
+                  "company": company[:60],
+                  "segment": seg,
+                  "status_hint": "upcoming",
+                  "price_band": pb,
+                  "issue_size": "-",
+                  "lot_size": 0,
+                  "open_date": open_d,
+                  "close_date": close_d,
+                  "scorecard": {
+                      "score": total_score,
+                      "max_score": max_score,
+                      "score_display": score_display,
+                      "normalized_pct": norm_pct,
+                      "verdict_code": _map_verdict_code(verdict_txt, norm_pct),
+                      "valuation_code": _map_valuation_code(val_meter_txt),
+                      "valuation_text": val_meter_txt,
+                      "ipo_pe": ipo_pe,
+                      "post_ipo_eps": post_eps,
+                      "peer_median_pe": peer_pe,
+                      "implied_fair_value_inr": implied_fv,
+                      "roe_pct": roe_pct,
+                      "pat_margin_pct": pat_margin,
+                      "rev_growth_yoy_pct": rev_gr,
+                      "pat_growth_yoy_pct": pat_gr,
+                      "debt_to_equity": debt_eq,
+                      "fresh_issue_pct": fresh_pct,
+                      "ofs_pct": ofs_pct,
+                      "promoter_holding_pre_pct": prom_pre,
+                      "promoter_holding_post_pct": prom_post,
+                      "cfo_status_code": cfo_status,
+                      "cfo_summary": cfo_summary,
+                      "pre_ipo_margin_jump_alert": margin_alert,
+                      "listed_peers": listed_peers,
+                      "document_source_label": doc_src,
+                      "rows": rows_out,
+                  },
+                  "urls": urls,
+                  "titles": {"en": en_title},
+                  "updated_at": upd_at,
+              }
+
+
+          def backfill_scorecards_json(extracted_entries: list) -> int:
+              if not extracted_entries:
+                  return 0
+              os.makedirs("data", exist_ok=True)
+              json_path = Path("data/ipo-fundamentals.json")
+              existing_items = []
+              hidden_slugs = []
+              if json_path.exists():
+                  try:
+                      d = json.loads(json_path.read_text(encoding="utf-8"))
+                      if isinstance(d, dict):
+                          existing_items = list(d.get("items") or [])
+                          hidden_slugs = [str(x).strip().lower() for x in (d.get("hidden_slugs") or []) if str(x).strip()]
+                      elif isinstance(d, list):
+                          existing_items = d
+                  except Exception:
+                      pass
+
+              by_slug = {str(x.get("slug", "")).lower(): x for x in existing_items if isinstance(x, dict) and x.get("slug")}
+              hidden_set = set(hidden_slugs)
+              added_or_enriched = 0
+
+              for ent in extracted_entries:
+                  sl = ent["slug"]
+                  if sl in hidden_set:
+                      continue
+                  if sl in by_slug:
+                      prev = by_slug[sl]
+                      prev_sc = prev.get("scorecard") or {}
+                      if not prev_sc.get("rows") and ent["scorecard"].get("rows"):
+                          prev["scorecard"] = {**ent["scorecard"], **{k: v for k, v in prev_sc.items() if v is not None and k != "rows"}}
+                          prev["scorecard"]["rows"] = ent["scorecard"]["rows"]
+                          prev["urls"] = {**ent["urls"], **(prev.get("urls") or {})}
+                          added_or_enriched += 1
+                  else:
+                      by_slug[sl] = ent
+                      added_or_enriched += 1
+
+              if added_or_enriched > 0:
+                  final_items = sorted(by_slug.values(), key=lambda x: str(x.get("updated_at") or ""), reverse=True)[:300]
+                  payload = {
+                      "updated_at": datetime.now(IST_TZ).isoformat(timespec="seconds"),
+                      "total": len(final_items),
+                      "hidden_slugs": hidden_slugs,
+                      "items": final_items,
+                  }
+                  json_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+              return added_or_enriched
+
+
+          def main():
+              menu_updated = 0
+              banner_updated = 0
+              extracted_scorecards = []
+
+              for root, dirs, files in os.walk("."):
+                  dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
+                  for fn in sorted(files):
+                      if not fn.lower().endswith(".html"):
+                          continue
+                      if fn.lower() in SKIP_NAMES or fn.lower().endswith("-admin.html"):
+                          continue
+                      full_path = os.path.join(root, fn)
+                      rel_path = os.path.relpath(full_path, ".")
+                      try:
+                          with open(full_path, "r", encoding="utf-8", errors="ignore") as f:
+                              orig = f.read()
+                      except Exception:
+                          continue
+
+                      cur = orig
+                      cur, m_chg = inject_menu_link(cur)
+                      cur, b_chg = inject_ipo_post_banner(cur, rel_path)
+
+                      if cur != orig:
+                          with open(full_path, "w", encoding="utf-8") as f:
+                              f.write(cur)
+                          if m_chg:
+                              menu_updated += 1
+                          if b_chg:
+                              banner_updated += 1
+
+                      sc_entry = extract_scorecard_from_post_html(cur, rel_path)
+                      if sc_entry:
+                          extracted_scorecards.append(sc_entry)
+
+              synced_sc = backfill_scorecards_json(extracted_scorecards)
+              print(f"Done! Menu updated: {menu_updated} | IPO Banners added: {banner_updated} | Scorecards synced to data/ipo-fundamentals.json: {synced_sc} (found {len(extracted_scorecards)} total).")
+
+
+          if __name__ == "__main__":
+              main()
+          PYEOF
+
+      - name: Commit & Push Updated HTML & Scorecards
+        run: |
+          git config --local user.name "Market Munafa Editorial"
+          git config --local user.email "bot@marketmunafa.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add -A
+            git commit -m "nav & ipo-hub: sync menu, banners & fundamental scorecards [skip ci]"
+            git push
+          else
+            echo "All menus, banners and scorecards are already up to date."
+          fi
