@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_a477f7ca14",
+    "company_name": "H.G. Infra Engineering Limited",
+    "order_value_cr": 747.0,
+    "order_value_display": "₹747.00 Cr",
+    "client_name": "REC Power Development and Consultancy Limited",
+    "execution_timeline": "36 Months",
+    "order_nature": "Domestic",
+    "scope_summary": "H.G. Infra Engineering has been declared L-1 bidder by REC Power for a major power transmission evacuation scheme in Rajasthan, generating Rs 7,470 million in annual transmission charges.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 2478.0,
+    "cmp": 380.0,
+    "debt_to_equity": 1.56,
+    "is_debt_free": false,
+    "date": "15 Dec 2026",
+    "iso_date": "2026-12-15T18:07:48+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/h-g-infra-wins-rec-power-transmission-order-worth-rs-7-470-cr-a477f7",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e4664b98-e5be-44ae-8d86-c5ffae17ecf0.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_cd0d1fedc0",
     "company_name": "Bondada Engineering Limited",
     "order_value_cr": 81.6,
