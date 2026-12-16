@@ -187,205 +187,17 @@ jobs:
               return html_txt, False
 
 
-          HOME_WIDGET_I18N = {
-              "en": ("IPO FUNDAMENTAL SCORECARDS", "Live & Upcoming IPO Scorecards", "Compare Mainboard & SME IPO marks, P/E, ROE & Debt at a glance", "View All Scorecards →", "Read Review →"),
-              "gu": ("IPO ફંડામેન્ટલ સ્કોરકાર્ડ", "તાજા Live અને Upcoming IPO સ્કોરકાર્ડ", "Mainboard અને SME IPO ના માર્ક્સ, P/E, ROE અને દેવું એક નજરમાં જુઓ", "બધા સ્કોરકાર્ડ જુઓ →", "રિવ્યૂ વાંચો →"),
-              "hi": ("IPO फंडामेंटल स्कोरकार्ड", "लाइव और आगामी IPO स्कोरकार्ड", "Mainboard और SME IPO के अंक, P/E, ROE और कर्ज एक नजर में देखें", "सभी स्कोरकार्ड देखें →", "रिव्यू पढ़ें →"),
-              "ta": ("IPO அடிப்படை மதிப்பெண்", "நேரலை & வரவிருக்கும் IPO மதிப்பெண்கள்", "Mainboard & SME IPO மதிப்பெண்கள், P/E, ROE ஒப்பிடுங்கள்", "அனைத்தையும் பார்க்க →", "ஆய்வு படிக்க →"),
-              "te": ("IPO ఫండమెంటల్ స్కోర్‌కార్డ్", "లైవ్ & రాబోయే IPO స్కోర్‌కార్డులు", "Mainboard & SME IPO మార్కులు, P/E, ROE ఒక్క చూపులో", "అన్నీ చూడండి →", "రివ్యూ చదవండి →"),
-          }
-
-
-          def build_homepage_ipo_widget(lc: str = "en") -> str:
-              badge, title, sub, view_all_lbl, read_lbl = HOME_WIDGET_I18N.get(lc, HOME_WIDGET_I18N["en"])
-              hub_href = f"/ipo-fundamental?lang={lc}" if lc != "en" else "/ipo-fundamental"
-              return f"""<!-- MM_HOME_IPO_HUB_START -->
-          <section id="mm-home-ipo-hub" data-lang="{lc}" style="max-width:1120px;margin:18px auto 22px;padding:16px;background:#ffffff;border:1px solid #e2e8f0;border-top:4px solid #b91c1c;border-radius:14px;box-shadow:0 4px 16px rgba(15,23,42,0.06);font-family:'Inter','Noto Sans Gujarati','Noto Sans Devanagari',sans-serif;">
-            <style>
-              #mm-home-ipo-hub * {{ box-sizing:border-box; }}
-              .mm-hih-head {{ display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px; }}
-              .mm-hih-badge {{ display:inline-block;background:#fef2f2;color:#b91c1c;border:1px solid #fecaca;font-size:10.5px;font-weight:800;padding:2px 9px;border-radius:999px;letter-spacing:.04em;margin-bottom:4px; }}
-              .mm-hih-title {{ margin:0;font-size:19px;font-weight:900;color:#0f172a;line-height:1.25; }}
-              .mm-hih-sub {{ margin:2px 0 0;font-size:12.8px;color:#475569; }}
-              .mm-hih-all {{ display:inline-flex;align-items:center;background:#b91c1c;color:#fff !important;text-decoration:none;font-size:13px;font-weight:800;padding:9px 14px;border-radius:9px;white-space:nowrap; }}
-              .mm-hih-tabs {{ display:flex;flex-wrap:wrap;gap:6px;margin-bottom:13px; }}
-              .mm-hih-tab {{ border:1.5px solid #e2e8f0;background:#f8fafc;color:#334155;font-size:12.2px;font-weight:700;padding:5px 11px;border-radius:999px;cursor:pointer;font-family:inherit; }}
-              .mm-hih-tab.active {{ background:#0f172a;color:#fff;border-color:#0f172a; }}
-              .mm-hih-grid {{ display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px; }}
-              .mm-hih-card {{ border:1px solid #e2e8f0;border-radius:11px;padding:13px;background:#ffffff;display:flex;flex-direction:column;gap:9px; }}
-              .mm-hih-tags {{ display:flex;flex-wrap:wrap;gap:5px;align-items:center;justify-content:space-between; }}
-              .mm-hih-pill {{ font-size:10.5px;font-weight:800;padding:2px 8px;border-radius:999px;text-transform:uppercase; }}
-              .mm-hih-main {{ background:#e0e7ff;color:#3730a3; }}
-              .mm-hih-sme {{ background:#fef3c7;color:#92400e; }}
-              .mm-hih-live {{ background:#dcfce7;color:#166534; }}
-              .mm-hih-up {{ background:#dbeafe;color:#1e40af; }}
-              .mm-hih-closed {{ background:#f1f5f9;color:#475569; }}
-              .mm-hih-comp {{ margin:0;font-size:15.5px;font-weight:800;color:#0f172a;line-height:1.3; }}
-              .mm-hih-score {{ display:flex;align-items:center;justify-content:space-between;padding:8px 10px;border-radius:8px;font-weight:800;font-size:13px; }}
-              .mm-hih-metrics {{ display:grid;grid-template-columns:repeat(2,1fr);gap:6px; }}
-              .mm-hih-m {{ background:#f8fafc;border:1px solid #e2e8f0;border-radius:7px;padding:6px 8px; }}
-              .mm-hih-ml {{ font-size:10.5px;color:#64748b;font-weight:700;text-transform:uppercase; }}
-              .mm-hih-mv {{ font-size:12.8px;color:#0f172a;font-weight:800;margin-top:1px; }}
-              .mm-hih-foot {{ display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:6px;border-top:1px solid #f1f5f9;font-size:12px;color:#475569; }}
-              .mm-hih-btn {{ color:#b91c1c !important;font-weight:800;text-decoration:none;white-space:nowrap; }}
-            </style>
-            <div class="mm-hih-head">
-              <div>
-                <span class="mm-hih-badge">{badge}</span>
-                <h2 class="mm-hih-title">{title}</h2>
-                <p class="mm-hih-sub">{sub}</p>
-              </div>
-              <a class="mm-hih-all" href="{hub_href}">{view_all_lbl}</a>
-            </div>
-            <div class="mm-hih-tabs">
-              <button type="button" class="mm-hih-tab active" data-f="all">All</button>
-              <button type="button" class="mm-hih-tab" data-f="live">● Live</button>
-              <button type="button" class="mm-hih-tab" data-f="upcoming">Upcoming</button>
-              <button type="button" class="mm-hih-tab" data-f="Mainboard">Mainboard</button>
-              <button type="button" class="mm-hih-tab" data-f="SME">SME</button>
-            </div>
-            <div id="mm-hih-grid" class="mm-hih-grid">
-              <div style="font-size:13px;color:#64748b;padding:8px 0;">Loading IPO scorecards...</div>
-            </div>
-            <script>
-            (function(){{
-              var root = document.getElementById("mm-home-ipo-hub");
-              if (!root || root.dataset.init === "1") return;
-              root.dataset.init = "1";
-              var lc = root.dataset.lang || "en";
-              var readLbl = {json.dumps(read_lbl, ensure_ascii=False)};
-              var allItems = [];
-              var curFilter = "all";
-
-              function esc(s){{ return String(s==null?"":s).replace(/[&<>"']/g,function(c){{ return ({{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}})[c]; }}); }}
-              function istYmd(){{
-                var n = new Date();
-                var d = new Date(n.getTime() + n.getTimezoneOffset()*60000 + 5.5*3600000);
-                return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
-              }}
-              function parseYmd(raw){{
-                var s = String(raw||"").replace(/,/g," ").replace(/\\s+/g," ").trim();
-                if (!s || /^(tba|-|n\\/a|null|none|upcoming)$/i.test(s)) return null;
-                var iso = s.match(/^(\\d{{4}})[-/](\\d{{1,2}})[-/](\\d{{1,2}})/);
-                if (iso) return iso[1]+"-"+iso[2].padStart(2,"0")+"-"+iso[3].padStart(2,"0");
-                var mo = {{jan:"01",feb:"02",mar:"03",apr:"04",may:"05",jun:"06",jul:"07",aug:"08",sep:"09",oct:"10",nov:"11",dec:"12"}};
-                var dm = s.match(/^(\\d{{1,2}})[\\s\\-/]([a-z]{{3,9}})[\\s\\-/](\\d{{4}})/i);
-                if (dm && mo[dm[2].slice(0,3).toLowerCase()]) return dm[3]+"-"+mo[dm[2].slice(0,3).toLowerCase()]+"-"+dm[1].padStart(2,"0");
-                return null;
-              }}
-              function liveStatus(it){{
-                var ov = String(it.status_override||"").toLowerCase();
-                if (ov==="live"||ov==="upcoming"||ov==="closed") return ov;
-                var td = istYmd(), o = parseYmd(it.open_date), c = parseYmd(it.close_date);
-                if (o && c) return td < o ? "upcoming" : (td > c ? "closed" : "live");
-                if (o && !c) return td < o ? "upcoming" : "live";
-                if (c && td > c) return "closed";
-                var h = String(it.status_hint||"").toLowerCase();
-                if (/live|open/.test(h) && !/upcoming/.test(h)) return "live";
-                if (/closed|allotment|listed/.test(h)) return "closed";
-                return "upcoming";
-              }}
-              function verdictStyle(v){{
-                if (v==="strong") return ["Strong Fundamentals","#047857","#ecfdf5"];
-                if (v==="balanced") return ["Balanced Fundamentals","#1d4ed8","#eff6ff"];
-                if (v==="caution") return ["Watch Valuation / Risks","#b45309","#fffbeb"];
-                if (v==="high_risk") return ["High Risk","#b91c1c","#fef2f2"];
-                return ["IPO Review Live","#475569","#f8fafc"];
-              }}
-              function renderGrid(){{
-                var grid = document.getElementById("mm-hih-grid");
-                var list = allItems.filter(function(it){{
-                  if (curFilter==="live"||curFilter==="upcoming") return it._st === curFilter;
-                  if (curFilter==="Mainboard"||curFilter==="SME") return it._seg === curFilter;
-                  return true;
-                }}).slice(0, 6);
-                if (!list.length){{
-                  grid.innerHTML = '<div style="font-size:13px;color:#64748b;padding:8px 0;">No IPOs in this filter right now. <a href="{hub_href}" style="color:#b91c1c;font-weight:800;">Open Full IPO Hub →</a></div>';
-                  return;
-                }}
-                grid.innerHTML = list.map(function(it){{
-                  var sc = it.scorecard || {{}};
-                  var vs = verdictStyle(sc.verdict_code);
-                  var scoreTxt = (sc.score_display && sc.normalized_pct != null) ? (sc.score_display + " (" + sc.normalized_pct + "%)") : (sc.score_display || "Review Live");
-                  var u = (it.urls && (it.urls[lc] || it.urls.en)) || ("/" + it.slug);
-                  var stCls = it._st==="live" ? "mm-hih-live" : (it._st==="upcoming" ? "mm-hih-up" : "mm-hih-closed");
-                  var segCls = it._seg==="SME" ? "mm-hih-sme" : "mm-hih-main";
-                  var pb = (it.price_band && it.price_band !== "Check Review") ? it.price_band : "TBA";
-                  var dt = (it.open_date && it.open_date !== "TBA") ? (it.open_date + " – " + (it.close_date||"TBA")) : "Dates TBA";
-                  return '<div class="mm-hih-card">' +
-                    '<div class="mm-hih-tags">' +
-                      '<div><span class="mm-hih-pill '+segCls+'">'+esc(it._seg)+'</span> <span class="mm-hih-pill '+stCls+'">'+esc(it._st)+'</span></div>' +
-                      '<span style="font-size:11.5px;font-weight:800;color:'+vs[1]+';">'+esc(vs[0])+'</span>' +
-                    '</div>' +
-                    '<h3 class="mm-hih-comp">'+esc(it.company)+'</h3>' +
-                    '<div class="mm-hih-score" style="background:'+vs[2]+';color:'+vs[1]+';border:1px solid '+vs[1]+'33;">' +
-                      '<span>Fundamental Score</span><span>'+esc(scoreTxt)+'</span>' +
-                    '</div>' +
-                    '<div class="mm-hih-metrics">' +
-                      '<div class="mm-hih-m"><div class="mm-hih-ml">Price Band</div><div class="mm-hih-mv">'+esc(pb)+'</div></div>' +
-                      '<div class="mm-hih-m"><div class="mm-hih-ml">IPO P/E</div><div class="mm-hih-mv">'+(sc.ipo_pe!=null?esc(sc.ipo_pe+"x"):"TBA")+'</div></div>' +
-                      '<div class="mm-hih-m"><div class="mm-hih-ml">ROE %</div><div class="mm-hih-mv">'+(sc.roe_pct!=null?esc(sc.roe_pct+"%"):"—")+'</div></div>' +
-                      '<div class="mm-hih-m"><div class="mm-hih-ml">Debt / Eq</div><div class="mm-hih-mv">'+(sc.debt_to_equity!=null?esc(String(sc.debt_to_equity)):"—")+'</div></div>' +
-                    '</div>' +
-                    '<div class="mm-hih-foot"><span>'+esc(dt)+'</span><a class="mm-hih-btn" href="'+esc(u)+'">'+esc(readLbl)+'</a></div>' +
-                  '</div>';
-                }}).join("");
-              }}
-              root.querySelectorAll(".mm-hih-tab").forEach(function(btn){{
-                btn.addEventListener("click", function(){{
-                  curFilter = btn.dataset.f || "all";
-                  root.querySelectorAll(".mm-hih-tab").forEach(function(b){{ b.classList.toggle("active", b===btn); }});
-                  renderGrid();
-                }});
-              }});
-              fetch("/data/ipo-fundamentals.json?_t=" + Math.floor(Date.now()/60000))
-                .then(function(r){{ return r.ok ? r.json() : null; }})
-                .then(function(d){{
-                  var arr = Array.isArray(d) ? d : (d && Array.isArray(d.items) ? d.items : []);
-                  var hidden = new Set(((d && Array.isArray(d.hidden_slugs)) ? d.hidden_slugs : []).map(function(x){{ return String(x).toLowerCase(); }}));
-                  allItems = arr.filter(function(it){{ return it && it.slug && !hidden.has(String(it.slug).toLowerCase()); }}).map(function(it){{
-                    it._st = liveStatus(it);
-                    it._seg = /sme/i.test(String(it.segment||"")) ? "SME" : "Mainboard";
-                    return it;
-                  }});
-                  allItems.sort(function(a,b){{
-                    var sa = (a.scorecard && a.scorecard.score!=null) ? 1 : 0;
-                    var sb = (b.scorecard && b.scorecard.score!=null) ? 1 : 0;
-                    if (sb !== sa) return sb - sa;
-                    return String(b.updated_at||"").localeCompare(String(a.updated_at||""));
-                  }});
-                  renderGrid();
-                }})
-                .catch(function(){{
-                  document.getElementById("mm-hih-grid").innerHTML = '<a href="{hub_href}" style="color:#b91c1c;font-weight:800;">Open IPO Fundamental Scorecards →</a>';
-                }});
-            }})();
-            </script>
-          </section>
-          <!-- MM_HOME_IPO_HUB_END -->"""
-
-
-          def inject_homepage_ipo_widget(html_txt: str, rel_path: str) -> tuple[str, bool]:
-              """Injects/updates the live Top IPO Fundamental Scorecards widget on root index.html (and regional homepages)."""
+          def remove_homepage_ipo_widget(html_txt: str, rel_path: str) -> tuple[str, bool]:
+              """Removes the homepage IPO Scorecards widget block cleanly from index.html & regional homepages."""
               norm = rel_path.replace("\\", "/").lstrip("./").lower()
               if norm not in ("index.html", "gu/index.html", "hi/index.html", "ta/index.html", "te/index.html"):
                   return html_txt, False
-              lc = detect_lang(rel_path)
-              widget = build_homepage_ipo_widget(lc)
-
-              # Update cleanly if markers already exist
-              marker_pat = re.compile(r"<!--\s*MM_HOME_IPO_HUB_START\s*-->.*?<!--\s*MM_HOME_IPO_HUB_END\s*-->", flags=re.S)
-              if marker_pat.search(html_txt):
-                  new_h = marker_pat.sub(lambda _m: widget, html_txt, count=1)
-                  return new_h, (new_h != html_txt)
-
-              # Otherwise insert right after <main ...>, or right after </header>, or right after <body ...>
-              for pat in (r"(<main\b[^>]*>)", r"(</header>)", r"(<body\b[^>]*>)"):
-                  m = re.search(pat, html_txt, flags=re.I)
-                  if m:
-                      pos = m.end()
-                      return html_txt[:pos] + "\n" + widget + "\n" + html_txt[pos:], True
-              return html_txt, False
+              cur = html_txt
+              marker_pat = re.compile(r"\n?<!--\s*MM_HOME_IPO_HUB_START\s*-->.*?<!--\s*MM_HOME_IPO_HUB_END\s*-->\n?", flags=re.S)
+              cur = marker_pat.sub("\n", cur)
+              sec_pat = re.compile(r'\n?<section\b[^>]*id=["\']mm-home-ipo-hub["\'][^>]*>.*?</section>\n?', flags=re.I | re.S)
+              cur = sec_pat.sub("\n", cur)
+              return cur, (cur != html_txt)
 
 
           def _to_crores_safe(val_str):
@@ -742,7 +554,25 @@ jobs:
                   if m_rng:
                       open_d, close_d = m_rng.group(1), m_rng.group(2)
 
-              seg = "SME" if re.search(r"\bSME\s+IPO\b|Segment\s*</t[hd]>\s*<td[^>]*>\s*SME\b", html_txt, flags=re.I | re.S) else "Mainboard"
+              # Accurate Segment Detection (NEVER match promotional banner or footer 'Mainboard & SME' text!)
+              clean_for_seg = re.sub(r'<div\b[^>]*class=["\'][^"\']*mm-ipo-hub-banner[^"\']*["\'][^>]*>.*?</div>\s*</a>\s*</div>|<div\b[^>]*class=["\'][^"\']*mm-ipo-hub-banner[^"\']*["\'][^>]*>.*?</a>\s*</div>', ' ', html_txt, flags=re.I | re.S)
+              clean_for_seg = re.sub(r'Also\s+Read\s+on\s+Market\s+Munafa.*?</article>', '</article>', clean_for_seg, flags=re.I | re.S)
+              seg = "Mainboard"
+              m_seg_cell = re.search(r"(?:IPO\s+)?Segment\s*</t[hd]>\s*<td[^>]*>(.*?)</td>", clean_for_seg, flags=re.I | re.S)
+              if m_seg_cell:
+                  seg_val = strip_tags(m_seg_cell.group(1)).lower()
+                  if "sme" in seg_val and "mainboard" not in seg_val:
+                      seg = "SME"
+                  elif "mainboard" in seg_val or "mainline" in seg_val:
+                      seg = "Mainboard"
+              else:
+                  m_h1 = re.search(r"<h1\b[^>]*>(.*?)</h1>", clean_for_seg, flags=re.I | re.S)
+                  h1_txt = strip_tags(m_h1.group(1)) if m_h1 else ""
+                  head_blob = f"{en_title} {h1_txt} {slug}".lower()
+                  if re.search(r"\bsme\b", head_blob) and "mainboard" not in head_blob:
+                      seg = "SME"
+                  elif re.search(r"\b(bse\s+sme|nse\s+sme|nse\s+emerge|sme\s+platform)\b", clean_for_seg, flags=re.I):
+                      seg = "SME"
               m_mod = re.search(r'"dateModified"\s*:\s*"([^"]+)"', html_txt)
               upd_at = m_mod.group(1) if m_mod else datetime.now(IST_TZ).isoformat(timespec="seconds")
               urls = _build_post_urls_for_relpath(rel_path, slug)
@@ -962,13 +792,17 @@ jobs:
                       prev_sc = prev.get("scorecard") or {}
                       prev_rows = prev_sc.get("rows") or []
                       new_rows = ent["scorecard"].get("rows") or []
+                      seg_changed = (prev.get("segment") != ent["segment"]) and not prev.get("segment_override")
                       needs_upgrade = (
-                          len(prev_rows) < len(new_rows)
+                          seg_changed
+                          or len(prev_rows) < len(new_rows)
                           or (not prev_sc.get("listed_peers") and ent["scorecard"].get("listed_peers"))
                           or (not prev_sc.get("cfo_summary") and ent["scorecard"].get("cfo_summary"))
                           or (prev_sc.get("score") is None and ent["scorecard"].get("score") is not None)
                       )
                       if needs_upgrade:
+                          if seg_changed:
+                              prev["segment"] = ent["segment"]
                           merged_sc = {**ent["scorecard"], **{k: v for k, v in prev_sc.items() if v not in (None, [], "") and k != "rows"}}
                           merged_sc["rows"] = new_rows if len(new_rows) >= len(prev_rows) else prev_rows
                           prev["scorecard"] = merged_sc
@@ -1014,7 +848,7 @@ jobs:
 
                       cur = orig
                       cur, m_chg = inject_menu_link(cur)
-                      cur, h_chg = inject_homepage_ipo_widget(cur, rel_path)
+                      cur, h_chg = remove_homepage_ipo_widget(cur, rel_path)
 
                       b_chg = False
                       if fn_low not in POST_SKIP_NAMES:
@@ -1036,10 +870,10 @@ jobs:
                               extracted_scorecards.append(sc_entry)
 
               synced_sc = backfill_scorecards_json(extracted_scorecards)
-              print(f"Done! Menu updated: {menu_updated} | Homepage IPO Hub updated: {home_updated} | IPO Banners added: {banner_updated} | Scorecards synced to data/ipo-fundamentals.json: {synced_sc} (found {len(extracted_scorecards)} total).")
+              print(f"Done! Menu updated: {menu_updated} | Homepage IPO Box removed: {home_updated} | IPO Banners added: {banner_updated} | Scorecards synced to data/ipo-fundamentals.json: {synced_sc} (found {len(extracted_scorecards)} total).")
               for e in extracted_scorecards:
                   sc = e.get("scorecard") or {}
-                  print(f"  -> {e['slug']} | {e['company']} | Score: {sc.get('score_display')} ({sc.get('normalized_pct')}%) | Rows: {len(sc.get('rows') or [])}")
+                  print(f"  -> {e['slug']} | {e['company']} | Segment: {e.get('segment')} | Score: {sc.get('score_display')} ({sc.get('normalized_pct')}%) | Rows: {len(sc.get('rows') or [])}")
 
 
           if __name__ == "__main__":
