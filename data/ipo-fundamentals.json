@@ -1,8 +1,122 @@
 {
-  "updated_at": "2026-12-16T09:39:54+05:30",
-  "total": 12,
+  "updated_at": "2026-12-16T18:40:47+05:30",
+  "total": 13,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "sillverton-industries-ipo-ipo-review",
+      "company": "Sillverton industries limited",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "₹68 - ₹72",
+      "issue_size": "425 Equity Shares (₹0.00 – ₹0.00 Cr)",
+      "lot_size": 208,
+      "open_date": "16 Dec 2026",
+      "close_date": "18 Dec 2026",
+      "registrar": "Check Official RHP",
+      "latest_period": "FY24",
+      "revenue": "₹879.58 Cr",
+      "pat": "₹88.69 Cr",
+      "net_worth": "₹332.46 Cr",
+      "borrowings": "₹188.33 Cr",
+      "scorecard": {
+        "score": 54,
+        "max_score": 65,
+        "score_display": "54 / 65",
+        "normalized_pct": 83,
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 26.68,
+        "pat_margin_pct": 10.08,
+        "rev_growth_yoy_pct": 1.6,
+        "pat_growth_yoy_pct": 29.3,
+        "debt_to_equity": 0.57,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "positive",
+        "cfo_summary": "Positive Operating Cash Flow across all 2 reported period(s) (Latest: ₹21.00 Cr).",
+        "cfo_rows": [
+          {
+            "period": "FY24",
+            "cfo_str": "₹21.00 Cr",
+            "cfo_cr": 21.0
+          },
+          {
+            "period": "FY23",
+            "cfo_str": "₹120.36 Cr",
+            "cfo_cr": 120.36
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Audited Annual Report (FY23-24)",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +1.6% YoY | PAT +29.3% YoY",
+            "reading": "Consistent growth",
+            "score": 15,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 26.68% | PAT Margin 10.08%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.57 (FY24)",
+            "reading": "Moderate leverage | Positive CFO",
+            "score": 9,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "2/2 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 10,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/sillverton-industries-ipo-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/sillverton-industries-ipo-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/sillverton-industries-ipo-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/sillverton-industries-ipo-ipo-review"
+      },
+      "titles": {
+        "en": "Sillverton Industries IPO Review: FY24 Revenue ₹879 Cr, PAT ₹88.69 Cr & Debt Analysis",
+        "gu": "સિલ્વરટન ઇન્ડસ્ટ્રીઝ IPO રિવ્યૂ: ધંધો, ₹890 Cr આવક અને ફંડામેન્ટલ્સ",
+        "hi": "सिलवर्टन इंडस्ट्रीज आईपीओ रिव्यू: बिजनेस, 3 साल के वित्तीय नतीजे और जरूरी बातें",
+        "ta": "சில்வெர்டன் இண்டஸ்ட்ரீஸ் ஐபிஓ விமர்சனம்: வணிகம், நிதி நிலை மற்றும் முழுமையான விபரங்கள்"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/sillverton-industries-ipo-ipo-review.jpg",
+      "updated_at": "2026-12-16T18:40:46+05:30"
+    },
     {
       "slug": "carlsberg-ipo-review",
       "company": "Carlsberg India",
