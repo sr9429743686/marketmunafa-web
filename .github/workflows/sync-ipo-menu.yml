@@ -6,6 +6,7 @@ on:
     branches: [ main ]
     paths:
       - '**.html'
+      - '.github/workflows/sync-ipo-menu.yml'
 
 permissions:
   contents: write
@@ -188,15 +189,16 @@ jobs:
 
 
           def remove_homepage_ipo_widget(html_txt: str, rel_path: str) -> tuple[str, bool]:
-              """Removes the homepage IPO Scorecards widget block cleanly from index.html & regional homepages."""
-              norm = rel_path.replace("\\", "/").lstrip("./").lower()
-              if norm not in ("index.html", "gu/index.html", "hi/index.html", "ta/index.html", "te/index.html"):
+              """Removes the homepage IPO Scorecards widget block cleanly from ANY HTML file where it exists."""
+              if "mm-home-ipo-hub" not in html_txt and "MM_HOME_IPO_HUB_START" not in html_txt:
                   return html_txt, False
               cur = html_txt
               marker_pat = re.compile(r"\n?<!--\s*MM_HOME_IPO_HUB_START\s*-->.*?<!--\s*MM_HOME_IPO_HUB_END\s*-->\n?", flags=re.S)
               cur = marker_pat.sub("\n", cur)
               sec_pat = re.compile(r'\n?<section\b[^>]*id=["\']mm-home-ipo-hub["\'][^>]*>.*?</section>\n?', flags=re.I | re.S)
               cur = sec_pat.sub("\n", cur)
+              if cur != html_txt:
+                  print(f"  [REMOVED HOMEPAGE BOX] {rel_path}")
               return cur, (cur != html_txt)
 
 
@@ -554,11 +556,12 @@ jobs:
                   if m_rng:
                       open_d, close_d = m_rng.group(1), m_rng.group(2)
 
-              # Accurate Segment Detection (NEVER match promotional banner or footer 'Mainboard & SME' text!)
-              clean_for_seg = re.sub(r'<div\b[^>]*class=["\'][^"\']*mm-ipo-hub-banner[^"\']*["\'][^>]*>.*?</div>\s*</a>\s*</div>|<div\b[^>]*class=["\'][^"\']*mm-ipo-hub-banner[^"\']*["\'][^>]*>.*?</a>\s*</div>', ' ', html_txt, flags=re.I | re.S)
+              # Accurate Segment Detection (NEVER match promotional banner, nav, footer or allotment guide text!)
+              clean_for_seg = re.sub(r'<div\b[^>]*class=["\'][^"\']*mm-ipo-hub-banner[^"\']*["\'][^>]*>.*?</a>\s*</div>', ' ', html_txt, flags=re.I | re.S)
+              clean_for_seg = re.sub(r'<(header|nav|footer)\b[^>]*>.*?</\1>', ' ', clean_for_seg, flags=re.I | re.S)
               clean_for_seg = re.sub(r'Also\s+Read\s+on\s+Market\s+Munafa.*?</article>', '</article>', clean_for_seg, flags=re.I | re.S)
               seg = "Mainboard"
-              m_seg_cell = re.search(r"(?:IPO\s+)?Segment\s*</t[hd]>\s*<td[^>]*>(.*?)</td>", clean_for_seg, flags=re.I | re.S)
+              m_seg_cell = re.search(r"(?:IPO\s+)?Segment\s*(?:</(?:strong|b|span)>\s*)*</t[hd]>\s*<td[^>]*>(.*?)</td>", clean_for_seg, flags=re.I | re.S)
               if m_seg_cell:
                   seg_val = strip_tags(m_seg_cell.group(1)).lower()
                   if "sme" in seg_val and "mainboard" not in seg_val:
