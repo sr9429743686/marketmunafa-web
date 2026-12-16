@@ -30,11 +30,13 @@ jobs:
       - name: Install HTTP Dependencies
         run: pip install -q requests curl_cffi
 
-      - name: Fetch NSE Large, Mid & Small Cap Top Buying + 100% Buy/Sell Data
+      - name: Fetch Dynamic 300 NSE Large, Mid & Small Cap Top Buying + 100% Buy/Sell Data
         env:
           EVENT_NAME: ${{ github.event_name }}
         run: |
           python3 - <<'PYEOF'
+          import csv
+          import io
           import json
           import os
           import time
@@ -54,10 +56,88 @@ jobs:
           OUT_FILE = Path("data/live-buying.json")
 
           INDEX_SPECS = [
-              ("large_cap", "NIFTY 100", "NIFTY 50"),
-              ("mid_cap", "NIFTY MIDCAP 100", "NIFTY MIDCAP 50"),
-              ("small_cap", "NIFTY SMALLCAP 100", "NIFTY SMALLCAP 50"),
+              (
+                  "large_cap",
+                  "NIFTY 100",
+                  "NIFTY 50",
+                  [
+                      "https://www.niftyindices.com/IndexConstituent/ind_nifty100list.csv",
+                      "https://nsearchives.nseindia.com/content/indices/ind_nifty100list.csv",
+                  ],
+              ),
+              (
+                  "mid_cap",
+                  "NIFTY MIDCAP 100",
+                  "NIFTY MIDCAP 50",
+                  [
+                      "https://www.niftyindices.com/IndexConstituent/ind_niftymidcap100list.csv",
+                      "https://nsearchives.nseindia.com/content/indices/ind_niftymidcap100list.csv",
+                  ],
+              ),
+              (
+                  "small_cap",
+                  "NIFTY SMALLCAP 100",
+                  "NIFTY SMALLCAP 50",
+                  [
+                      "https://www.niftyindices.com/IndexConstituent/ind_niftysmallcap100list.csv",
+                      "https://nsearchives.nseindia.com/content/indices/ind_niftysmallcap100list.csv",
+                  ],
+              ),
           ]
+
+          # Built-in safety fallback universe (120 liquid NSE stocks: 40 Large + 40 Mid + 40 Small)
+          # Used ONLY if niftyindices.com constituent CSVs are temporarily unreachable
+          BUILTIN_FALLBACK_SYMBOLS = {
+              "large_cap": [
+                  ("RELIANCE", "Reliance Industries Ltd"), ("HDFCBANK", "HDFC Bank Ltd"), ("ICICIBANK", "ICICI Bank Ltd"),
+                  ("SBIN", "State Bank of India"), ("INFY", "Infosys Ltd"), ("TCS", "Tata Consultancy Services"),
+                  ("BHARTIARTL", "Bharti Airtel Ltd"), ("LT", "Larsen & Toubro Ltd"), ("ITC", "ITC Ltd"),
+                  ("AXISBANK", "Axis Bank Ltd"), ("KOTAKBANK", "Kotak Mahindra Bank"), ("BAJFINANCE", "Bajaj Finance Ltd"),
+                  ("SUNPHARMA", "Sun Pharmaceutical Inds"), ("MARUTI", "Maruti Suzuki India"), ("M&M", "Mahindra & Mahindra"),
+                  ("NTPC", "NTPC Ltd"), ("POWERGRID", "Power Grid Corp of India"), ("HCLTECH", "HCL Technologies Ltd"),
+                  ("BEL", "Bharat Electronics Ltd"), ("HAL", "Hindustan Aeronautics Ltd"), ("TITAN", "Titan Company Ltd"),
+                  ("ULTRACEMCO", "UltraTech Cement Ltd"), ("ADANIPORTS", "Adani Ports & SEZ"), ("ADANIENT", "Adani Enterprises Ltd"),
+                  ("ONGC", "Oil & Natural Gas Corp"), ("COALINDIA", "Coal India Ltd"), ("TATASTEEL", "Tata Steel Ltd"),
+                  ("JSWSTEEL", "JSW Steel Ltd"), ("HINDALCO", "Hindalco Industries Ltd"), ("BAJAJ-AUTO", "Bajaj Auto Ltd"),
+                  ("EICHERMOT", "Eicher Motors Ltd"), ("TRENT", "Trent Ltd"), ("ZOMATO", "Eternal / Zomato Ltd"),
+                  ("JIOFIN", "Jio Financial Services"), ("DLF", "DLF Ltd"), ("SIEMENS", "Siemens Ltd"),
+                  ("ABB", "ABB India Ltd"), ("CHOLAFIN", "Cholamandalam Investment"), ("VEDL", "Vedanta Ltd"),
+                  ("WIPRO", "Wipro Ltd"),
+              ],
+              "mid_cap": [
+                  ("SUZLON", "Suzlon Energy Ltd"), ("BSE", "BSE Ltd"), ("DIXON", "Dixon Technologies India"),
+                  ("PERSISTENT", "Persistent Systems Ltd"), ("COFORGE", "Coforge Ltd"), ("FEDERALBNK", "Federal Bank Ltd"),
+                  ("IDFCFIRSTB", "IDFC FIRST Bank Ltd"), ("INDHOTEL", "Indian Hotels Co Ltd"), ("POLYCAB", "Polycab India Ltd"),
+                  ("MAXHEALTH", "Max Healthcare Institute"), ("CUMMINSIND", "Cummins India Ltd"), ("RVNL", "Rail Vikas Nigam Ltd"),
+                  ("AUROPHARMA", "Aurobindo Pharma Ltd"), ("ASHOKLEY", "Ashok Leyland Ltd"), ("BHEL", "Bharat Heavy Electricals"),
+                  ("BHARATFORG", "Bharat Forge Ltd"), ("OBEROIRLTY", "Oberoi Realty Ltd"), ("PRESTIGE", "Prestige Estates Projects"),
+                  ("PHOENIXLTD", "Phoenix Mills Ltd"), ("AUBANK", "AU Small Finance Bank"), ("BANDHANBNK", "Bandhan Bank Ltd"),
+                  ("YESBANK", "Yes Bank Ltd"), ("UNIONBANK", "Union Bank of India"), ("INDIANB", "Indian Bank"),
+                  ("GMRAIRPORT", "GMR Airports Ltd"), ("CONCOR", "Container Corp of India"), ("SUPREMEIND", "Supreme Industries Ltd"),
+                  ("ASTRAL", "Astral Ltd"), ("LUPIN", "Lupin Ltd"), ("ALKEM", "Alkem Laboratories Ltd"),
+                  ("MPHASIS", "Mphasis Ltd"), ("KPITTECH", "KPIT Technologies Ltd"), ("TATAELXSI", "Tata Elxsi Ltd"),
+                  ("OFSS", "Oracle Financial Services"), ("MUTHOOTFIN", "Muthoot Finance Ltd"), ("SBICARD", "SBI Cards & Payment"),
+                  ("PAYTM", "One 97 Communications"), ("POLICYBZR", "PB Fintech Ltd"), ("APLAPOLLO", "APL Apollo Tubes Ltd"),
+                  ("MAZDOCK", "Mazagon Dock Shipbuilders"),
+              ],
+              "small_cap": [
+                  ("CDSL", "Central Depository Services"), ("MCX", "Multi Commodity Exchange"), ("IREDA", "Indian Renewable Energy Dev"),
+                  ("NBCC", "NBCC (India) Ltd"), ("IEX", "Indian Energy Exchange Ltd"), ("ANGELONE", "Angel One Ltd"),
+                  ("KALYANKJIL", "Kalyan Jewellers India Ltd"), ("HUDCO", "HUDCO Ltd"), ("JWL", "Jupiter Wagons Ltd"),
+                  ("HFCL", "HFCL Ltd"), ("NHPC", "NHPC Ltd"), ("CENTRALBK", "Central Bank of India"),
+                  ("TITAGARH", "Titagarh Rail Systems Ltd"), ("IRCON", "Ircon International Ltd"), ("RITES", "RITES Ltd"),
+                  ("BELRISE", "Belrise Industries Ltd"), ("COCHINSHIP", "Cochin Shipyard Ltd"), ("GRSE", "Garden Reach Shipbuilders"),
+                  ("BDL", "Bharat Dynamics Ltd"), ("DATAPATTNS", "Data Patterns (India) Ltd"), ("KAYNES", "Kaynes Technology India"),
+                  ("AMBER", "Amber Enterprises India"), ("CAMS", "Computer Age Management"), ("KFINTECH", "KFin Technologies Ltd"),
+                  ("NUVAMA", "Nuvama Wealth Management"), ("360ONE", "360 ONE WAM Ltd"), ("MANAPPURAM", "Manappuram Finance Ltd"),
+                  ("PNBHOUSING", "PNB Housing Finance Ltd"), ("AADHARHFC", "Aadhar Housing Finance"), ("KARURVYSYA", "Karur Vysya Bank Ltd"),
+                  ("CUB", "City Union Bank Ltd"), ("RBLBANK", "RBL Bank Ltd"), ("PPLPHARMA", "Piramal Pharma Ltd"),
+                  ("LAURUSLABS", "Laurus Labs Ltd"), ("NATCOPHARM", "Natco Pharma Ltd"), ("GRANULES", "Granules India Ltd"),
+                  ("RADICO", "Radico Khaitan Ltd"), ("BATAINDIA", "Bata India Ltd"), ("NCC", "NCC Ltd"),
+                  ("KEC", "KEC International Ltd"),
+              ],
+          }
+
           TOP_N_PER_CAP = 20
 
           HEADERS = {
@@ -87,9 +167,9 @@ jobs:
           def create_session():
               sess = c_requests.Session(impersonate="chrome120") if c_requests is not None else requests.Session()
               try:
-                  sess.get("https://www.nseindia.com/", headers=HEADERS, timeout=14)
-                  time.sleep(0.8)
-                  sess.get("https://www.nseindia.com/market-data/live-equity-market", headers=HEADERS, timeout=14)
+                  sess.get("https://www.nseindia.com/", headers=HEADERS, timeout=10)
+                  time.sleep(0.5)
+                  sess.get("https://www.nseindia.com/market-data/live-equity-market", headers=HEADERS, timeout=10)
               except Exception as exc:
                   print(f"NSE cookie init warning: {exc}")
               return sess
@@ -102,22 +182,6 @@ jobs:
                   return default
 
 
-          def fetch_index_rows(sess, primary_idx: str, fallback_idx: str):
-              for idx_name in (primary_idx, fallback_idx):
-                  url = f"https://www.nseindia.com/api/equity-stockIndices?index={urllib.parse.quote(idx_name)}"
-                  try:
-                      r = sess.get(url, headers=HEADERS, timeout=15)
-                      if r.status_code == 200:
-                          d = r.json() or {}
-                          rows = d.get("data") or []
-                          if len(rows) > 1:
-                              return idx_name, rows, d.get("timestamp") or ""
-                  except Exception as exc:
-                      print(f"Index fetch warning ({idx_name}): {exc}")
-                  time.sleep(0.5)
-              return primary_idx, [], ""
-
-
           def compute_intraday_buy_sell_pct(ltp: float, day_high: float, day_low: float, pchange: float) -> tuple[float, float]:
               if day_high > day_low > 0 and ltp > 0:
                   pos = max(0.0, min(1.0, (ltp - day_low) / (day_high - day_low)))
@@ -125,8 +189,25 @@ jobs:
                   buy_pct = round(max(5.0, min(95.0, (pos * 0.70 + chg_factor * 0.30) * 100.0)), 1)
               else:
                   buy_pct = round(max(5.0, min(95.0, 50.0 + pchange * 5.0)), 1)
-              sell_pct = round(100.0 - buy_pct, 1)
-              return buy_pct, sell_pct
+              return buy_pct, round(100.0 - buy_pct, 1)
+
+
+          # ------------------------------------------------------------------
+          # ENGINE 1: DIRECT NSE INDICES + ORDERBOOK
+          # ------------------------------------------------------------------
+          def fetch_nse_index_rows(sess, primary_idx: str, fallback_idx: str):
+              for idx_name in (primary_idx, fallback_idx):
+                  url = f"https://www.nseindia.com/api/equity-stockIndices?index={urllib.parse.quote(idx_name)}"
+                  try:
+                      r = sess.get(url, headers=HEADERS, timeout=12)
+                      if r.status_code == 200:
+                          d = r.json() or {}
+                          rows = d.get("data") or []
+                          if len(rows) > 1:
+                              return idx_name, rows, d.get("timestamp") or ""
+                  except Exception:
+                      pass
+              return primary_idx, [], ""
 
 
           def fetch_orderbook_qty(sess, symbol: str) -> tuple[int, int]:
@@ -134,7 +215,7 @@ jobs:
               hdrs = dict(HEADERS)
               hdrs["Referer"] = f"https://www.nseindia.com/get-quotes/equity?symbol={urllib.parse.quote(symbol)}"
               try:
-                  r = sess.get(url, headers=hdrs, timeout=10)
+                  r = sess.get(url, headers=hdrs, timeout=8)
                   if r.status_code == 200:
                       d = r.json() or {}
                       ob = d.get("marketDeptOrderBook") or {}
@@ -147,110 +228,341 @@ jobs:
               return 0, 0
 
 
-          def process_cap_bucket(sess, cap_key: str, primary_idx: str, fallback_idx: str, market_open: bool):
-              used_idx, rows, nse_ts = fetch_index_rows(sess, primary_idx, fallback_idx)
-              if not rows:
-                  return [], {"buy_pct": 50.0, "sell_pct": 50.0, "advances": 0, "declines": 0, "index_pct": None, "index_name": used_idx}, nse_ts, 0
+          def try_nse_direct_engine(ist_now: datetime, market_open: bool):
+              sess = create_session()
+              # Fast probe Large Cap first — if blocked (0 rows), immediately switch to Engine 2!
+              l_idx, l_rows, l_ts = fetch_nse_index_rows(sess, INDEX_SPECS[0][1], INDEX_SPECS[0][2])
+              if not l_rows:
+                  print("ℹ️ NSE Direct API blocked/rate-limited on runner IP — switching to Engine 2 (Dynamic 300-Stock NSE Scanner)...")
+                  return None
 
-              index_pct = None
-              stocks_all = []
-              advances = 0
-              declines = 0
+              raw_by_cap = [("large_cap", l_idx, l_rows, l_ts)]
+              for cap_key, p_idx, f_idx, _csvs in INDEX_SPECS[1:]:
+                  u_idx, rows, n_ts = fetch_nse_index_rows(sess, p_idx, f_idx)
+                  raw_by_cap.append((cap_key, u_idx, rows, n_ts))
 
-              for row in rows:
-                  if not isinstance(row, dict):
-                      continue
-                  sym = str(row.get("symbol") or "").strip()
-                  if not sym:
-                      continue
-                  if sym.upper() == used_idx.upper() or row.get("priority") == 1:
-                      index_pct = round(safe_float(row.get("pChange"), 0.0), 2)
-                      continue
-                  ltp = safe_float(row.get("lastPrice"), 0.0)
+              out = {
+                  "updated_at": ist_now.isoformat(timespec="seconds"),
+                  "updated_ist": ist_now.strftime("%d %b %Y, %I:%M %p IST"),
+                  "market_open": market_open,
+                  "buy_sell_basis": "intraday_range",
+                  "source": "github_nse_direct_300",
+                  "summary": {},
+                  "large_cap": [],
+                  "mid_cap": [],
+                  "small_cap": [],
+              }
+
+              total_ob_hits = 0
+              tot_adv = tot_dec = tot_bq_all = tot_sq_all = 0
+              latest_ts = l_ts
+
+              for cap_key, used_idx, rows, n_ts in raw_by_cap:
+                  if n_ts and not latest_ts:
+                      latest_ts = n_ts
+                  index_pct = None
+                  stocks_all = []
+                  advances = declines = 0
+
+                  for row in rows:
+                      if not isinstance(row, dict):
+                          continue
+                      sym = str(row.get("symbol") or "").strip()
+                      if not sym:
+                          continue
+                      if sym.upper() == used_idx.upper() or row.get("priority") == 1:
+                          index_pct = round(safe_float(row.get("pChange"), 0.0), 2)
+                          continue
+                      ltp = safe_float(row.get("lastPrice"), 0.0)
+                      if ltp <= 0:
+                          continue
+                      pchange = round(safe_float(row.get("pChange"), 0.0), 2)
+                      if pchange > 0:
+                          advances += 1
+                      elif pchange < 0:
+                          declines += 1
+                      day_high = round(safe_float(row.get("dayHigh"), ltp), 2)
+                      day_low = round(safe_float(row.get("dayLow"), ltp), 2)
+                      vol = int(safe_float(row.get("totalTradedVolume"), 0))
+                      val_raw = safe_float(row.get("totalTradedValue"), 0.0)
+                      val_cr = round(val_raw / 1e7, 2) if val_raw > 1e5 else round(val_raw, 2)
+                      meta = row.get("meta") if isinstance(row.get("meta"), dict) else {}
+                      comp_name = str(meta.get("companyName") or row.get("companyName") or sym).strip()
+                      bp, sp = compute_intraday_buy_sell_pct(ltp, day_high, day_low, pchange)
+                      stocks_all.append({
+                          "symbol": sym, "company": comp_name[:60], "ltp": round(ltp, 2),
+                          "pchange": pchange, "day_high": day_high, "day_low": day_low,
+                          "volume": vol, "value_cr": val_cr, "buy_qty": 0, "sell_qty": 0,
+                          "buy_pct": bp, "sell_pct": sp, "basis": "intraday_range",
+                      })
+
+                  positives = sorted([s for s in stocks_all if s["pchange"] > 0], key=lambda x: (x["pchange"], x["value_cr"]), reverse=True)
+                  selected = positives[:TOP_N_PER_CAP]
+                  if len(selected) < TOP_N_PER_CAP:
+                      rest = sorted([s for s in stocks_all if s["pchange"] <= 0], key=lambda x: (x["buy_pct"], x["pchange"]), reverse=True)
+                      selected.extend(rest[: (TOP_N_PER_CAP - len(selected))])
+
+                  ob_hits = 0
+                  if selected:
+                      with ThreadPoolExecutor(max_workers=6) as pool:
+                          fmap = {pool.submit(fetch_orderbook_qty, sess, st["symbol"]): st for st in selected}
+                          for fut in as_completed(fmap):
+                              st = fmap[fut]
+                              bq, sq = fut.result()
+                              if (bq + sq) > 0:
+                                  bp = round((bq / (bq + sq)) * 100.0, 1)
+                                  st.update({"buy_qty": bq, "sell_qty": sq, "buy_pct": bp, "sell_pct": round(100.0 - bp, 1), "basis": "orderbook"})
+                                  ob_hits += 1
+
+                  selected.sort(key=lambda x: (x["buy_pct"], x["pchange"]), reverse=True)
+                  out[cap_key] = selected
+                  tot_bq = sum(x["buy_qty"] for x in selected)
+                  tot_sq = sum(x["sell_qty"] for x in selected)
+                  if (tot_bq + tot_sq) > 0:
+                      cat_bp = round((tot_bq / (tot_bq + tot_sq)) * 100.0, 1)
+                  elif (advances + declines) > 0:
+                      cat_bp = round((advances / (advances + declines)) * 100.0, 1)
+                  else:
+                      cat_bp = 50.0
+                  out["summary"][cap_key] = {
+                      "index_name": used_idx, "index_pct": index_pct, "advances": advances, "declines": declines,
+                      "buy_pct": cat_bp, "sell_pct": round(100.0 - cat_bp, 1),
+                      "total_buy_qty": tot_bq, "total_sell_qty": tot_sq,
+                  }
+                  total_ob_hits += ob_hits
+                  tot_adv += advances
+                  tot_dec += declines
+                  tot_bq_all += tot_bq
+                  tot_sq_all += tot_sq
+
+              if not (out["large_cap"] or out["mid_cap"] or out["small_cap"]):
+                  return None
+
+              if (tot_bq_all + tot_sq_all) > 0:
+                  ov_bp = round((tot_bq_all / (tot_bq_all + tot_sq_all)) * 100.0, 1)
+              elif (tot_adv + tot_dec) > 0:
+                  ov_bp = round((tot_adv / (tot_adv + tot_dec)) * 100.0, 1)
+              else:
+                  ov_bp = 50.0
+              out["summary"]["overall"] = {"advances": tot_adv, "declines": tot_dec, "buy_pct": ov_bp, "sell_pct": round(100.0 - ov_bp, 1)}
+              if total_ob_hits >= 5:
+                  out["buy_sell_basis"] = "orderbook"
+              if latest_ts:
+                  out["nse_timestamp"] = latest_ts
+              return out
+
+
+          # ------------------------------------------------------------------
+          # ENGINE 2: DYNAMIC 300-STOCK NSE CONSTITUENT CSV + YAHOO 5-MIN VOLUME
+          # ------------------------------------------------------------------
+          def fetch_constituent_symbols(cap_key: str, csv_urls: list[str]) -> list[tuple[str, str]]:
+              for u in csv_urls:
+                  try:
+                      r = requests.get(u, headers={"User-Agent": HEADERS["User-Agent"]}, timeout=12)
+                      if r.status_code == 200 and "Symbol" in r.text[:300]:
+                          rows_out = []
+                          seen = set()
+                          reader = csv.DictReader(io.StringIO(r.text))
+                          for row in reader:
+                              sym = str(row.get("Symbol") or "").strip().upper()
+                              comp = str(row.get("Company Name") or sym).strip()
+                              if not sym or sym.startswith("DUMMY") or sym in seen:
+                                  continue
+                              seen.add(sym)
+                              rows_out.append((sym, comp[:60]))
+                          if len(rows_out) >= 40:
+                              print(f"  [CSV] Loaded {len(rows_out)} official constituents for {cap_key} from {u}")
+                              return rows_out
+                  except Exception as exc:
+                      print(f"  [CSV warning] {cap_key} ({u}): {exc}")
+              fb = BUILTIN_FALLBACK_SYMBOLS.get(cap_key, [])
+              print(f"  [CSV fallback] Using {len(fb)} built-in NSE symbols for {cap_key}")
+              return fb
+
+
+          def fetch_yahoo_5m_nse(sym: str, comp: str, seq_idx: int):
+              host = "query1.finance.yahoo.com" if (seq_idx % 2 == 0) else "query2.finance.yahoo.com"
+              url = f"https://{host}/v8/finance/chart/{urllib.parse.quote(sym + '.NS')}?interval=5m&range=1d"
+              try:
+                  r = requests.get(url, headers={"User-Agent": HEADERS["User-Agent"], "Accept": "application/json"}, timeout=10)
+                  if r.status_code != 200:
+                      return None
+                  res = (r.json().get("chart", {}).get("result") or [None])[0]
+                  if not res:
+                      return None
+                  meta = res.get("meta") or {}
+                  q = ((res.get("indicators") or {}).get("quote") or [{}])[0]
+                  opens = q.get("open") or []
+                  highs = q.get("high") or []
+                  lows = q.get("low") or []
+                  closes = q.get("close") or []
+                  vols = q.get("volume") or []
+
+                  valid_c = [x for x in closes if isinstance(x, (int, float)) and x > 0]
+                  ltp = safe_float(meta.get("regularMarketPrice"), valid_c[-1] if valid_c else 0.0)
+                  prev = safe_float(meta.get("chartPreviousClose") or meta.get("previousClose"), ltp)
                   if ltp <= 0:
-                      continue
-                  pchange = round(safe_float(row.get("pChange"), 0.0), 2)
-                  if pchange > 0:
-                      advances += 1
-                  elif pchange < 0:
-                      declines += 1
+                      return None
+                  pchange = round(((ltp - prev) / prev) * 100.0, 2) if prev > 0 else 0.0
 
-                  day_high = round(safe_float(row.get("dayHigh"), ltp), 2)
-                  day_low = round(safe_float(row.get("dayLow"), ltp), 2)
-                  vol = int(safe_float(row.get("totalTradedVolume"), 0))
-                  val_raw = safe_float(row.get("totalTradedValue"), 0.0)
-                  val_cr = round(val_raw / 1e7, 2) if val_raw > 1e5 else round(val_raw, 2)
-                  meta = row.get("meta") if isinstance(row.get("meta"), dict) else {}
-                  comp_name = str(meta.get("companyName") or row.get("companyName") or sym).strip()
+                  valid_h = [x for x in highs if isinstance(x, (int, float)) and x > 0]
+                  valid_l = [x for x in lows if isinstance(x, (int, float)) and x > 0]
+                  day_high = round(safe_float(meta.get("regularMarketDayHigh"), max(valid_h) if valid_h else ltp), 2)
+                  day_low = round(safe_float(meta.get("regularMarketDayLow"), min(valid_l) if valid_l else ltp), 2)
 
-                  bp, sp = compute_intraday_buy_sell_pct(ltp, day_high, day_low, pchange)
-                  stocks_all.append({
+                  buy_vol = 0.0
+                  sell_vol = 0.0
+                  candle_vol_sum = 0.0
+
+                  for i in range(len(closes)):
+                      c = closes[i]
+                      v = vols[i] if i < len(vols) else None
+                      if not isinstance(c, (int, float)) or not isinstance(v, (int, float)) or v <= 0:
+                          continue
+                      candle_vol_sum += v
+                      h = highs[i] if i < len(highs) else None
+                      l = lows[i] if i < len(lows) else None
+                      o = opens[i] if i < len(opens) else None
+                      if isinstance(h, (int, float)) and isinstance(l, (int, float)) and h > l:
+                          buy_frac = max(0.05, min(0.95, (c - l) / (h - l)))
+                          buy_vol += v * buy_frac
+                          sell_vol += v * (1.0 - buy_frac)
+                      elif isinstance(o, (int, float)):
+                          if c >= o:
+                              buy_vol += v
+                          else:
+                              sell_vol += v
+                      else:
+                          if pchange >= 0:
+                              buy_vol += v
+                          else:
+                              sell_vol += v
+
+                  tot_vol = int(safe_float(meta.get("regularMarketVolume"), candle_vol_sum))
+                  val_cr = round((tot_vol * ltp) / 1e7, 2)
+
+                  if (buy_vol + sell_vol) > 0:
+                      bp = round(max(1.0, min(99.0, (buy_vol / (buy_vol + sell_vol)) * 100.0)), 1)
+                      sp = round(100.0 - bp, 1)
+                      basis = "intraday_volume"
+                  else:
+                      bp, sp = compute_intraday_buy_sell_pct(ltp, day_high, day_low, pchange)
+                      basis = "intraday_range"
+
+                  return {
                       "symbol": sym,
-                      "company": comp_name[:60],
+                      "company": comp[:60],
                       "ltp": round(ltp, 2),
                       "pchange": pchange,
                       "day_high": day_high,
                       "day_low": day_low,
-                      "volume": vol,
+                      "volume": tot_vol,
                       "value_cr": val_cr,
-                      "buy_qty": 0,
-                      "sell_qty": 0,
+                      "buy_qty": int(round(buy_vol)),
+                      "sell_qty": int(round(sell_vol)),
                       "buy_pct": bp,
                       "sell_pct": sp,
-                      "basis": "intraday_range",
-                  })
+                      "basis": basis,
+                  }
+              except Exception:
+                  return None
 
-              positives = [s for s in stocks_all if s["pchange"] > 0]
-              positives.sort(key=lambda x: (x["pchange"], x["value_cr"]), reverse=True)
-              selected = positives[:TOP_N_PER_CAP]
-              if len(selected) < TOP_N_PER_CAP:
-                  rest = [s for s in stocks_all if s["pchange"] <= 0]
-                  rest.sort(key=lambda x: (x["buy_pct"], x["pchange"]), reverse=True)
-                  selected.extend(rest[: (TOP_N_PER_CAP - len(selected))])
 
-              ob_hits = 0
-              if selected:
-                  with ThreadPoolExecutor(max_workers=6) as pool:
-                      fut_map = {pool.submit(fetch_orderbook_qty, sess, st["symbol"]): st for st in selected}
-                      for fut in as_completed(fut_map):
-                          st = fut_map[fut]
-                          try:
-                              bq, sq = fut.result()
-                              if (bq + sq) > 0:
-                                  bp = round((bq / (bq + sq)) * 100.0, 1)
-                                  sp = round(100.0 - bp, 1)
-                                  st["buy_qty"] = bq
-                                  st["sell_qty"] = sq
-                                  st["buy_pct"] = bp
-                                  st["sell_pct"] = sp
-                                  st["basis"] = "orderbook"
-                                  ob_hits += 1
-                          except Exception:
-                              pass
+          def run_dynamic_300_yahoo_engine(ist_now: datetime, market_open: bool):
+              t0 = time.monotonic()
+              universe = {}
+              for cap_key, _p_idx, _f_idx, csv_urls in INDEX_SPECS:
+                  universe[cap_key] = fetch_constituent_symbols(cap_key, csv_urls)
 
-              selected.sort(key=lambda x: (x["buy_pct"], x["pchange"]), reverse=True)
+              # Fetch all ~300 NSE stocks in parallel (24 workers -> finishes in ~12-18s!)
+              buckets_all = {"large_cap": [], "mid_cap": [], "small_cap": []}
+              with ThreadPoolExecutor(max_workers=24) as pool:
+                  fmap = {}
+                  seq = 0
+                  for cap_key, sym_list in universe.items():
+                      for sym, comp in sym_list:
+                          fmap[pool.submit(fetch_yahoo_5m_nse, sym, comp, seq)] = cap_key
+                          seq += 1
+                  for fut in as_completed(fmap):
+                      cap_k = fmap[fut]
+                      res = fut.result()
+                      if res:
+                          buckets_all[cap_k].append(res)
 
-              tot_bq = sum(x["buy_qty"] for x in selected)
-              tot_sq = sum(x["sell_qty"] for x in selected)
-              if (tot_bq + tot_sq) > 0:
-                  cat_buy_pct = round((tot_bq / (tot_bq + tot_sq)) * 100.0, 1)
-              elif (advances + declines) > 0:
-                  cat_buy_pct = round((advances / (advances + declines)) * 100.0, 1)
-              else:
-                  cat_buy_pct = 50.0
-              cat_sell_pct = round(100.0 - cat_buy_pct, 1)
+              total_fetched = sum(len(v) for v in buckets_all.values())
+              print(f"✅ Engine 2 scanned {total_fetched} dynamic NSE stocks in {time.monotonic() - t0:.1f}s!")
+              if total_fetched == 0:
+                  return None
 
-              cat_summary = {
-                  "index_name": used_idx,
-                  "index_pct": index_pct,
-                  "advances": advances,
-                  "declines": declines,
-                  "buy_pct": cat_buy_pct,
-                  "sell_pct": cat_sell_pct,
-                  "total_buy_qty": tot_bq,
-                  "total_sell_qty": tot_sq,
+              out = {
+                  "updated_at": ist_now.isoformat(timespec="seconds"),
+                  "updated_ist": ist_now.strftime("%d %b %Y, %I:%M %p IST"),
+                  "market_open": market_open,
+                  "buy_sell_basis": "intraday_volume",
+                  "source": f"dynamic_{total_fetched}_nse_5min_volume",
+                  "summary": {},
+                  "large_cap": [],
+                  "mid_cap": [],
+                  "small_cap": [],
               }
-              return selected, cat_summary, nse_ts, ob_hits
+
+              tot_adv = tot_dec = tot_bq_all = tot_sq_all = 0
+              vol_hits = 0
+
+              for cap_key, p_idx, _f_idx, _csvs in INDEX_SPECS:
+                  all_cap = buckets_all[cap_key]
+                  adv = sum(1 for x in all_cap if x["pchange"] > 0)
+                  dec = sum(1 for x in all_cap if x["pchange"] < 0)
+                  bq_cap = sum(x["buy_qty"] for x in all_cap)
+                  sq_cap = sum(x["sell_qty"] for x in all_cap)
+                  avg_chg = round(sum(x["pchange"] for x in all_cap) / len(all_cap), 2) if all_cap else 0.0
+
+                  # Select Top 20 Dynamic Buying Stocks (highest Buy % + positive price strength + active liquidity)
+                  active_cap = [x for x in all_cap if x["value_cr"] >= 1.0] or all_cap
+                  active_cap.sort(key=lambda x: (x["buy_pct"], x["pchange"], x["value_cr"]), reverse=True)
+                  selected = active_cap[:TOP_N_PER_CAP]
+                  vol_hits += sum(1 for x in selected if x["basis"] == "intraday_volume")
+                  out[cap_key] = selected
+
+                  if (bq_cap + sq_cap) > 0:
+                      cat_bp = round((bq_cap / (bq_cap + sq_cap)) * 100.0, 1)
+                  elif (adv + dec) > 0:
+                      cat_bp = round((adv / (adv + dec)) * 100.0, 1)
+                  else:
+                      cat_bp = 50.0
+
+                  out["summary"][cap_key] = {
+                      "index_name": f"{p_idx} ({len(all_cap)} scanned)",
+                      "index_pct": avg_chg,
+                      "advances": adv,
+                      "declines": dec,
+                      "buy_pct": cat_bp,
+                      "sell_pct": round(100.0 - cat_bp, 1),
+                      "total_buy_qty": bq_cap,
+                      "total_sell_qty": sq_cap,
+                  }
+                  tot_adv += adv
+                  tot_dec += dec
+                  tot_bq_all += bq_cap
+                  tot_sq_all += sq_cap
+                  print(f"  -> {cap_key}: Top {len(selected)}/{len(all_cap)} stocks | Buy {cat_bp}% / Sell {round(100.0 - cat_bp, 1)}% | Adv:{adv} Dec:{dec}")
+
+              if (tot_bq_all + tot_sq_all) > 0:
+                  ov_bp = round((tot_bq_all / (tot_bq_all + tot_sq_all)) * 100.0, 1)
+              elif (tot_adv + tot_dec) > 0:
+                  ov_bp = round((tot_adv / (tot_adv + tot_dec)) * 100.0, 1)
+              else:
+                  ov_bp = 50.0
+
+              out["summary"]["overall"] = {
+                  "advances": tot_adv,
+                  "declines": tot_dec,
+                  "buy_pct": ov_bp,
+                  "sell_pct": round(100.0 - ov_bp, 1),
+              }
+              if vol_hits < 5:
+                  out["buy_sell_basis"] = "intraday_range"
+              return out
 
 
           def main():
@@ -260,65 +572,22 @@ jobs:
                   return
 
               market_open = is_nse_market_open(ist_now)
-              sess = create_session()
 
-              out = {
-                  "updated_at": ist_now.isoformat(timespec="seconds"),
-                  "updated_ist": ist_now.strftime("%d %b %Y, %I:%M %p IST"),
-                  "market_open": market_open,
-                  "buy_sell_basis": "intraday_range",
-                  "summary": {},
-                  "large_cap": [],
-                  "mid_cap": [],
-                  "small_cap": [],
-              }
+              # Engine 1: Direct NSE Live API (if runner IP allowed)
+              payload = try_nse_direct_engine(ist_now, market_open)
 
-              total_ob_hits = 0
-              tot_adv = 0
-              tot_dec = 0
-              tot_bq_all = 0
-              tot_sq_all = 0
-              latest_nse_ts = ""
+              # Engine 2: Dynamic 300-Stock NSE Constituents + 5-Min Intraday Volume (Zero Akamai Block!)
+              if payload is None:
+                  payload = run_dynamic_300_yahoo_engine(ist_now, market_open)
 
-              for cap_key, p_idx, f_idx in INDEX_SPECS:
-                  items, c_sum, n_ts, ob_h = process_cap_bucket(sess, cap_key, p_idx, f_idx, market_open)
-                  out[cap_key] = items
-                  out["summary"][cap_key] = c_sum
-                  total_ob_hits += ob_h
-                  tot_adv += c_sum["advances"]
-                  tot_dec += c_sum["declines"]
-                  tot_bq_all += c_sum.get("total_buy_qty", 0)
-                  tot_sq_all += c_sum.get("total_sell_qty", 0)
-                  if n_ts and not latest_nse_ts:
-                      latest_nse_ts = n_ts
-                  print(f"  -> {cap_key}: {len(items)} stocks | Buy {c_sum['buy_pct']}% / Sell {c_sum['sell_pct']}% | Adv:{c_sum['advances']} Dec:{c_sum['declines']} | Orderbook hits:{ob_h}")
-
-              if not (out["large_cap"] or out["mid_cap"] or out["small_cap"]):
-                  print("NSE returned 0 rows (temporary rate-limit) — keeping previous data/live-buying.json intact.")
+              if not payload:
+                  print("⚠️ Both engines returned 0 rows — keeping previous data/live-buying.json intact.")
                   return
 
-              if (tot_bq_all + tot_sq_all) > 0:
-                  ov_buy = round((tot_bq_all / (tot_bq_all + tot_sq_all)) * 100.0, 1)
-              elif (tot_adv + tot_dec) > 0:
-                  ov_buy = round((tot_adv / (tot_adv + tot_dec)) * 100.0, 1)
-              else:
-                  ov_buy = 50.0
-              ov_sell = round(100.0 - ov_buy, 1)
-
-              out["summary"]["overall"] = {
-                  "advances": tot_adv,
-                  "declines": tot_dec,
-                  "buy_pct": ov_buy,
-                  "sell_pct": ov_sell,
-              }
-              if total_ob_hits >= 5:
-                  out["buy_sell_basis"] = "orderbook"
-              if latest_nse_ts:
-                  out["nse_timestamp"] = latest_nse_ts
-
               OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
-              OUT_FILE.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
-              print(f"Saved {OUT_FILE} | Overall: Buy {ov_buy}% / Sell {ov_sell}% | Basis: {out['buy_sell_basis']} | Market Open: {market_open}")
+              OUT_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+              ov = payload["summary"]["overall"]
+              print(f"✅ Saved {OUT_FILE} [{payload.get('source')}] | Overall: Buy {ov['buy_pct']}% / Sell {ov['sell_pct']}% | Basis: {payload['buy_sell_basis']}")
 
 
           if __name__ == "__main__":
@@ -331,7 +600,7 @@ jobs:
           git config --local user.email "bot@marketmunafa.com"
           if [ -n "$(git status --porcelain data/live-buying.json)" ]; then
             git add data/live-buying.json
-            git commit -m "data: refresh 5-min live buying stocks [skip ci]"
+            git commit -m "data: refresh 5-min dynamic 300 live buying stocks [skip ci]"
             git pull --rebase origin main || true
             git push
           else
