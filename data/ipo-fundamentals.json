@@ -1,8 +1,124 @@
 {
-  "updated_at": "2026-12-16T19:08:09+05:30",
-  "total": 14,
+  "updated_at": "2026-12-16T19:43:50+05:30",
+  "total": 15,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "ndr-invit-trust-invit-ipo-review",
+      "company": "NDR InvIT Trust InvIT",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "₹145",
+      "issue_size": "750 Equity Shares (₹0.01 Cr)",
+      "lot_size": 103,
+      "open_date": "18 Dec 2026",
+      "close_date": "22 Dec 2026",
+      "registrar": "Check Official RHP",
+      "latest_period": "FY26",
+      "revenue": "₹4,202.39 Cr",
+      "pat": "₹1,134.43 Cr",
+      "net_worth": "₹37,797.10 Cr",
+      "borrowings": "₹19,931.14 Cr",
+      "scorecard": {
+        "score": 52,
+        "max_score": 100,
+        "score_display": "52 / 100",
+        "normalized_pct": 52,
+        "verdict_code": "caution",
+        "valuation_code": "moderate_expensive",
+        "ipo_pe": 50.0,
+        "post_ipo_eps": 2.9,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 3.0,
+        "pat_margin_pct": 26.99,
+        "rev_growth_yoy_pct": 29.7,
+        "pat_growth_yoy_pct": -17.0,
+        "debt_to_equity": 0.53,
+        "fresh_issue_pct": 78.88,
+        "ofs_pct": 21.12,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "negative",
+        "cfo_summary": "Negative Operating Cash Flow across reported period(s) (Latest: -₹25.57 Cr) — watch cash conversion vs reported profit.",
+        "cfo_rows": [
+          {
+            "period": "FY26",
+            "cfo_str": "-₹25.57 Cr",
+            "cfo_cr": -25.57
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "-₹167.45 Cr",
+            "cfo_cr": -167.45
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Audited Annual Report (FY24-FY26) & Standalone/Consolidated Financial Statements",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "P/E 50.00x (Upper Band ₹145, EPS ₹2.90)",
+            "reading": "Standalone P/E (Listed peers not disclosed in PDF)",
+            "score": 10,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +29.7% YoY | PAT -17.0% YoY",
+            "reading": "Moderate / mixed growth",
+            "score": 12,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 3.00% | PAT Margin 26.99%",
+            "reading": "Low return on equity",
+            "score": 8,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.53 (FY26)",
+            "reading": "Moderate leverage | Negative CFO",
+            "score": 6,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 79% | OFS 21%",
+            "reading": "Majority funds go into company growth/debt reduction",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Mixed signals — review risks carefully",
+            "score": 6,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/ndr-invit-trust-invit-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/ndr-invit-trust-invit-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/ndr-invit-trust-invit-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/ndr-invit-trust-invit-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/ndr-invit-trust-invit-ipo-review"
+      },
+      "titles": {
+        "en": "NDR InvIT Trust IPO Review: ₹4,202 Cr Revenue, P/E 50x & 3-Year Financials",
+        "gu": "NDR InvIT Trust InvIT IPO Review: ₹4,202 Cr Revenue અને ₹1,134 Cr નફા સાથે આવી રહ્યો છે ટ્રસ્ટનો IPO",
+        "hi": "एनडीआर इनविट ट्रस्ट आईपीओ रिव्यू: बिजनेस, वित्तीय नतीजे और मुख्य बातें",
+        "ta": "NDR InvIT Trust IPO Review 2026: வருவாய், லாபம் மற்றும் முக்கிய விவரங்கள்",
+        "te": "NDR InvIT Trust IPO Review: FY26 రెవెన్యూ రూ. 4,202.39 కోట్లు మరియు నికర లాభం రూ. 1,134.43 కోట్లు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/ndr-invit-trust-invit-ipo-review.jpg",
+      "updated_at": "2026-12-16T19:43:49+05:30"
+    },
     {
       "slug": "hotel-polo-towers-limited-red-herring-prospectus-ipo-review",
       "company": "Hotel Polo Towers Limited Red Herring Prospectus",
