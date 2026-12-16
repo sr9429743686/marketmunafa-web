@@ -220,12 +220,17 @@
       font-family: inherit;
     }
 
-    /* 4-Card 100% Buy/Sell Summary Strip */
+    /* 4-Card 100% Buy/Sell Summary Strip (Clean 4-in-a-row on desktop, 2x2 on tablet/mobile) */
     .summary-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 12px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
       margin-top: 16px;
+    }
+    @media (max-width: 860px) {
+      .summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
     }
     .sum-card {
       background: rgba(255, 255, 255, 0.08);
