@@ -355,18 +355,7 @@
       margin-bottom: 10px;
       padding: 0 2px;
     }
-    .basis-pill {
-      display: inline-block;
-      padding: 2px 9px;
-      border-radius: 999px;
-      font-weight: 700;
-      font-size: 11.5px;
-      background: var(--blue-bg);
-      color: var(--blue);
-      border: 1px solid #bfdbfe;
-    }
-
-    /* Desktop Table + Mobile Cards */
+/* Desktop Table + Mobile Cards */
     .table-wrap {
       background: var(--card);
       border: 1px solid var(--border);
@@ -563,7 +552,6 @@
 
     <div class="meta-strip">
       <div id="lastUpdatedTxt">છેલ્લું અપડેટ: લોડ થઈ રહ્યું છે...</div>
-      <div id="basisPillWrap"></div>
     </div>
 
     <div class="table-wrap" id="tableWrap">
@@ -596,6 +584,7 @@
     // Optional: If you ever deploy a Cloudflare Worker proxy for zero-delay live NSE polling, paste its URL below.
     // Leave empty ("") to use the automatic GitHub Actions `/data/live-buying.json` updated every 5 minutes!
     const LIVE_WORKER_API_URL = "https://mm-live-buying.sr9429743686.workers.dev";
+    const RAW_GH_JSON_URL = "https://raw.githubusercontent.com/sr9429743686/marketmunafa-web/main/data/live-buying.json";
     const DATA_JSON_URL = "/data/live-buying.json";
     const REFRESH_SECONDS = 300; // Exact 5 minutes (300 seconds)
 
@@ -630,11 +619,8 @@
         sellLbl: "Sell",
         advDec: (a, d) => `વધેલા: ${a} | ઘટેલા: ${d}`,
         updatedLbl: "છેલ્લું NSE અપડેટ:",
-        basisOrderbook: "આધાર: લાઈવ NSE ઓર્ડરબુક (Buy Qty vs Sell Qty = 100%)",
-        basisVolume: "આધાર: લાઈવ 5-મિનિટ NSE બાય vs સેલ વોલ્યુમ (100%)",
-        basisRange: "આધાર: ઇન્ટ્રાડે બાયિંગ પ્રેશર (High/Low રેન્જ = 100%)",
         noData: "આ ફિલ્ટર મુજબ હાલ કોઈ શેર મળ્યો નથી.",
-        errLoad: "ડેટા ફાઈલ (`/data/live-buying.json`) હજુ બની નથી. GitHub Actions માં 'Sync Live Top Buying Stocks (5-Min)' વર્કફ્લો એકવાર Run કરો.",
+        errLoad: "હાલ લાઈવ ડેટા લોડ થઈ શક્યો નથી. કૃપા કરીને થોડીવારમાં ફરી રિફ્રેશ કરો.",
         disc: "<strong>ડિસ્ક્લેમર:</strong> આ પેજ પરના તમામ ભાવ, વોલ્યુમ અને 100% Buy vs Sell આંકડા સત્તાવાર NSE ડેટા પરથી દર 5 મિનિટે માત્ર માહિતી અને શૈક્ષણિક હેતુ માટે અપડેટ કરવામાં આવે છે. આ કોઈ SEBI-રજિસ્ટર્ડ રોકાણ કે ટ્રેડિંગ સલાહ નથી."
       },
       en: {
@@ -667,11 +653,8 @@
         sellLbl: "Sell",
         advDec: (a, d) => `Adv: ${a} | Dec: ${d}`,
         updatedLbl: "Last NSE Update:",
-        basisOrderbook: "Source: Live NSE Orderbook (Buy Qty vs Sell Qty = 100%)",
-        basisVolume: "Source: Live 5-Min NSE Buy vs Sell Volume (100%)",
-        basisRange: "Source: Intraday Buying Pressure (High/Low Range = 100%)",
         noData: "No stocks match your current filter.",
-        errLoad: "Data file (`/data/live-buying.json`) is not generated yet. Run the 'Sync Live Top Buying Stocks (5-Min)' workflow once in GitHub Actions.",
+        errLoad: "Live data is temporarily unavailable. Please refresh again in a moment.",
         disc: "<strong>Disclaimer:</strong> All prices, volumes and 100% Buy vs Sell readings are compiled from official NSE market feeds every 5 minutes strictly for educational and informational purposes. This is not SEBI-registered investment advice."
       },
       hi: {
@@ -704,11 +687,8 @@
         sellLbl: "Sell",
         advDec: (a, d) => `बढ़े: ${a} | गिरे: ${d}`,
         updatedLbl: "आखिरी NSE अपडेट:",
-        basisOrderbook: "आधार: लाइव NSE ऑर्डरबुक (Buy Qty vs Sell Qty = 100%)",
-        basisVolume: "आधार: लाइव 5-मिनट NSE बाय vs सेल वॉल्यूम (100%)",
-        basisRange: "आधार: इंट्राडे बाइंग प्रेशर (High/Low रेंज = 100%)",
         noData: "इस फिल्टर में फिलहाल कोई शेयर नहीं है।",
-        errLoad: "डेटा फाइल (`/data/live-buying.json`) अभी उपलब्ध नहीं है। GitHub Actions में 'Sync Live Top Buying Stocks (5-Min)' वर्कफ्लो एक बार Run करें।",
+        errLoad: "लाइव डेटा अभी लोड नहीं हो सका। कृपया थोड़ी देर में फिर से रिफ्रेश करें।",
         disc: "<strong>डिस्क्लेमर:</strong> इस पेज पर दिखाए गए भाव और 100% Buy vs Sell आंकड़े आधिकारिक NSE डेटा से केवल जानकारी और शैक्षणिक उद्देश्य के लिए हर 5 मिनट में अपडेट होते हैं। यह निवेश सलाह नहीं है।"
       },
       ta: {
@@ -741,11 +721,8 @@
         sellLbl: "Sell",
         advDec: (a, d) => `உயர்வு: ${a} | வீழ்ச்சி: ${d}`,
         updatedLbl: "கடைசி NSE புதுப்பிப்பு:",
-        basisOrderbook: "மூலம்: நேரலை NSE Orderbook (Buy vs Sell = 100%)",
-        basisVolume: "மூலம்: நேரலை 5-நிமிட NSE Buy vs Sell Volume (100%)",
-        basisRange: "மூலம்: இன்ட்ராடே வாங்குதல் அழுத்தம் (100%)",
         noData: "தற்போதைய வடிகட்டியில் பங்குகள் இல்லை.",
-        errLoad: "தரவு கோப்பு (`/data/live-buying.json`) இன்னும் உருவாக்கப்படவில்லை.",
+        errLoad: "நேரலை தரவு தற்போது கிடைக்கவில்லை. சிறிது நேரம் கழித்து மீண்டும் புதுப்பிக்கவும்.",
         disc: "<strong>பொறுப்புத் துறப்பு:</strong> இந்த தரவுகள் அதிகாரப்பூர்வ NSE தகவல்களின் அடிப்படையில் கல்வி நோக்கத்திற்காக மட்டுமே. இது முதலீட்டு ஆலோசனை அல்ல."
       },
       te: {
@@ -778,11 +755,8 @@
         sellLbl: "Sell",
         advDec: (a, d) => `లాభాలు: ${a} | నష్టాలు: ${d}`,
         updatedLbl: "చివరి NSE అప్‌డేట్:",
-        basisOrderbook: "ఆధారం: లైవ్ NSE ఆర్డర్‌బుక్ (Buy vs Sell = 100%)",
-        basisVolume: "ఆధారం: లైవ్ 5-నిమిషాల NSE Buy vs Sell వాల్యూమ్ (100%)",
-        basisRange: "ఆధారం: ఇంట్రాడే బయింగ్ ప్రెషర్ (100%)",
         noData: "ఈ ఫిల్టర్‌లో ప్రస్తుతం షేర్లు లేవు.",
-        errLoad: "డేటా ఫైల్ (`/data/live-buying.json`) ఇంకా సిద్ధంగా లేదు.",
+        errLoad: "లైవ్ డేటా ప్రస్తుతం అందుబాటులో లేదు. దయచేసి కాసేపటి తర్వాత మళ్ళీ రిఫ్రెష్ చేయండి.",
         disc: "<strong>గమనిక:</strong> ఈ డేటా అధికారిక NSE మార్కెట్ ఫీడ్స్ ఆధారంగా కేవలం సమాచారం కోసం మాత్రమే. ఇది పెట్టుబడి సలహా కాదు."
       }
     };
@@ -954,9 +928,6 @@
       document.getElementById("tabSmall").innerHTML = `Small Cap <span class="cnt">(${sCnt})</span>`;
 
       document.getElementById("lastUpdatedTxt").textContent = `${t.updatedLbl} ${payloadData.updated_ist || payloadData.updated_at || "-"}`;
-      const basisTxt = payloadData.buy_sell_basis === "orderbook" ? t.basisOrderbook : (payloadData.buy_sell_basis === "intraday_volume" ? t.basisVolume : t.basisRange);
-      const hTag = payloadData._hybridTag ? ` • ${payloadData._hybridTag}` : "";
-      document.getElementById("basisPillWrap").innerHTML = `<span class="basis-pill">${esc(basisTxt + hTag)}</span>`;
     }
 
     function renderList() {
@@ -1007,7 +978,7 @@
         const hasQty = Number(st.buy_qty || 0) + Number(st.sell_qty || 0) > 0;
         const qtyRow = hasQty
           ? `<div class="bs-qty"><span>Qty: ${fmtQty(st.buy_qty)}</span><span>Qty: ${fmtQty(st.sell_qty)}</span></div>`
-          : `<div class="bs-qty"><span>${st.basis === "orderbook" ? "Orderbook" : "Intraday Strength"}</span><span>100% Scale</span></div>`;
+          : "";
 
         return `
           <tr>
@@ -1115,21 +1086,26 @@
       const mktOpen = isMarketOpenNowIST();
       let jsonData = null;
 
-      // 1. HYBRID PRIORITY #1: Dynamic 300-Stock NSE JSON (`/data/live-buying.json`)
-      try {
-        jsonData = await fetchJsonClean(`${DATA_JSON_URL}?_t=${Date.now()}`);
-      } catch (e) {
-        jsonData = null;
+      // 1. HYBRID PRIORITY #1: Dynamic 300-Stock NSE JSON (Instant GitHub Raw first -> Local site fallback)
+      for (const jUrl of [`${RAW_GH_JSON_URL}?_t=${Date.now()}`, `${DATA_JSON_URL}?_t=${Date.now()}`]) {
+        try {
+          const cand = await fetchJsonClean(jUrl);
+          if (!jsonData || getDataAgeMinutes(cand) < getDataAgeMinutes(jsonData)) {
+            jsonData = cand;
+          }
+          if (getDataAgeMinutes(jsonData) <= 10) break;
+        } catch (e) {
+          // Try next JSON mirror
+        }
       }
 
       if (jsonData) {
         const ageMins = getDataAgeMinutes(jsonData);
         // Live market: use Dynamic 300 NSE JSON if updated within 10 mins
-        // Closed market: use Dynamic 300 NSE JSON if updated within 18 hours
-        const freshThreshold = mktOpen ? 10 : 18 * 60;
-        if (!isManual && ageMins <= freshThreshold) {
+        // Closed market: always use Dynamic 300 NSE JSON if updated within 24 hours (even on manual refresh)
+        const freshThreshold = mktOpen ? 10 : 24 * 60;
+        if (ageMins <= freshThreshold && (!isManual || !mktOpen)) {
           payloadData = jsonData;
-          payloadData._hybridTag = "Dynamic 300 NSE";
           renderSummary();
           renderList();
           return;
@@ -1142,10 +1118,8 @@
           const workerData = await fetchJsonClean(wFetchUrl);
           if (jsonData && getDataAgeMinutes(jsonData) <= 10) {
             payloadData = jsonData;
-            payloadData._hybridTag = "Dynamic 300 NSE";
           } else {
             payloadData = workerData;
-            payloadData._hybridTag = "Cloudflare Live";
           }
           renderSummary();
           renderList();
@@ -1157,7 +1131,6 @@
 
       if (jsonData) {
         payloadData = jsonData;
-        payloadData._hybridTag = "Dynamic 300 NSE";
         renderSummary();
         renderList();
         return;
