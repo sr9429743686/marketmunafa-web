@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T19:07:58+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T19:32:28+05:30</news:publication_date>
       <news:title>Hotel Polo Towers IPO Review: P/E 78.82x, PAT Margin 24.62% &amp; Key RHP Facts</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T19:07:58+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T19:32:28+05:30</news:publication_date>
       <news:title>હોટેલ પોલો ટાવર્સ IPO રિવ્યૂ: પ્રાઇસ બેન્ડ ₹255-₹268 અને ફાઇનાન્શિયલ આંકડા</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T19:07:58+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T19:32:28+05:30</news:publication_date>
       <news:title>होटल पोलो टावर्स आईपीओ रिव्यू: बिजनेस, वित्तीय नतीजे और जोखिम</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/hotel-polo-towers-limited-red-herring-prospectus-ipo-review</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:32:28+05:30</news:publication_date>
+      <news:title>Hotel Polo Towers IPO Review: P/E 78.82x, PAT Margin 24.62% &amp; Key RHP Facts</news:title>
     </news:news>
   </url>
   <url>
@@ -41,7 +52,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>te</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T19:07:58+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T19:32:28+05:30</news:publication_date>
       <news:title>హోటల్ పోలో టవర్స్ IPO రివ్యూ 2026: వ్యాపారం, ధర &amp; పూర్తి వివరాలు</news:title>
     </news:news>
   </url>
@@ -1649,116 +1660,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T19:59:25+05:30</news:publication_date>
       <news:title>కుకు ఎఫ్ఎమ్ ఐపిఓ రివ్యూ: వ్యాపారం, 3 సంవత్సరాల ఆర్థిక ఫలితాలు &amp; ముఖ్య వివరాలు</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/parle-global-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:31:33+05:30</news:publication_date>
-      <news:title>Parle Global IPO Review: Business Model, Three-Year Financials &amp; Key Risks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/parle-global-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:31:33+05:30</news:publication_date>
-      <news:title>પાર્લે ગ્લોબલ IPO રિવ્યૂ 2026: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/parle-global-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:31:33+05:30</news:publication_date>
-      <news:title>पार्ले ग्लोबल आईपीओ रिव्यू 2026: बिजनेस, फाइनेंशियल और मुख्य बातें</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/parle-global-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:31:33+05:30</news:publication_date>
-      <news:title>பார்லே குளோபல் ஐபிஓ விவரங்கள்: வணிக மாதிரி மற்றும் நிதி பின்னணி</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/parle-global-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:31:33+05:30</news:publication_date>
-      <news:title>పార్లే గ్లోబల్ ఐపీఓ సమీక్ష 2026: వ్యాపార తీరు, బలాలు మరియు పూర్తి ఆర్థిక విశ్లేషణ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/fii-dii-data-bulk-block-deals-nse-bse-2026-12-14</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:10:09+05:30</news:publication_date>
-      <news:title>FII DII Data: DIIs Pump In Rs 1272 Cr As Foreign Funds Pull Out Rs 444 Cr</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/fii-dii-data-bulk-block-deals-nse-bse-2026-12-14</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:10:09+05:30</news:publication_date>
-      <news:title>FII DII Data 14 Dec 2026: FII ની વેચવાલી સામે DII નો ટેકો અને મોટા બ્લક ડીલ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/fii-dii-data-bulk-block-deals-nse-bse-2026-12-14</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:10:09+05:30</news:publication_date>
-      <news:title>fii dii डेटा आज: एफआईआई बिकवाली और डीआईआई खरीदारी के ताजा आंकड़े</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/fii-dii-data-bulk-block-deals-nse-bse-2026-12-14</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:10:09+05:30</news:publication_date>
-      <news:title>FII DII தரவு: வெளிநாட்டு முதலீட்டாளர்கள் விற்பனை மற்றும் பிளாக் டீல் நிலவரம்</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/fii-dii-data-bulk-block-deals-nse-bse-2026-12-14</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:10:09+05:30</news:publication_date>
-      <news:title>ఎఫ్ఐఐ డీఐఐ డేటా: విదేశీ నిధుల అమ్మకాలు, దేశీయ కొనుగోళ్ల జోరు</news:title>
     </news:news>
   </url>
 </urlset>
