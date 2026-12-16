@@ -1,0 +1,339 @@
+name: Sync Live Top Buying Stocks (5-Min)
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Runs every 5 minutes during NSE market hours (Mon-Fri 9:15 AM - 3:35 PM IST = 03:45 - 10:05 UTC)
+    - cron: '*/5 3-10 * * 1-5'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-live-buying
+  cancel-in-progress: true
+
+jobs:
+  update-live-buying-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout marketmunafa-web
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install HTTP Dependencies
+        run: pip install -q requests curl_cffi
+
+      - name: Fetch NSE Large, Mid & Small Cap Top Buying + 100% Buy/Sell Data
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python3 - <<'PYEOF'
+          import json
+          import os
+          import time
+          import urllib.parse
+          from concurrent.futures import ThreadPoolExecutor, as_completed
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+
+          import requests
+          try:
+              from curl_cffi import requests as c_requests
+          except ImportError:
+              c_requests = None
+
+          IST_TZ = timezone(timedelta(hours=5, minutes=30))
+          EVENT_NAME = os.getenv("EVENT_NAME", "workflow_dispatch").strip().lower()
+          OUT_FILE = Path("data/live-buying.json")
+
+          INDEX_SPECS = [
+              ("large_cap", "NIFTY 100", "NIFTY 50"),
+              ("mid_cap", "NIFTY MIDCAP 100", "NIFTY MIDCAP 50"),
+              ("small_cap", "NIFTY SMALLCAP 100", "NIFTY SMALLCAP 50"),
+          ]
+          TOP_N_PER_CAP = 20
+
+          HEADERS = {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+              "Accept": "application/json, text/plain, */*",
+              "Accept-Language": "en-IN,en;q=0.9",
+              "Referer": "https://www.nseindia.com/",
+          }
+
+
+          def is_nse_market_open(ist_dt: datetime) -> bool:
+              if ist_dt.weekday() >= 5:
+                  return False
+              mins = ist_dt.hour * 60 + ist_dt.minute
+              return (9 * 60 + 15) <= mins <= (15 * 60 + 35)
+
+
+          def should_skip_scheduled_run(ist_dt: datetime) -> bool:
+              if EVENT_NAME != "schedule":
+                  return False
+              if ist_dt.weekday() >= 5:
+                  return True
+              mins = ist_dt.hour * 60 + ist_dt.minute
+              return not ((9 * 60 + 10) <= mins <= (15 * 60 + 40))
+
+
+          def create_session():
+              sess = c_requests.Session(impersonate="chrome120") if c_requests is not None else requests.Session()
+              try:
+                  sess.get("https://www.nseindia.com/", headers=HEADERS, timeout=14)
+                  time.sleep(0.8)
+                  sess.get("https://www.nseindia.com/market-data/live-equity-market", headers=HEADERS, timeout=14)
+              except Exception as exc:
+                  print(f"NSE cookie init warning: {exc}")
+              return sess
+
+
+          def safe_float(v, default=0.0) -> float:
+              try:
+                  return float(str(v).replace(",", "").strip())
+              except Exception:
+                  return default
+
+
+          def fetch_index_rows(sess, primary_idx: str, fallback_idx: str):
+              for idx_name in (primary_idx, fallback_idx):
+                  url = f"https://www.nseindia.com/api/equity-stockIndices?index={urllib.parse.quote(idx_name)}"
+                  try:
+                      r = sess.get(url, headers=HEADERS, timeout=15)
+                      if r.status_code == 200:
+                          d = r.json() or {}
+                          rows = d.get("data") or []
+                          if len(rows) > 1:
+                              return idx_name, rows, d.get("timestamp") or ""
+                  except Exception as exc:
+                      print(f"Index fetch warning ({idx_name}): {exc}")
+                  time.sleep(0.5)
+              return primary_idx, [], ""
+
+
+          def compute_intraday_buy_sell_pct(ltp: float, day_high: float, day_low: float, pchange: float) -> tuple[float, float]:
+              if day_high > day_low > 0 and ltp > 0:
+                  pos = max(0.0, min(1.0, (ltp - day_low) / (day_high - day_low)))
+                  chg_factor = max(0.0, min(1.0, 0.5 + (pchange / 12.0)))
+                  buy_pct = round(max(5.0, min(95.0, (pos * 0.70 + chg_factor * 0.30) * 100.0)), 1)
+              else:
+                  buy_pct = round(max(5.0, min(95.0, 50.0 + pchange * 5.0)), 1)
+              sell_pct = round(100.0 - buy_pct, 1)
+              return buy_pct, sell_pct
+
+
+          def fetch_orderbook_qty(sess, symbol: str) -> tuple[int, int]:
+              url = f"https://www.nseindia.com/api/quote-equity?symbol={urllib.parse.quote(symbol)}&section=trade_info"
+              hdrs = dict(HEADERS)
+              hdrs["Referer"] = f"https://www.nseindia.com/get-quotes/equity?symbol={urllib.parse.quote(symbol)}"
+              try:
+                  r = sess.get(url, headers=hdrs, timeout=10)
+                  if r.status_code == 200:
+                      d = r.json() or {}
+                      ob = d.get("marketDeptOrderBook") or {}
+                      bq = int(safe_float(ob.get("totalBuyQuantity"), 0))
+                      sq = int(safe_float(ob.get("totalSellQuantity"), 0))
+                      if (bq + sq) > 0:
+                          return bq, sq
+              except Exception:
+                  pass
+              return 0, 0
+
+
+          def process_cap_bucket(sess, cap_key: str, primary_idx: str, fallback_idx: str, market_open: bool):
+              used_idx, rows, nse_ts = fetch_index_rows(sess, primary_idx, fallback_idx)
+              if not rows:
+                  return [], {"buy_pct": 50.0, "sell_pct": 50.0, "advances": 0, "declines": 0, "index_pct": None, "index_name": used_idx}, nse_ts, 0
+
+              index_pct = None
+              stocks_all = []
+              advances = 0
+              declines = 0
+
+              for row in rows:
+                  if not isinstance(row, dict):
+                      continue
+                  sym = str(row.get("symbol") or "").strip()
+                  if not sym:
+                      continue
+                  if sym.upper() == used_idx.upper() or row.get("priority") == 1:
+                      index_pct = round(safe_float(row.get("pChange"), 0.0), 2)
+                      continue
+                  ltp = safe_float(row.get("lastPrice"), 0.0)
+                  if ltp <= 0:
+                      continue
+                  pchange = round(safe_float(row.get("pChange"), 0.0), 2)
+                  if pchange > 0:
+                      advances += 1
+                  elif pchange < 0:
+                      declines += 1
+
+                  day_high = round(safe_float(row.get("dayHigh"), ltp), 2)
+                  day_low = round(safe_float(row.get("dayLow"), ltp), 2)
+                  vol = int(safe_float(row.get("totalTradedVolume"), 0))
+                  val_raw = safe_float(row.get("totalTradedValue"), 0.0)
+                  val_cr = round(val_raw / 1e7, 2) if val_raw > 1e5 else round(val_raw, 2)
+                  meta = row.get("meta") if isinstance(row.get("meta"), dict) else {}
+                  comp_name = str(meta.get("companyName") or row.get("companyName") or sym).strip()
+
+                  bp, sp = compute_intraday_buy_sell_pct(ltp, day_high, day_low, pchange)
+                  stocks_all.append({
+                      "symbol": sym,
+                      "company": comp_name[:60],
+                      "ltp": round(ltp, 2),
+                      "pchange": pchange,
+                      "day_high": day_high,
+                      "day_low": day_low,
+                      "volume": vol,
+                      "value_cr": val_cr,
+                      "buy_qty": 0,
+                      "sell_qty": 0,
+                      "buy_pct": bp,
+                      "sell_pct": sp,
+                      "basis": "intraday_range",
+                  })
+
+              positives = [s for s in stocks_all if s["pchange"] > 0]
+              positives.sort(key=lambda x: (x["pchange"], x["value_cr"]), reverse=True)
+              selected = positives[:TOP_N_PER_CAP]
+              if len(selected) < TOP_N_PER_CAP:
+                  rest = [s for s in stocks_all if s["pchange"] <= 0]
+                  rest.sort(key=lambda x: (x["buy_pct"], x["pchange"]), reverse=True)
+                  selected.extend(rest[: (TOP_N_PER_CAP - len(selected))])
+
+              ob_hits = 0
+              if selected:
+                  with ThreadPoolExecutor(max_workers=6) as pool:
+                      fut_map = {pool.submit(fetch_orderbook_qty, sess, st["symbol"]): st for st in selected}
+                      for fut in as_completed(fut_map):
+                          st = fut_map[fut]
+                          try:
+                              bq, sq = fut.result()
+                              if (bq + sq) > 0:
+                                  bp = round((bq / (bq + sq)) * 100.0, 1)
+                                  sp = round(100.0 - bp, 1)
+                                  st["buy_qty"] = bq
+                                  st["sell_qty"] = sq
+                                  st["buy_pct"] = bp
+                                  st["sell_pct"] = sp
+                                  st["basis"] = "orderbook"
+                                  ob_hits += 1
+                          except Exception:
+                              pass
+
+              selected.sort(key=lambda x: (x["buy_pct"], x["pchange"]), reverse=True)
+
+              tot_bq = sum(x["buy_qty"] for x in selected)
+              tot_sq = sum(x["sell_qty"] for x in selected)
+              if (tot_bq + tot_sq) > 0:
+                  cat_buy_pct = round((tot_bq / (tot_bq + tot_sq)) * 100.0, 1)
+              elif (advances + declines) > 0:
+                  cat_buy_pct = round((advances / (advances + declines)) * 100.0, 1)
+              else:
+                  cat_buy_pct = 50.0
+              cat_sell_pct = round(100.0 - cat_buy_pct, 1)
+
+              cat_summary = {
+                  "index_name": used_idx,
+                  "index_pct": index_pct,
+                  "advances": advances,
+                  "declines": declines,
+                  "buy_pct": cat_buy_pct,
+                  "sell_pct": cat_sell_pct,
+                  "total_buy_qty": tot_bq,
+                  "total_sell_qty": tot_sq,
+              }
+              return selected, cat_summary, nse_ts, ob_hits
+
+
+          def main():
+              ist_now = datetime.now(IST_TZ)
+              if should_skip_scheduled_run(ist_now):
+                  print(f"Outside NSE market hours ({ist_now.strftime('%a %d %b %Y %I:%M %p IST')}) — skipping scheduled run.")
+                  return
+
+              market_open = is_nse_market_open(ist_now)
+              sess = create_session()
+
+              out = {
+                  "updated_at": ist_now.isoformat(timespec="seconds"),
+                  "updated_ist": ist_now.strftime("%d %b %Y, %I:%M %p IST"),
+                  "market_open": market_open,
+                  "buy_sell_basis": "intraday_range",
+                  "summary": {},
+                  "large_cap": [],
+                  "mid_cap": [],
+                  "small_cap": [],
+              }
+
+              total_ob_hits = 0
+              tot_adv = 0
+              tot_dec = 0
+              tot_bq_all = 0
+              tot_sq_all = 0
+              latest_nse_ts = ""
+
+              for cap_key, p_idx, f_idx in INDEX_SPECS:
+                  items, c_sum, n_ts, ob_h = process_cap_bucket(sess, cap_key, p_idx, f_idx, market_open)
+                  out[cap_key] = items
+                  out["summary"][cap_key] = c_sum
+                  total_ob_hits += ob_h
+                  tot_adv += c_sum["advances"]
+                  tot_dec += c_sum["declines"]
+                  tot_bq_all += c_sum.get("total_buy_qty", 0)
+                  tot_sq_all += c_sum.get("total_sell_qty", 0)
+                  if n_ts and not latest_nse_ts:
+                      latest_nse_ts = n_ts
+                  print(f"  -> {cap_key}: {len(items)} stocks | Buy {c_sum['buy_pct']}% / Sell {c_sum['sell_pct']}% | Adv:{c_sum['advances']} Dec:{c_sum['declines']} | Orderbook hits:{ob_h}")
+
+              if not (out["large_cap"] or out["mid_cap"] or out["small_cap"]):
+                  print("NSE returned 0 rows (temporary rate-limit) — keeping previous data/live-buying.json intact.")
+                  return
+
+              if (tot_bq_all + tot_sq_all) > 0:
+                  ov_buy = round((tot_bq_all / (tot_bq_all + tot_sq_all)) * 100.0, 1)
+              elif (tot_adv + tot_dec) > 0:
+                  ov_buy = round((tot_adv / (tot_adv + tot_dec)) * 100.0, 1)
+              else:
+                  ov_buy = 50.0
+              ov_sell = round(100.0 - ov_buy, 1)
+
+              out["summary"]["overall"] = {
+                  "advances": tot_adv,
+                  "declines": tot_dec,
+                  "buy_pct": ov_buy,
+                  "sell_pct": ov_sell,
+              }
+              if total_ob_hits >= 5:
+                  out["buy_sell_basis"] = "orderbook"
+              if latest_nse_ts:
+                  out["nse_timestamp"] = latest_nse_ts
+
+              OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
+              OUT_FILE.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+              print(f"Saved {OUT_FILE} | Overall: Buy {ov_buy}% / Sell {ov_sell}% | Basis: {out['buy_sell_basis']} | Market Open: {market_open}")
+
+
+          if __name__ == "__main__":
+              main()
+          PYEOF
+
+      - name: Commit & Push Updated Live Buying JSON
+        run: |
+          git config --local user.name "Market Munafa Editorial"
+          git config --local user.email "bot@marketmunafa.com"
+          if [ -n "$(git status --porcelain data/live-buying.json)" ]; then
+            git add data/live-buying.json
+            git commit -m "data: refresh 5-min live buying stocks [skip ci]"
+            git pull --rebase origin main || true
+            git push
+          else
+            echo "No changes to data/live-buying.json."
+          fi
