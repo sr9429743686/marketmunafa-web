@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T16:40:39+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T16:40:55+05:30</news:publication_date>
       <news:title>Pace Digitek Bags ₹260 Cr BESS Order from U-Solar Clean Energy</news:title>
     </news:news>
   </url>
@@ -19,8 +19,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T16:40:39+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T16:40:55+05:30</news:publication_date>
       <news:title>Pace Digitek ને મળી ₹260.13 કરોડની મોટી ઓર્ડર, U - Solar સાથે કરાર</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/pace-digitek-new-order</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:40:55+05:30</news:publication_date>
+      <news:title>Pace Digitek को U-Solar Clean Energy से मिला ₹260.13 करोड़ का BESS ऑर्डर</news:title>
     </news:news>
   </url>
   <url>
