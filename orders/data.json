@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_cd2629c71c",
+    "company_name": "SK Minerals & Additives Limited",
+    "order_value_cr": 41.13,
+    "order_value_display": "₹41.13 Cr",
+    "client_name": "A Government of India Enterprise",
+    "execution_timeline": "Six months",
+    "order_nature": "Domestic",
+    "scope_summary": "SK Minerals secured a domestic order worth Rs 41.13 crore from a Government of India enterprise for supplying industrial chemicals and raw materials over a six-month period.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 540.0,
+    "cmp": 441.0,
+    "debt_to_equity": 1.03,
+    "is_debt_free": false,
+    "date": "16 Dec 2026",
+    "iso_date": "2026-12-16T23:27:18+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/sk-minerals-new-order",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6fff2886-2f59-4e35-a088-b3510f71b676.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_ee7465ea5f",
     "company_name": "Sadhana Nitrochem Limited",
     "order_value_cr": 56.0,
