@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T09:16:41+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T09:16:59+05:30</news:publication_date>
       <news:title>Nifty 50 at 25,791.2 and Bank Nifty at 63,753.0: 16 Dec 2026 Intraday Desk</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T09:16:41+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T09:16:59+05:30</news:publication_date>
       <news:title>Nifty 50 25,791 અને Bank Nifty 63,753 પર ખુલ્યા, 16 Dec 2026 બજાર અહેવાલ</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T09:16:41+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T09:16:59+05:30</news:publication_date>
       <news:title>Nifty 50 और Bank Nifty 16 Dec 2026: ओपनिंग लेवल्स और प्री-ओपन बाजार अपडेट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/intraday-stocks-for-today-2026-12-16</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:16:59+05:30</news:publication_date>
+      <news:title>Nifty 50 25,791.2 | Bank Nifty 63,753.0 - 16 Dec 2026 சந்தை நிலவரம்</news:title>
     </news:news>
   </url>
   <url>
