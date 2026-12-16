@@ -1,8 +1,136 @@
 {
-  "updated_at": "2026-12-16T18:43:53+05:30",
-  "total": 13,
+  "updated_at": "2026-12-16T19:08:09+05:30",
+  "total": 14,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "hotel-polo-towers-limited-red-herring-prospectus-ipo-review",
+      "company": "Hotel Polo Towers Limited Red Herring Prospectus",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "Rs.255 to Rs.268",
+      "issue_size": "Fresh Issue aggregating up to ₹2,500.00 million and Offer for Sale up to 6,268,652 Equity Shares",
+      "lot_size": 0,
+      "open_date": "17-Dec-2026",
+      "close_date": "21-Dec-2026",
+      "registrar": "Check Official RHP",
+      "latest_period": "FY26",
+      "revenue": "388.89",
+      "pat": "95.75",
+      "net_worth": "-",
+      "borrowings": "-",
+      "scorecard": {
+        "score": 40,
+        "max_score": 75,
+        "score_display": "40 / 75",
+        "normalized_pct": 53,
+        "verdict_code": "caution",
+        "valuation_code": "moderate_expensive",
+        "ipo_pe": 78.82,
+        "post_ipo_eps": 3.4,
+        "peer_median_pe": 62.3,
+        "pe_vs_peer_pct": 26.5,
+        "implied_fair_value_inr": 211.82,
+        "roe_pct": null,
+        "pat_margin_pct": 24.62,
+        "rev_growth_yoy_pct": -98.3,
+        "pat_growth_yoy_pct": -97.5,
+        "debt_to_equity": null,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": "",
+        "cfo_rows": [],
+        "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +7.91 percentage points (16.71% in FY25 to 24.62% in FY26); track whether this pre-IPO margin jump sustains post-listing.",
+        "listed_peers": [
+          {
+            "name": "The Indian Hotels Company Limited",
+            "pe": 62.3,
+            "roe": null,
+            "revenue": "₹23,391.90 million"
+          },
+          {
+            "name": "ITC Hotels Limited",
+            "pe": null,
+            "roe": null,
+            "revenue": "₹9,360.20 million"
+          },
+          {
+            "name": "EIH Limited",
+            "pe": null,
+            "roe": null,
+            "revenue": "₹6,569.60 million"
+          },
+          {
+            "name": "Lemon Tree Hotels Limited",
+            "pe": null,
+            "roe": null,
+            "revenue": "₹3,446.06 million"
+          }
+        ],
+        "document_source_label": "RHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "P/E 78.82x (Upper Band ₹268, EPS ₹3.40)",
+            "reading": "26.5% above Peer Median (62.3x)",
+            "score": 13,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev -98.3% YoY | PAT -97.5% YoY",
+            "reading": "Slowdown or earnings pressure",
+            "score": 4,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "PAT Margin 24.62%",
+            "reading": "Healthy net profit margin",
+            "score": 17,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "TBA",
+            "reading": "Borrowings & Operating Cash Flow awaited from Balance Sheet / RHP",
+            "score": null,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Mixed signals — review risks carefully",
+            "score": 6,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/hotel-polo-towers-limited-red-herring-prospectus-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/hotel-polo-towers-limited-red-herring-prospectus-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/hotel-polo-towers-limited-red-herring-prospectus-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/hotel-polo-towers-limited-red-herring-prospectus-ipo-review"
+      },
+      "titles": {
+        "en": "Hotel Polo Towers IPO Review: P/E 78.82x, PAT Margin 24.62% & Key RHP Facts",
+        "gu": "હોટેલ પોલો ટાવર્સ IPO રિવ્યૂ: પ્રાઇસ બેન્ડ ₹255-₹268 અને ફાઇનાન્શિયલ આંકડા",
+        "hi": "होटल पोलो टावर्स आईपीओ रिव्यू: बिजनेस, वित्तीय नतीजे और जोखिम",
+        "te": "హోటల్ పోలో టవర్స్ IPO రివ్యూ 2026: వ్యాపారం, ధర & పూర్తి వివరాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/hotel-polo-towers-limited-red-herring-prospectus-ipo-review.jpg",
+      "updated_at": "2026-12-16T19:08:08+05:30"
+    },
     {
       "slug": "sillverton-industries-ipo-ipo-review",
       "company": "Sillverton industries limited",
