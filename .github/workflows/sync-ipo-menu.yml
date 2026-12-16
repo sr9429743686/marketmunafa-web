@@ -36,8 +36,8 @@ jobs:
           from datetime import datetime, timezone, timedelta
           from pathlib import Path
 
-          MENU_SKIP_NAMES = {"ipo-fundamental.html", "ipo-fundamental-admin.html", "orders-admin.html", "ipo-upload.html"}
-          POST_SKIP_NAMES = MENU_SKIP_NAMES | {"index.html", "orders.html", "results.html", "tools.html", "about.html", "contact.html", "privacy.html", "disclaimer.html"}
+          MENU_SKIP_NAMES = {"live-buying.html", "ipo-fundamental-admin.html", "orders-admin.html", "ipo-upload.html"}
+          POST_SKIP_NAMES = MENU_SKIP_NAMES | {"ipo-fundamental.html", "index.html", "orders.html", "results.html", "tools.html", "about.html", "contact.html", "privacy.html", "disclaimer.html"}
           SKIP_DIRS = {".git", ".github", "node_modules", "data", "images", "thumbs", "assets"}
           IST_TZ = timezone(timedelta(hours=5, minutes=30))
 
@@ -107,26 +107,27 @@ jobs:
               )
 
 
-          def inject_menu_link(html_txt: str) -> tuple[str, bool]:
+          def _inject_single_nav_item(html_txt: str, target_path: str, target_label: str) -> tuple[str, bool]:
+              esc_path = re.escape(target_path)
               menu_check = re.search(
-                  r'<(?:header|nav|aside)[^>]*>.*?href=["\'](?:https?://marketmunafa\.com)?/ipo-fundamental(?:\.html)?["\'].*?</(?:header|nav|aside)>',
+                  rf'<(?:header|nav|aside)[^>]*>.*?href=["\'](?:https?://marketmunafa\.com)?{esc_path}(?:\.html)?["\'].*?</(?:header|nav|aside)>',
                   html_txt,
                   flags=re.I | re.S,
               )
               if menu_check:
                   return html_txt, False
 
-              def _clone_anchor_for_ipo(anchor_html: str) -> str:
+              def _clone_anchor(anchor_html: str) -> str:
                   out = re.sub(r'\bactive\b', '', anchor_html, flags=re.I)
                   out = re.sub(
-                      r'href=(["\'])(?:https?://marketmunafa\.com)?/(?:orders|results|tools)(?:\.html)?\1',
-                      r'href=\1/ipo-fundamental\1',
+                      r'href=(["\'])(?:https?://marketmunafa\.com)?/(?:orders|results|tools|ipo-fundamental)(?:\.html)?\1',
+                      rf'href=\1{target_path}\1',
                       out,
                       count=1,
                       flags=re.I,
                   )
                   out = re.sub(r'\bid=(["\'])[^"\']*\1', '', out, flags=re.I)
-                  out = re.sub(r'(>)([^<]*)(</a>)', r'\1IPO Fundamental\3', out, count=1, flags=re.I | re.S)
+                  out = re.sub(r'(>)([^<]*)(</a>)', rf'\1{target_label}\3', out, count=1, flags=re.I | re.S)
                   return out
 
               changed = False
@@ -134,17 +135,17 @@ jobs:
               def _patch_region(m_reg):
                   nonlocal changed
                   region = m_reg.group(0)
-                  if re.search(r'/ipo-fundamental', region, flags=re.I):
+                  if re.search(esc_path, region, flags=re.I):
                       return region
                   li_pat = re.compile(
-                      r'(<li\b[^>]*>\s*<a\b[^>]*href=(["\'])(?:https?://marketmunafa\.com)?/(?:orders|results)(?:\.html)?\2[^>]*>.*?</a>\s*</li>)',
+                      r'(<li\b[^>]*>\s*<a\b[^>]*href=(["\'])(?:https?://marketmunafa\.com)?/(?:orders|results|ipo-fundamental)(?:\.html)?\2[^>]*>.*?</a>\s*</li>)',
                       flags=re.I | re.S,
                   )
                   if li_pat.search(region):
                       def _rep_li(m):
                           nonlocal changed
                           orig = m.group(1)
-                          cloned = _clone_anchor_for_ipo(orig)
+                          cloned = _clone_anchor(orig)
                           if cloned != orig:
                               changed = True
                               return orig + "\n" + cloned
@@ -152,14 +153,14 @@ jobs:
                       return li_pat.sub(_rep_li, region, count=1)
 
                   a_pat = re.compile(
-                      r'(<a\b[^>]*href=(["\'])(?:https?://marketmunafa\.com)?/(?:orders|results)(?:\.html)?\2[^>]*>.*?</a>)',
+                      r'(<a\b[^>]*href=(["\'])(?:https?://marketmunafa\.com)?/(?:orders|results|ipo-fundamental)(?:\.html)?\2[^>]*>.*?</a>)',
                       flags=re.I | re.S,
                   )
                   if a_pat.search(region):
                       def _rep_a(m):
                           nonlocal changed
                           orig = m.group(1)
-                          cloned = _clone_anchor_for_ipo(orig)
+                          cloned = _clone_anchor(orig)
                           if cloned != orig:
                               changed = True
                               return orig + "\n" + cloned
@@ -169,6 +170,12 @@ jobs:
 
               new_html = re.sub(r'<(header|nav|aside)\b[^>]*>.*?</\1>', _patch_region, html_txt, flags=re.I | re.S)
               return new_html, changed
+
+
+          def inject_menu_link(html_txt: str) -> tuple[str, bool]:
+              cur, chg1 = _inject_single_nav_item(html_txt, "/ipo-fundamental", "IPO Fundamental")
+              cur, chg2 = _inject_single_nav_item(cur, "/live-buying", "Live Buying")
+              return cur, (chg1 or chg2)
 
 
           def inject_ipo_post_banner(html_txt: str, rel_path: str) -> tuple[str, bool]:
