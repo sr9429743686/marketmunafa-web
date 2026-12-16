@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T23:30:25+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T23:30:46+05:30</news:publication_date>
       <news:title>Atlanta Electricals Bags ₹305 Crore GETCO Order for 66 kV Transformers</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T23:30:25+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T23:30:46+05:30</news:publication_date>
       <news:title>Atlanta Electricals ને GETCO તરફથી મળ્યો ₹305 કરોડનો પાવર ટ્રાન્સફોર્મર ઓર્ડર</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T23:30:25+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T23:30:46+05:30</news:publication_date>
       <news:title>Atlanta Electricals को GETCO से मिला ₹305.08 करोड़ का ट्रांसफार्मर ऑर्डर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/atlanta-electricals-new-order</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:30:46+05:30</news:publication_date>
+      <news:title>Atlanta Electricals: GETCO-விடம் இருந்து ₹305 கோடி பவர் டிரான்ஸ்பார்மர் ஆர்டர்</news:title>
     </news:news>
   </url>
   <url>
