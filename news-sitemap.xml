@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T23:27:20+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T23:27:45+05:30</news:publication_date>
       <news:title>SK Minerals Bags Rs 41.13 Cr Order From Government Enterprise</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/sk-minerals-new-order</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T23:27:45+05:30</news:publication_date>
+      <news:title>SK Minerals ને મળ્યો ₹41.13 કરોડનો સરકારી ઓર્ડર</news:title>
     </news:news>
   </url>
   <url>
