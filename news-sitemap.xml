@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T18:19:06+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T18:19:24+05:30</news:publication_date>
       <news:title>Sadhana Nitrochem Wins ₹56 Crore US Export Order for Chemical Supply</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T18:19:06+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T18:19:24+05:30</news:publication_date>
       <news:title>Sadhana Nitrochemને મળ્યો ₹56 કરોડનો અમેરિકન એક્સપોર્ટ ઓર્ડર, સ્પેશિયાલિટી કેમિકલની થશે નિકાસ</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T18:19:06+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T18:19:24+05:30</news:publication_date>
       <news:title>Sadhana Nitrochem को मिला ₹56 करोड़ का अमेरिकी एक्सपोर्ट ऑर्डर, स्पेशलिटी केमिकल की होगी सप्लाई</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T18:19:06+05:30</news:publication_date>
+      <news:publication_date>2026-12-16T18:19:24+05:30</news:publication_date>
       <news:title>Sadhana Nitrochem: அமெரிக்க நிறுவனத்திடம் இருந்து ₹56 கோடிக்கு ஏற்றுமதி ஆர்டர்</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/sadhana-nitrochem-new-order</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:19:24+05:30</news:publication_date>
+      <news:title>సాధన నైట్రోకెమ్: అమెరికా క్లయింట్ నుంచి ₹56 కోట్ల భారీ ఎగుమతి ఆర్డర్</news:title>
     </news:news>
   </url>
   <url>
