@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:40:47+05:30",
+  "updated_at": "2026-12-16T18:43:53+05:30",
   "total": 13,
   "hidden_slugs": [],
   "items": [
@@ -18,7 +18,7 @@
       "revenue": "₹879.58 Cr",
       "pat": "₹88.69 Cr",
       "net_worth": "₹332.46 Cr",
-      "borrowings": "₹188.33 Cr",
+      "borrowings": "₹188.32 Cr",
       "scorecard": {
         "score": 54,
         "max_score": 65,
@@ -56,7 +56,7 @@
         ],
         "pre_ipo_margin_jump_alert": null,
         "listed_peers": [],
-        "document_source_label": "Audited Annual Report (FY23-24)",
+        "document_source_label": "Audited Annual Report (FY24)",
         "rows": [
           {
             "key": "valuation",
@@ -106,16 +106,18 @@
         "en": "https://marketmunafa.com/posts/2026/12/sillverton-industries-ipo-ipo-review",
         "gu": "https://marketmunafa.com/gu/posts/2026/12/sillverton-industries-ipo-ipo-review",
         "hi": "https://marketmunafa.com/hi/posts/2026/12/sillverton-industries-ipo-ipo-review",
-        "ta": "https://marketmunafa.com/ta/posts/2026/12/sillverton-industries-ipo-ipo-review"
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/sillverton-industries-ipo-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/sillverton-industries-ipo-ipo-review"
       },
       "titles": {
-        "en": "Sillverton Industries IPO Review: FY24 Revenue ₹879 Cr, PAT ₹88.69 Cr & Debt Analysis",
-        "gu": "સિલ્વરટન ઇન્ડસ્ટ્રીઝ IPO રિવ્યૂ: ધંધો, ₹890 Cr આવક અને ફંડામેન્ટલ્સ",
-        "hi": "सिलवर्टन इंडस्ट्रीज आईपीओ रिव्यू: बिजनेस, 3 साल के वित्तीय नतीजे और जरूरी बातें",
-        "ta": "சில்வெர்டன் இண்டஸ்ட்ரீஸ் ஐபிஓ விமர்சனம்: வணிகம், நிதி நிலை மற்றும் முழுமையான விபரங்கள்"
+        "en": "Sillverton Industries IPO Review 2026: FY24 Revenue ₹879 Cr, PAT ₹88 Cr & Debt Analysis",
+        "gu": "સિલ્વરટન ઇન્ડસ્ટ્રીઝ IPO રિવ્યૂ: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ",
+        "hi": "सिल्वरटन इंडस्ट्रीज आईपीओ रिव्यू: बिजनेस, वित्तीय नतीजे और जोखिम",
+        "ta": "சில்வெர்ட்டர் இண்டஸ்ட்ரீஸ் ஐபிஓ விமர்சனம்: வருவாய், லாபம் மற்றும் நிதி விவரங்கள்",
+        "te": "సిల్వర్‌టన్ ఇండస్ట్రీస్ ఐపిఓ రివ్యూ: ఆర్థిక ఫలితాలు, బలాలు మరియు రిస్కులు"
       },
       "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/sillverton-industries-ipo-ipo-review.jpg",
-      "updated_at": "2026-12-16T18:40:46+05:30"
+      "updated_at": "2026-12-16T18:43:53+05:30"
     },
     {
       "slug": "carlsberg-ipo-review",
