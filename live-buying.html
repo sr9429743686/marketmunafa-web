@@ -276,11 +276,14 @@
     }
     .sum-sub {
       margin-top: 5px;
-      font-size: 11.2px;
+      font-size: 11px;
       color: #cbd5e1;
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
+      gap: 2px 6px;
     }
+    .sum-sub span { white-space: nowrap; }
 
     /* Controls Bar */
     .controls {
@@ -843,12 +846,39 @@
       document.getElementById("countdownTxt").textContent = mm + ":" + ss;
     }
 
+    let lastMarketOpenState = null;
+
+    function syncTimerVisibility() {
+      const openNow = isMarketOpenNowIST();
+      const disp = openNow ? "" : "none";
+      const lbl = document.getElementById("lblNextRefresh");
+      const cnt = document.getElementById("countdownTxt");
+      const btnP = document.getElementById("btnPause");
+      if (lbl) lbl.style.display = disp;
+      if (cnt) cnt.style.display = disp;
+      if (btnP) btnP.style.display = disp;
+      return openNow;
+    }
+
     function startTicker() {
       if (timerId) clearInterval(timerId);
       countdown = REFRESH_SECONDS;
+      lastMarketOpenState = syncTimerVisibility();
       updateCountdownUi();
       timerId = setInterval(() => {
-        if (autoPaused) return;
+        const openNow = isMarketOpenNowIST();
+        if (openNow !== lastMarketOpenState) {
+          lastMarketOpenState = openNow;
+          syncTimerVisibility();
+          if (openNow) {
+            countdown = REFRESH_SECONDS;
+            updateCountdownUi();
+            loadData();
+          } else if (payloadData) {
+            renderSummary();
+          }
+        }
+        if (!openNow || autoPaused) return;
         countdown -= 1;
         if (countdown <= 0) {
           countdown = REFRESH_SECONDS;
@@ -859,8 +889,10 @@
     }
 
     function manualRefresh() {
-      countdown = REFRESH_SECONDS;
-      updateCountdownUi();
+      if (isMarketOpenNowIST()) {
+        countdown = REFRESH_SECONDS;
+        updateCountdownUi();
+      }
       loadData(true);
     }
 
@@ -883,7 +915,8 @@
     function renderSummary() {
       const t = I18N[currentLang];
       const badge = document.getElementById("marketBadge");
-      const isLive = Boolean(payloadData && payloadData.market_open);
+      const isLive = isMarketOpenNowIST() && Boolean(payloadData && payloadData.market_open);
+      syncTimerVisibility();
       badge.classList.toggle("closed", !isLive);
       document.getElementById("marketBadgeTxt").textContent = isLive ? t.liveBadge : t.closedBadge;
 
