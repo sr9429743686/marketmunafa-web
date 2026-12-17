@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_6ac223353a",
+    "company_name": "Krystal Integrated Services Limited",
+    "order_value_cr": 34.19,
+    "order_value_display": "₹34.19 Cr",
+    "client_name": "East Central Railway, Danapur Division",
+    "execution_timeline": "2 Years",
+    "order_nature": "Domestic",
+    "scope_summary": "Krystal Integrated Services has bagged a ₹34.19 crore domestic contract from East Central Railway for onboard housekeeping and linen distribution.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 824.0,
+    "cmp": 590.0,
+    "debt_to_equity": 0.29,
+    "is_debt_free": false,
+    "date": "17 Dec 2026",
+    "iso_date": "2026-12-17T14:39:25+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/krystal-integrated-services-order",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_22605_WebXMLFile_20261217_142124207.xml",
+    "verified": true
+  },
+  {
     "id": "ord_647c4e747c",
     "company_name": "Welspun Corp Limited",
     "order_value_cr": 2200.0,
