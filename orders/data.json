@@ -1,5 +1,28 @@
 [
   {
+    "id": "ord_a30aa3d260",
+    "company_name": "TMC Transformers (India) Limited",
+    "short_company_name": "TMC Transformers",
+    "order_value_cr": 106.15,
+    "order_value_display": "₹106.15 Cr",
+    "client_name": "Gujarat Energy Transmission Corporation Limited (GETCO)",
+    "execution_timeline": "Commencement of 3 months for 15MVA and 6 months for 20MVA with phased deliveries",
+    "order_nature": "Domestic",
+    "scope_summary": "TMC Transformers (India) Limited has received a Letter of Intent (LOI) from Gujarat Energy Transmission Corporation Limited (GETCO) for the supply of 44 numbers of 66 kV class power transformers (15 MVA and 20 MVA, aggregating to 740 MVA) along with associated accessories, valued at INR 106.15 crore.",
+    "cap_category": "Mid Cap",
+    "market_cap_cr": 6245.0,
+    "cmp": 786.0,
+    "debt_to_equity": null,
+    "is_debt_free": false,
+    "ratio_pct": 1.7,
+    "source": "BSE Announcement",
+    "date": "17 Dec 2026",
+    "iso_date": "2026-12-17T18:19:53+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-17-dec-2026#ord_a30aa3d260",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f37edcb5-f272-4591-9f14-3a7536d52c5c.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_936dd87b9a",
     "company_name": "Om Power Transmission Limited",
     "order_value_cr": 229.74,
