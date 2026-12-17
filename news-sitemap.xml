@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T08:59:02+05:30</news:publication_date>
+      <news:publication_date>2026-12-17T08:59:22+05:30</news:publication_date>
       <news:title>Welspun Corp Bags ₹2,200 Crore US Line Pipe Order to Lift Backlog</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/welspun-corp-order</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:59:22+05:30</news:publication_date>
+      <news:title>Welspun Corp ને મળ્યો ₹2,200 કરોડનો US ઓર્ડર, વૈશ્વિક ઓર્ડર બુક USD 5.4 બિલિયન પર</news:title>
     </news:news>
   </url>
   <url>
