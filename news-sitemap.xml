@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T14:41:53+05:30</news:publication_date>
+      <news:publication_date>2026-12-17T14:42:10+05:30</news:publication_date>
       <news:title>Anondita Medicare Wins NACO Tender for 9.24 Crore Condoms</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T14:41:53+05:30</news:publication_date>
+      <news:publication_date>2026-12-17T14:42:10+05:30</news:publication_date>
       <news:title>Anondita Medicare ને NACO પ્રોગ્રામ માટે 9.24 કરોડ કોન્ડોમનો ઓર્ડર મળ્યો</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T14:41:53+05:30</news:publication_date>
+      <news:publication_date>2026-12-17T14:42:10+05:30</news:publication_date>
       <news:title>Anondita Medicare को NACO प्रोग्राम के तहत 9.24 करोड़ कंडोम सप्लाई का ऑर्डर मिला</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/anondita-medicare-order-book</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:42:10+05:30</news:publication_date>
+      <news:title>Anondita Medicare: NACO திட்டத்துக்காக 9.24 கோடி காண்டம் விநியோக டெண்டரில் L1 ஏலதாரராகத் தேர்வு!</news:title>
     </news:news>
   </url>
   <url>
