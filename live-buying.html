@@ -1116,44 +1116,19 @@
         ? (isManual ? `${workerUrl}${sepW}force=1&_t=${Date.now()}` : `${workerUrl}${sepW}_t=${Date.now()}`)
         : "";
 
-      const mktOpen = isMarketOpenNowIST();
       let jsonData = null;
 
-      // 1. HYBRID PRIORITY #1: Dynamic 300-Stock NSE JSON (Instant GitHub Raw first -> Local site fallback)
+      // 1. PRIORITY #1 (ALWAYS): Whole-Market 750+ NSE JSON from GitHub Raw -> Local site mirror
+      // Never switch to 42-stock Worker as long as Whole-Market JSON is available!
       for (const jUrl of [`${RAW_GH_JSON_URL}?_t=${Date.now()}`, `${DATA_JSON_URL}?_t=${Date.now()}`]) {
         try {
           const cand = await fetchJsonClean(jUrl);
           if (!jsonData || getDataAgeMinutes(cand) < getDataAgeMinutes(jsonData)) {
             jsonData = cand;
           }
-          if (getDataAgeMinutes(jsonData) <= 10) break;
+          if (getDataAgeMinutes(jsonData) <= 15) break;
         } catch (e) {
           // Try next JSON mirror
-        }
-      }
-
-      if (jsonData) {
-        const ageMins = getDataAgeMinutes(jsonData);
-        // Live market: keep Whole-Market 750+ NSE JSON up to 25 mins (absorbs GitHub cron jitter — never drops to 42 fixed stocks!)
-        // Closed market: always use Whole-Market NSE JSON up to 24 hours
-        const freshThreshold = mktOpen ? 25 : 24 * 60;
-        if (ageMins <= freshThreshold) {
-          payloadData = jsonData;
-          renderSummary();
-          renderList();
-          return;
-        }
-      }
-
-      // 2. HYBRID FALLBACK #2: Cloudflare Worker Live ONLY if whole-market JSON is missing or > 25 mins stale
-      if (wFetchUrl) {
-        try {
-          payloadData = await fetchJsonClean(wFetchUrl);
-          renderSummary();
-          renderList();
-          return;
-        } catch (e) {
-          // Worker unreachable — fallback to jsonData below
         }
       }
 
@@ -1162,6 +1137,18 @@
         renderSummary();
         renderList();
         return;
+      }
+
+      // 2. EMERGENCY FALLBACK ONLY if both JSON endpoints are unreachable (e.g. 404)
+      if (wFetchUrl) {
+        try {
+          payloadData = await fetchJsonClean(wFetchUrl);
+          renderSummary();
+          renderList();
+          return;
+        } catch (e) {
+          // Ignore and show error below
+        }
       }
 
       document.getElementById("tableBody").innerHTML = `<tr><td colspan="7" style="text-align:center;padding:28px;color:#b91c1c;font-weight:700;">${esc(t.errLoad)}</td></tr>`;
