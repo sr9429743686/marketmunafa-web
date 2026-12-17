@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T09:00:05+05:30</news:publication_date>
+      <news:publication_date>2026-12-17T09:00:24+05:30</news:publication_date>
       <news:title>Welspun Corp Bags ₹2,200 Crore US Line Pipe Order to Lift Backlog</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T09:00:05+05:30</news:publication_date>
+      <news:publication_date>2026-12-17T09:00:24+05:30</news:publication_date>
       <news:title>Welspun Corp ને મળ્યો ₹2,200 કરોડનો US ઓર્ડર, વૈશ્વિક ઓર્ડર બુક USD 5.4 બિલિયન પર</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T09:00:05+05:30</news:publication_date>
+      <news:publication_date>2026-12-17T09:00:24+05:30</news:publication_date>
       <news:title>Welspun Corp को US से मिला ₹2,200 करोड़ का बड़ा लाइन पाइप ऑर्डर</news:title>
     </news:news>
   </url>
@@ -41,8 +41,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>ta</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T09:00:05+05:30</news:publication_date>
+      <news:publication_date>2026-12-17T09:00:24+05:30</news:publication_date>
       <news:title>Welspun Corp: அமெரிக்காவில் ₹2,200 கோடிக்கு லைன் பைப் ஆர்டர் பெற்ற வெல்ஸ்பன்</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/welspun-corp-order</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T09:00:24+05:30</news:publication_date>
+      <news:title>Welspun Corp: అమెరికాలో రూ.2,200 కోట్ల పైప్‌లైన్ ఆర్డర్ దక్కించుకున్న వెస్పన్ కార్ప్</news:title>
     </news:news>
   </url>
   <url>
