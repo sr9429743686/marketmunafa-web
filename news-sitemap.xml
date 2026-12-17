@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/intraday-stocks-for-today-2026-12-17</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T09:13:15+05:30</news:publication_date>
+      <news:title>Nifty 50 at 25,596 and Bank Nifty at 63,194: Intraday Pivot and Order Watch</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/welspun-corp-order</loc>
     <news:news>
       <news:publication>
@@ -1528,61 +1539,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T11:10:57+05:30</news:publication_date>
       <news:title>మార్కెట్ మునాఫా: ఆర్బీఐ తాజా ఆదేశాలు, బ్యాంక్ వడ్డీ రేట్లు మరియు ఆర్థిక ముఖచిత్రం</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/kpil-bags-2-534-crore-new-orders-in-t-d-and-building-sectors-325581</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T09:10:40+05:30</news:publication_date>
-      <news:title>KPIL Bags ₹2,534 Crore New Orders in T&amp;D and Building Sectors</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/kpil-bags-2-534-crore-new-orders-in-t-d-and-building-sectors-325581</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T09:10:40+05:30</news:publication_date>
-      <news:title>KPIL ને પાવર અને બિલ્ડિંગ સેક્ટરમાં મળ્યા ₹2,534 કરોડના નવા ઓર્ડર</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/kpil-bags-2-534-crore-new-orders-in-t-d-and-building-sectors-325581</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T09:10:40+05:30</news:publication_date>
-      <news:title>Kalpataru Projects को मिले ₹2,534 करोड़ के नए ऑर्डर, जानिए पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/kpil-bags-2-534-crore-new-orders-in-t-d-and-building-sectors-325581</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T09:10:40+05:30</news:publication_date>
-      <news:title>KPIL நிறுவனத்திற்கு ரூ.2,534 கோடி புதிய ஆர்டர்கள் குவிந்தன!</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/kpil-bags-2-534-crore-new-orders-in-t-d-and-building-sectors-325581</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T09:10:40+05:30</news:publication_date>
-      <news:title>KPIL కొత్త ఆర్డర్లు: రూ.2,534 కోట్ల భారీ కాంట్రాక్టులు దక్కించుకున్న Kalpataru</news:title>
     </news:news>
   </url>
 </urlset>
