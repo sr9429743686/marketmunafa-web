@@ -1,8 +1,129 @@
 {
-  "updated_at": "2026-12-16T19:43:50+05:30",
-  "total": 15,
+  "updated_at": "2026-12-17T20:18:20+05:30",
+  "total": 16,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "apar-advertisers-ipo-review",
+      "company": "Apar Advertisers",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "₹71 - ₹75",
+      "issue_size": "18 Equity Shares (₹0.00 – ₹0.00 Cr)",
+      "lot_size": 1600,
+      "open_date": "18 Dec 2026",
+      "close_date": "22 Dec 2026",
+      "registrar": "Check Official RHP",
+      "latest_period": "FY27",
+      "revenue": "-",
+      "pat": "-",
+      "net_worth": "₹1,868.75",
+      "borrowings": "-",
+      "scorecard": {
+        "score": 41,
+        "max_score": 45,
+        "score_display": "41 / 45",
+        "normalized_pct": 91,
+        "verdict_code": "strong",
+        "valuation_code": "reasonable_standalone",
+        "ipo_pe": 7.46,
+        "post_ipo_eps": 10.05,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": null,
+        "pat_margin_pct": null,
+        "rev_growth_yoy_pct": null,
+        "pat_growth_yoy_pct": null,
+        "debt_to_equity": null,
+        "fresh_issue_pct": 100.0,
+        "ofs_pct": 0.0,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "positive",
+        "cfo_summary": "Positive Operating Cash Flow across all 3 reported period(s) (Latest: ₹3.62 Cr).",
+        "cfo_rows": [
+          {
+            "period": "FY26",
+            "cfo_str": "₹3.62 Cr",
+            "cfo_cr": 3.62
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "₹1.80 Cr",
+            "cfo_cr": 1.8
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "₹4.56 Cr",
+            "cfo_cr": 4.56
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "RHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "P/E 7.46x (Upper Band ₹75, EPS ₹10.05)",
+            "reading": "Standalone P/E (Listed peers not disclosed in PDF)",
+            "score": 21,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "TBA",
+            "reading": "Requires at least 2 full fiscal years of Revenue/PAT data",
+            "score": null,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "TBA",
+            "reading": "Net Profit & Net Worth awaited from audited P&L / RHP",
+            "score": null,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "TBA",
+            "reading": "Borrowings & Operating Cash Flow awaited from Balance Sheet / RHP",
+            "score": null,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 100% | OFS 0%",
+            "reading": "Majority funds go into company growth/debt reduction",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "2/2 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 10,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/apar-advertisers-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/apar-advertisers-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/apar-advertisers-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/apar-advertisers-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/apar-advertisers-ipo-review"
+      },
+      "titles": {
+        "en": "Apar Advertisers IPO Review: P/E 7.46x, ₹61.25 Cr Revenue & FY26 Results",
+        "gu": "અપર એડવર્ટાઇઝર્સ IPO રિવ્યૂ: ધંધો, કમાણી અને ફંડામેન્ટલ",
+        "hi": "अपर एडवरटाइजर्स आईपीओ रिव्यू: बिजनेस, वित्तीय नतीजे और पूरी जानकारी",
+        "ta": "அபார் அட்வெர்டைசர்ஸ் ஐபிஓ விமர்சனம்: வருவாய், லாபம் மற்றும் முக்கிய விவரங்கள்",
+        "te": "అపార్ అడ్వర్టైజర్స్ IPO రివ్యూ: P/E 7.46x, ₹61.25 కోట్ల రెవెన్యూ మరియు FY26 ఫలితాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/apar-advertisers-ipo-review.jpg",
+      "updated_at": "2026-12-17T20:18:20+05:30"
+    },
     {
       "slug": "ndr-invit-trust-invit-ipo-review",
       "company": "NDR InvIT Trust InvIT",
