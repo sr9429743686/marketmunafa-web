@@ -1,5 +1,25 @@
 [
   {
+    "id": "ord_936dd87b9a",
+    "company_name": "Om Power Transmission Limited",
+    "order_value_cr": 229.74,
+    "order_value_display": "₹229.74 Cr",
+    "client_name": "Gujarat Energy Transmission Corporation Limited",
+    "execution_timeline": "12 Months",
+    "order_nature": "Domestic",
+    "scope_summary": "Om Power has secured a domestic EPC contract worth ₹229.74 crore from Gujarat Energy Transmission Corporation Limited for 66kV cable laying works in the Rajkot Zone.",
+    "cap_category": "Listed",
+    "market_cap_cr": 490.0,
+    "cmp": 143.0,
+    "debt_to_equity": 0.1,
+    "is_debt_free": true,
+    "date": "17 Dec 2026",
+    "iso_date": "2026-12-17T16:44:40+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/om-power-order-book",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/OMPOWER_17122026113553_V0_Intimation_receipt_of_order.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_56387b6128",
     "company_name": "Anondita Medicare Limited",
     "order_value_cr": 0.0,
