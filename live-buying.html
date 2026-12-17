@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Live Top Buying Stocks — Large, Mid &amp; Small Cap (100% Buy/Sell Meter) | Market Munafa</title>
-  <meta name="description" content="Every 5 minutes live NSE Large Cap, Mid Cap &amp; Small Cap Top Buying Stocks with 100% Buy vs Sell Pressure Meter, Volume, Value and Price Change on Market Munafa." />
+  <title>Live Market Screener — Strong Buy, Top Gainers &amp; High Volume (NSE India) | Market Munafa</title>
+  <meta name="description" content="Live NSE India Stock Screener on Market Munafa: track Strong Buy technical signals, Top Gainers, High Volume stocks and live market overview." />
   <link rel="canonical" href="https://marketmunafa.com/live-buying" />
-  <meta property="og:title" content="Live Top Buying Stocks — Large, Mid &amp; Small Cap | Market Munafa" />
-  <meta property="og:description" content="Auto-refreshes every 5 minutes: NSE Large Cap, Mid Cap &amp; Small Cap top buying shares with 100% Buy vs Sell numbers." />
+  <meta property="og:title" content="Live Market Screener — Strong Buy &amp; High Volume (NSE) | Market Munafa" />
+  <meta property="og:description" content="Track live NSE India Strong Buy technical ratings, Top Gainers and High Volume stocks on Market Munafa." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://marketmunafa.com/live-buying" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -22,16 +22,7 @@
       --soft: #64748b;
       --border: #e2e8f0;
       --brand: #b91c1c;
-      --brand-dark: #991b1b;
       --buy: #059669;
-      --buy-dark: #047857;
-      --buy-bg: #ecfdf5;
-      --sell: #dc2626;
-      --sell-bg: #fef2f2;
-      --blue: #1d4ed8;
-      --blue-bg: #eff6ff;
-      --amber: #b45309;
-      --amber-bg: #fffbeb;
     }
     * { box-sizing: border-box; }
     body {
@@ -54,7 +45,7 @@
       box-shadow: 0 4px 16px rgba(15, 23, 42, 0.14);
     }
     .topbar-inner {
-      max-width: 1180px;
+      max-width: 1220px;
       margin: 0 auto;
       padding: 11px 16px;
       display: flex;
@@ -115,12 +106,12 @@
     .lang-btn.active { background: #fff; color: #0f172a; border-color: #fff; }
 
     .container {
-      max-width: 1180px;
+      max-width: 1220px;
       margin: 0 auto;
       padding: 18px 14px 48px;
     }
 
-    /* Hero + Live Status Bar */
+    /* Hero Banner */
     .hero {
       background: linear-gradient(135deg, #0f172a 0%, #1e293b 62%, #065f46 100%);
       color: #fff;
@@ -128,13 +119,6 @@
       padding: 20px 22px;
       margin-bottom: 16px;
       box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
-    }
-    .hero-top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 12px;
     }
     .live-badge {
       display: inline-flex;
@@ -169,7 +153,7 @@
       100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); }
     }
     .hero h1 {
-      margin: 0 0 5px;
+      margin: 0 0 6px;
       font-size: 22px;
       font-weight: 900;
       line-height: 1.25;
@@ -178,119 +162,15 @@
       margin: 0;
       font-size: 13.5px;
       color: #cbd5e1;
-      max-width: 720px;
-    }
-    .refresh-box {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-radius: 10px;
-      padding: 8px 12px;
-      font-size: 12.5px;
-    }
-    .timer-pill {
-      font-weight: 800;
-      color: #6ee7b7;
-      font-variant-numeric: tabular-nums;
-    }
-    .btn-refresh {
-      background: #ffffff;
-      color: #0f172a;
-      border: none;
-      border-radius: 7px;
-      padding: 6px 11px;
-      font-size: 12px;
-      font-weight: 800;
-      cursor: pointer;
-      font-family: inherit;
-    }
-    .btn-refresh:hover { background: #e2e8f0; }
-    .btn-pause {
-      background: rgba(255,255,255,0.14);
-      color: #fff;
-      border: 1px solid rgba(255,255,255,0.24);
-      border-radius: 7px;
-      padding: 6px 10px;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-      font-family: inherit;
+      max-width: 780px;
     }
 
-    /* 4-Card 100% Buy/Sell Summary Strip (Clean 4-in-a-row on desktop, 2x2 on tablet/mobile) */
-    .summary-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 10px;
-      margin-top: 16px;
-    }
-    @media (max-width: 860px) {
-      .summary-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-    .sum-card {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 12px;
-      padding: 12px 14px;
-    }
-    .sum-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 12px;
-      font-weight: 800;
-      color: #e2e8f0;
-      margin-bottom: 6px;
-    }
-    .sum-pcts {
-      display: flex;
-      justify-content: space-between;
-      font-size: 14px;
-      font-weight: 900;
-      margin-bottom: 6px;
-    }
-    .sum-buy-txt { color: #6ee7b7; }
-    .sum-sell-txt { color: #fca5a5; }
-    .meter-track {
-      width: 100%;
-      height: 10px;
-      background: #ef4444;
-      border-radius: 999px;
-      overflow: hidden;
-      display: flex;
-    }
-    .meter-buy {
-      background: linear-gradient(90deg, #10b981, #059669);
-      height: 100%;
-      transition: width 0.4s ease;
-    }
-    .meter-sell {
-      background: linear-gradient(90deg, #ef4444, #dc2626);
-      height: 100%;
-      flex: 1;
-    }
-    .sum-sub {
-      margin-top: 5px;
-      font-size: 11px;
-      color: #cbd5e1;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 2px 6px;
-    }
-    .sum-sub span { white-space: nowrap; }
-
-    /* Controls Bar */
-    .controls {
+    /* Quick Screen Switcher Tabs */
+    .screen-bar {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 13px 14px;
+      padding: 12px 14px;
       margin-bottom: 14px;
       display: flex;
       flex-wrap: wrap;
@@ -299,170 +179,51 @@
       gap: 10px;
       box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
     }
-    .cap-tabs {
+    .screen-tabs {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
+      gap: 7px;
     }
-    .cap-tab {
+    .screen-tab {
       border: 1.5px solid var(--border);
       background: #f8fafc;
       color: #334155;
       font-size: 13px;
       font-weight: 800;
-      padding: 7px 14px;
+      padding: 8px 14px;
       border-radius: 999px;
       cursor: pointer;
       font-family: inherit;
       transition: all 0.15s;
     }
-    .cap-tab.active {
+    .screen-tab:hover { border-color: #94a3b8; }
+    .screen-tab.active {
       background: #0f172a;
       color: #fff;
       border-color: #0f172a;
     }
-    .cap-tab .cnt {
-      display: inline-block;
-      margin-left: 5px;
-      font-size: 11px;
-      opacity: 0.8;
-    }
-    .filters-right {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-      flex: 1;
-      justify-content: flex-end;
-      min-width: 240px;
-    }
-    .search-inp, .sort-sel {
-      padding: 8px 11px;
-      border: 1.5px solid var(--border);
-      border-radius: 8px;
-      font-size: 13px;
-      font-family: inherit;
-      color: var(--ink);
-      background: #fff;
-    }
-    .search-inp { min-width: 170px; flex: 1; max-width: 240px; }
-
-    .meta-strip {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      font-size: 12.2px;
-      color: var(--soft);
-      margin-bottom: 10px;
-      padding: 0 2px;
-    }
-/* Desktop Table + Mobile Cards */
-    .table-wrap {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 13px;
-      overflow-x: auto;
-      box-shadow: 0 3px 12px rgba(15, 23, 42, 0.05);
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 780px;
-    }
-    thead th {
-      text-align: left;
-      font-size: 11.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-      color: #475569;
-      background: #f1f5f9;
-      padding: 11px 12px;
-      border-bottom: 1px solid var(--border);
-      white-space: nowrap;
-    }
-    tbody td {
-      padding: 11px 12px;
-      border-bottom: 1px solid #f1f5f9;
-      font-size: 13.5px;
-      vertical-align: middle;
-    }
-    tbody tr:hover { background: #f8fafc; }
-    .sym-name { font-weight: 900; color: #0f172a; font-size: 14px; }
-    .comp-sub { font-size: 11.8px; color: #64748b; max-width: 200px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .cap-badge {
-      display: inline-block;
-      font-size: 10.5px;
-      font-weight: 800;
-      padding: 2px 7px;
-      border-radius: 999px;
-      text-transform: uppercase;
-      margin-top: 3px;
-    }
-    .cap-large { background: #dbeafe; color: #1e40af; }
-    .cap-mid { background: #fef3c7; color: #92400e; }
-    .cap-small { background: #ede9fe; color: #5b21b6; }
-
-    .price-cell { font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; }
-    .chg-up { color: var(--buy-dark); font-weight: 800; background: var(--buy-bg); padding: 3px 8px; border-radius: 6px; display: inline-block; font-size: 12.5px; }
-    .chg-dn { color: var(--sell); font-weight: 800; background: var(--sell-bg); padding: 3px 8px; border-radius: 6px; display: inline-block; font-size: 12.5px; }
-
-    .bs-wrap { min-width: 195px; }
-    .bs-nums {
-      display: flex;
-      justify-content: space-between;
+    .tip-note {
       font-size: 12px;
-      font-weight: 800;
-      margin-bottom: 4px;
+      color: var(--soft);
+      font-weight: 600;
     }
-    .bs-nums .b { color: var(--buy-dark); }
-    .bs-nums .s { color: var(--sell); }
-    .bs-bar {
-      width: 100%;
-      height: 9px;
-      border-radius: 999px;
-      overflow: hidden;
-      display: flex;
-      background: #fee2e2;
-    }
-    .bs-bar .b-fill { background: var(--buy); height: 100%; }
-    .bs-bar .s-fill { background: var(--sell); height: 100%; flex: 1; }
-    .bs-qty {
-      display: flex;
-      justify-content: space-between;
-      font-size: 10.8px;
-      color: #64748b;
-      margin-top: 3px;
-    }
-    .range-sub { font-size: 11.5px; color: #64748b; white-space: nowrap; }
 
-    /* Mobile Cards View (auto-shown on small phones) */
-    .cards-view { display: none; gap: 10px; flex-direction: column; }
-    .stock-card {
+    /* TradingView Widget Card */
+    .tv-card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 13px;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 3px 14px rgba(15, 23, 42, 0.05);
+      min-height: 680px;
     }
-    .sc-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 9px; }
-    .sc-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 9px 0; }
-    .sc-m { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 7px; padding: 6px 8px; }
-    .sc-ml { font-size: 10px; font-weight: 700; color: #64748b; text-transform: uppercase; }
-    .sc-mv { font-size: 12.5px; font-weight: 800; color: #0f172a; margin-top: 1px; }
+    .tv-mount {
+      width: 100%;
+      height: 680px;
+    }
 
-    .empty-box {
-      text-align: center;
-      padding: 34px 16px;
-      color: var(--muted);
-      font-size: 14px;
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-    }
     .disclaimer {
-      margin-top: 22px;
+      margin-top: 20px;
       padding: 13px 16px;
       border-radius: 10px;
       background: #f1f5f9;
@@ -474,10 +235,8 @@
 
     @media (max-width: 760px) {
       .hero h1 { font-size: 19px; }
-      .table-wrap { display: none; }
-      .cards-view { display: flex; }
-      .filters-right { justify-content: stretch; }
-      .search-inp, .sort-sel { flex: 1; max-width: none; }
+      .tv-card { min-height: 620px; }
+      .tv-mount { height: 620px; }
     }
   </style>
 </head>
@@ -508,282 +267,106 @@
 
   <main class="container">
     <section class="hero">
-      <div class="hero-top">
-        <div>
-          <div class="live-badge" id="marketBadge">
-            <span class="pulse-dot"></span>
-            <span id="marketBadgeTxt">લાઈવ NSE ડેટા • દર 5 મિનિટે ઓટો-રિફ્રેશ</span>
-          </div>
-          <h1 id="heroTitle">લાઈવ ટોપ બાઈંગ શેર્સ — Large, Mid અને Small Cap</h1>
-          <p id="heroSub">દર 5 મિનિટે Large Cap (Nifty 100), Mid Cap (Nifty Midcap 100) અને Small Cap (Nifty Smallcap 100) માં સૌથી વધુ ખરીદી ધરાવતા શેર્સ અને 100% માં Buy vs Sell દબાણ લાઈવ જુઓ.</p>
-        </div>
-        <div class="refresh-box">
-          <span id="lblNextRefresh">આગળનું રિફ્રેશ:</span>
-          <span class="timer-pill" id="countdownTxt">05:00</span>
-          <button type="button" class="btn-refresh" id="btnRefreshNow" onclick="manualRefresh()">🔄 અત્યારે રિફ્રેશ</button>
-          <button type="button" class="btn-pause" id="btnPause" onclick="toggleAutoRefresh()">⏸ Pause</button>
-        </div>
+      <div class="live-badge" id="marketBadge">
+        <span class="pulse-dot"></span>
+        <span id="marketBadgeTxt">લાઈવ ભારતીય શેરબજાર સ્ક્રીનર • ઓટો-અપડેટ</span>
       </div>
-
-      <div class="summary-grid" id="summaryGrid">
-        <!-- Populated dynamically with Overall, Large Cap, Mid Cap & Small Cap 100% Buy/Sell meters -->
-      </div>
+      <h1 id="heroTitle">લાઈવ માર્કેટ સ્ક્રીનર — Strong Buy, Top Gainers અને High Volume</h1>
+      <p id="heroSub">આખા ભારતીય શેરબજાર (NSE/BSE) ના Strong Buy ટેકનિકલ રેટિંગ, સૌથી વધુ વધતા શેર્સ (Top Gainers) અને હાઈ વોલ્યુમ શેર્સ એક જ જગ્યાએ લાઈવ ફિલ્ટર કરો.</p>
     </section>
 
-    <section class="controls">
-      <div class="cap-tabs" role="tablist">
-        <button type="button" class="cap-tab active" data-cap="all" onclick="setCap('all')" id="tabAll">બધા (All)</button>
-        <button type="button" class="cap-tab" data-cap="large" onclick="setCap('large')" id="tabLarge">Large Cap</button>
-        <button type="button" class="cap-tab" data-cap="mid" onclick="setCap('mid')" id="tabMid">Mid Cap</button>
-        <button type="button" class="cap-tab" data-cap="small" onclick="setCap('small')" id="tabSmall">Small Cap</button>
+    <section class="screen-bar">
+      <div class="screen-tabs" role="tablist">
+        <button type="button" class="screen-tab active" data-screen="top_gainers" onclick="setScreen('top_gainers')" id="tabGainers">🚀 Top Gainers</button>
+        <button type="button" class="screen-tab" data-screen="most_active" onclick="setScreen('most_active')" id="tabVolume">🔥 High Volume</button>
+        <button type="button" class="screen-tab" data-screen="outperforming_SMA50" onclick="setScreen('outperforming_SMA50')" id="tabBuy">📈 Strong Trend (Above 50 SMA)</button>
+        <button type="button" class="screen-tab" data-screen="most_capitalized" onclick="setScreen('most_capitalized')" id="tabLarge">🏛️ Top Market Cap</button>
       </div>
-      <div class="filters-right">
-        <input type="search" id="searchInp" class="search-inp" placeholder="શેરનું નામ શોધો (દા.ત. BEL, HAL)..." oninput="renderList()" />
-        <select id="buyFilter" class="sort-sel" onchange="renderList()">
-          <option value="all" id="optFiltAll">બધા ટોપ બાઈંગ</option>
-          <option value="strong" id="optFiltStrong">Strong Buy (≥ 65%)</option>
-          <option value="gt50" id="optFiltGt50">Buy &gt; 50%</option>
-        </select>
-        <select id="sortSel" class="sort-sel" onchange="renderList()">
-          <option value="buy_pct" id="optSortBuy">સૌથી વધુ Buy %</option>
-          <option value="pchange" id="optSortChg">સૌથી વધુ % વધારો</option>
-          <option value="value_cr" id="optSortVal">સૌથી વધુ ટર્નઓવર (₹ Cr)</option>
-          <option value="volume" id="optSortVol">સૌથી વધુ વોલ્યુમ</option>
-        </select>
-      </div>
+      <div class="tip-note" id="tipNote">ટેબલમાં કોઈપણ કોલમ પર ક્લિક કરીને Strong Buy / Volume મુજબ સોર્ટ કરી શકો છો.</div>
     </section>
 
-    <div class="meta-strip">
-      <div id="lastUpdatedTxt">છેલ્લું અપડેટ: લોડ થઈ રહ્યું છે...</div>
-    </div>
-
-    <div class="table-wrap" id="tableWrap">
-      <table>
-        <thead>
-          <tr>
-            <th>#</th>
-            <th id="thStock">શેર / સેગમેન્ટ</th>
-            <th id="thPrice">ભાવ (LTP)</th>
-            <th id="thChg">ફેરફાર %</th>
-            <th id="thMeter">100% Buy vs Sell આંકડા</th>
-            <th id="thRange">Day High / Low</th>
-            <th id="thVol">વોલ્યુમ / મૂલ્ય</th>
-          </tr>
-        </thead>
-        <tbody id="tableBody">
-          <tr><td colspan="7" style="text-align:center;padding:28px;color:#64748b;">ડેટા લોડ થઈ રહ્યો છે...</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="cards-view" id="cardsView"></div>
+    <section class="tv-card">
+      <div class="tv-mount" id="tvScreenerMount"></div>
+    </section>
 
     <footer class="disclaimer" id="disclaimerBox">
-      <strong>ડિસ્ક્લેમર:</strong> આ પેજ પરના તમામ ભાવ, વોલ્યુમ અને 100% Buy vs Sell આંકડા સત્તાવાર NSE ડેટા પરથી દર 5 મિનિટે માત્ર માહિતી અને શૈક્ષણિક હેતુ માટે અપડેટ કરવામાં આવે છે. આ કોઈ SEBI-રજિસ્ટર્ડ રોકાણ કે ટ્રેડિંગ સલાહ નથી.
+      <strong>ડિસ્ક્લેમર:</strong> આ પેજ પરનો લાઈવ માર્કેટ સ્ક્રીનર અને ટેકનિકલ રેટિંગ ડેટા TradingView ના સત્તાવાર વિજેટ દ્વારા માત્ર માહિતી અને શૈક્ષણિક હેતુ માટે દર્શાવવામાં આવે છે. આ કોઈ SEBI-રજિસ્ટર્ડ રોકાણ કે ટ્રેડિંગ સલાહ નથી.
     </footer>
   </main>
 
   <script>
-    // Optional: If you ever deploy a Cloudflare Worker proxy for zero-delay live NSE polling, paste its URL below.
-    // Leave empty ("") to use the automatic GitHub Actions `/data/live-buying.json` updated every 5 minutes!
-    const LIVE_WORKER_API_URL = "https://mm-live-buying.sr9429743686.workers.dev";
-    const RAW_GH_JSON_URL = "https://raw.githubusercontent.com/sr9429743686/marketmunafa-web/main/data/live-buying.json";
-    const DATA_JSON_URL = "/data/live-buying.json";
-    const REFRESH_SECONDS = 300; // Exact 5 minutes (300 seconds)
-
     const I18N = {
       gu: {
-        title: "લાઈવ ટોપ બાઈંગ શેર્સ — Large, Mid અને Small Cap",
-        sub: "દર 5 મિનિટે Large Cap (Nifty 100), Mid Cap (Nifty Midcap 100) અને Small Cap (Nifty Smallcap 100) માં સૌથી વધુ ખરીદી ધરાવતા શેર્સ અને 100% માં Buy vs Sell આંકડા જુઓ.",
-        liveBadge: "લાઈવ NSE સેશન • દર 5 મિનિટે ઓટો-રિફ્રેશ",
-        closedBadge: "માર્કેટ બંધ છે • છેલ્લા NSE સેશનનો ડેટા",
-        nextRef: "આગળનું રિફ્રેશ:",
-        refNow: "🔄 અત્યારે રિફ્રેશ",
-        allTab: "બધા (All)",
-        searchPh: "શેરનું નામ શોધો (દા.ત. BEL, HAL)...",
-        filtAll: "બધા ટોપ બાઈંગ",
-        filtStrong: "Strong Buy (≥ 65%)",
-        filtGt50: "Buy > 50%",
-        sortBuy: "સૌથી વધુ Buy %",
-        sortChg: "સૌથી વધુ % વધારો",
-        sortVal: "સૌથી વધુ ટર્નઓવર (₹ Cr)",
-        sortVol: "સૌથી વધુ વોલ્યુમ",
-        thStock: "શેર / સેગમેન્ટ",
-        thPrice: "ભાવ (LTP)",
-        thChg: "ફેરફાર %",
-        thMeter: "100% Buy vs Sell આંકડા",
-        thRange: "Day High / Low",
-        thVol: "વોલ્યુમ / મૂલ્ય",
-        overallLbl: "કુલ માર્કેટ (100%)",
-        largeLbl: "Large Cap (100%)",
-        midLbl: "Mid Cap (100%)",
-        smallLbl: "Small Cap (100%)",
-        buyLbl: "Buy",
-        sellLbl: "Sell",
-        advDec: (a, d) => `વધેલા: ${a} | ઘટેલા: ${d}`,
-        updatedLbl: "છેલ્લું NSE અપડેટ:",
-        noData: "આ ફિલ્ટર મુજબ હાલ કોઈ શેર મળ્યો નથી.",
-        errLoad: "હાલ લાઈવ ડેટા લોડ થઈ શક્યો નથી. કૃપા કરીને થોડીવારમાં ફરી રિફ્રેશ કરો.",
-        disc: "<strong>ડિસ્ક્લેમર:</strong> આ પેજ પરના તમામ ભાવ, વોલ્યુમ અને 100% Buy vs Sell આંકડા સત્તાવાર NSE ડેટા પરથી દર 5 મિનિટે માત્ર માહિતી અને શૈક્ષણિક હેતુ માટે અપડેટ કરવામાં આવે છે. આ કોઈ SEBI-રજિસ્ટર્ડ રોકાણ કે ટ્રેડિંગ સલાહ નથી."
+        liveBadge: "લાઈવ NSE/BSE સેશન • ઓફિશિયલ TradingView સ્ક્રીનર",
+        closedBadge: "માર્કેટ બંધ છે • છેલ્લા સેશનનો TradingView ડેટા",
+        title: "લાઈવ માર્કેટ સ્ક્રીનર — Strong Buy, Top Gainers અને High Volume",
+        sub: "આખા ભારતીય શેરબજાર (NSE/BSE) ના Strong Buy ટેકનિકલ રેટિંગ, સૌથી વધુ વધતા શેર્સ (Top Gainers) અને હાઈ વોલ્યુમ શેર્સ એક જ જગ્યાએ લાઈવ ફિલ્ટર કરો.",
+        tabGainers: "🚀 Top Gainers",
+        tabVolume: "🔥 High Volume",
+        tabBuy: "📈 Strong Trend (Above 50 SMA)",
+        tabLarge: "🏛️ Top Market Cap",
+        tip: "ટેબલમાં Technical Rating અથવા Volume કોલમ પર ક્લિક કરીને Strong Buy શેર્સ સોર્ટ કરી શકો છો.",
+        disc: "<strong>ડિસ્ક્લેમર:</strong> આ પેજ પરનો લાઈવ માર્કેટ સ્ક્રીનર અને ટેકનિકલ રેટિંગ ડેટા TradingView ના સત્તાવાર વિજેટ દ્વારા માત્ર માહિતી અને શૈક્ષણિક હેતુ માટે દર્શાવવામાં આવે છે. આ કોઈ SEBI-રજિસ્ટર્ડ રોકાણ કે ટ્રેડિંગ સલાહ નથી."
       },
       en: {
-        title: "Live Top Buying Stocks — Large, Mid & Small Cap",
-        sub: "Auto-refreshes every 5 minutes: track top buying NSE stocks across Large Cap (Nifty 100), Mid Cap (Nifty Midcap 100) and Small Cap (Nifty Smallcap 100) with a 100% Buy vs Sell pressure meter.",
-        liveBadge: "LIVE NSE SESSION • Auto-Refresh Every 5 Mins",
-        closedBadge: "Market Closed • Last NSE Trading Session",
-        nextRef: "Next refresh:",
-        refNow: "🔄 Refresh Now",
-        allTab: "All Caps",
-        searchPh: "Search symbol or company (e.g. BEL, HAL)...",
-        filtAll: "All Top Buying",
-        filtStrong: "Strong Buy (≥ 65%)",
-        filtGt50: "Buy > 50%",
-        sortBuy: "Highest Buy %",
-        sortChg: "Top % Gainer",
-        sortVal: "Highest Value (₹ Cr)",
-        sortVol: "Highest Volume",
-        thStock: "Stock / Cap",
-        thPrice: "Price (LTP)",
-        thChg: "Change %",
-        thMeter: "100% Buy vs Sell Split",
-        thRange: "Day High / Low",
-        thVol: "Volume / Value",
-        overallLbl: "Overall Breadth (100%)",
-        largeLbl: "Large Cap (100%)",
-        midLbl: "Mid Cap (100%)",
-        smallLbl: "Small Cap (100%)",
-        buyLbl: "Buy",
-        sellLbl: "Sell",
-        advDec: (a, d) => `Adv: ${a} | Dec: ${d}`,
-        updatedLbl: "Last NSE Update:",
-        noData: "No stocks match your current filter.",
-        errLoad: "Live data is temporarily unavailable. Please refresh again in a moment.",
-        disc: "<strong>Disclaimer:</strong> All prices, volumes and 100% Buy vs Sell readings are compiled from official NSE market feeds every 5 minutes strictly for educational and informational purposes. This is not SEBI-registered investment advice."
+        liveBadge: "LIVE NSE/BSE SESSION • Official TradingView Screener",
+        closedBadge: "Market Closed • Last Session TradingView Data",
+        title: "Live Market Screener — Strong Buy, Top Gainers & High Volume",
+        sub: "Filter Indian stock market (NSE/BSE) Top Gainers, High Volume movers, and Strong Buy technical trend stocks live in one place.",
+        tabGainers: "🚀 Top Gainers",
+        tabVolume: "🔥 High Volume",
+        tabBuy: "📈 Strong Trend (Above 50 SMA)",
+        tabLarge: "🏛️ Top Market Cap",
+        tip: "Click any column header (Rating, Change %, Volume) inside the screener to sort live.",
+        disc: "<strong>Disclaimer:</strong> Live market screener and technical ratings on this page are embedded via official TradingView widgets strictly for informational and educational purposes. This is not SEBI-registered investment advice."
       },
       hi: {
-        title: "लाइव टॉप बाइंग शेयर्स — Large, Mid और Small Cap",
-        sub: "हर 5 मिनट में Large Cap, Mid Cap और Small Cap के सबसे ज्यादा खरीदारी वाले NSE शेयर और 100% में Buy vs Sell आंकड़े देखें।",
-        liveBadge: "लाइव NSE सेशन • हर 5 मिनट में ऑटो-रिफ्रेश",
-        closedBadge: "बाजार बंद है • पिछले NSE सेशन का डेटा",
-        nextRef: "अगला रिफ्रेश:",
-        refNow: "🔄 अभी रिफ्रेश करें",
-        allTab: "सभी (All)",
-        searchPh: "शेयर खोजें (जैसे BEL, HAL)...",
-        filtAll: "सभी टॉप बाइंग",
-        filtStrong: "Strong Buy (≥ 65%)",
-        filtGt50: "Buy > 50%",
-        sortBuy: "सबसे ज्यादा Buy %",
-        sortChg: "सबसे ज्यादा % तेजी",
-        sortVal: "सबसे ज्यादा टर्नओवर (₹ Cr)",
-        sortVol: "सबसे ज्यादा वॉल्यूम",
-        thStock: "शेयर / कैटेगरी",
-        thPrice: "भाव (LTP)",
-        thChg: "बदलाव %",
-        thMeter: "100% Buy vs Sell आंकड़े",
-        thRange: "Day High / Low",
-        thVol: "वॉल्यूम / वैल्यू",
-        overallLbl: "कुल मार्केट (100%)",
-        largeLbl: "Large Cap (100%)",
-        midLbl: "Mid Cap (100%)",
-        smallLbl: "Small Cap (100%)",
-        buyLbl: "Buy",
-        sellLbl: "Sell",
-        advDec: (a, d) => `बढ़े: ${a} | गिरे: ${d}`,
-        updatedLbl: "आखिरी NSE अपडेट:",
-        noData: "इस फिल्टर में फिलहाल कोई शेयर नहीं है।",
-        errLoad: "लाइव डेटा अभी लोड नहीं हो सका। कृपया थोड़ी देर में फिर से रिफ्रेश करें।",
-        disc: "<strong>डिस्क्लेमर:</strong> इस पेज पर दिखाए गए भाव और 100% Buy vs Sell आंकड़े आधिकारिक NSE डेटा से केवल जानकारी और शैक्षणिक उद्देश्य के लिए हर 5 मिनट में अपडेट होते हैं। यह निवेश सलाह नहीं है।"
+        liveBadge: "लाइव NSE/BSE सेशन • आधिकारिक TradingView स्क्रीनर",
+        closedBadge: "बाजार बंद है • पिछले सेशन का TradingView डेटा",
+        title: "लाइव मार्केट स्क्रीनर — Strong Buy, Top Gainers और High Volume",
+        sub: "पूरे भारतीय शेयर बाजार (NSE/BSE) के Strong Buy टेक्निकल रेटिंग, Top Gainers और हाई वॉल्यूम शेयर एक ही जगह लाइव फिल्टर करें।",
+        tabGainers: "🚀 Top Gainers",
+        tabVolume: "🔥 High Volume",
+        tabBuy: "📈 Strong Trend (Above 50 SMA)",
+        tabLarge: "🏛️ Top Market Cap",
+        tip: "टेबल में Technical Rating या Volume कॉलम पर क्लिक करके Strong Buy शेयर सॉर्ट कर सकते हैं।",
+        disc: "<strong>डिस्क्लेमर:</strong> इस पेज पर दिखाया गया लाइव मार्केट स्क्रीनर और टेक्निकल रेटिंग डेटा आधिकारिक TradingView विजेट के माध्यम से केवल जानकारी और शैक्षणिक उद्देश्य के लिए है। यह निवेश सलाह नहीं है।"
       },
       ta: {
-        title: "நேரலை அதிக வாங்குதல் பங்குகள் — Large, Mid & Small Cap",
-        sub: "ஒவ்வொரு 5 நிமிடமும் NSE Large, Mid மற்றும் Small Cap அதிக வாங்குதல் பங்குகள் மற்றும் 100% Buy vs Sell நிலவரம்.",
-        liveBadge: "நேரலை NSE சந்தை • 5 நிமிடத்திற்கு ஒருமுறை புதுப்பிப்பு",
-        closedBadge: "சந்தை மூடப்பட்டுள்ளது • கடைசி NSE தரவு",
-        nextRef: "அடுத்த புதுப்பிப்பு:",
-        refNow: "🔄 இப்போதே புதுப்பி",
-        allTab: "அனைத்தும்",
-        searchPh: "பங்கு தேடுக (எ.கா. BEL, HAL)...",
-        filtAll: "அனைத்து பங்குகளும்",
-        filtStrong: "Strong Buy (≥ 65%)",
-        filtGt50: "Buy > 50%",
-        sortBuy: "அதிக Buy %",
-        sortChg: "அதிக % உயர்வு",
-        sortVal: "அதிக மதிப்பு (₹ Cr)",
-        sortVol: "அதிக வால்யூம்",
-        thStock: "பங்கு / பிரிவு",
-        thPrice: "விலை (LTP)",
-        thChg: "மாற்றம் %",
-        thMeter: "100% Buy vs Sell",
-        thRange: "Day High / Low",
-        thVol: "வால்யூம் / மதிப்பு",
-        overallLbl: "மொத்த சந்தை (100%)",
-        largeLbl: "Large Cap (100%)",
-        midLbl: "Mid Cap (100%)",
-        smallLbl: "Small Cap (100%)",
-        buyLbl: "Buy",
-        sellLbl: "Sell",
-        advDec: (a, d) => `உயர்வு: ${a} | வீழ்ச்சி: ${d}`,
-        updatedLbl: "கடைசி NSE புதுப்பிப்பு:",
-        noData: "தற்போதைய வடிகட்டியில் பங்குகள் இல்லை.",
-        errLoad: "நேரலை தரவு தற்போது கிடைக்கவில்லை. சிறிது நேரம் கழித்து மீண்டும் புதுப்பிக்கவும்.",
-        disc: "<strong>பொறுப்புத் துறப்பு:</strong> இந்த தரவுகள் அதிகாரப்பூர்வ NSE தகவல்களின் அடிப்படையில் கல்வி நோக்கத்திற்காக மட்டுமே. இது முதலீட்டு ஆலோசனை அல்ல."
+        liveBadge: "நேரலை NSE/BSE சந்தை • அதிகாரப்பூர்வ TradingView ஸ்கிரீனர்",
+        closedBadge: "சந்தை மூடப்பட்டுள்ளது • கடைசி TradingView தரவு",
+        title: "நேரலை சந்தை ஸ்கிரீனர் — Strong Buy, Top Gainers & High Volume",
+        sub: "இந்திய பங்குச்சந்தையின் (NSE/BSE) Top Gainers, அதிக வால்யூம் மற்றும் Strong Buy பங்குகளை நேரலையில் பார்க்கவும்.",
+        tabGainers: "🚀 Top Gainers",
+        tabVolume: "🔥 High Volume",
+        tabBuy: "📈 Strong Trend (Above 50 SMA)",
+        tabLarge: "🏛️ Top Market Cap",
+        tip: "Strong Buy அல்லது Volume அடிப்படையில் வரிசைப்படுத்த அட்டவணை தலைப்பை கிளிக் செய்யவும்.",
+        disc: "<strong>பொறுப்புத் துறப்பு:</strong> இந்த நேரலை ஸ்கிரீனர் TradingView அதிகாரப்பூர்வ விட்ஜெட் மூலம் கல்வி மற்றும் தகவல் நோக்கத்திற்காக மட்டுமே வழங்கப்படுகிறது. இது முதலீட்டு ஆலோசனை அல்ல."
       },
       te: {
-        title: "లైవ్ టాప్ బయింగ్ స్టాక్స్ — Large, Mid & Small Cap",
-        sub: "ప్రతి 5 నిమిషాలకు NSE Large, Mid మరియు Small Cap టాప్ బయింగ్ షేర్లు మరియు 100% Buy vs Sell గణాంకాలు.",
-        liveBadge: "లైవ్ NSE మార్కెట్ • ప్రతి 5 నిమిషాలకు రిఫ్రెష్",
-        closedBadge: "మార్కెట్ మూసి ఉంది • చివరి NSE డేటా",
-        nextRef: "తదుపరి రిఫ్రెష్:",
-        refNow: "🔄 ఇప్పుడే రిఫ్రెష్",
-        allTab: "అన్నీ (All)",
-        searchPh: "షేర్ పేరు వెతకండి (ఉదా. BEL, HAL)...",
-        filtAll: "అన్ని టాప్ బయింగ్",
-        filtStrong: "Strong Buy (≥ 65%)",
-        filtGt50: "Buy > 50%",
-        sortBuy: "అత్యధిక Buy %",
-        sortChg: "అత్యధిక % లాభం",
-        sortVal: "అత్యధిక విలువ (₹ Cr)",
-        sortVol: "అత్యధిక వాల్యూమ్",
-        thStock: "స్టాక్ / విభాగం",
-        thPrice: "ధర (LTP)",
-        thChg: "మార్పు %",
-        thMeter: "100% Buy vs Sell",
-        thRange: "Day High / Low",
-        thVol: "వాల్యూమ్ / విలువ",
-        overallLbl: "మొత్తం మార్కెట్ (100%)",
-        largeLbl: "Large Cap (100%)",
-        midLbl: "Mid Cap (100%)",
-        smallLbl: "Small Cap (100%)",
-        buyLbl: "Buy",
-        sellLbl: "Sell",
-        advDec: (a, d) => `లాభాలు: ${a} | నష్టాలు: ${d}`,
-        updatedLbl: "చివరి NSE అప్‌డేట్:",
-        noData: "ఈ ఫిల్టర్‌లో ప్రస్తుతం షేర్లు లేవు.",
-        errLoad: "లైవ్ డేటా ప్రస్తుతం అందుబాటులో లేదు. దయచేసి కాసేపటి తర్వాత మళ్ళీ రిఫ్రెష్ చేయండి.",
-        disc: "<strong>గమనిక:</strong> ఈ డేటా అధికారిక NSE మార్కెట్ ఫీడ్స్ ఆధారంగా కేవలం సమాచారం కోసం మాత్రమే. ఇది పెట్టుబడి సలహా కాదు."
+        liveBadge: "లైవ్ NSE/BSE మార్కెట్ • అధికారిక TradingView స్క్రీనర్",
+        closedBadge: "మార్కెట్ మూసి ఉంది • చివరి సెషన్ TradingView డేటా",
+        title: "లైవ్ మార్కెట్ స్క్రీనర్ — Strong Buy, Top Gainers & High Volume",
+        sub: "భారతీయ స్టాక్ మార్కెట్ (NSE/BSE) లోని Top Gainers, హై వాల్యూమ్ మరియు Strong Buy ట్రెండ్ షేర్లను లైవ్‌లో చూడండి.",
+        tabGainers: "🚀 Top Gainers",
+        tabVolume: "🔥 High Volume",
+        tabBuy: "📈 Strong Trend (Above 50 SMA)",
+        tabLarge: "🏛️ Top Market Cap",
+        tip: "Strong Buy లేదా Volume ప్రకారం సార్ట్ చేయడానికి టేబుల్ కాలమ్‌పై క్లిక్ చేయండి.",
+        disc: "<strong>గమనిక:</strong> ఈ పేజీలోని లైవ్ మార్కెట్ స్క్రీనర్ అధికారిక TradingView విడ్జెట్ ద్వారా కేవలం సమాచారం మరియు అవగాహన కోసం మాత్రమే అందించబడుతోంది. ఇది పెట్టుబడి సలహా కాదు."
       }
     };
 
     let currentLang = "gu";
-    let currentCap = "all";
-    let payloadData = null;
-    let countdown = REFRESH_SECONDS;
-    let autoPaused = false;
-    let timerId = null;
+    let currentScreen = "top_gainers";
 
-    function esc(s) {
-      return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
-    }
-    function fmtInr(v) {
-      const n = Number(v || 0);
-      return "₹" + n.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-    }
-    function fmtQty(v) {
-      const n = Number(v || 0);
-      if (n >= 1e7) return (n / 1e7).toFixed(2) + " Cr";
-      if (n >= 1e5) return (n / 1e5).toFixed(2) + " L";
-      if (n >= 1e3) return (n / 1e3).toFixed(1) + "K";
-      return String(Math.round(n));
+    function isMarketOpenNowIST() {
+      const istMs = Date.now() + 5.5 * 60 * 60 * 1000;
+      const d = new Date(istMs);
+      const day = d.getUTCDay();
+      const mins = d.getUTCHours() * 60 + d.getUTCMinutes();
+      return day >= 1 && day <= 5 && mins >= 9 * 60 + 15 && mins <= 15 * 60 + 35;
     }
 
     function detectInitLang() {
@@ -792,6 +375,56 @@
       const saved = localStorage.getItem("mm_live_buying_lang");
       if (saved && I18N[saved]) return saved;
       return "gu";
+    }
+
+    function updateBadge() {
+      const t = I18N[currentLang];
+      const openNow = isMarketOpenNowIST();
+      const badge = document.getElementById("marketBadge");
+      badge.classList.toggle("closed", !openNow);
+      document.getElementById("marketBadgeTxt").textContent = openNow ? t.liveBadge : t.closedBadge;
+    }
+
+    function mountTradingViewScreener(screenKey) {
+      const mount = document.getElementById("tvScreenerMount");
+      mount.innerHTML = "";
+
+      const container = document.createElement("div");
+      container.className = "tradingview-widget-container";
+      container.style.width = "100%";
+      container.style.height = "100%";
+
+      const inner = document.createElement("div");
+      inner.className = "tradingview-widget-container__widget";
+      inner.style.width = "100%";
+      inner.style.height = "100%";
+      container.appendChild(inner);
+
+      const script = document.createElement("script");
+      script.type = "text/javascript";
+      script.async = true;
+      script.src = "https://s3.tradingview.com/external-embedding/embed-widget-screener.js";
+
+      const defaultCol = screenKey === "outperforming_SMA50" ? "oscillators" : "overview";
+      script.text = JSON.stringify({
+        width: "100%",
+        height: "100%",
+        defaultColumn: defaultCol,
+        defaultScreen: screenKey,
+        market: "india",
+        showToolbar: true,
+        colorTheme: "light",
+        locale: "en"
+      });
+
+      container.appendChild(script);
+      mount.appendChild(container);
+    }
+
+    function setScreen(screenKey) {
+      currentScreen = screenKey;
+      document.querySelectorAll(".screen-tab").forEach(b => b.classList.toggle("active", b.dataset.screen === screenKey));
+      mountTradingViewScreener(screenKey);
     }
 
     function setLang(lc) {
@@ -804,360 +437,18 @@
       const t = I18N[lc];
       document.getElementById("heroTitle").textContent = t.title;
       document.getElementById("heroSub").textContent = t.sub;
-      document.getElementById("lblNextRefresh").textContent = t.nextRef;
-      document.getElementById("btnRefreshNow").textContent = t.refNow;
-      document.getElementById("tabAll").firstChild.textContent = t.allTab + " ";
-      document.getElementById("searchInp").placeholder = t.searchPh;
-      document.getElementById("optFiltAll").textContent = t.filtAll;
-      document.getElementById("optFiltStrong").textContent = t.filtStrong;
-      document.getElementById("optFiltGt50").textContent = t.filtGt50;
-      document.getElementById("optSortBuy").textContent = t.sortBuy;
-      document.getElementById("optSortChg").textContent = t.sortChg;
-      document.getElementById("optSortVal").textContent = t.sortVal;
-      document.getElementById("optSortVol").textContent = t.sortVol;
-      document.getElementById("thStock").textContent = t.thStock;
-      document.getElementById("thPrice").textContent = t.thPrice;
-      document.getElementById("thChg").textContent = t.thChg;
-      document.getElementById("thMeter").textContent = t.thMeter;
-      document.getElementById("thRange").textContent = t.thRange;
-      document.getElementById("thVol").textContent = t.thVol;
+      document.getElementById("tabGainers").textContent = t.tabGainers;
+      document.getElementById("tabVolume").textContent = t.tabVolume;
+      document.getElementById("tabBuy").textContent = t.tabBuy;
+      document.getElementById("tabLarge").textContent = t.tabLarge;
+      document.getElementById("tipNote").textContent = t.tip;
       document.getElementById("disclaimerBox").innerHTML = t.disc;
-
-      if (payloadData) {
-        renderSummary();
-        renderList();
-      }
-    }
-
-    function setCap(cap) {
-      currentCap = cap;
-      document.querySelectorAll(".cap-tab").forEach(b => b.classList.toggle("active", b.dataset.cap === cap));
-      renderList();
-    }
-
-    function toggleAutoRefresh() {
-      autoPaused = !autoPaused;
-      document.getElementById("btnPause").textContent = autoPaused ? "▶ Resume" : "⏸ Pause";
-    }
-
-    function updateCountdownUi() {
-      const mm = String(Math.floor(countdown / 60)).padStart(2, "0");
-      const ss = String(countdown % 60).padStart(2, "0");
-      document.getElementById("countdownTxt").textContent = mm + ":" + ss;
-    }
-
-    let lastMarketOpenState = null;
-
-    function syncTimerVisibility() {
-      const openNow = isMarketOpenNowIST();
-      const disp = openNow ? "" : "none";
-      const lbl = document.getElementById("lblNextRefresh");
-      const cnt = document.getElementById("countdownTxt");
-      const btnP = document.getElementById("btnPause");
-      if (lbl) lbl.style.display = disp;
-      if (cnt) cnt.style.display = disp;
-      if (btnP) btnP.style.display = disp;
-      return openNow;
-    }
-
-    function startTicker() {
-      if (timerId) clearInterval(timerId);
-      countdown = REFRESH_SECONDS;
-      lastMarketOpenState = syncTimerVisibility();
-      updateCountdownUi();
-      timerId = setInterval(() => {
-        const openNow = isMarketOpenNowIST();
-        if (openNow !== lastMarketOpenState) {
-          lastMarketOpenState = openNow;
-          syncTimerVisibility();
-          if (openNow) {
-            countdown = REFRESH_SECONDS;
-            updateCountdownUi();
-            loadData();
-          } else if (payloadData) {
-            renderSummary();
-          }
-        }
-        if (!openNow || autoPaused) return;
-        countdown -= 1;
-        if (countdown <= 0) {
-          countdown = REFRESH_SECONDS;
-          loadData();
-        }
-        updateCountdownUi();
-      }, 1000);
-    }
-
-    function manualRefresh() {
-      if (isMarketOpenNowIST()) {
-        countdown = REFRESH_SECONDS;
-        updateCountdownUi();
-      }
-      loadData(true);
-    }
-
-    function getAllStocksFlat() {
-      if (!payloadData) return [];
-      const caps = [
-        ["large", payloadData.large_cap || []],
-        ["mid", payloadData.mid_cap || []],
-        ["small", payloadData.small_cap || []]
-      ];
-      const out = [];
-      for (const [capKey, list] of caps) {
-        for (const item of list) {
-          out.push({ ...item, _cap: capKey });
-        }
-      }
-      return out;
-    }
-
-    function renderSummary() {
-      const t = I18N[currentLang];
-      const badge = document.getElementById("marketBadge");
-      const isLive = isMarketOpenNowIST() && Boolean(payloadData && payloadData.market_open);
-      syncTimerVisibility();
-      badge.classList.toggle("closed", !isLive);
-      document.getElementById("marketBadgeTxt").textContent = isLive ? t.liveBadge : t.closedBadge;
-
-      const s = (payloadData && payloadData.summary) || {};
-      const cards = [
-        { key: "overall", lbl: t.overallLbl, obj: s.overall || { buy_pct: 50, sell_pct: 50, advances: 0, declines: 0 } },
-        { key: "large", lbl: t.largeLbl, obj: s.large_cap || { buy_pct: 50, sell_pct: 50, advances: 0, declines: 0 } },
-        { key: "mid", lbl: t.midLbl, obj: s.mid_cap || { buy_pct: 50, sell_pct: 50, advances: 0, declines: 0 } },
-        { key: "small", lbl: t.smallLbl, obj: s.small_cap || { buy_pct: 50, sell_pct: 50, advances: 0, declines: 0 } }
-      ];
-
-      document.getElementById("summaryGrid").innerHTML = cards.map(c => {
-        const bp = Number(c.obj.buy_pct != null ? c.obj.buy_pct : 50);
-        const sp = Number(c.obj.sell_pct != null ? c.obj.sell_pct : (100 - bp)).toFixed(1);
-        const bpStr = bp.toFixed(1);
-        return `
-          <div class="sum-card">
-            <div class="sum-top"><span>${esc(c.lbl)}</span><span>100%</span></div>
-            <div class="sum-pcts">
-              <span class="sum-buy-txt">${esc(t.buyLbl)} ${bpStr}%</span>
-              <span class="sum-sell-txt">${esc(t.sellLbl)} ${sp}%</span>
-            </div>
-            <div class="meter-track">
-              <div class="meter-buy" style="width:${Math.max(2, Math.min(98, bp))}%"></div>
-              <div class="meter-sell"></div>
-            </div>
-            <div class="sum-sub">
-              <span>${esc(t.advDec(c.obj.advances || 0, c.obj.declines || 0))}</span>
-              <span>${c.obj.index_pct != null ? (Number(c.obj.index_pct) >= 0 ? "+" : "") + Number(c.obj.index_pct).toFixed(2) + "%" : ""}</span>
-            </div>
-          </div>
-        `;
-      }).join("");
-
-      // Update counts on Cap tabs
-      const lCnt = (payloadData.large_cap || []).length;
-      const mCnt = (payloadData.mid_cap || []).length;
-      const sCnt = (payloadData.small_cap || []).length;
-      document.getElementById("tabAll").innerHTML = `${esc(t.allTab)} <span class="cnt">(${lCnt + mCnt + sCnt})</span>`;
-      document.getElementById("tabLarge").innerHTML = `Large Cap <span class="cnt">(${lCnt})</span>`;
-      document.getElementById("tabMid").innerHTML = `Mid Cap <span class="cnt">(${mCnt})</span>`;
-      document.getElementById("tabSmall").innerHTML = `Small Cap <span class="cnt">(${sCnt})</span>`;
-
-      document.getElementById("lastUpdatedTxt").textContent = `${t.updatedLbl} ${payloadData.updated_ist || payloadData.updated_at || "-"}`;
-    }
-
-    function renderList() {
-      const t = I18N[currentLang];
-      const tbody = document.getElementById("tableBody");
-      const cardsEl = document.getElementById("cardsView");
-      if (!payloadData) return;
-
-      const q = (document.getElementById("searchInp").value || "").trim().toLowerCase();
-      const bf = document.getElementById("buyFilter").value;
-      const sortBy = document.getElementById("sortSel").value;
-
-      let list = getAllStocksFlat().filter(st => {
-        if (currentCap !== "all" && st._cap !== currentCap) return false;
-        if (q && !(String(st.symbol || "").toLowerCase().includes(q) || String(st.company || "").toLowerCase().includes(q))) return false;
-        const bp = Number(st.buy_pct || 0);
-        if (bf === "strong" && bp < 65) return false;
-        if (bf === "gt50" && bp <= 50) return false;
-        return true;
-      });
-
-      list.sort((a, b) => {
-        if (sortBy === "pchange") return Number(b.pchange || 0) - Number(a.pchange || 0);
-        if (sortBy === "value_cr") return Number(b.value_cr || 0) - Number(a.value_cr || 0);
-        if (sortBy === "volume") return Number(b.volume || 0) - Number(a.volume || 0);
-        const diffBuy = Number(b.buy_pct || 0) - Number(a.buy_pct || 0);
-        return diffBuy !== 0 ? diffBuy : (Number(b.pchange || 0) - Number(a.pchange || 0));
-      });
-
-      if (!list.length) {
-        tbody.innerHTML = `<tr><td colspan="7" style="text-align:center;padding:28px;color:#64748b;">${esc(t.noData)}</td></tr>`;
-        cardsEl.innerHTML = `<div class="empty-box">${esc(t.noData)}</div>`;
-        return;
-      }
-
-      const capMeta = {
-        large: ["Large Cap", "cap-large"],
-        mid: ["Mid Cap", "cap-mid"],
-        small: ["Small Cap", "cap-small"]
-      };
-
-      tbody.innerHTML = list.map((st, idx) => {
-        const bp = Number(st.buy_pct != null ? st.buy_pct : 50);
-        const sp = Number(st.sell_pct != null ? st.sell_pct : (100 - bp));
-        const chg = Number(st.pchange || 0);
-        const chgCls = chg >= 0 ? "chg-up" : "chg-dn";
-        const [cLbl, cCls] = capMeta[st._cap] || ["NSE", "cap-large"];
-        const hasQty = Number(st.buy_qty || 0) + Number(st.sell_qty || 0) > 0;
-        const qtyRow = hasQty
-          ? `<div class="bs-qty"><span>Qty: ${fmtQty(st.buy_qty)}</span><span>Qty: ${fmtQty(st.sell_qty)}</span></div>`
-          : "";
-
-        return `
-          <tr>
-            <td style="font-weight:800;color:#64748b;">${idx + 1}</td>
-            <td>
-              <div class="sym-name">${esc(st.symbol)}</div>
-              <div class="comp-sub" title="${esc(st.company || st.symbol)}">${esc(st.company || st.symbol)}</div>
-              <span class="cap-badge ${cCls}">${cLbl}</span>
-            </td>
-            <td class="price-cell">${fmtInr(st.ltp)}</td>
-            <td><span class="${chgCls}">${chg >= 0 ? "+" : ""}${chg.toFixed(2)}%</span></td>
-            <td>
-              <div class="bs-wrap">
-                <div class="bs-nums">
-                  <span class="b">${esc(t.buyLbl)} ${bp.toFixed(1)}%</span>
-                  <span class="s">${esc(t.sellLbl)} ${sp.toFixed(1)}%</span>
-                </div>
-                <div class="bs-bar">
-                  <div class="b-fill" style="width:${Math.max(2, Math.min(98, bp))}%"></div>
-                  <div class="s-fill"></div>
-                </div>
-                ${qtyRow}
-              </div>
-            </td>
-            <td class="range-sub">H: <strong>${fmtInr(st.day_high)}</strong><br/>L: ${fmtInr(st.day_low)}</td>
-            <td class="range-sub"><strong>${fmtQty(st.volume)}</strong><br/>₹${Number(st.value_cr || 0).toFixed(2)} Cr</td>
-          </tr>
-        `;
-      }).join("");
-
-      cardsEl.innerHTML = list.map((st, idx) => {
-        const bp = Number(st.buy_pct != null ? st.buy_pct : 50);
-        const sp = Number(st.sell_pct != null ? st.sell_pct : (100 - bp));
-        const chg = Number(st.pchange || 0);
-        const chgCls = chg >= 0 ? "chg-up" : "chg-dn";
-        const [cLbl, cCls] = capMeta[st._cap] || ["NSE", "cap-large"];
-        const hasQty = Number(st.buy_qty || 0) + Number(st.sell_qty || 0) > 0;
-        const qtyRow = hasQty
-          ? `<div class="bs-qty"><span>Buy Qty: ${fmtQty(st.buy_qty)}</span><span>Sell Qty: ${fmtQty(st.sell_qty)}</span></div>`
-          : "";
-
-        return `
-          <div class="stock-card">
-            <div class="sc-head">
-              <div>
-                <div class="sym-name">${idx + 1}. ${esc(st.symbol)} <span class="cap-badge ${cCls}" style="margin-left:5px;">${cLbl}</span></div>
-                <div class="comp-sub" style="max-width:220px;">${esc(st.company || st.symbol)}</div>
-              </div>
-              <div style="text-align:right;">
-                <div class="price-cell" style="font-size:15px;">${fmtInr(st.ltp)}</div>
-                <span class="${chgCls}">${chg >= 0 ? "+" : ""}${chg.toFixed(2)}%</span>
-              </div>
-            </div>
-            <div class="bs-wrap" style="min-width:0;">
-              <div class="bs-nums">
-                <span class="b">${esc(t.buyLbl)} ${bp.toFixed(1)}%</span>
-                <span class="s">${esc(t.sellLbl)} ${sp.toFixed(1)}%</span>
-              </div>
-              <div class="bs-bar" style="height:10px;">
-                <div class="b-fill" style="width:${Math.max(2, Math.min(98, bp))}%"></div>
-                <div class="s-fill"></div>
-              </div>
-              ${qtyRow}
-            </div>
-            <div class="sc-metrics">
-              <div class="sc-m"><div class="sc-ml">Day High</div><div class="sc-mv">${fmtInr(st.day_high)}</div></div>
-              <div class="sc-m"><div class="sc-ml">Day Low</div><div class="sc-mv">${fmtInr(st.day_low)}</div></div>
-              <div class="sc-m"><div class="sc-ml">Value / Vol</div><div class="sc-mv">₹${Number(st.value_cr || 0).toFixed(1)} Cr</div></div>
-            </div>
-          </div>
-        `;
-      }).join("");
-    }
-
-    function isMarketOpenNowIST() {
-      const istMs = Date.now() + 5.5 * 60 * 60 * 1000;
-      const d = new Date(istMs);
-      const day = d.getUTCDay(); // 0=Sun, 6=Sat
-      const mins = d.getUTCHours() * 60 + d.getUTCMinutes();
-      return day >= 1 && day <= 5 && mins >= 9 * 60 + 15 && mins <= 15 * 60 + 35;
-    }
-
-    function getDataAgeMinutes(d) {
-      if (!d || !d.updated_at) return 99999;
-      const ts = Date.parse(d.updated_at);
-      return isNaN(ts) ? 99999 : Math.max(0, (Date.now() - ts) / 60000);
-    }
-
-    async function fetchJsonClean(url) {
-      const resp = await fetch(url, { cache: "no-store" });
-      if (!resp.ok) throw new Error("HTTP " + resp.status);
-      const d = await resp.json();
-      if (!d || (!d.large_cap && !d.mid_cap && !d.small_cap)) throw new Error("Invalid payload");
-      return d;
-    }
-
-    async function loadData(isManual = false) {
-      const t = I18N[currentLang];
-      const workerUrl = (LIVE_WORKER_API_URL || "").trim().replace(/\/+$/, "");
-      const sepW = workerUrl.includes("?") ? "&" : "?";
-      const wFetchUrl = workerUrl
-        ? (isManual ? `${workerUrl}${sepW}force=1&_t=${Date.now()}` : `${workerUrl}${sepW}_t=${Date.now()}`)
-        : "";
-
-      let jsonData = null;
-
-      // 1. PRIORITY #1 (ALWAYS): Whole-Market 750+ NSE JSON from GitHub Raw -> Local site mirror
-      // Never switch to 42-stock Worker as long as Whole-Market JSON is available!
-      for (const jUrl of [`${RAW_GH_JSON_URL}?_t=${Date.now()}`, `${DATA_JSON_URL}?_t=${Date.now()}`]) {
-        try {
-          const cand = await fetchJsonClean(jUrl);
-          if (!jsonData || getDataAgeMinutes(cand) < getDataAgeMinutes(jsonData)) {
-            jsonData = cand;
-          }
-          if (getDataAgeMinutes(jsonData) <= 15) break;
-        } catch (e) {
-          // Try next JSON mirror
-        }
-      }
-
-      if (jsonData) {
-        payloadData = jsonData;
-        renderSummary();
-        renderList();
-        return;
-      }
-
-      // 2. EMERGENCY FALLBACK ONLY if both JSON endpoints are unreachable (e.g. 404)
-      if (wFetchUrl) {
-        try {
-          payloadData = await fetchJsonClean(wFetchUrl);
-          renderSummary();
-          renderList();
-          return;
-        } catch (e) {
-          // Ignore and show error below
-        }
-      }
-
-      document.getElementById("tableBody").innerHTML = `<tr><td colspan="7" style="text-align:center;padding:28px;color:#b91c1c;font-weight:700;">${esc(t.errLoad)}</td></tr>`;
-      document.getElementById("cardsView").innerHTML = `<div class="empty-box" style="color:#b91c1c;font-weight:700;">${esc(t.errLoad)}</div>`;
+      updateBadge();
     }
 
     setLang(detectInitLang());
-    loadData();
-    startTicker();
+    setScreen("top_gainers");
+    setInterval(updateBadge, 60000);
   </script>
 </body>
 </html>
