@@ -1134,10 +1134,10 @@
 
       if (jsonData) {
         const ageMins = getDataAgeMinutes(jsonData);
-        // Live market: use Dynamic 300 NSE JSON if updated within 10 mins
-        // Closed market: always use Dynamic 300 NSE JSON if updated within 24 hours (even on manual refresh)
-        const freshThreshold = mktOpen ? 10 : 24 * 60;
-        if (ageMins <= freshThreshold && (!isManual || !mktOpen)) {
+        // Live market: keep Whole-Market 750+ NSE JSON up to 25 mins (absorbs GitHub cron jitter — never drops to 42 fixed stocks!)
+        // Closed market: always use Whole-Market NSE JSON up to 24 hours
+        const freshThreshold = mktOpen ? 25 : 24 * 60;
+        if (ageMins <= freshThreshold) {
           payloadData = jsonData;
           renderSummary();
           renderList();
@@ -1145,15 +1145,10 @@
         }
       }
 
-      // 2. HYBRID FALLBACK #2: Cloudflare Worker Live (when JSON > 10 mins old, missing, or manual refresh)
+      // 2. HYBRID FALLBACK #2: Cloudflare Worker Live ONLY if whole-market JSON is missing or > 25 mins stale
       if (wFetchUrl) {
         try {
-          const workerData = await fetchJsonClean(wFetchUrl);
-          if (jsonData && getDataAgeMinutes(jsonData) <= 10) {
-            payloadData = jsonData;
-          } else {
-            payloadData = workerData;
-          }
+          payloadData = await fetchJsonClean(wFetchUrl);
           renderSummary();
           renderList();
           return;
