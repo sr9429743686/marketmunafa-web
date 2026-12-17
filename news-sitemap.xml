@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T16:44:42+05:30</news:publication_date>
+      <news:publication_date>2026-12-17T16:45:10+05:30</news:publication_date>
       <news:title>Om Power Bags ₹229.74 Cr GETCO Cable Laying Contract in Rajkot</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/om-power-order-book</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:45:10+05:30</news:publication_date>
+      <news:title>Om Power ને GETCO તરફથી રાજકોટમાં ₹229.74 કરોડનો કેબલ ઓર્ડર મળ્યો</news:title>
     </news:news>
   </url>
   <url>
