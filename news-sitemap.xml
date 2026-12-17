@@ -8,7 +8,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T14:40:04+05:30</news:publication_date>
+      <news:publication_date>2026-12-17T14:40:30+05:30</news:publication_date>
       <news:title>Krystal Integrated Bags ₹34.19 Cr East Central Railway Housekeeping Contract</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Market Munafa</news:name>
         <news:language>gu</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T14:40:04+05:30</news:publication_date>
+      <news:publication_date>2026-12-17T14:40:30+05:30</news:publication_date>
       <news:title>Krystal Integrated ને East Central Railway તરફથી ₹34.19 કરોડનો ઓર્ડર મળ્યો</news:title>
     </news:news>
   </url>
@@ -30,8 +30,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T14:40:04+05:30</news:publication_date>
+      <news:publication_date>2026-12-17T14:40:30+05:30</news:publication_date>
       <news:title>Krystal Integrated को East Central Railway से मिला ₹34.19 करोड़ का कॉन्ट्रैक्ट</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/krystal-integrated-services-order</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:40:30+05:30</news:publication_date>
+      <news:title>Krystal Integrated: கிழக்கு மத்திய ரயில்வேயில் ₹34.19 கோடி ஹவுஸ்கீப்பிங் ஆர்டர்</news:title>
     </news:news>
   </url>
   <url>
