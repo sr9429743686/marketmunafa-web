@@ -8,8 +8,19 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T09:13:15+05:30</news:publication_date>
+      <news:publication_date>2026-12-17T09:13:33+05:30</news:publication_date>
       <news:title>Nifty 50 at 25,596 and Bank Nifty at 63,194: Intraday Pivot and Order Watch</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/intraday-stocks-for-today-2026-12-17</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T09:13:33+05:30</news:publication_date>
+      <news:title>શેરબજારમાં આજે Nifty 50 અને Bank Nifty ની સ્થિતિ: 17 Dec 2026 ના પિવટ લેવલ્સ અને પ્રી-ઓપન અપડેટ</news:title>
     </news:news>
   </url>
   <url>
