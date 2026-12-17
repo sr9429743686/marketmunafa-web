@@ -1,5 +1,28 @@
 [
   {
+    "id": "ord_0a13a2a5bd",
+    "company_name": "Voltamp Transformers Limited",
+    "short_company_name": "Voltamp Transformers",
+    "order_value_cr": 341.46,
+    "order_value_display": "₹341.46 Cr",
+    "client_name": "Gujarat Energy Transmission Corporation Limited",
+    "execution_timeline": "16 months",
+    "order_nature": "Domestic",
+    "scope_summary": "Voltamp Transformers has received a Letter of Intent from Gujarat Energy Transmission Corporation Limited for the supply of various ratings of Power Transformers, valued at approximately ₹341.46 crore, to be executed within 16 months.",
+    "cap_category": "Mid Cap",
+    "market_cap_cr": 9579.0,
+    "cmp": 9468.0,
+    "debt_to_equity": null,
+    "is_debt_free": false,
+    "ratio_pct": 3.56,
+    "source": "BSE Announcement",
+    "date": "17 Dec 2026",
+    "iso_date": "2026-12-17T18:19:53+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-17-dec-2026#ord_0a13a2a5bd",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/01fdd345-9cf0-41be-aec1-6a5077a5c9d3.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_a30aa3d260",
     "company_name": "TMC Transformers (India) Limited",
     "short_company_name": "TMC Transformers",
