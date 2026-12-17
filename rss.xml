@@ -5,9 +5,18 @@
     <link>https://marketmunafa.com/</link>
     <description>Indian Stock Market, NSE/BSE Order Wins, Quarterly Results, Intraday Pivots &amp; IPO News</description>
     <language>en-in</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:31:12 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:59:03 +0530</lastBuildDate>
     <atom:link href="https://marketmunafa.com/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Welspun Corp Bags ₹2,200 Crore US Line Pipe Order to Lift Backlog</title>
+      <link>https://marketmunafa.com/posts/2026/12/welspun-corp-order</link>
+      <guid isPermaLink="true">https://marketmunafa.com/posts/2026/12/welspun-corp-order</guid>
+      <pubDate>Thu, 17 Dec 2026 08:59:02 +0530</pubDate>
+      <category>ORDER WINS</category>
+      <description>Welspun Corp secures a ₹2,200 crore order via its US arm to supply line pipes, pushing its global order book to a record USD 5.4 billion.</description>
+      <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/welspun-corp-order.jpg" medium="image" width="1280" height="720" />
+    </item>
     <item>
       <title>Atlanta Electricals Bags ₹305 Crore GETCO Order for 66 kV Transformers</title>
       <link>https://marketmunafa.com/posts/2026/12/atlanta-electricals-new-order</link>
@@ -268,15 +277,6 @@
       <category>INTRADAY</category>
       <description>Track Nifty 50 and Bank Nifty live levels, pivot points, NSE pre-open buying counters, and major corporate order wins for 15 Dec 2026.</description>
       <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-15.jpg" medium="image" width="1280" height="720" />
-    </item>
-    <item>
-      <title>Stock Market Today India: Wall Street Plunges 3.24% As Dow Drops 1,633 Points Ahead Of Opening</title>
-      <link>https://marketmunafa.com/posts/2026/12/gift-nifty-pre-market-outlook-nifty-sensex-cues-2026-12-15</link>
-      <guid isPermaLink="true">https://marketmunafa.com/posts/2026/12/gift-nifty-pre-market-outlook-nifty-sensex-cues-2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 00:29:02 +0530</pubDate>
-      <category>INTRADAY</category>
-      <description>Wall Street tumbled led by Dow Jones falling 3.24% and S&amp;P 500 down 2.53%, while Brent Crude dropped to $85.51 per barrel ahead of Indian market opening.</description>
-      <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/gift-nifty-pre-market-outlook-nifty-sensex-cues-2026-12-15.jpg" medium="image" width="1280" height="720" />
     </item>
   </channel>
 </rss>
