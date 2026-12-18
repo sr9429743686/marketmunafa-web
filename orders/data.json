@@ -1,5 +1,28 @@
 [
   {
+    "id": "ord_17e2b6b0ed",
+    "company_name": "BHARAT ELECTRONICS LIMITED",
+    "short_company_name": "Bharat Electronics",
+    "order_value_cr": 572.0,
+    "order_value_display": "₹572.00 Cr",
+    "client_name": "Domestic Entities",
+    "execution_timeline": "-",
+    "order_nature": "Domestic",
+    "scope_summary": "Bharat Electronics Limited has bagged cumulative domestic orders worth ₹572.00 Cr for communication equipment, avionics, encryptors, tank sub systems, EVM, batteries, components, upgrades, spares, and services.",
+    "cap_category": "Large Cap",
+    "market_cap_cr": 309679.0,
+    "cmp": 424.0,
+    "debt_to_equity": null,
+    "is_debt_free": false,
+    "ratio_pct": 0.18,
+    "source": "NSE Announcement",
+    "date": "18 Dec 2026",
+    "iso_date": "2026-12-18T14:25:16+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026#ord_17e2b6b0ed",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_1254_WebXMLFile_20261218_134215420.xml",
+    "verified": true
+  },
+  {
     "id": "ord_7c886af3de",
     "company_name": "ADANI ENERGY SOLUTIONS LIMITED",
     "short_company_name": "Adani Energy",
