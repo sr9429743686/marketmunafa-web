@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:03:32+05:30</news:publication_date>
+      <news:title>Ujjivan Small Finance, EPL &amp; SEBI Updates: Market News (18 Dec)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:03:32+05:30</news:publication_date>
+      <news:title>Ujjivan SFB, EPL &amp; SEBI Updates: Indian Stock Market News (18 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:03:32+05:30</news:publication_date>
+      <news:title>Ujjivan SFB, Kotak &amp; SEBI Updates: Market News (18 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:03:32+05:30</news:publication_date>
+      <news:title>EPL, Ujjivan &amp; SEBI Market News: 18 Dec 2026 Share Updates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:03:32+05:30</news:publication_date>
+      <news:title>Ujjivan SFB, Kotak &amp; SEBI Updates: Stock Market News (18 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026</loc>
     <news:news>
       <news:publication>
@@ -54,61 +109,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T22:00:10+05:30</news:publication_date>
       <news:title>మార్కెట్ మునాఫా: డిసెంబర్ 18, 2026 కార్పొరేట్ ఆర్డర్ విజయాలు - రూ. 7,443.10 కోట్లు</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:54:13+05:30</news:publication_date>
-      <news:title>NSE, Airfloa Rail &amp; Bosch Stock News: Market Updates (18 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:54:13+05:30</news:publication_date>
-      <news:title>Airfloa Rail, Bosch &amp; NSE Market News: 18 Dec 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:54:13+05:30</news:publication_date>
-      <news:title>Bosch Split, Airfloa Rail Order &amp; NSE Updates: Stock Market News (18 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:54:13+05:30</news:publication_date>
-      <news:title>NSE ASM Rules, Bosch Split &amp; Airfloa Rail Order: Market News (18 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:54:13+05:30</news:publication_date>
-      <news:title>ಬಾಷ್ ಸ್ಪ್ಲಿಟ್, ಏರ್‌ಫ್ಲೋ ರೇಲ್ ಹಾಗೂ ಎನ್‌ಎಸ್‌ಇ ಸುದ್ದಿ: ಸ್ಟಾಕ್ ಮಾರ್ಕೆಟ್ ವರದಿ (ಡಿಸೆಂಬರ್ 18)</news:title>
     </news:news>
   </url>
   <url>
