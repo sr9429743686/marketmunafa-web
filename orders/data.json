@@ -1,5 +1,28 @@
 [
   {
+    "id": "ord_1fa71b2e64",
+    "company_name": "Parin Enterprises Limited",
+    "short_company_name": "Parin Enterprises",
+    "order_value_cr": 1.57,
+    "order_value_display": "₹1.57 Cr",
+    "client_name": "Airport Authority of India, Ministry of Civil Aviation",
+    "execution_timeline": "-",
+    "order_nature": "Domestic",
+    "scope_summary": "Parin Enterprises has received a contract worth Rs. 156.72 Lakhs from the Airport Authority of India for the supply of airport furniture to various airports across Jammu & Kashmir, Uttar Pradesh, Himachal Pradesh, Uttarakhand, Haryana, and Punjab.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 716.0,
+    "cmp": 644.0,
+    "debt_to_equity": null,
+    "is_debt_free": false,
+    "ratio_pct": 0.22,
+    "source": "NSE Announcement",
+    "date": "18 Dec 2026",
+    "iso_date": "2026-12-18T14:25:16+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026#ord_1fa71b2e64",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/PARIN_18122026131125_Intimation_for_Tender_award.pdf",
+    "verified": false
+  },
+  {
     "id": "ord_17e2b6b0ed",
     "company_name": "BHARAT ELECTRONICS LIMITED",
     "short_company_name": "Bharat Electronics",
