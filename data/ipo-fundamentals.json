@@ -1,42 +1,10 @@
 {
-  "updated_at": "2026-12-18T17:43:53+05:30",
-  "total": 19,
-  "hidden_slugs": [],
+  "updated_at": "2026-12-18T12:18:21.238Z",
+  "total": 28,
+  "hidden_slugs": [
+    "krishna-buildspace-ipo-review"
+  ],
   "items": [
-    {
-      "slug": "krishna-buildspace-ipo-review",
-      "company": "Krishna Buildspace",
-      "segment": "Mainboard",
-      "status_hint": "upcoming",
-      "price_band": "₹136",
-      "issue_size": "134 Equity Shares (₹0.00 Cr)",
-      "lot_size": 110,
-      "open_date": "22 Dec 2026",
-      "close_date": "24 Dec 2026",
-      "registrar": "Check Official RHP",
-      "latest_period": "",
-      "revenue": "-",
-      "pat": "-",
-      "net_worth": "-",
-      "borrowings": "-",
-      "scorecard": null,
-      "urls": {
-        "en": "https://marketmunafa.com/posts/2026/12/krishna-buildspace-ipo-review",
-        "gu": "https://marketmunafa.com/gu/posts/2026/12/krishna-buildspace-ipo-review",
-        "hi": "https://marketmunafa.com/hi/posts/2026/12/krishna-buildspace-ipo-review",
-        "ta": "https://marketmunafa.com/ta/posts/2026/12/krishna-buildspace-ipo-review",
-        "te": "https://marketmunafa.com/te/posts/2026/12/krishna-buildspace-ipo-review"
-      },
-      "titles": {
-        "en": "Krishna Buildspace IPO Review: Price Band ₹136, Dates, Business & Financials",
-        "gu": "કૃષ્ણા બિલ્ડસ્પેસ IPO રિવ્યૂ: ધંધો, કિંમત અને ફાઇનાન્શિયલ વિગતો",
-        "hi": "कृष्णा बिल्डस्पेस आईपीओ रिव्यू 2026: बिजनेस, फाइनेंशियल और पूरी जानकारी",
-        "ta": "கிருஷ்ணா பில்ட்ஸ்பேஸ் ஐபிஓ விமர்சனம்: வணிகம், நிதி நிலவரம் மற்றும் முழு விவரங்கள்",
-        "te": "కృష్ణ బిల్డ్‌స్పేస్ ఐపీఓ రివ్యూ 2026: వ్యాపారం మరియు ముఖ్య వివరాలు"
-      },
-      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/krishna-buildspace-ipo-review.jpg",
-      "updated_at": "2026-12-18T17:43:52+05:30"
-    },
     {
       "slug": "sagar-defence-engineering-ipo-review",
       "company": "Sagar Defence Engineering",
@@ -179,15 +147,15 @@
         "ipo_pe": 12.04,
         "post_ipo_eps": 9.97,
         "peer_median_pe": 21.11,
-        "pe_vs_peer_pct": -43.0,
+        "pe_vs_peer_pct": -43,
         "implied_fair_value_inr": 210.47,
         "roe_pct": null,
         "pat_margin_pct": 10.06,
         "rev_growth_yoy_pct": 8.7,
         "pat_growth_yoy_pct": 15.9,
         "debt_to_equity": null,
-        "fresh_issue_pct": 100.0,
-        "ofs_pct": 0.0,
+        "fresh_issue_pct": 100,
+        "ofs_pct": 0,
         "promoter_holding_pre_pct": 94.39,
         "promoter_holding_post_pct": null,
         "cfo_status_code": "not_disclosed",
@@ -310,8 +278,8 @@
         "rev_growth_yoy_pct": null,
         "pat_growth_yoy_pct": null,
         "debt_to_equity": null,
-        "fresh_issue_pct": 100.0,
-        "ofs_pct": 0.0,
+        "fresh_issue_pct": 100,
+        "ofs_pct": 0,
         "promoter_holding_pre_pct": null,
         "promoter_holding_post_pct": null,
         "cfo_status_code": "positive",
@@ -421,15 +389,15 @@
         "normalized_pct": 52,
         "verdict_code": "caution",
         "valuation_code": "moderate_expensive",
-        "ipo_pe": 50.0,
+        "ipo_pe": 50,
         "post_ipo_eps": 2.9,
         "peer_median_pe": null,
         "pe_vs_peer_pct": null,
         "implied_fair_value_inr": null,
-        "roe_pct": 3.0,
+        "roe_pct": 3,
         "pat_margin_pct": 26.99,
         "rev_growth_yoy_pct": 29.7,
-        "pat_growth_yoy_pct": -17.0,
+        "pat_growth_yoy_pct": -17,
         "debt_to_equity": 0.53,
         "fresh_issue_pct": 78.88,
         "ofs_pct": 21.12,
@@ -685,7 +653,7 @@
           {
             "period": "FY24",
             "cfo_str": "₹21.00 Cr",
-            "cfo_cr": 21.0
+            "cfo_cr": 21
           },
           {
             "period": "FY23",
@@ -784,9 +752,9 @@
         "pat_margin_pct": 13.73,
         "rev_growth_yoy_pct": 13.2,
         "pat_growth_yoy_pct": 22.1,
-        "debt_to_equity": 0.0,
-        "fresh_issue_pct": 0.0,
-        "ofs_pct": 100.0,
+        "debt_to_equity": 0,
+        "fresh_issue_pct": 0,
+        "ofs_pct": 100,
         "promoter_holding_pre_pct": null,
         "promoter_holding_post_pct": null,
         "cfo_status_code": "positive",
@@ -963,9 +931,9 @@
         "implied_fair_value_inr": null,
         "roe_pct": 5.29,
         "pat_margin_pct": 70.42,
-        "rev_growth_yoy_pct": 0.0,
-        "pat_growth_yoy_pct": 0.0,
-        "debt_to_equity": 0.0,
+        "rev_growth_yoy_pct": 0,
+        "pat_growth_yoy_pct": 0,
+        "debt_to_equity": 0,
         "fresh_issue_pct": null,
         "ofs_pct": null,
         "promoter_holding_pre_pct": null,
@@ -1060,7 +1028,7 @@
         "pat_margin_pct": 35.25,
         "rev_growth_yoy_pct": 11.5,
         "pat_growth_yoy_pct": 61.6,
-        "debt_to_equity": 0.0,
+        "debt_to_equity": 0,
         "fresh_issue_pct": null,
         "ofs_pct": null,
         "promoter_holding_pre_pct": null,
@@ -1888,6 +1856,300 @@
         "en": "Lalbaba Engineering IPO Review 2026: Business, 3-Year Results & Risks"
       },
       "updated_at": "2026-12-13T23:41:47+05:30"
+    },
+    {
+      "slug": "ipo-allotment-chances-probability-calculation-retail-hni-2026-12-15",
+      "company": "Atomberg & Oravel",
+      "segment": "Mainboard",
+      "status_hint": "closed",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "latest_period": "",
+      "revenue": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/ipo-allotment-chances-probability-calculation-retail-hni-2026-12-15",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/ipo-allotment-chances-probability-calculation-retail-hni-2026-12-15",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/ipo-allotment-chances-probability-calculation-retail-hni-2026-12-15",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/ipo-allotment-chances-probability-calculation-retail-hni-2026-12-15",
+        "te": "https://marketmunafa.com/te/posts/2026/12/ipo-allotment-chances-probability-calculation-retail-hni-2026-12-15"
+      },
+      "titles": {
+        "en": "Atomberg & Oravel IPO Allotment Chances Calculator: Final Subscription Data Dec 2026",
+        "gu": "IPO લાગવાના ચાન્સ કેટલા: એટમબર્ગ અને ઓરેવલ સ્ટેઝનું ફાઇનલ સબસ્ક્રિપ્શન",
+        "hi": "आईपीओ अलॉटमेंट चांस 15 दिसंबर 2026: एटमबर्ग और ओरावे स्टेड्स सब्सक्रिप्शन आंकड़े",
+        "ta": "Atomberg மற்றும் Prismoyo IPO இறுதி சந்தா: யாருக்கு பங்கு கிடைக்கும் வாய்ப்பு அதிகம்?",
+        "te": "ఆటమ్‌బర్గ్‌ మరియు ఒరావెల్ స్టేస్ ఐపీఓ అలాట్‌మెంట్ ఛాన్స్ ఎంత?"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/ipo-allotment-chances-probability-calculation-retail-hni-2026-12-15.jpg",
+      "updated_at": "15 Dec 2026"
+    },
+    {
+      "slug": "atomberg-technologies-oravel-stays-ipo-subscription-review-2026-12-15",
+      "company": "Atomberg Technologies & Oravel Stays",
+      "segment": "Mainboard",
+      "status_hint": "live",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "latest_period": "",
+      "revenue": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/atomberg-technologies-oravel-stays-ipo-subscription-review-2026-12-15",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/atomberg-technologies-oravel-stays-ipo-subscription-review-2026-12-15",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/atomberg-technologies-oravel-stays-ipo-subscription-review-2026-12-15",
+        "te": "https://marketmunafa.com/te/posts/2026/12/atomberg-technologies-oravel-stays-ipo-subscription-review-2026-12-15"
+      },
+      "titles": {
+        "en": "Atomberg Technologies & Oravel Stays IPO Live Subscription Status Today India",
+        "gu": "એટમબર્ગ અને ઓરેવેલ સ્ટેઝ IPO લાઈવ સબસ્ક્રિપ્શન: આજનો આંકડો અને અલોટમેન્ટ",
+        "hi": "ऐटमबर्ग और ओरावे स्टेस आईपीओ: लाइव सब्सक्रिप्शन, वित्तीय और अलॉटमेंट स्टेटस",
+        "te": "ఆటమ్‌బర్గ్ టెక్నాలజీస్ మరియు ఒరావెల్ స్టేస్ IPO: లైవ్ సబ్‌స్క్రిప్షన్ & అలాట్‌మెంట్ స్టేటస్"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/atomberg-technologies-oravel-stays-ipo-subscription-review-2026-12-15.jpg",
+      "updated_at": "15 Dec 2026"
+    },
+    {
+      "slug": "kuku-mebigo-labs-ipo-review",
+      "company": "Kuku Mebigo Labs",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "latest_period": "",
+      "revenue": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/kuku-mebigo-labs-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/kuku-mebigo-labs-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/kuku-mebigo-labs-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/kuku-mebigo-labs-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/kuku-mebigo-labs-ipo-review"
+      },
+      "titles": {
+        "en": "Kuku Mebigo Labs IPO Review: Business Model, 3-Year Financials & Risks",
+        "gu": "KUKU (Mebigo Labs) IPO Review: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ",
+        "hi": "कुकू मेबिगो लैब्स आईपीओ रिव्यू: बिजनेस, 3 साल के वित्तीय नतीजे और जरूरी बातें",
+        "ta": "KUKU Mebigo Labs IPO Review 2026: வணிகம், நிதி நிலை மற்றும் முழுமையான ஆய்வு",
+        "te": "కుకు ఎఫ్ఎమ్ ఐపిఓ రివ్యూ: వ్యాపారం, 3 సంవత్సరాల ఆర్థిక ఫలితాలు & ముఖ్య వివరాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/kuku-mebigo-labs-ipo-review.jpg",
+      "updated_at": "14 Dec 2026"
+    },
+    {
+      "slug": "parle-global-ipo-review",
+      "company": "Parle Global",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "latest_period": "",
+      "revenue": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/parle-global-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/parle-global-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/parle-global-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/parle-global-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/parle-global-ipo-review"
+      },
+      "titles": {
+        "en": "Parle Global IPO Review: Business Model, Three-Year Financials & Key Risks",
+        "gu": "પાર્લે ગ્લોબલ IPO રિવ્યૂ 2026: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ",
+        "hi": "पार्ले ग्लोबल आईपीओ रिव्यू 2026: बिजनेस, फाइनेंशियल और मुख्य बातें",
+        "ta": "பார்லே குளோபல் ஐபிஓ விவரங்கள்: வணிக மாதிரி மற்றும் நிதி பின்னணி",
+        "te": "పార్లే గ్లోబల్ ఐపీఓ సమీక్ష 2026: వ్యాపార తీరు, బలాలు మరియు పూర్తి ఆర్థిక విశ్లేషణ"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/parle-global-ipo-review.jpg",
+      "updated_at": "14 Dec 2026"
+    },
+    {
+      "slug": "ujin-pharma-ipo-review",
+      "company": "Ujin Pharma",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "latest_period": "",
+      "revenue": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/ujin-pharma-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/ujin-pharma-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/ujin-pharma-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/ujin-pharma-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/ujin-pharma-ipo-review"
+      },
+      "titles": {
+        "en": "Ujin Pharma IPO Review: Business Model, Financials & Key Risks",
+        "gu": "Ujin Pharma IPO રિવ્યૂ: કેમિકલ ઇમ્પોર્ટ અને ડિસ્ટ્રિબ્યુશનનો ધંધો",
+        "hi": "Ujin Pharma IPO रिव्यू: बिजनेस, उत्पाद और मुख्य बातें",
+        "ta": "Ujin Pharma IPO ரிவ்யூ: பிசினஸ், தயாரிப்புகள் மற்றும் முழு விவரங்கள்",
+        "te": "ఉజిన్ ఫార్మా IPO రివ్యూ: బిజినెస్, ఉత్పత్తులు మరియు ముఖ్య వివరాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/ujin-pharma-ipo-review.jpg",
+      "updated_at": "14 Dec 2026"
+    },
+    {
+      "slug": "appl-containers-ipo-review",
+      "company": "Appl Containers",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "latest_period": "",
+      "revenue": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/appl-containers-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/appl-containers-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/appl-containers-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/appl-containers-ipo-review"
+      },
+      "titles": {
+        "en": "Appl Containers IPO Review 2026: Business Model, Financials & Verdict",
+        "gu": "એપીએલ કન્ટેનર્સ IPO રિવ્યૂ: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ",
+        "hi": "Appl Containers IPO रिव्यू: बिजनेस, 3 साल के नतीजे और जोखिम",
+        "te": "APPL Containers IPO రివ్యూ: బిజినెస్, 3 సంవత్సరాల ఫలితాలు మరియు ముఖ్యమైన వివరాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/appl-containers-ipo-review.jpg",
+      "updated_at": "13 Dec 2026"
+    },
+    {
+      "slug": "ndr-invit-trust-ipo-review",
+      "company": "NDR InvIT Trust",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "latest_period": "",
+      "revenue": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/ndr-invit-trust-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/ndr-invit-trust-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/ndr-invit-trust-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/ndr-invit-trust-ipo-review"
+      },
+      "titles": {
+        "en": "NDR InvIT Trust IPO Review: Business Model, Financials & Verdict",
+        "gu": "NDR InvIT Trust IPO રિવ્યૂ: વેરહાઉસિંગ ધંધો, રિઝલ્ટ અને જોખમ",
+        "hi": "एनडीआर इनविट ट्रस्ट आईपीओ रिव्यू: बिजनेस, वित्तीय नतीजे और जोखिम",
+        "te": "NDR InvIT Trust IPO రివ్యూ: బిజినెస్, ఫైనాన్షియల్స్ మరియు పూర్తి వివరాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/ndr-invit-trust-ipo-review.jpg",
+      "updated_at": "13 Dec 2026"
+    },
+    {
+      "slug": "atomberg-technologies-lalbaba-engineering-ipo-subscription-2026-12-13",
+      "company": "Atomberg Technologies and Lalbaba Engineering",
+      "segment": "Mainboard",
+      "status_hint": "live",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "latest_period": "",
+      "revenue": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/atomberg-technologies-lalbaba-engineering-ipo-subscription-2026-12-13",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/atomberg-technologies-lalbaba-engineering-ipo-subscription-2026-12-13",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/atomberg-technologies-lalbaba-engineering-ipo-subscription-2026-12-13",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/atomberg-technologies-lalbaba-engineering-ipo-subscription-2026-12-13",
+        "te": "https://marketmunafa.com/te/posts/2026/12/atomberg-technologies-lalbaba-engineering-ipo-subscription-2026-12-13"
+      },
+      "titles": {
+        "en": "Atomberg Technologies and Lalbaba Engineering IPO Live Subscription Status 13 Dec 2026",
+        "gu": "Atomberg અને Lalbaba Engineering IPO: આજનો સબસ્ક્રિપ્શન અને અલોટમેન્ટ સ્ટેટસ રિપોર્ટ",
+        "hi": "Atomberg Technologies and Lalbaba Engineering IPO Live Subscription 13 Dec",
+        "ta": "ஆட்டம்செர்க் மற்றும் லால்பாபா என்ஜினியரிங் ஐபிஓ நேரலை சந்தா நிலவரம்",
+        "te": "ఆటోంబర్గ్, లాల్బాబా ఇంజనీరింగ్ ఐపీఓ లైవ్ సబ్‌స్క్రిప్షన్ మరియు అలాట్‌మెంట్ వివరాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/atomberg-technologies-lalbaba-engineering-ipo-subscription-2026-12-13.jpg",
+      "updated_at": "13 Dec 2026"
+    },
+    {
+      "slug": "appl-containers-ipo-review-apply-or-avoid-132911",
+      "company": "APPL Containers",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "latest_period": "",
+      "revenue": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/appl-containers-ipo-review-apply-or-avoid-132911",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/appl-containers-ipo-review-apply-or-avoid-132911",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/appl-containers-ipo-review-apply-or-avoid-132911",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/appl-containers-ipo-review-apply-or-avoid-132911",
+        "te": "https://marketmunafa.com/te/posts/2026/12/appl-containers-ipo-review-apply-or-avoid-132911"
+      },
+      "titles": {
+        "en": "APPL Containers IPO Review: PAT Drops 70%, Promoter Pay Jumps 10x – Apply or Avoid?",
+        "gu": "APPL Containers IPO Review: નફો 70% ઘટ્યો, પ્રમોટરનો પગાર 10 ગણો વધ્યો – Apply કે Avoid?",
+        "hi": "APPL Containers IPO Review: मुनाफा 70% घटा, प्रमोटर की सैलरी 10 गुना बढ़ी – Apply करें या Avoid?",
+        "ta": "APPL Containers IPO Review: லாபம் 70% சரிவு, பிரமோட்டர் சம்பளம் 10 மடங்கு உயர்வு – Apply செய்யலாமா வேண்டாமா?",
+        "te": "APPL Containers IPO Review: లాభం 70% పడిపోయింది, ప్రమోటర్ జీతం 10 రెట్లు పెరిగింది – Apply చేయాలా వద్దా?"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/appl-containers-ipo-review-apply-or-avoid-132911.png",
+      "updated_at": "11 Dec 2026"
+    },
+    {
+      "slug": "lalbaba-engineering-ipo-review-001836",
+      "company": "Lalbaba Engineering",
+      "segment": "Mainboard",
+      "status_hint": "live",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "latest_period": "",
+      "revenue": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/lalbaba-engineering-ipo-review-001836",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/lalbaba-engineering-ipo-review-001836",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/lalbaba-engineering-ipo-review-001836",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/lalbaba-engineering-ipo-review-001836",
+        "te": "https://marketmunafa.com/te/posts/2026/12/lalbaba-engineering-ipo-review-001836"
+      },
+      "titles": {
+        "en": "Lalbaba Engineering IPO Hits 0.39x Subscription on Day 1,Lalbaba Engineering IPO Review",
+        "gu": "Lalbaba Engineering IPO પેલા જ દિવસે 0.39x સબ્સ્ક્રાઇબ થયો, Lalbaba Engineering IPO Review",
+        "hi": "Lalbaba Engineering IPO पहले ही दिन 0.39× सब्सक्राइब तक पहोच गया। Lalbaba Engineering IPO Review",
+        "ta": "Lalbaba Engineering IPO முதல் நாளிலேயே 0.39x சந்தாவை எட்டியது, Lalbaba Engineering IPO Review",
+        "te": "Lalbaba Engineering IPO మొదటి రోజే 0.39x సబ్‌స్క్రిప్షన్ సాధించింది, Lalbaba Engineering IPO Review"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/lalbaba-engineering-ipo-review-001836.png",
+      "updated_at": "11 Dec 2026"
     }
   ]
 }
