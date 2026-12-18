@@ -1,10 +1,131 @@
 {
-  "updated_at": "2026-12-18T18:46:49+05:30",
-  "total": 30,
-  "hidden_slugs": [
-    "maharaja-polyfab-ipo-review"
-  ],
+  "updated_at": "2026-12-18T18:49:06+05:30",
+  "total": 31,
+  "hidden_slugs": [],
   "items": [
+    {
+      "slug": "maharaja-polyfab-ipo-review",
+      "company": "Maharaja Polyfab",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "₹84",
+      "issue_size": "47.47 cr",
+      "lot_size": 1600,
+      "open_date": "22 Dec 2026",
+      "close_date": "24 Dec 2026",
+      "registrar": "Check Official RHP",
+      "latest_period": "FY26",
+      "revenue": "₹55.66 Cr",
+      "pat": "₹10.20 Cr",
+      "net_worth": "₹21.40 Cr",
+      "borrowings": "₹33.04 Cr",
+      "scorecard": {
+        "score": 52,
+        "max_score": 65,
+        "score_display": "52 / 65",
+        "normalized_pct": 80,
+        "star_rating": 4.0,
+        "star_rating_display": "4.0 / 5",
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 47.66,
+        "pat_margin_pct": 18.33,
+        "rev_growth_yoy_pct": 85.5,
+        "pat_growth_yoy_pct": 156.3,
+        "debt_to_equity": 1.54,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "positive",
+        "cfo_summary": "Positive Operating Cash Flow across all 3 reported period(s) (Latest: ₹5.22 Cr).",
+        "cfo_rows": [
+          {
+            "period": "FY26",
+            "cfo_str": "₹5.22 Cr",
+            "cfo_cr": 5.22
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "₹1.68 Cr",
+            "cfo_cr": 1.68
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "₹0.40 Cr",
+            "cfo_cr": 0.4
+          }
+        ],
+        "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +5.06 percentage points (13.27% in FY25 to 18.33% in FY26); track whether this pre-IPO margin jump sustains post-listing.",
+        "listed_peers": [],
+        "document_source_label": "Audited Annual Report (FY24-FY26)",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +85.5% YoY | PAT +156.3% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 47.66% | PAT Margin 18.33%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 1.54 (FY26)",
+            "reading": "High leverage (Debt > Net Worth) | Positive CFO",
+            "score": 4,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/maharaja-polyfab-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/maharaja-polyfab-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/maharaja-polyfab-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/maharaja-polyfab-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/maharaja-polyfab-ipo-review"
+      },
+      "titles": {
+        "en": "Maharaja Polyfab IPO Review 2026: Revenue at ₹55.66 Cr & PAT ₹10.20 Cr",
+        "gu": "મહારાજા પોલીફેબ IPO રિવ્યૂ: FY26માં આવક ₹55.66 કરોડ અને ચોખ્ખો નફો ₹10.20 કરોડ",
+        "hi": "महाराजा पॉलीफैब आईपीओ रिव्यू 2026: बिजनेस, 3 साल के वित्तीय नतीजे और जरूरी बातें",
+        "ta": "மகாராஜா பாலிஃபேப் ஐபிஓ விமர்சனம்: FY26 வருவாய் ₹55.66 கோடியாக உயர்வு & முழு நிதி விபரங்கள்",
+        "te": "మహారాజా పాలిఫాబ్ ఐపీఓ రివ్యూ: ఆర్థిక ఫలితాలు మరియు వ్యాపార వివరాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/maharaja-polyfab-ipo-review.jpg",
+      "updated_at": "2026-12-18T18:49:05+05:30"
+    },
     {
       "slug": "https-maharajapolyfab-in-ok-ipo-review",
       "company": "Https Maharajapolyfab.In Ok",
