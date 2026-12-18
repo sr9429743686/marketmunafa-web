@@ -1,5 +1,28 @@
 [
   {
+    "id": "ord_d75d9e3f26",
+    "company_name": "Refex Industries Limited",
+    "short_company_name": "Refex Industries",
+    "order_value_cr": 18.74,
+    "order_value_display": "₹18.74 Cr",
+    "client_name": "A Maharatna Public Sector Undertaking under the Ministry of Power",
+    "execution_timeline": "1 year extendable by another 6 months",
+    "order_nature": "Domestic",
+    "scope_summary": "Refex Industries Limited has received a rate contract for the transportation of pond ash to an NHAI road construction site from a Maharatna company under the Ministry of Power for a cumulative maximum award value of Rs. 18.74 crores, to be executed over a period of one year extendable by six months.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 2732.0,
+    "cmp": 199.0,
+    "debt_to_equity": null,
+    "is_debt_free": false,
+    "ratio_pct": 0.69,
+    "source": "NSE Announcement",
+    "date": "18 Dec 2026",
+    "iso_date": "2026-12-18T14:25:16+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026#ord_d75d9e3f26",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/REFEX2002_18122026125806_RIL_order_Pond_Ash_18122026.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_7b96f3001e",
     "company_name": "RattanIndia Enterprises Limited",
     "short_company_name": "RattanIndia Ent.",
