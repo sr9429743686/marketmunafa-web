@@ -477,6 +477,66 @@
     }
     table.peer-table tr:last-child td { border-bottom: none; }
 
+    /* Policy-Safe 5-Star Fundamental Rating Strip (Bottom of each IPO Card) */
+    .star-rating-strip {
+      margin-top: 13px;
+      padding: 13px 15px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 4px solid #f59e0b;
+      border-radius: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 14px;
+    }
+    .star-strip-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .star-strip-kicker {
+      font-size: 11px;
+      font-weight: 800;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .star-svg-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      vertical-align: middle;
+    }
+    .star-num-big {
+      font-size: 19px;
+      font-weight: 900;
+      color: #0f172a;
+      line-height: 1;
+    }
+    .star-num-max {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #64748b;
+    }
+    .star-strip-note {
+      flex: 1;
+      min-width: 210px;
+      font-size: 12.5px;
+      color: #334155;
+      line-height: 1.5;
+    }
+    .tbl-stars {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #b45309;
+      margin-top: 2px;
+    }
     .sc-footer {
       display: flex;
       flex-wrap: wrap;
@@ -731,6 +791,9 @@
           insufficient_data: ["Review Live (Full Details Inside)", "#475569", "#f8fafc", "v-neutral"]
         },
         totalLbl: "Total Fundamental Score",
+        starRatingLbl: "Fundamental Rating",
+        starOutOf: "out of 5",
+        starSummaryFn: (st, pct, vLbl) => `Data-backed rating of ${st.toFixed(1)} / 5 (${pct}%) — ${vLbl}. Reflects reported financials only; not Apply/Avoid advice.`,
         valMeterLbl: "Valuation Meter",
         peerFairLbl: "Peer Median P/E Mathematical Reference",
         cfoLbl: "Operating Cash Flow (CFO) Check",
@@ -792,6 +855,9 @@
           insufficient_data: ["રિવ્યૂ લાઈવ (વિગત પોસ્ટમાં જુઓ)", "#475569", "#f8fafc", "v-neutral"]
         },
         totalLbl: "કુલ ફંડામેન્ટલ સ્કોર",
+        starRatingLbl: "ફંડામેન્ટલ રેટિંગ",
+        starOutOf: "5 માંથી",
+        starSummaryFn: (st, pct, vLbl) => `સત્તાવાર નાણાકીય આંકડા મુજબ ${st.toFixed(1)} / 5 સ્ટાર (${pct}%) — ${vLbl}. આ માત્ર ડેટા આધારિત રેટિંગ છે, Apply/Avoid ની સલાહ નથી.`,
         valMeterLbl: "વેલ્યુએશન મીટર",
         peerFairLbl: "હરીફ P/E મુજબ ગાણિતિક સંદર્ભ ભાવ",
         cfoLbl: "ઓપરેટિંગ કેશ ફ્લો (CFO) ચેક",
@@ -853,6 +919,9 @@
           insufficient_data: ["रिव्यू लाइव (पूरी जानकारी अंदर)", "#475569", "#f8fafc", "v-neutral"]
         },
         totalLbl: "कुल फंडामेंटल स्कोर",
+        starRatingLbl: "फंडामेंटल रेटिंग",
+        starOutOf: "5 में से",
+        starSummaryFn: (st, pct, vLbl) => `आधिकारिक वित्तीय आंकड़ों के आधार पर ${st.toFixed(1)} / 5 स्टार (${pct}%) — ${vLbl}। यह केवल डेटा आधारित रेटिंग है, Apply/Avoid सलाह नहीं।`,
         valMeterLbl: "वैल्यूएशन मीटर",
         peerFairLbl: "पीयर मीडियन P/E गणितीय संदर्भ",
         cfoLbl: "ऑपरेटिंग कैश फ्लो (CFO) चेक",
@@ -909,6 +978,9 @@
           insufficient_data: ["ஆய்வு நேரலை", "#475569", "#f8fafc", "v-neutral"]
         },
         totalLbl: "மொத்த அடிப்படை மதிப்பெண்",
+        starRatingLbl: "அடிப்படை மதிப்பீடு",
+        starOutOf: "5-க்கு",
+        starSummaryFn: (st, pct, vLbl) => `அதிகாரப்பூர்வ நிதி எண்களின் அடிப்படையில் ${st.toFixed(1)} / 5 நட்சத்திரம் (${pct}%) — ${vLbl}. இது கல்வித் தகவல் மட்டுமே.`,
         valMeterLbl: "மதிப்பீட்டு நிலை",
         peerFairLbl: "போட்டி நிறுவன P/E கணித குறிப்பு",
         cfoLbl: "செயல்பாட்டு பணப்புழக்கம் (CFO)",
@@ -965,6 +1037,9 @@
           insufficient_data: ["రివ్యూ లైవ్", "#475569", "#f8fafc", "v-neutral"]
         },
         totalLbl: "మొత్తం ఫండమెంటల్ స్కోర్",
+        starRatingLbl: "ఫండమెంటల్ రేటింగ్",
+        starOutOf: "5 లో",
+        starSummaryFn: (st, pct, vLbl) => `అధికారిక ఆర్థిక గణాంకాల ఆధారంగా ${st.toFixed(1)} / 5 స్టార్ (${pct}%) — ${vLbl}. ఇది కేవలం అవగాహన కోసం మాత్రమే.`,
         valMeterLbl: "వాల్యుయేషన్ మీటర్",
         peerFairLbl: "పీర్ మీడియన్ P/E గణిత సూచన",
         cfoLbl: "ఆపరేటింగ్ క్యాష్ ఫ్లో (CFO) చెక్",
@@ -1308,6 +1383,54 @@
       return finalRows;
     }
 
+    function computeStarRating(sc) {
+      if (!sc) return null;
+      if (typeof sc.star_rating === "number" && !isNaN(sc.star_rating) && sc.star_rating > 0) {
+        return Math.round(Math.max(1, Math.min(5, sc.star_rating)) * 2) / 2;
+      }
+      if (typeof sc.normalized_pct === "number" && !isNaN(sc.normalized_pct)) {
+        return Math.round(Math.max(1, Math.min(5, sc.normalized_pct / 20)) * 2) / 2;
+      }
+      return null;
+    }
+    function renderSvgStars(ratingVal, sizePx, seedId) {
+      if (ratingVal == null) return "";
+      const r = Math.max(0, Math.min(5, Number(ratingVal)));
+      const d = "M12 2.2l2.92 5.91 6.53.95-4.72 4.6 1.11 6.5L12 17.08l-5.84 3.08 1.11-6.5-4.72-4.6 6.53-.95L12 2.2z";
+      let out = "";
+      for (let i = 1; i <= 5; i++) {
+        if (r >= i - 0.1) {
+          out += `<svg width="${sizePx}" height="${sizePx}" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="#f59e0b" stroke="#d97706" stroke-width="0.9"/></svg>`;
+        } else if (r >= i - 0.6) {
+          const gid = `hg_${seedId}_${i}`;
+          out += `<svg width="${sizePx}" height="${sizePx}" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="${gid}"><stop offset="50%" stop-color="#f59e0b"/><stop offset="50%" stop-color="#e2e8f0"/></linearGradient></defs><path d="${d}" fill="url(#${gid})" stroke="#d97706" stroke-width="0.9"/></svg>`;
+        } else {
+          out += `<svg width="${sizePx}" height="${sizePx}" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.9"/></svg>`;
+        }
+      }
+      return `<span class="star-svg-row" aria-label="${r.toFixed(1)} out of 5 stars">${out}</span>`;
+    }
+    function buildStarStripHtml(it, sc, vText, vColor, t) {
+      const stVal = computeStarRating(sc);
+      if (stVal == null) return "";
+      const safeSeed = String(it.slug || "ipo").replace(/[^a-z0-9]/gi, "").slice(0, 10);
+      const pct = (sc && sc.normalized_pct != null) ? sc.normalized_pct : Math.round(stVal * 20);
+      const summaryLine = typeof t.starSummaryFn === "function" ? t.starSummaryFn(stVal, pct, vText) : `${stVal.toFixed(1)} / 5 (${pct}%)`;
+      return `
+        <div class="star-rating-strip" style="border-left-color:${vColor};">
+          <div class="star-strip-left">
+            <div>
+              <div class="star-strip-kicker">${escapeHtml(t.starRatingLbl)}</div>
+              <div style="display:flex;align-items:center;gap:8px;margin-top:3px;">
+                ${renderSvgStars(stVal, 20, safeSeed)}
+                <span><span class="star-num-big">${stVal.toFixed(1)}</span> <span class="star-num-max">/ 5</span></span>
+              </div>
+            </div>
+          </div>
+          <div class="star-strip-note">${escapeHtml(summaryLine)}</div>
+        </div>
+      `;
+    }
     function buildExtraBlocksHtml(sc, t) {
       if (!sc) return "";
       const notes = [];
@@ -1442,7 +1565,9 @@
           const stCls = it.live_status === "live" ? "tag-live" : (it.live_status === "upcoming" ? "tag-upcoming" : "tag-closed");
           const stLbl = it.live_status === "live" ? t.live : (it.live_status === "upcoming" ? t.upcoming : t.closed);
           const datesStr = it.open_date && it.open_date !== "TBA" ? `${it.open_date} – ${it.close_date || "TBA"}` : "TBA";
-          const scoreTxt = sc.score_display && sc.normalized_pct != null ? `<strong>${escapeHtml(sc.score_display)} (${sc.normalized_pct}%)</strong>` : "—";
+          const stValTbl = computeStarRating(sc);
+          const starSubTbl = stValTbl != null ? `<div class="tbl-stars">${renderSvgStars(stValTbl, 12, "t" + String(it.slug || "").replace(/[^a-z0-9]/gi, "").slice(0, 8))} ${stValTbl.toFixed(1)}/5</div>` : "";
+          const scoreTxt = sc.score_display && sc.normalized_pct != null ? `<strong>${escapeHtml(sc.score_display)} (${sc.normalized_pct}%)</strong>${starSubTbl}` : (starSubTbl || "—");
           return `
             <tr>
               <td><strong>${escapeHtml(it.company)}</strong></td>
@@ -1543,7 +1668,7 @@
 
             ${tableBlock}
             ${buildExtraBlocksHtml(sc, t)}
-
+            ${buildStarStripHtml(it, sc, vText, vColor, t)}
             <div class="sc-footer">
               <div class="sc-source-box">
                 <div><strong>${escapeHtml(t.srcLbl)}:</strong> ${escapeHtml(docSrc)}</div>
