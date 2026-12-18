@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:49:06+05:30",
+  "updated_at": "2026-12-18T13:23:10.429Z",
   "total": 31,
   "hidden_slugs": [],
   "items": [
@@ -24,7 +24,7 @@
         "max_score": 65,
         "score_display": "52 / 65",
         "normalized_pct": 80,
-        "star_rating": 4.0,
+        "star_rating": 4,
         "star_rating_display": "4.0 / 5",
         "verdict_code": "strong",
         "valuation_code": "price_band_awaited",
@@ -127,8 +127,8 @@
       "updated_at": "2026-12-18T18:49:05+05:30"
     },
     {
-      "slug": "https-maharajapolyfab-in-ok-ipo-review",
-      "company": "Https Maharajapolyfab.In Ok",
+      "slug": "maharajapolyfab-ipo-review",
+      "company": "Maharajapolyfab IPO",
       "segment": "Mainboard",
       "status_hint": "upcoming",
       "price_band": "To Be Announced",
@@ -147,7 +147,7 @@
         "max_score": 65,
         "score_display": "52 / 65",
         "normalized_pct": 80,
-        "star_rating": 4.0,
+        "star_rating": 4,
         "star_rating_display": "4.0 / 5",
         "verdict_code": "strong",
         "valuation_code": "price_band_awaited",
@@ -190,6 +190,7 @@
         "rows": [
           {
             "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
             "metric": "TBA",
             "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
             "score": null,
@@ -197,6 +198,7 @@
           },
           {
             "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
             "metric": "Rev +85.5% YoY | PAT +156.3% YoY",
             "reading": "Consistent growth",
             "score": 20,
@@ -204,6 +206,7 @@
           },
           {
             "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
             "metric": "ROE 47.42% | PAT Margin 18.33%",
             "reading": "Strong return on equity",
             "score": 20,
@@ -211,6 +214,7 @@
           },
           {
             "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
             "metric": "Debt/Equity 1.54 (FY26)",
             "reading": "High leverage (Debt > Net Worth) | Positive CFO",
             "score": 4,
@@ -218,6 +222,7 @@
           },
           {
             "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
             "metric": "TBA",
             "reading": "Fresh Issue vs OFS split awaited from RHP",
             "score": null,
@@ -225,6 +230,7 @@
           },
           {
             "key": "quality_balance",
+            "label": "Earnings Consistency",
             "metric": "3/3 Profitable FYs",
             "reading": "Profitable & stable track record",
             "score": 8,
@@ -247,7 +253,7 @@
         "te": "మహారాజా పాలిఫ్యాబ్ IPO రివ్యూ: FY26లో ₹55.66 కోట్ల రెవెన్యూ మరియు ₹10.20 కోట్ల నికర లాభం"
       },
       "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/https-maharajapolyfab-in-ok-ipo-review.jpg",
-      "updated_at": "2026-12-18T18:46:49+05:30"
+      "updated_at": "2026-12-18T13:23:08.009Z"
     },
     {
       "slug": "krishna-buildspace-ipo-review",
