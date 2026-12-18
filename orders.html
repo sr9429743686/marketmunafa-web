@@ -1136,9 +1136,20 @@
       closeFilterPanel();
     };
 
+    function isDigestPlaceholderName(name) {
+      var s = String(name || "").trim();
+      return /^(?:daily|today'?s)\s+(?:corporate\s+)?orders?(?:\s+wins?)?$/i.test(s);
+    }
+
     function extractOrderFromPost(p) {
       var title = String(p.title || "");
       var excerpt = String(p.excerpt || p.description || "");
+      var slugAndUrl = (String(p.slug || "") + " " + String(p.url || "")).toLowerCase();
+
+      // Skip consolidated daily digest posts (their individual company orders are already in /orders/data.json)
+      if (/today-order-wins|daily-order-wins|today-quarterly-results|stocks-in-news/i.test(slugAndUrl)) return null;
+      if (/^\s*(?:daily|today'?s)\s+(?:corporate\s+)?orders?\b/i.test(title) || /\bdaily\s+(?:corporate\s+)?order\s+wins?\b/i.test(title)) return null;
+
       var orderRe = /\b(bags?|bagged|wins?|won|secures?|secured|work order|purchase order|epc contract|loa|letter of award|order worth|contract worth)\b/i;
       var blockRe = /\b(derivative|offload|stake|pledge|penalty|fine|tax order|gst order|court|nclt|sebi nod|buyback|dividend|q[1-4]|results?)\b/i;
       if (!orderRe.test(title) || blockRe.test(title)) return null;
@@ -1156,6 +1167,7 @@
 
       var comp = title.split(/\b(?:bags?|bagged|wins?|won|secures?|secured|receives?|received|gets?)\b/i)[0].trim();
       if (!comp || comp.length < 2) comp = title.slice(0, 32);
+      if (isDigestPlaceholderName(comp)) return null;
 
       var labels = (p.labels || []).map(function(x) { return String(x).toLowerCase(); });
       var cap = "Listed";
@@ -1197,6 +1209,7 @@
 
       list.forEach(function(item) {
         if (!item || !item.company_name) return;
+        if (isDigestPlaceholderName(item.company_name)) return;
         var u = String(item.article_url || "").trim().toLowerCase();
         var compKey = normCompanyKey(item.company_name);
         var valRound = Math.round(Number(item.order_value_cr || 0));
