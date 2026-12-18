@@ -1,5 +1,28 @@
 [
   {
+    "id": "ord_7b96f3001e",
+    "company_name": "RattanIndia Enterprises Limited",
+    "short_company_name": "RattanIndia Ent.",
+    "order_value_cr": 16.48,
+    "order_value_display": "₹16.48 Cr",
+    "client_name": "Bihar Government",
+    "execution_timeline": "January 2027",
+    "order_nature": "Domestic",
+    "scope_summary": "Revolt Intellicorp Private Limited, a wholly owned subsidiary of RattanIndia Enterprises Limited, has been awarded a contract through the GeM portal to supply 1,100 electric motorcycles to the Bihar Government by January 2027.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 3218.0,
+    "cmp": 23.3,
+    "debt_to_equity": null,
+    "is_debt_free": false,
+    "ratio_pct": 0.51,
+    "source": "NSE Announcement",
+    "date": "18 Dec 2026",
+    "iso_date": "2026-12-18T14:25:16+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026#ord_7b96f3001e",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_6067_WebXMLFile_20261218_130913112.xml",
+    "verified": true
+  },
+  {
     "id": "ord_1fa71b2e64",
     "company_name": "Parin Enterprises Limited",
     "short_company_name": "Parin Enterprises",
