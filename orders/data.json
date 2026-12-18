@@ -1,5 +1,28 @@
 [
   {
+    "id": "ord_93441a0e67",
+    "company_name": "Black Box Limited",
+    "short_company_name": "Black Box",
+    "order_value_cr": 1400.0,
+    "order_value_display": "₹1,400.00 Cr",
+    "client_name": "U.S.-based Tier-1 hyperscaler",
+    "execution_timeline": "-",
+    "order_nature": "International",
+    "scope_summary": "Black Box Limited secured an additional order worth US$140 million (~₹1,400 crore) from an existing U.S.-based Tier-1 hyperscaler for its data centre programme in Texas, taking the total engagement value to US$270 million (~₹2,700 crore).",
+    "cap_category": "Mid Cap",
+    "market_cap_cr": 18212.0,
+    "cmp": 1025.0,
+    "debt_to_equity": null,
+    "is_debt_free": false,
+    "ratio_pct": 7.69,
+    "source": "NSE Announcement",
+    "date": "18 Dec 2026",
+    "iso_date": "2026-12-18T09:02:34+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026#ord_93441a0e67",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/BBOX_18122026074552_SE_PR_Signed.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_0a13a2a5bd",
     "company_name": "Voltamp Transformers Limited",
     "short_company_name": "Voltamp Transformers",
