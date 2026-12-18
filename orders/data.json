@@ -1,5 +1,28 @@
 [
   {
+    "id": "ord_23b8822b75",
+    "company_name": "Rajesh Power Services Limited",
+    "short_company_name": "Rajesh Power",
+    "order_value_cr": 252.74,
+    "order_value_display": "₹252.74 Cr",
+    "client_name": "Gujarat Energy Transmission Corporation Limited (GETCO)",
+    "execution_timeline": "12 Months",
+    "order_nature": "Domestic",
+    "scope_summary": "Rajesh Power Services has secured an EPC contract from Gujarat Energy Transmission Corporation Limited (GETCO) valued at Rs. 252.74 Crores for the supply, laying, erection, testing, and commissioning of 66kV XLPE cables across various lines in Gujarat, to be executed within 12 months.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 1318.0,
+    "cmp": 732.0,
+    "debt_to_equity": null,
+    "is_debt_free": false,
+    "ratio_pct": 19.18,
+    "source": "BSE Announcement",
+    "date": "18 Dec 2026",
+    "iso_date": "2026-12-18T14:25:16+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026#ord_23b8822b75",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/52558294-a13b-4698-8c25-adb2d7040fca.pdf",
+    "verified": true
+  },
+  {
     "id": "ord_cb4a5af2b3",
     "company_name": "Rossell Techsys Limited",
     "short_company_name": "Rossell Techsys",
