@@ -1,5 +1,28 @@
 [
   {
+    "id": "ord_c7fc4761bb",
+    "company_name": "Gujarat Industries Power Company Limited",
+    "short_company_name": "GIPCL",
+    "order_value_cr": 239.24,
+    "order_value_display": "₹239.24 Cr",
+    "client_name": "Bondada Engineering Limited",
+    "execution_timeline": "18 Months",
+    "order_nature": "Domestic",
+    "scope_summary": "Gujarat Industries Power Company Limited has awarded a contract to Bondada Engineering Limited for the design, engineering, supply, civil works, erection, testing, commissioning, and 10-year O&M of a 20MW/120MWh Battery Energy Storage System (BESS) at GIPCL Vadodara for Rs. 239.24 Crores.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 2278.0,
+    "cmp": 147.0,
+    "debt_to_equity": null,
+    "is_debt_free": false,
+    "ratio_pct": 10.5,
+    "source": "NSE Announcement",
+    "date": "18 Dec 2026",
+    "iso_date": "2026-12-18T14:25:16+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026#ord_c7fc4761bb",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_807_WebXMLFile_20261218_123924582.xml",
+    "verified": true
+  },
+  {
     "id": "ord_23b8822b75",
     "company_name": "Rajesh Power Services Limited",
     "short_company_name": "Rajesh Power",
