@@ -1,5 +1,28 @@
 [
   {
+    "id": "ord_98596f22d6",
+    "company_name": "Digilogic Systems Limited",
+    "short_company_name": "Digilogic Systems",
+    "order_value_cr": 0.05,
+    "order_value_display": "₹0.05 Cr",
+    "client_name": "Ministry of Defence, Government of India",
+    "execution_timeline": "By June, 2027",
+    "order_nature": "Domestic",
+    "scope_summary": "Digilogic Systems has received a domestic purchase order worth Rs. 4,83,80,000/- from the Ministry of Defence for the Supply, Installation, and Commissioning of a 160 Channel Data Acquisition System for testing on-board electronic subsystems, to be completed by June 2027.",
+    "cap_category": "Listed",
+    "market_cap_cr": 518.0,
+    "cmp": 179.0,
+    "debt_to_equity": null,
+    "is_debt_free": false,
+    "ratio_pct": 0.01,
+    "source": "BSE Announcement",
+    "date": "18 Dec 2026",
+    "iso_date": "2026-12-18T14:33:30+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026#ord_98596f22d6",
+    "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/07392a2f-311e-46aa-8dc5-070dab87b113.pdf",
+    "verified": false
+  },
+  {
     "id": "ord_7f8a98a3e4",
     "company_name": "Laser Power & Infra Limited",
     "short_company_name": "Laser Power",
