@@ -1,8 +1,124 @@
 {
-  "updated_at": "2026-12-17T20:22:29+05:30",
-  "total": 17,
+  "updated_at": "2026-12-18T12:18:14+05:30",
+  "total": 18,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "sagar-defence-engineering-ipo-review",
+      "company": "Sagar Defence Engineering",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "₹98",
+      "issue_size": "3,409 Equity Shares (₹0.03 Cr)",
+      "lot_size": 153,
+      "open_date": "22 Dec 2026",
+      "close_date": "24 Dec 2026",
+      "registrar": "Check Official RHP",
+      "latest_period": "FY26",
+      "revenue": "₹254.59 Cr",
+      "pat": "₹87.90 Cr",
+      "net_worth": "₹451.42 Cr",
+      "borrowings": "₹54.57 Cr",
+      "scorecard": {
+        "score": 77,
+        "max_score": 90,
+        "score_display": "77 / 90",
+        "normalized_pct": 86,
+        "verdict_code": "strong",
+        "valuation_code": "reasonable_standalone",
+        "ipo_pe": 0.34,
+        "post_ipo_eps": 285.32,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 19.47,
+        "pat_margin_pct": 34.53,
+        "rev_growth_yoy_pct": 145.1,
+        "pat_growth_yoy_pct": 184.8,
+        "debt_to_equity": 0.12,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "mixed",
+        "cfo_summary": "Mixed Operating Cash Flow (1 positive, 1 negative periods; Latest: -₹31.71 Cr).",
+        "cfo_rows": [
+          {
+            "period": "FY26",
+            "cfo_str": "-₹31.71 Cr",
+            "cfo_cr": -31.71
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "₹20.19 Cr",
+            "cfo_cr": 20.19
+          }
+        ],
+        "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +4.82 percentage points (29.71% in FY25 to 34.53% in FY26); track whether this pre-IPO margin jump sustains post-listing.",
+        "listed_peers": [],
+        "document_source_label": "Audited Annual Report (FY24-FY26)",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "P/E 0.34x (Upper Band ₹98, EPS ₹285.32)",
+            "reading": "Standalone P/E (Listed peers not disclosed in PDF)",
+            "score": 21,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +145.1% YoY | PAT +184.8% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 19.47% | PAT Margin 34.53%",
+            "reading": "Healthy capital efficiency",
+            "score": 17,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.12 (FY26)",
+            "reading": "Comfortable, manageable debt",
+            "score": 13,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Mixed signals — review risks carefully",
+            "score": 6,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/sagar-defence-engineering-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/sagar-defence-engineering-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/sagar-defence-engineering-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/sagar-defence-engineering-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/sagar-defence-engineering-ipo-review"
+      },
+      "titles": {
+        "en": "Sagar Defence Engineering IPO Review: ₹254 Cr Revenue, 0.34x P/E & 3-Year Results",
+        "gu": "સાગર ડિફેન્સ એન્જિનિયરિંગ IPO રિવ્યૂ: ધંધો, 3 વર્ષના ફાઇનાન્શિયલ પરિણામો અને જોખમ",
+        "hi": "सागर डिफेंस इंजीनियरिंग IPO रिव्यू: बिजनेस, 3 साल के नतीजे और वैल्यूएशन",
+        "ta": "சகர் டிஃபென்ஸ் இன்ஜினியரிங் ஐபிஓ விமர்சனம்: FY26 வருவாய் ₹254.59 கோடியாக உயர்வு",
+        "te": "సాగర్ డిఫెన్స్ ఇంజనీరింగ్ ఐపీఓ రివ్యూ: వ్యాపారం, 3 ఏళ్ల ఆర్థిక ఫలితాలు మరియు ముఖ్య విశేషాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/sagar-defence-engineering-ipo-review.jpg",
+      "updated_at": "2026-12-18T12:18:13+05:30"
+    },
     {
       "slug": "harit-industries-ipo-review",
       "company": "Harit Industries",
