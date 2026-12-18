@@ -1,5 +1,28 @@
 [
   {
+    "id": "ord_84803c47c8",
+    "company_name": "Dilip Buildcon Limited",
+    "short_company_name": "Dilip Buildcon",
+    "order_value_cr": 160.2,
+    "order_value_display": "₹160.20 Cr",
+    "client_name": "Odisha Bridge & Construction Corporation Limited (OB&CC Ltd.)",
+    "execution_timeline": "18 Months",
+    "order_nature": "Domestic",
+    "scope_summary": "Dilip Buildcon Limited has bagged an EPC contract worth Rs. 160.20 Crore (excluding GST) from Odisha Bridge & Construction Corporation Limited for the construction of a Diversion Road from 4/700 km to 11/500 km of Duduka-Gopalpur-Toparia Road in Sundargarh, to be executed within 18 months.",
+    "cap_category": "Mid Cap",
+    "market_cap_cr": 6028.0,
+    "cmp": 371.0,
+    "debt_to_equity": null,
+    "is_debt_free": false,
+    "ratio_pct": 2.66,
+    "source": "NSE Announcement",
+    "date": "18 Dec 2026",
+    "iso_date": "2026-12-18T12:01:54+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026#ord_84803c47c8",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_14078_WebXMLFile_20261218_115321545.xml",
+    "verified": true
+  },
+  {
     "id": "ord_93441a0e67",
     "company_name": "Black Box Limited",
     "short_company_name": "Black Box",
