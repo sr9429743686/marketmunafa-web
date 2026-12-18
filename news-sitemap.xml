@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:33:25+05:30</news:publication_date>
+      <news:title>Bosch Split, GAIL Dividend &amp; SEBI Orders: Market News (18 Dec)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:33:25+05:30</news:publication_date>
+      <news:title>TVS Motor, Aditya Birla Capital &amp; SEBI Orders: Market News (18 Dec)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:33:25+05:30</news:publication_date>
+      <news:title>Bosch Split, GAIL Dividend &amp; SEBI Action: Market News (18 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:33:25+05:30</news:publication_date>
+      <news:title>TVS Motor, Bosch &amp; SEBI Updates: Indian Stock Market News (18 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:33:25+05:30</news:publication_date>
+      <news:title>TVS Motor, Bosch Stock Split &amp; SEBI News: Market Desk (18 Dec)</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026</loc>
     <news:news>
       <news:publication>
@@ -109,61 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T12:18:04+05:30</news:publication_date>
       <news:title>సాగర్ డిఫెన్స్ ఇంజనీరింగ్ ఐపీఓ రివ్యూ: వ్యాపారం, 3 ఏళ్ల ఆర్థిక ఫలితాలు మరియు ముఖ్య విశేషాలు</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T11:47:06+05:30</news:publication_date>
-      <news:title>Bosch Split, GAIL Dividend &amp; Oravel Stays IPO: Market News (18 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T11:47:06+05:30</news:publication_date>
-      <news:title>TVS Motor, United Spirits &amp; Bosch Stock News: Market Updates (18 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T11:47:06+05:30</news:publication_date>
-      <news:title>TVS Motor, United Spirits &amp; Bosch Stock News (18 Dec 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T11:47:06+05:30</news:publication_date>
-      <news:title>TVS Motor, United Spirits &amp; Bosch Stock News: 18 Dec 2026 Market Update</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T11:47:06+05:30</news:publication_date>
-      <news:title>Bosch Split, GAIL Dividend &amp; SEBI Notices: Market News (18 Dec 2026)</news:title>
     </news:news>
   </url>
   <url>
