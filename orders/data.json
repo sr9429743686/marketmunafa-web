@@ -1,5 +1,28 @@
 [
   {
+    "id": "ord_cb4a5af2b3",
+    "company_name": "Rossell Techsys Limited",
+    "short_company_name": "Rossell Techsys",
+    "order_value_cr": 8.26,
+    "order_value_display": "₹8.26 Cr",
+    "client_name": "Overseas customer in a Semiconductor segment",
+    "execution_timeline": "12 Months",
+    "order_nature": "International",
+    "scope_summary": "Rossell Techsys has bagged an international order from an overseas customer in the semiconductor segment for manufacturing electrical wire harnesses, valued at approximately ₹8.26 crore (0.86 million USD) to be executed within 12 months.",
+    "cap_category": "Mid Cap",
+    "market_cap_cr": 6594.0,
+    "cmp": 1637.0,
+    "debt_to_equity": null,
+    "is_debt_free": false,
+    "ratio_pct": 0.13,
+    "source": "NSE Announcement",
+    "date": "18 Dec 2026",
+    "iso_date": "2026-12-18T14:25:16+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026#ord_cb4a5af2b3",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_24460_WebXMLFile_20261218_124253780.xml",
+    "verified": true
+  },
+  {
     "id": "ord_d75d9e3f26",
     "company_name": "Refex Industries Limited",
     "short_company_name": "Refex Industries",
