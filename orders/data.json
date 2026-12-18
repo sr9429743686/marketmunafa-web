@@ -1,5 +1,28 @@
 [
   {
+    "id": "ord_7c886af3de",
+    "company_name": "ADANI ENERGY SOLUTIONS LIMITED",
+    "short_company_name": "Adani Energy",
+    "order_value_cr": 2500.0,
+    "order_value_display": "₹2,500.00 Cr",
+    "client_name": "West Bengal State Electricity Distribution Company Limited",
+    "execution_timeline": "25 Years",
+    "order_nature": "Domestic",
+    "scope_summary": "Adani Energy Solutions has been awarded an order by West Bengal State Electricity Distribution Company Limited for 1750 MW with 750 MW Greenshoe RE RTC power for a period of 25 years through a competitive bidding process.",
+    "cap_category": "Large Cap",
+    "market_cap_cr": 159663.0,
+    "cmp": 1306.0,
+    "debt_to_equity": null,
+    "is_debt_free": false,
+    "ratio_pct": 1.57,
+    "source": "NSE Announcement",
+    "date": "18 Dec 2026",
+    "iso_date": "2026-12-18T14:25:16+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026#ord_7c886af3de",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_12931_WebXMLFile_20261218_134501701.xml",
+    "verified": true
+  },
+  {
     "id": "ord_ce29d8498c",
     "company_name": "Capacit'e Infraprojects Limited",
     "short_company_name": "Capacit'e Infra",
