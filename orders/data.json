@@ -1,5 +1,28 @@
 [
   {
+    "id": "ord_4c251723d4",
+    "company_name": "Neueon Corporation Limited",
+    "short_company_name": "Neueon Corporation",
+    "order_value_cr": 25.0,
+    "order_value_display": "₹25.00 Cr",
+    "client_name": "Share Medical Care Foundation",
+    "execution_timeline": "By March 31, 2027",
+    "order_nature": "Domestic",
+    "scope_summary": "Neueon Corporation has secured a domestic work order worth approximately Rs. 25 crores from Share Medical Care Foundation for campus civil renovation works covering hospital, college, and other areas, to be completed by March 31, 2027.",
+    "cap_category": "Small Cap",
+    "market_cap_cr": 711.0,
+    "cmp": 12.6,
+    "debt_to_equity": null,
+    "is_debt_free": false,
+    "ratio_pct": 3.52,
+    "source": "NSE Announcement",
+    "date": "18 Dec 2026",
+    "iso_date": "2026-12-18T12:01:54+05:30",
+    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026#ord_4c251723d4",
+    "filing_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_7462_WebXMLFile_20261218_113556806.xml",
+    "verified": true
+  },
+  {
     "id": "ord_84803c47c8",
     "company_name": "Dilip Buildcon Limited",
     "short_company_name": "Dilip Buildcon",
