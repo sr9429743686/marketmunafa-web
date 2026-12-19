@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-19-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T20:09:51+05:30</news:publication_date>
+      <news:title>D.P. Abhushan, Gland Pharma &amp; Tech Mahindra Stock News (19 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-19-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T20:09:51+05:30</news:publication_date>
+      <news:title>Gland Pharma, Tech Mahindra &amp; D.P. Abhushan Share Market News (19 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-19-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T20:09:51+05:30</news:publication_date>
+      <news:title>D.P. Abhushan, Gland Pharma &amp; Tech Mahindra: Stock Market News (19 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-19-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T20:09:51+05:30</news:publication_date>
+      <news:title>D.P. Abhushan, Gland Pharma &amp; Tech Mahindra Stock News (19 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-19-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T20:09:51+05:30</news:publication_date>
+      <news:title>AvenuesAI, D.P. Abhushan &amp; Tech Mahindra Market News (19 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-order-wins-19-dec-2026</loc>
     <news:news>
       <news:publication>
@@ -109,61 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T17:52:35+05:30</news:publication_date>
       <news:title>కృష్ణ బిల్డ్‌స్పేస్ ఐపీఓ రివ్యూ: ఆర్థిక ఫలితాలు, బలాలు మరియు రిస్కులు</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-19-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T17:09:03+05:30</news:publication_date>
-      <news:title>Belrise, DP Abhushan &amp; Tech Mahindra News: Market Updates (19 Dec 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-19-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T17:09:03+05:30</news:publication_date>
-      <news:title>Belrise Industries, Tech Mahindra &amp; Aurobindo Pharma Market News (19 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-19-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T17:09:03+05:30</news:publication_date>
-      <news:title>Belrise Industries, DP Abhushan &amp; Tech Mahindra Market News (19 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-19-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T17:09:03+05:30</news:publication_date>
-      <news:title>பெல்ரைஸ், டி.பி. அபூஷன் &amp; டெக் மஹிந்திரா பங்குச் சந்தைச் செய்திகள் (19 டிசம்பர் 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-19-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T17:09:03+05:30</news:publication_date>
-      <news:title>DP Abhushan, Tech Mahindra &amp; Gland Pharma: Stock Market News (19 Dec)</news:title>
     </news:news>
   </url>
   <url>
