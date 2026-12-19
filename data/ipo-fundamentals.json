@@ -1,10 +1,163 @@
 {
-  "updated_at": "2026-12-19T17:22:43+05:30",
+  "updated_at": "2026-12-19T17:52:45+05:30",
   "total": 32,
   "hidden_slugs": [
     "maharaja-polyfab-ipo-review"
   ],
   "items": [
+    {
+      "slug": "krishna-buildspace-ipo-review",
+      "company": "Krishna Buildspace",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "Rs.129 to Rs.136",
+      "issue_size": "134 Equity Shares (₹0.00 – ₹0.00 Cr)",
+      "lot_size": 110,
+      "open_date": "22 Dec 2026",
+      "close_date": "24 Dec 2026",
+      "registrar": "MUFG Intime India Private Limited",
+      "latest_period": "H1 FY27",
+      "revenue": "₹157.99 Cr",
+      "pat": "₹14.00 Cr",
+      "net_worth": "₹95.40 Cr",
+      "borrowings": "₹89.33 Cr",
+      "scorecard": {
+        "score": 80,
+        "max_score": 100,
+        "score_display": "80 / 100",
+        "normalized_pct": 80,
+        "star_rating": 4.0,
+        "star_rating_display": "4.0 / 5",
+        "verdict_code": "strong",
+        "valuation_code": "moderate_expensive",
+        "ipo_pe": 16.41,
+        "post_ipo_eps": 8.29,
+        "peer_median_pe": 12.64,
+        "pe_vs_peer_pct": 29.8,
+        "implied_fair_value_inr": 104.79,
+        "roe_pct": 30.73,
+        "pat_margin_pct": 9.8,
+        "rev_growth_yoy_pct": 39.6,
+        "pat_growth_yoy_pct": 66.1,
+        "debt_to_equity": 0.95,
+        "fresh_issue_pct": 90.9,
+        "ofs_pct": 9.1,
+        "promoter_holding_pre_pct": 95.24,
+        "promoter_holding_post_pct": 100.0,
+        "cfo_status_code": "mixed",
+        "cfo_summary": "Mixed Operating Cash Flow (1 positive, 3 negative periods; Latest: -₹8.57 Cr).",
+        "cfo_rows": [
+          {
+            "period": "H1 FY27",
+            "cfo_str": "-₹8.57 Cr",
+            "cfo_cr": -8.57
+          },
+          {
+            "period": "FY26",
+            "cfo_str": "-₹1.60 Cr",
+            "cfo_cr": -1.6
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "₹0.29 Cr",
+            "cfo_cr": 0.29
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "-₹9.73 Cr",
+            "cfo_cr": -9.73
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "Garuda Construction & Engineering Limited",
+            "pe": 11.51,
+            "roe": 26.97,
+            "revenue": "₹5,307.15 Cr"
+          },
+          {
+            "name": "Ahluwalia Contracts India Ltd",
+            "pe": 13.78,
+            "roe": 12.83,
+            "revenue": "₹45,651.98 Cr"
+          },
+          {
+            "name": "B. L. Kashyap & Sons Ltd.",
+            "pe": 63.48,
+            "roe": 2.53,
+            "revenue": "₹13,479.13 Cr"
+          },
+          {
+            "name": "Globe Civil Projects Ltd",
+            "pe": 9.15,
+            "roe": 9.8,
+            "revenue": "₹3,765.29 Cr"
+          }
+        ],
+        "document_source_label": "Official RHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "P/E 16.41x (Upper Band ₹136, EPS ₹8.29)",
+            "reading": "29.8% above Peer Median (12.6x)",
+            "score": 13,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +39.6% YoY | PAT +66.1% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 30.73% | PAT Margin 9.80%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.95 (FY26)",
+            "reading": "Moderate leverage",
+            "score": 9,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 91% | OFS 9%",
+            "reading": "Majority funds go into company growth/debt reduction",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/krishna-buildspace-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/krishna-buildspace-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/krishna-buildspace-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/krishna-buildspace-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/krishna-buildspace-ipo-review"
+      },
+      "titles": {
+        "en": "Krishna Buildspace IPO Review: FY26 Revenue Reaches ₹255.81 Cr with ₹25.08 Cr PAT",
+        "gu": "કૃષ્ણા બિલ્ડસ્પેસ IPO રિવ્યૂ: FY26 માં ₹255.81 કરોડ રેવન્યુ અને ₹25.08 કરોડ નફો",
+        "hi": "कृष्णा बिल्डस्पेस आईपीओ रिव्यू 2026: बिजनेस, फाइनेंशियल और 3 साल के नतीजे",
+        "ta": "கிருஷ்ணா பில்ட்ஸ்பேஸ் IPO விமர்சனம்: வணிகம், நிதி முடிவுகள் & முழு விவரங்கள்",
+        "te": "కృష్ణ బిల్డ్‌స్పేస్ ఐపీఓ రివ్యూ: ఆర్థిక ఫలితాలు, బలాలు మరియు రిస్కులు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/krishna-buildspace-ipo-review.jpg",
+      "updated_at": "2026-12-19T17:52:45+05:30"
+    },
     {
       "slug": "rhp-1797404463504-ipo-review",
       "company": "Rhp 1797404463504",
@@ -864,129 +1017,6 @@
       },
       "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/maharaja-polyfab-ipo-review.jpg",
       "updated_at": "2026-12-18T18:49:05+05:30"
-    },
-    {
-      "slug": "krishna-buildspace-ipo-review",
-      "company": "Krishna Buildspace",
-      "segment": "Mainboard",
-      "status_hint": "upcoming",
-      "price_band": "₹136",
-      "issue_size": "134 Equity Shares (₹0.00 Cr)",
-      "lot_size": 110,
-      "open_date": "22 Dec 2026",
-      "close_date": "24 Dec 2026",
-      "registrar": "Check Official RHP",
-      "latest_period": "FY26",
-      "revenue": "₹255.81 Cr",
-      "pat": "₹25.08 Cr",
-      "net_worth": "₹81.62 Cr",
-      "borrowings": "₹77.40 Cr",
-      "scorecard": {
-        "score": 57,
-        "max_score": 65,
-        "score_display": "57 / 65",
-        "normalized_pct": 88,
-        "star_rating": 4.5,
-        "star_rating_display": "4.5 / 5",
-        "verdict_code": "strong",
-        "valuation_code": "price_band_awaited",
-        "ipo_pe": null,
-        "post_ipo_eps": null,
-        "peer_median_pe": null,
-        "pe_vs_peer_pct": null,
-        "implied_fair_value_inr": null,
-        "roe_pct": 30.73,
-        "pat_margin_pct": 9.8,
-        "rev_growth_yoy_pct": 39.6,
-        "pat_growth_yoy_pct": 66.1,
-        "debt_to_equity": 0.95,
-        "fresh_issue_pct": null,
-        "ofs_pct": null,
-        "promoter_holding_pre_pct": 100,
-        "promoter_holding_post_pct": 95.24,
-        "cfo_status_code": "mixed",
-        "cfo_summary": "Mixed Operating Cash Flow (1 positive, 2 negative periods; Latest: -₹10.22 Cr).",
-        "cfo_rows": [
-          {
-            "period": "FY26",
-            "cfo_str": "-₹10.22 Cr",
-            "cfo_cr": -10.22
-          },
-          {
-            "period": "FY25",
-            "cfo_str": "₹1.67 Cr",
-            "cfo_cr": 1.67
-          },
-          {
-            "period": "FY24",
-            "cfo_str": "-₹10.75 Cr",
-            "cfo_cr": -10.75
-          }
-        ],
-        "pre_ipo_margin_jump_alert": null,
-        "listed_peers": [],
-        "document_source_label": "Audited Annual Reports (FY24-FY26) and MCA Form MGT-7",
-        "rows": [
-          {
-            "key": "valuation",
-            "metric": "TBA",
-            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
-            "score": null,
-            "max": 25
-          },
-          {
-            "key": "growth",
-            "metric": "Rev +39.6% YoY | PAT +66.1% YoY",
-            "reading": "Consistent growth",
-            "score": 20,
-            "max": 20
-          },
-          {
-            "key": "profitability",
-            "metric": "ROE 30.73% | PAT Margin 9.80%",
-            "reading": "Strong return on equity",
-            "score": 20,
-            "max": 20
-          },
-          {
-            "key": "debt_cfo",
-            "metric": "Debt/Equity 0.95 (FY26)",
-            "reading": "Moderate leverage",
-            "score": 9,
-            "max": 15
-          },
-          {
-            "key": "issue_structure",
-            "metric": "TBA",
-            "reading": "Fresh Issue vs OFS split awaited from RHP",
-            "score": null,
-            "max": 10
-          },
-          {
-            "key": "quality_balance",
-            "metric": "4/4 Profitable FYs",
-            "reading": "Profitable & stable track record",
-            "score": 8,
-            "max": 10
-          }
-        ]
-      },
-      "urls": {
-        "en": "https://marketmunafa.com/posts/2026/12/krishna-buildspace-ipo-review",
-        "gu": "https://marketmunafa.com/gu/posts/2026/12/krishna-buildspace-ipo-review",
-        "hi": "https://marketmunafa.com/hi/posts/2026/12/krishna-buildspace-ipo-review",
-        "ta": "https://marketmunafa.com/ta/posts/2026/12/krishna-buildspace-ipo-review",
-        "te": "https://marketmunafa.com/te/posts/2026/12/krishna-buildspace-ipo-review"
-      },
-      "titles": {
-        "en": "Krishna Buildspace IPO Review: FY26 Revenue Reaches ₹255.81 Cr with ₹25.08 Cr PAT",
-        "gu": "કૃષ્ણા બિલ્ડસ્પેસ IPO રિવ્યૂ: FY26 માં ₹255.81 કરોડ રેવન્યુ અને ₹25.08 કરોડ નફો",
-        "hi": "कृष्णा बिल्डस्पेस आईपीओ रिव्यू 2026: बिजनेस, फाइनेंशियल और 3 साल के नतीजे",
-        "ta": "கிருஷ்ணா பில்ட்ஸ்பேஸ் IPO விமர்சனம்: வணிகம், நிதி முடிவுகள் & முழு விவரங்கள்",
-        "te": "కృష్ణ బిల్డ్‌స్పేస్ ఐపీఓ రివ్యూ: ఆర్థిక ఫలితాలు, బలాలు మరియు రిస్కులు"
-      },
-      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/krishna-buildspace-ipo-review.jpg",
-      "updated_at": "2026-12-18T17:57:46+05:30"
     },
     {
       "slug": "sagar-defence-engineering-ipo-review",
