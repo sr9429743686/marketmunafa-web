@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Market Munafa — IPO PDF, RHP &amp; Price Band Uploader</title>
+  <title>Market Munafa — New &amp; Upcoming IPO Uploader</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Gujarati:wght@400;600;700;800&display=swap" rel="stylesheet" />
@@ -190,8 +190,6 @@
     .btn-sm { padding: 6px 11px; font-size: 12.5px; border-radius: 6px; }
     .btn-outline { background: #fff; color: #0f172a; border: 1.5px solid var(--border); }
     .btn-outline:hover { background: #f8fafc; }
-    .btn-rhp { background: #e0f2fe; color: #0369a1; border: 1.5px solid #7dd3fc; }
-    .btn-rhp:hover { background: #bae6fd; }
     .status {
       margin-top: 12px;
       padding: 11px 14px;
@@ -230,7 +228,7 @@
 <body>
   <div class="wrap">
     <div class="hero">
-      <h1>Market Munafa — IPO PDF, RHP &amp; Price Band Uploader</h1>
+      <h1>Market Munafa — New &amp; Upcoming IPO Uploader</h1>
       <p>RHP / DRHP લિંક અથવા PDF અલગથી ઉમેરો, Annual Report અપલોડ કરો અને IPO નો સાચો ભાવ (Price Band) નાખો — બોટ 100% ચોક્કસ P/E, ROE, Debt, Fresh vs OFS અને Fundamental Scorecard સાથે 5 ભાષામાં પોસ્ટ પબ્લિશ કરશે.</p>
     </div>
 
@@ -259,7 +257,7 @@
 
     <!-- 2. IPO Details + Manual Price Band + Dedicated RHP Section + General Files -->
     <div class="card" id="ipoFormCard">
-      <h2>2. નવો IPO ઉમેરો / RHP, PDF &amp; ભાવ અપલોડ કરો</h2>
+      <h2>2. નવો / Upcoming IPO ઉમેરો (RHP, PDF અને ભાવ)</h2>
       <div class="grid-3">
         <div>
           <label for="companyName">કંપનીનું નામ (English) *</label>
@@ -383,19 +381,16 @@
         <label for="manualNotes">અથવા સીધી માહિતી / ફાઇનાન્શિયલ નોટ્સ અહીં પેસ્ટ કરો (Optional — ફાઈલ/લિંક વગર પણ ચાલશે)</label>
         <textarea id="manualNotes" rows="3" placeholder="દા.ત. FY26 Revenue ₹420 Cr, PAT ₹32 Cr, Net Worth ₹140 Cr, Debt ₹45 Cr, કંપનીનો ધંધો..."></textarea>
       </div>
-      <div style="margin-top:12px; display:flex; align-items:center; gap:8px;">
-        <input type="checkbox" id="forceRepublish" style="width:auto;" />
-        <label for="forceRepublish" style="margin:0; font-weight:600;">Force Republish (જો આ IPO પહેલાં પબ્લિશ થઈ ગયો હોય અને નવા RHP / ભાવ સાથે ફરી અપડેટ કરવો હોય તો ટિક કરો)</label>
-      </div>
+
       <div style="margin-top:16px;">
         <button type="button" id="submitBtn" class="btn btn-primary" onclick="uploadAndQueue()">GitHub પર અપલોડ કરો અને ઓટો-પબ્લિશ શરૂ કરો</button>
       </div>
       <div id="statusBox" class="status"></div>
     </div>
 
-    <!-- 3. Existing Queue + One-Click Price Band & RHP Edit -->
+    <!-- 3. Read-Only Queue Status (New & Upcoming Only — Zero Old IPO Edit) -->
     <div class="card">
-      <h2>3. હાલની IPO Queue (`ipo_queue.json`) — જૂના IPO માં પણ RHP લિંક / PDF / ભાવ ઉમેરી શકો</h2>
+      <h2>3. હાલની IPO Queue સ્ટેટસ (માત્ર જોવા માટે)</h2>
       <div id="queueList" style="font-size:13.5px; color:#475569;">લાઈવ Queue જોવા માટે ઉપર "લાઈવ Queue લોડ કરો" બટન દબાવો.</div>
     </div>
   </div>
@@ -630,11 +625,7 @@
           </div>
           <div class="meta-line">${pb}${lot}${eps}${dt}</div>
           <div class="meta-line" style="color:#64748b;">Slug: ${escapeHtml(it.slug || "-")} | Other Docs: ${(it.pdf_paths || []).length + (it.pdf_urls || []).length}</div>
-          <div style="margin-top:8px; display:flex; gap:8px; flex-wrap:wrap;">
-            <button type="button" class="btn btn-rhp btn-sm" onclick="quickEditRhp(${origIdx})">🔗 RHP લિંક ઉમેરો</button>
-            <button type="button" class="btn btn-outline btn-sm" onclick="loadIntoForm(${origIdx})">📑 RHP PDF / વિગત એડિટ</button>
-            <button type="button" class="btn btn-outline btn-sm" onclick="quickEditPrice(${origIdx})">ભાવ અપડેટ કરો</button>
-          </div>
+          ${it.live_url ? `<div style="margin-top:8px;"><a class="btn btn-outline btn-sm" style="text-decoration:none;" href="${escapeHtml(it.live_url)}" target="_blank" rel="noopener">લાઈવ પોસ્ટ જુઓ ↗</a></div>` : ""}
         `;
         el.appendChild(div);
       });
@@ -642,97 +633,6 @@
 
     function escapeHtml(s) {
       return String(s || "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-    }
-
-    function loadIntoForm(idx) {
-      const it = currentQueue[idx];
-      if (!it) return;
-      document.getElementById("companyName").value = it.company || "";
-      document.getElementById("ipoSlug").value = it.slug || "";
-      document.getElementById("ipoSegment").value = it.segment || "Mainboard";
-      document.getElementById("priceBand").value = it.price_band || "";
-      document.getElementById("lotSize").value = it.lot_size || "";
-      document.getElementById("issueSize").value = it.issue_size || "";
-      document.getElementById("openDate").value = it.open_date || "";
-      document.getElementById("closeDate").value = it.close_date || "";
-      document.getElementById("postIpoEps").value = it.post_ipo_eps || "";
-      document.getElementById("freshPct").value = it.fresh_issue_pct ?? "";
-      document.getElementById("ofsPct").value = it.ofs_pct ?? "";
-      document.getElementById("registrarName").value = it.registrar || "";
-      document.getElementById("rhpDocType").value = it.rhp_doc_type || "RHP";
-      const existingRhpUrls = Array.isArray(it.rhp_urls) && it.rhp_urls.length
-        ? it.rhp_urls
-        : (it.rhp_url ? [it.rhp_url] : []);
-      document.getElementById("rhpUrls").value = existingRhpUrls.join("\n");
-      document.getElementById("forceRepublish").checked = true;
-      updatePePreview();
-      document.getElementById("rhpSection").scrollIntoView({ behavior: "smooth", block: "center" });
-      setStatus("info", `✅ ${it.company} ફોર્મમાં લોડ થઈ ગયું છે — હવે RHP PDF અપલોડ કરો અથવા RHP લિંક નાખીને સબમિટ દબાવો.`);
-    }
-
-    async function quickEditRhp(idx) {
-      const it = currentQueue[idx];
-      if (!it) return;
-      const curUrl = it.rhp_url || ((it.rhp_urls || [])[0] || "");
-      const newRhpUrl = prompt(`${it.company} માટે RHP / DRHP / Prospectus લિંક (SEBI અથવા Direct PDF URL) પેસ્ટ કરો:`, curUrl);
-      if (newRhpUrl === null) return;
-      const cleanUrl = newRhpUrl.trim();
-      if (!cleanUrl.startsWith("http")) {
-        setStatus("err", "માન્ય http / https લિંક દાખલ કરો.");
-        return;
-      }
-      const docType = prompt("ડોક્યુમેન્ટ પ્રકાર લખો (RHP / DRHP / Prospectus):", it.rhp_doc_type || "RHP");
-      try {
-        setStatus("info", `${it.company} ની RHP લિંક ipo_queue.json માં અપડેટ થઈ રહી છે...`);
-        const list = await fetchQueueFromGitHub();
-        const target = list[idx];
-        if (!target) throw new Error("એન્ટ્રી મળી નથી.");
-        target.rhp_url = cleanUrl;
-        target.rhp_urls = Array.from(new Set([cleanUrl, ...(target.rhp_urls || [])]));
-        target.rhp_doc_type = (docType || "RHP").trim() || "RHP";
-        target.status = "pending";
-        target.force = true;
-        target.updated_at = new Date().toISOString();
-        await putRepoFile(
-          "ipo_queue.json",
-          toBase64Utf8(JSON.stringify(list, null, 2)),
-          `ipo: add ${target.rhp_doc_type} link for ${target.company}`
-        );
-        renderQueue(list);
-        setStatus("ok", `✅ ${target.company} ની ${target.rhp_doc_type} લિંક સેવ થઈ ગઈ છે — બોટ હવે પૂરા 100 માર્ક્સના સ્કોરકાર્ડ સાથે પોસ્ટ અપડેટ કરી દેશે!`);
-      } catch (e) {
-        setStatus("err", "RHP લિંક અપડેટમાં ભૂલ: " + e.message);
-      }
-    }
-
-    async function quickEditPrice(idx) {
-      const it = currentQueue[idx];
-      if (!it) return;
-      const newPb = prompt(`${it.company} માટે નવો IPO Price Band નાખો (દા.ત. ₹400 - ₹420):`, it.price_band || "");
-      if (newPb === null) return;
-      const newEps = prompt(`${it.company} નો Post-IPO EPS (₹) નાખો (Optional — ન હોય તો ખાલી રાખો):`, it.post_ipo_eps || "");
-      const newLot = prompt(`${it.company} ની Lot Size (શેર) નાખો (Optional):`, it.lot_size || "");
-      try {
-        setStatus("info", `${it.company} નો નવો ભાવ ipo_queue.json માં અપડેટ થઈ રહ્યો છે...`);
-        const list = await fetchQueueFromGitHub();
-        const target = list[idx];
-        if (!target) throw new Error("એન્ટ્રી મળી નથી.");
-        if (newPb.trim()) target.price_band = formatPriceBand(newPb);
-        if (newEps !== null && newEps.trim() && !isNaN(parseFloat(newEps))) target.post_ipo_eps = parseFloat(newEps);
-        if (newLot !== null && newLot.trim() && !isNaN(parseInt(newLot, 10))) target.lot_size = parseInt(newLot, 10);
-        target.status = "pending";
-        target.force = true;
-        target.updated_at = new Date().toISOString();
-        await putRepoFile(
-          "ipo_queue.json",
-          toBase64Utf8(JSON.stringify(list, null, 2)),
-          `ipo: update price band for ${target.company}`
-        );
-        renderQueue(list);
-        setStatus("ok", `✅ ${target.company} નો ભાવ (${target.price_band || "TBA"}) અપડેટ થઈ ગયો છે — GitHub Actions બોટ હવે નવા સ્કોરકાર્ડ સાથે પોસ્ટ Republish કરી દેશે!`);
-      } catch (e) {
-        setStatus("err", "અપડેટમાં ભૂલ: " + e.message);
-      }
     }
 
     async function uploadAndQueue() {
@@ -752,7 +652,7 @@
         const freshRaw = document.getElementById("freshPct").value.trim();
         const ofsRaw = document.getElementById("ofsPct").value.trim();
         const registrar = document.getElementById("registrarName").value.trim();
-        const forceRepub = document.getElementById("forceRepublish").checked;
+
 
         // Dedicated RHP / DRHP inputs (Link + PDF separated)
         const rhpDocType = document.getElementById("rhpDocType").value || "RHP";
@@ -828,11 +728,15 @@
         if (ofsRaw !== "" && !isNaN(parseFloat(ofsRaw))) entry.ofs_pct = parseFloat(ofsRaw);
         if (registrar) entry.registrar = registrar;
         if (manualNotes) entry.notes = manualNotes;
-        if (forceRepub) entry.force = true;
+
 
         const existingIdx = list.findIndex(x => (x.slug || "").toLowerCase() === slugRaw.toLowerCase());
         if (existingIdx >= 0) {
           const prev = list[existingIdx];
+          const prevStatus = String(prev.status || "").toLowerCase();
+          if (["published", "done", "completed"].includes(prevStatus)) {
+            throw new Error(`"${prev.company || company}" પહેલેથી પબ્લિશ થઈ ચૂક્યો છે — અહીં માત્ર નવા અને Upcoming IPO જ ઉમેરી શકાય.`);
+          }
           entry.pdf_paths = Array.from(new Set([...(prev.pdf_paths || []), ...uploadedPaths]));
           entry.pdf_urls = Array.from(new Set([...(prev.pdf_urls || []), ...urlLines]));
           entry.rhp_pdf_paths = Array.from(new Set([...(prev.rhp_pdf_paths || []), ...uploadedRhpPaths]));
