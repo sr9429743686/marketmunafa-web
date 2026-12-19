@@ -366,7 +366,7 @@
       <h2>Market Munafa IPO Admin</h2>
       <p>આ પેનલ ખોલવા માટે તમારો પાસવર્ડ નાખો.</p>
       <div class="auth-input-wrap">
-        <input type="password" id="mmPassInput" placeholder="પાસવર્ડ નાખો..." autocomplete="current-password" onkeydown="if(event.key==='Enter') unlockPanel()" />
+        <input type="password" id="mmPassInput" name="mm_admin_unlock_code" placeholder="પાસવર્ડ નાખો..." autocomplete="off" data-lpignore="true" onkeydown="if(event.key==='Enter') unlockPanel()" />
         <button type="button" class="auth-eye" onclick="togglePassVisibility()" aria-label="Show password">👁️</button>
       </div>
       <button type="button" id="mmUnlockBtn" class="btn btn-primary" onclick="unlockPanel()">🔓 અનલોક કરો</button>
@@ -397,7 +397,11 @@
         </div>
         <div>
           <label for="ghToken">GitHub Token (PAT)</label>
-          <input type="password" id="ghToken" placeholder="ghp_xxxxxxxxxxxx" />
+          <div style="position:relative;">
+            <input type="password" id="ghToken" name="gh_pat_api_token" placeholder="ghp_xxxxxxxxxxxx" autocomplete="new-password" data-lpignore="true" style="padding-right:40px;" />
+            <button type="button" class="auth-eye" onclick="toggleGhTokenVisibility()" aria-label="Show token">👁️</button>
+          </div>
+          <div class="hint">અહીં તમારો GitHub PAT (ghp_... / github_pat_...) જ નાખવો — પેનલનો પાસવર્ડ નહીં.</div>
         </div>
       </div>
       <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap;">
@@ -420,7 +424,7 @@
         </div>
         <div>
           <label for="ipoSegment">સેગમેન્ટ (Segment)</label>
-          <select id="ipoSegment">
+          <select id="ipoSegment" onchange="updatePePreview()">
             <option value="Mainboard">Mainboard</option>
             <option value="SME">SME</option>
           </select>
@@ -617,7 +621,14 @@
 
       <!-- Menu Panel B: Price Band, Dates, Lot, EPS, Fresh/OFS % -->
       <div id="editPanelPrice" class="edit-subpanel">
-        <div style="font-weight:800; color:#b91c1c; margin-bottom:8px; font-size:14px;">💰 Price Band, Dates, Lot Size, EPS &amp; Fresh/OFS % સુધારો</div>
+        <div style="font-weight:800; color:#b91c1c; margin-bottom:8px; font-size:14px;">💰 Price Band, Segment, Dates, Lot Size, EPS &amp; Fresh/OFS % સુધારો</div>
+        <div style="margin-bottom:10px;">
+          <label for="editSegment">સેગમેન્ટ (Mainboard / SME)</label>
+          <select id="editSegment" onchange="updateEditPePreview()">
+            <option value="Mainboard">Mainboard (Retail Min: 1 Lot)</option>
+            <option value="SME">SME (Retail Min: 2 Lots — ~₹2 Lakh+)</option>
+          </select>
+        </div>
         <div class="grid-3">
           <div>
             <label for="editPriceBand">IPO Price Band (₹)</label>
@@ -717,14 +728,38 @@
       } catch (e) {}
     }
 
-    function saveSettings() {
+    function toggleGhTokenVisibility() {
+      const inp = document.getElementById("ghToken");
+      inp.type = inp.type === "password" ? "text" : "password";
+    }
+
+    async function validateGitHubTokenFormat(tok) {
+      if (!tok) return "પહેલા બોક્સ 1 માં GitHub Token (PAT) દાખલ કરો.";
+      const dig = await computeSha256Hex(tok);
+      if (dig === AUTH_HASH) {
+        return "⚠️ બોક્સ 1 (GitHub Token) માં બ્રાઉઝરે ભૂલથી પેનલનો પાસવર્ડ ભરી દીધો છે! તેને ભૂંસીને તમારો અસલ GitHub PAT (ghp_... અથવા github_pat_...) પેસ્ટ કરો.";
+      }
+      if (!/^(ghp_|github_pat_|gho_|ghu_)/i.test(tok) && tok.length < 25) {
+        return "⚠️ આ માન્ય GitHub Token (PAT) લાગતું નથી — GitHub પરથી ghp_... અથવા github_pat_... ટોકન પેસ્ટ કરો.";
+      }
+      return "";
+    }
+
+    async function saveSettings() {
+      const tok = document.getElementById("ghToken").value.trim();
+      const tokErr = await validateGitHubTokenFormat(tok);
+      if (tokErr) {
+        setStatus("err", tokErr);
+        return false;
+      }
       const cfg = {
         repo: document.getElementById("ghRepo").value.trim(),
         branch: document.getElementById("ghBranch").value.trim() || "main",
-        token: document.getElementById("ghToken").value.trim(),
+        token: tok,
       };
       localStorage.setItem(LS_KEY, JSON.stringify(cfg));
       setStatus("ok", "GitHub સેટિંગ આ બ્રાઉઝરમાં સુરક્ષિત રીતે સેવ થઈ ગયું છે.");
+      return true;
     }
 
     function getCfg() {
@@ -779,21 +814,48 @@
       return s;
     }
 
+    function renderSmartLotPreview(box, prefix, upper, lot, eps, segment) {
+      const isSme = String(segment || "").toUpperCase() === "SME";
+      const bits = [];
+      let smeLowWarn = false;
+      if (upper > 0) bits.push("Upper Band: ₹" + upper.toLocaleString("en-IN"));
+      if (upper > 0 && lot > 0) {
+        const oneLot = Math.round(upper * lot);
+        if (isSme) {
+          const twoLots = Math.round(upper * lot * 2);
+          bits.push(`1 Lot (${lot} શેર): ₹${oneLot.toLocaleString("en-IN")}`);
+          bits.push(`SME Retail Min (2 Lots): ₹${twoLots.toLocaleString("en-IN")}`);
+          if (oneLot < 80000) smeLowWarn = true;
+        } else {
+          bits.push(`1 Lot (${lot} શેર — Retail Min): ₹${oneLot.toLocaleString("en-IN")}`);
+        }
+      }
+      if (upper > 0 && !isNaN(eps) && eps > 0) bits.push("IPO P/E: " + (upper / eps).toFixed(2) + "x");
+      if (bits.length) {
+        if (smeLowWarn) {
+          box.style.background = "#fffbeb";
+          box.style.borderColor = "#fcd34d";
+          box.style.color = "#92400e";
+          box.textContent = `${prefix} [${segment}]: ${bits.join("  |  ")}  ⚠️ SME IPO માં 1 Lot સામાન્ય રીતે ₹1 લાખ+ (અને Retail Min 2 Lots = ₹2 લાખ+) હોય છે — Lot Size અથવા Segment તપાસી લો!`;
+        } else {
+          box.style.background = "#ecfdf5";
+          box.style.borderColor = "#a7f3d0";
+          box.style.color = "#065f46";
+          box.textContent = `${prefix} [${segment}]: ${bits.join("  |  ")}`;
+        }
+        box.style.display = "block";
+      } else {
+        box.style.display = "none";
+      }
+    }
+
     function updatePePreview() {
       const box = document.getElementById("pePreview");
       const upper = parseUpperPrice(document.getElementById("priceBand").value);
       const lot = parseInt(document.getElementById("lotSize").value || "0", 10);
       const eps = parseFloat(document.getElementById("postIpoEps").value);
-      const bits = [];
-      if (upper > 0) bits.push("ઉપલો ભાવ (Upper Band): ₹" + upper.toLocaleString("en-IN"));
-      if (upper > 0 && lot > 0) bits.push("1 Lot રોકાણ: ₹" + Math.round(upper * lot).toLocaleString("en-IN"));
-      if (upper > 0 && !isNaN(eps) && eps > 0) bits.push("IPO P/E: " + (upper / eps).toFixed(2) + "x");
-      if (bits.length) {
-        box.textContent = "લાઈવ ગણતરી પ્રિવ્યુ: " + bits.join("  |  ");
-        box.style.display = "block";
-      } else {
-        box.style.display = "none";
-      }
+      const seg = document.getElementById("ipoSegment").value || "Mainboard";
+      renderSmartLotPreview(box, "લાઈવ ગણતરી પ્રિવ્યુ", upper, lot, eps, seg);
     }
 
     function renderSelectedRhpFiles() {
@@ -845,6 +907,8 @@
     async function ghApi(path, method = "GET", body = null) {
       const { repo, token } = getCfg();
       if (!repo || !token) throw new Error("પહેલા GitHub Repo અને Token દાખલ કરો.");
+      const tokWarn = await validateGitHubTokenFormat(token);
+      if (tokWarn) throw new Error(tokWarn);
       const opts = {
         method,
         headers: {
@@ -857,7 +921,12 @@
       const resp = await fetch(`https://api.github.com/repos/${repo}/${path}`, opts);
       if (resp.status === 404 && method === "GET") return null;
       const data = await resp.json().catch(() => ({}));
-      if (!resp.ok) throw new Error(data.message || `GitHub API Error (${resp.status})`);
+      if (!resp.ok) {
+        if (resp.status === 401 || /bad credentials/i.test(data.message || "")) {
+          throw new Error("Bad credentials — બોક્સ 1 માં નાખેલું GitHub Token (PAT) ખોટું અથવા એક્સપાયર થઈ ગયું છે (અથવા પેનલ પાસવર્ડ ઓટોફિલ થઈ ગયો છે). બોક્સ 1 માં 👁️ પર ક્લિક કરીને અસલ ghp_... ટોકન પેસ્ટ કરો અને 'સેટિંગ સેવ કરો' દબાવો.");
+        }
+        throw new Error(data.message || `GitHub API Error (${resp.status})`);
+      }
       return data;
     }
 
@@ -984,7 +1053,7 @@
         }
 
         btn.disabled = true;
-        saveSettings();
+        if (!(await saveSettings())) { btn.disabled = false; return; }
 
         // 1. Upload Separate RHP / DRHP PDFs
         const uploadedRhpPaths = [];
@@ -1100,16 +1169,8 @@
       const upper = parseUpperPrice(pbRaw);
       const lot = parseInt(document.getElementById("editLotSize").value || "0", 10);
       const eps = parseFloat(document.getElementById("editPostIpoEps").value);
-      const bits = [];
-      if (upper > 0) bits.push("Upper Band: ₹" + upper.toLocaleString("en-IN"));
-      if (upper > 0 && lot > 0) bits.push("1 Lot: ₹" + Math.round(upper * lot).toLocaleString("en-IN"));
-      if (upper > 0 && !isNaN(eps) && eps > 0) bits.push("નવો IPO P/E: " + (upper / eps).toFixed(2) + "x");
-      if (bits.length) {
-        box.textContent = "સુધારા પછીનું પ્રિવ્યુ: " + bits.join("  |  ");
-        box.style.display = "block";
-      } else {
-        box.style.display = "none";
-      }
+      const seg = (document.getElementById("editSegment") && document.getElementById("editSegment").value) || "Mainboard";
+      renderSmartLotPreview(box, "સુધારા પછીનું પ્રિવ્યુ", upper, lot, eps, seg);
     }
 
     function renderEditRhpFiles() {
@@ -1280,6 +1341,7 @@
       document.getElementById("editRhpDocType").value = it.rhp_doc_type || "RHP";
       document.getElementById("editRhpUrls").value = (it.rhp_urls || []).join("\n");
       document.getElementById("editRhpPriceBand").value = it.price_band || "";
+      document.getElementById("editSegment").value = (String(it.segment || "").toUpperCase() === "SME") ? "SME" : "Mainboard";
       document.getElementById("editPriceBand").value = it.price_band || "";
       document.getElementById("editLotSize").value = it.lot_size || "";
       document.getElementById("editIssueSize").value = it.issue_size || "";
@@ -1343,7 +1405,7 @@
         }
 
         btn.disabled = true;
-        saveSettings();
+        if (!(await saveSettings())) { btn.disabled = false; return; }
 
         const uploadedRhpPaths = [];
         for (let i = 0; i < rhpFiles.length; i++) {
@@ -1398,6 +1460,8 @@
         }
         if (extraNotes) baseObj.notes = extraNotes;
 
+        const editSeg = document.getElementById("editSegment").value || selected.segment || "Mainboard";
+        baseObj.segment = editSeg;
         if (priceBand) baseObj.price_band = priceBand;
         if (lotSize > 0) baseObj.lot_size = lotSize;
         if (issueSize) baseObj.issue_size = issueSize;
@@ -1521,11 +1585,20 @@
       inp.type = inp.type === "password" ? "text" : "password";
     }
 
-    function showPanelUnlocked() {
+    async function showPanelUnlocked() {
       document.getElementById("mmAuthGate").style.display = "none";
       document.getElementById("mmMainWrap").classList.add("unlocked");
       onChangeEditAction();
       init();
+      // Guard: if browser autofilled panel password into GitHub Token box, clear it immediately!
+      const tokEl = document.getElementById("ghToken");
+      if (tokEl && tokEl.value) {
+        const dTok = await computeSha256Hex(tokEl.value.trim());
+        if (dTok === AUTH_HASH) {
+          tokEl.value = "";
+          setStatus("err", "⚠️ બ્રાઉઝરે GitHub Token બોક્સમાં પેનલ પાસવર્ડ ઓટોફિલ કરી દીધો હતો — હવે સાફ કરી દીધું છે. બોક્સ 1 માં તમારો અસલ GitHub PAT (ghp_...) પેસ્ટ કરી 'સેટિંગ સેવ કરો' દબાવો.");
+        }
+      }
       loadOldIpoMenu().catch(() => {});
     }
 
