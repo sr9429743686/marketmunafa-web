@@ -1034,14 +1034,39 @@
     }
 
     async function fetchLiveHubIpos() {
-      try {
-        const resp = await fetch("https://marketmunafa.com/data/ipo-fundamentals.json?t=" + Date.now());
-        if (!resp.ok) return [];
-        const data = await resp.json();
-        return Array.isArray(data) ? data : (Array.isArray(data.items) ? data.items : []);
-      } catch (e) {
-        return [];
+      const urls = [
+        "/data/ipo-fundamentals.json?t=" + Date.now(),
+        "https://marketmunafa.com/data/ipo-fundamentals.json?t=" + Date.now(),
+        "https://raw.githubusercontent.com/sr9429743686/marketmunafa-web/main/data/ipo-fundamentals.json?t=" + Date.now(),
+      ];
+      for (const u of urls) {
+        try {
+          const resp = await fetch(u, { cache: "no-store" });
+          if (!resp.ok) continue;
+          const data = await resp.json();
+          const arr = Array.isArray(data) ? data : (Array.isArray(data.items) ? data.items : []);
+          if (arr.length) return arr;
+        } catch (e) {}
       }
+      // Fallback via GitHub Contents API using saved PAT (works even from local file:// or private repo)
+      try {
+        const { token } = getCfg();
+        if (token) {
+          const resp = await fetch("https://api.github.com/repos/sr9429743686/marketmunafa-web/contents/data/ipo-fundamentals.json?ref=main", {
+            headers: { "Authorization": "token " + token, "Accept": "application/vnd.github+json" },
+          });
+          if (resp.ok) {
+            const j = await resp.json();
+            if (j && j.content) {
+              const raw = atob(j.content.replace(/\n/g, ""));
+              const bytes = Uint8Array.from(raw, c => c.charCodeAt(0));
+              const parsed = JSON.parse(new TextDecoder("utf-8").decode(bytes));
+              return Array.isArray(parsed) ? parsed : (Array.isArray(parsed.items) ? parsed.items : []);
+            }
+          }
+        }
+      } catch (e) {}
+      return [];
     }
 
     async function loadOldIpoMenu() {
@@ -1121,7 +1146,11 @@
           sel.appendChild(opt);
         });
         document.getElementById("oldIpoCountNote").textContent = `કુલ ${oldIpoCatalog.length} જૂના IPO લોડ થયા.`;
-        setEditStatus("ok", `✅ કુલ ${oldIpoCatalog.length} જૂના IPO મેનુમાં લોડ થઈ ગયા — હવે જે IPO સુધારવો હોય તે પસંદ કરો.`);
+        if (oldIpoCatalog.length === 0) {
+          setEditStatus("err", "⚠️ એક પણ IPO લોડ ન થયો — ઉપર બોક્સ 1 માં GitHub Token (PAT) નાખીને 'સેટિંગ સેવ કરો' દબાવો અને ફરી 'જૂના IPO લિસ્ટ લોડ કરો' પર ક્લિક કરો.");
+        } else {
+          setEditStatus("ok", `✅ કુલ ${oldIpoCatalog.length} જૂના IPO મેનુમાં લોડ થઈ ગયા — હવે જે IPO સુધારવો હોય તે પસંદ કરો.`);
+        }
       } catch (e) {
         setEditStatus("err", "જૂના IPO લિસ્ટ લોડ કરવામાં ભૂલ: " + e.message);
       }
@@ -1136,8 +1165,7 @@
       }
       const it = oldIpoCatalog[parseInt(idxStr, 10)];
       document.getElementById("editRhpDocType").value = it.rhp_doc_type || "RHP";
-      document.getElementById("editRhpUrls").value = (it.rhp_urls || []).join("
-");
+      document.getElementById("editRhpUrls").value = (it.rhp_urls || []).join("\n");
       document.getElementById("editRhpPriceBand").value = it.price_band || "";
       document.getElementById("editPriceBand").value = it.price_band || "";
       document.getElementById("editLotSize").value = it.lot_size || "";
@@ -1171,9 +1199,7 @@
         const slugFolder = slugRaw.replace(/-ipo-review$/, "") || slugify(selected.company);
 
         const rhpDocType = document.getElementById("editRhpDocType").value || "RHP";
-        const rhpUrlLines = document.getElementById("editRhpUrls").value.split(/
-?
-/).map(s => s.trim()).filter(s => s.startsWith("http"));
+        const rhpUrlLines = document.getElementById("editRhpUrls").value.split(/\r?\n/).map(s => s.trim()).filter(s => s.startsWith("http"));
         const rhpFiles = Array.from(document.getElementById("editRhpFiles").files || []);
 
         const pbInput = action === "rhp_auto_full"
@@ -1190,9 +1216,7 @@
         const registrar = document.getElementById("editRegistrar").value.trim();
 
         const extraFiles = Array.from(document.getElementById("editExtraFiles").files || []);
-        const extraUrls = document.getElementById("editExtraUrls").value.split(/
-?
-/).map(s => s.trim()).filter(s => s.startsWith("http"));
+        const extraUrls = document.getElementById("editExtraUrls").value.split(/\r?\n/).map(s => s.trim()).filter(s => s.startsWith("http"));
         const extraNotes = (document.getElementById("editManualNotes").value || "").trim();
 
         if (action === "rhp_auto_full" && !rhpUrlLines.length && !rhpFiles.length && !priceBand && !epsRaw && !freshRaw) {
@@ -1292,10 +1316,7 @@
         const scopeTxt = scope === "tables_scorecard_only"
           ? "માત્ર આખો કોઠો, સ્કોરકાર્ડ (%), Star Rating અને IPO Hub સુધરશે (જૂનો આર્ટિકલ ટેક્સ્ટ એ જ રહેશે)"
           : "આખો 5-ભાષાનો આર્ટિકલ + કોઠો + સ્કોરકાર્ડ ફરી પબ્લિશ થશે";
-        setEditStatus("ok", `✅ માત્ર "${selected.company}" માટે સુધારો સેવ થઈ ગયો!
-મેનુ: ${action}
-મોડ: ${scopeTxt}
-GitHub Actions હવે માત્ર આ એક જ IPO ને ઓટોમેટિક અપડેટ કરી દેશે.`);
+        setEditStatus("ok", `✅ માત્ર "${selected.company}" માટે સુધારો સેવ થઈ ગયો!\nમેનુ: ${action}\nમોડ: ${scopeTxt}\nGitHub Actions હવે માત્ર આ એક જ IPO ને ઓટોમેટિક અપડેટ કરી દેશે.`);
       } catch (e) {
         setEditStatus("err", "❌ સુધારામાં ભૂલ: " + e.message);
       } finally {
@@ -1305,6 +1326,7 @@ GitHub Actions હવે માત્ર આ એક જ IPO ને ઓટોમ�
 
     onChangeEditAction();
     init();
+    loadOldIpoMenu().catch(() => {});
   </script>
 </body>
 </html>
