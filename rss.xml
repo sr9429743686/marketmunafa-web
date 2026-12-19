@@ -5,9 +5,18 @@
     <link>https://marketmunafa.com/</link>
     <description>Indian Stock Market, NSE/BSE Order Wins, Quarterly Results, Intraday Pivots &amp; IPO News</description>
     <language>en-in</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:15:53 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:35:48 +0530</lastBuildDate>
     <atom:link href="https://marketmunafa.com/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Daily Corporate Order Wins Brief: ₹233.98 Cr Bagged on 19 Dec 2026</title>
+      <link>https://marketmunafa.com/posts/2026/12/today-order-wins-19-dec-2026</link>
+      <guid isPermaLink="true">https://marketmunafa.com/posts/2026/12/today-order-wins-19-dec-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 12:35:47 +0530</pubDate>
+      <category>ORDER WINS</category>
+      <description>Catch today's corporate order wins for 19 Dec 2026. Technocraft Ventures and Refex Industries bag domestic contracts totaling ₹233.98 Crore.</description>
+      <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/today-order-wins-19-dec-2026.jpg" medium="image" width="1280" height="720" />
+    </item>
     <item>
       <title>Harit Industries IPO Review: FY26 Revenue ₹140 Cr, P/E 12.04x &amp; Score 68</title>
       <link>https://marketmunafa.com/posts/2026/12/harit-industries-ipo-review</link>
@@ -268,15 +277,6 @@
       <category>INTRADAY</category>
       <description>Nifty 50 trades at 25,791.2 and Bank Nifty at 63,753.0 on 16 Dec 2026. Track NSE pre-open buying counters and major off-market order wins today.</description>
       <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/intraday-stocks-for-today-2026-12-16.jpg" medium="image" width="1280" height="720" />
-    </item>
-    <item>
-      <title>Deep Industries Bags ₹208 Crore ONGC Contract for Gas Compression</title>
-      <link>https://marketmunafa.com/posts/2026/12/new-order-deep-cuts</link>
-      <guid isPermaLink="true">https://marketmunafa.com/posts/2026/12/new-order-deep-cuts</guid>
-      <pubDate>Tue, 15 Dec 2026 20:22:21 +0530</pubDate>
-      <category>ORDER WINS</category>
-      <description>Deep Industries secures a ₹208 crore domestic contract from ONGC for gas compression and dehydration services over a three-year execution window.</description>
-      <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/new-order-deep-cuts.jpg" medium="image" width="1280" height="720" />
     </item>
   </channel>
 </rss>
