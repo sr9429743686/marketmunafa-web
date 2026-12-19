@@ -1,10 +1,115 @@
 {
-  "updated_at": "2026-12-19T20:43:36+05:30",
+  "updated_at": "2026-12-19T21:22:56+05:30",
   "total": 32,
   "hidden_slugs": [
     "maharaja-polyfab-ipo-review"
   ],
   "items": [
+    {
+      "slug": "phonepe-ipo-review",
+      "company": "PhonePe",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "KFin Technologies Limited",
+      "latest_period": "H1 FY27",
+      "revenue": "₹4,888.71 Cr",
+      "pat": "₹201.16 Cr",
+      "net_worth": "₹10,556.36 Cr",
+      "borrowings": "-",
+      "scorecard": {
+        "score": 14,
+        "max_score": 50,
+        "score_display": "14 / 50",
+        "normalized_pct": 28,
+        "star_rating": 1.5,
+        "star_rating_display": "1.5 / 5",
+        "verdict_code": "high_risk",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "post_ipo_eps": -57.05,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": -28.76,
+        "pat_margin_pct": -35.25,
+        "rev_growth_yoy_pct": 11.5,
+        "pat_growth_yoy_pct": null,
+        "debt_to_equity": null,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": "",
+        "cfo_rows": [],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +11.5% YoY",
+            "reading": "Moderate / mixed growth",
+            "score": 10,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE -28.76% | PAT Margin -35.25%",
+            "reading": "Negative ROE (loss-making)",
+            "score": 2,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "TBA",
+            "reading": "Borrowings & Operating Cash Flow awaited from Balance Sheet / RHP",
+            "score": null,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "0/3 Profitable FYs",
+            "reading": "Earnings volatility / loss risk",
+            "score": 2,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/phonepe-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/phonepe-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/phonepe-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/phonepe-ipo-review"
+      },
+      "titles": {
+        "en": "PhonePe IPO Review 2026: 3-Year Financial Results, H1 FY27 Profit, Strengths & Risks",
+        "gu": "PhonePe IPO Review: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ | આવનારા IPO 2026",
+        "hi": "PhonePe IPO Review 2026: बिजनेस, पिछले 3 साल के नतीजे और पूरी जानकारी",
+        "te": "ఫోన్‌పే ఐపీఓ రివ్యూ 2026: వ్యాపారం, 3 సంవత్సరాల ఆర్థిక ఫలితాలు & రిస్కులు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/phonepe-ipo-review.jpg",
+      "updated_at": "2026-12-19T21:22:56+05:30"
+    },
     {
       "slug": "sagar-defence-engineering-ipo-review",
       "company": "Sagar Defence Engineering",
@@ -1605,101 +1710,6 @@
         "en": "JSWONE IPO Review: Business Model, 3-Year Results, Strengths & Risks"
       },
       "updated_at": "2026-12-15T13:12:59+05:30"
-    },
-    {
-      "slug": "phonepe-ipo-review",
-      "company": "PhonePe",
-      "segment": "Mainboard",
-      "status_hint": "upcoming",
-      "price_band": "To Be Announced",
-      "issue_size": "-",
-      "lot_size": 0,
-      "open_date": "TBA",
-      "close_date": "TBA",
-      "scorecard": {
-        "score": 59,
-        "max_score": 65,
-        "score_display": "59 / 65",
-        "normalized_pct": 91,
-        "verdict_code": "strong",
-        "valuation_code": "price_band_awaited",
-        "valuation_text": "Price Band Awaited (RHP)",
-        "ipo_pe": null,
-        "post_ipo_eps": null,
-        "peer_median_pe": null,
-        "implied_fair_value_inr": null,
-        "roe_pct": 28.76,
-        "pat_margin_pct": 35.25,
-        "rev_growth_yoy_pct": 11.5,
-        "pat_growth_yoy_pct": 61.6,
-        "debt_to_equity": 0,
-        "fresh_issue_pct": null,
-        "ofs_pct": null,
-        "promoter_holding_pre_pct": null,
-        "promoter_holding_post_pct": null,
-        "cfo_status_code": "not_disclosed",
-        "cfo_summary": null,
-        "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +10.94 percentage points (24.31% in FY25 to 35.25% in FY26); track post-listing sustainability.",
-        "listed_peers": [],
-        "document_source_label": "Official Company Filing / Audited 3-Year Financials",
-        "rows": [
-          {
-            "key": "valuation",
-            "label": "Valuation (P/E vs Peers)",
-            "metric": "TBA",
-            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
-            "score": null,
-            "max": 25
-          },
-          {
-            "key": "growth",
-            "label": "Revenue & PAT Growth (YoY)",
-            "metric": "Rev +11.5% YoY | PAT +61.6% YoY",
-            "reading": "Consistent growth",
-            "score": 18,
-            "max": 20
-          },
-          {
-            "key": "profitability",
-            "label": "Profitability (ROE & Margin)",
-            "metric": "ROE 28.76% | PAT Margin 35.25%",
-            "reading": "Strong return on equity",
-            "score": 20,
-            "max": 20
-          },
-          {
-            "key": "debt_cfo",
-            "label": "Debt & Cash Flow Check",
-            "metric": "Debt/Equity 0.00 (FY26)",
-            "reading": "Nearly debt-free balance sheet",
-            "score": 15,
-            "max": 15
-          },
-          {
-            "key": "issue_structure",
-            "label": "Issue Structure (Fresh vs OFS)",
-            "metric": "TBA",
-            "reading": "Fresh Issue vs OFS split awaited from RHP",
-            "score": null,
-            "max": 10
-          },
-          {
-            "key": "quality_balance",
-            "label": "Earnings Consistency",
-            "metric": "3/3 Profitable FYs",
-            "reading": "Mixed signals — review risks carefully",
-            "score": 6,
-            "max": 10
-          }
-        ]
-      },
-      "urls": {
-        "en": "https://marketmunafa.com/posts/phonepe-ipo-review"
-      },
-      "titles": {
-        "en": "PhonePe IPO Review 2026: 3-Year Financial Results, H1 FY27 Profit, Strengths & Risks"
-      },
-      "updated_at": "2026-12-14T22:09:09+05:30"
     },
     {
       "slug": "integris-medtech-ipo-review",
