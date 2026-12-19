@@ -1,10 +1,145 @@
 {
-  "updated_at": "2026-12-19T11:08:59+05:30",
+  "updated_at": "2026-12-19T11:10:50+05:30",
   "total": 30,
   "hidden_slugs": [
     "maharaja-polyfab-ipo-review"
   ],
   "items": [
+    {
+      "slug": "carlsberg-ipo-review",
+      "company": "Carlsberg India",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "Rs.404 to Rs.425",
+      "issue_size": "3,672 Equity Shares (₹0.15 – ₹0.16 Cr)",
+      "lot_size": 35,
+      "open_date": "17 Dec 2026",
+      "close_date": "21 Dec 2026",
+      "registrar": "Check Official RHP",
+      "latest_period": "H1 FY27",
+      "revenue": "₹2,521.82 Cr",
+      "pat": "₹306.39 Cr",
+      "net_worth": "₹2,504.34 Cr",
+      "borrowings": "₹0 Cr",
+      "scorecard": {
+        "score": 86,
+        "max_score": 100,
+        "score_display": "86 / 100",
+        "normalized_pct": 86,
+        "star_rating": 4.5,
+        "star_rating_display": "4.5 / 5",
+        "verdict_code": "strong",
+        "valuation_code": "reasonable_standalone",
+        "ipo_pe": 12.88,
+        "post_ipo_eps": 33.0,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 24.01,
+        "pat_margin_pct": 13.73,
+        "rev_growth_yoy_pct": 13.2,
+        "pat_growth_yoy_pct": 22.1,
+        "debt_to_equity": 0.0,
+        "fresh_issue_pct": 0.0,
+        "ofs_pct": 100.0,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "positive",
+        "cfo_summary": "Positive Operating Cash Flow across all 4 reported period(s) (Latest: ₹6,215.28 Cr).",
+        "cfo_rows": [
+          {
+            "period": "H1 FY27",
+            "cfo_str": "₹6,215.28 Cr",
+            "cfo_cr": 6215.28
+          },
+          {
+            "period": "FY26",
+            "cfo_str": "₹3,011.53 Cr",
+            "cfo_cr": 3011.53
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "₹4,820.55 Cr",
+            "cfo_cr": 4820.55
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "₹1,670.53 Cr",
+            "cfo_cr": 1670.53
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "United Breweries Limited",
+            "pe": null,
+            "roe": 0.0,
+            "revenue": "₹9,239.94 Cr"
+          }
+        ],
+        "document_source_label": "RHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "P/E 12.88x (Upper Band ₹425, EPS ₹33.00)",
+            "reading": "Standalone P/E (Listed peers not disclosed in PDF)",
+            "score": 21,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +13.2% YoY | PAT +22.1% YoY",
+            "reading": "Consistent growth",
+            "score": 18,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 24.01% | PAT Margin 13.73%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.00 (FY26)",
+            "reading": "Nearly debt-free balance sheet | Positive CFO",
+            "score": 15,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 0% | OFS 100%",
+            "reading": "100% OFS (no proceeds enter company)",
+            "score": 2,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 10,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/carlsberg-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/carlsberg-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/carlsberg-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/carlsberg-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/carlsberg-ipo-review"
+      },
+      "titles": {
+        "en": "Carlsberg India IPO Review 2026: P/E 12.88x, ROE 24.01% & 3-Year Results",
+        "gu": "Carlsberg India IPO Review 2026: ભાવ બેન્ડ ₹404-₹425, ફંડામેન્ટલ્સ અને રિઝલ્ટ",
+        "hi": "कार्लस्बर्ग इंडिया आईपीओ रिव्यू 2026: बिजनेस, फाइनेंशियल और वैल्युएशन पूरी जानकारी",
+        "ta": "கார்ஸ்பெர்க் இந்தியா ஐபிஓ விமர்சனம் 2026: வருவாய், லாபம் மற்றும் முழுமையான விவரங்கள்",
+        "te": "Carlsberg India IPO Review 2026: రూ. 425 ధరల శ్రేణి, ఆదాయం మరియు ఆర్థిక ఫలితాల పూర్తి విశ్లేషణ"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/carlsberg-ipo-review.jpg",
+      "updated_at": "2026-12-19T11:10:50+05:30"
+    },
     {
       "slug": "anjali-labtech-ipo-review",
       "company": "Anjali Labtech",
@@ -1084,108 +1219,6 @@
       },
       "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/sillverton-industries-ipo-ipo-review.jpg",
       "updated_at": "2026-12-16T18:43:53+05:30"
-    },
-    {
-      "slug": "carlsberg-ipo-review",
-      "company": "Carlsberg India",
-      "segment": "Mainboard",
-      "status_hint": "upcoming",
-      "price_band": "₹404 - ₹425",
-      "issue_size": "-",
-      "lot_size": 0,
-      "open_date": "TBA",
-      "close_date": "TBA",
-      "scorecard": {
-        "score": 86,
-        "max_score": 100,
-        "score_display": "86 / 100",
-        "normalized_pct": 86,
-        "verdict_code": "strong",
-        "valuation_code": "reasonable_standalone",
-        "valuation_text": "Reasonable Standalone P/E",
-        "ipo_pe": 12.88,
-        "post_ipo_eps": null,
-        "peer_median_pe": null,
-        "implied_fair_value_inr": null,
-        "roe_pct": 24.01,
-        "pat_margin_pct": 13.73,
-        "rev_growth_yoy_pct": 13.2,
-        "pat_growth_yoy_pct": 22.1,
-        "debt_to_equity": 0,
-        "fresh_issue_pct": 0,
-        "ofs_pct": 100,
-        "promoter_holding_pre_pct": null,
-        "promoter_holding_post_pct": null,
-        "cfo_status_code": "positive",
-        "cfo_summary": "Positive Operating Cash Flow across all 4 reported period(s) (Latest: ₹621.53 Cr).",
-        "pre_ipo_margin_jump_alert": null,
-        "listed_peers": [
-          {
-            "name": "United Breweries Limited",
-            "pe": null,
-            "roe": null,
-            "revenue": "₹9,239.94 Cr"
-          }
-        ],
-        "document_source_label": "RHP PDF",
-        "rows": [
-          {
-            "key": "valuation",
-            "label": "Valuation (P/E vs Peers)",
-            "metric": "P/E 12.88x (Upper Band ₹425, EPS ₹33.00)",
-            "reading": "Standalone P/E (Listed peers not disclosed in PDF)",
-            "score": 21,
-            "max": 25
-          },
-          {
-            "key": "growth",
-            "label": "Revenue & PAT Growth (YoY)",
-            "metric": "Rev +13.2% YoY | PAT +22.1% YoY",
-            "reading": "Consistent growth",
-            "score": 18,
-            "max": 20
-          },
-          {
-            "key": "profitability",
-            "label": "Profitability (ROE & Margin)",
-            "metric": "ROE 24.01% | PAT Margin 13.73%",
-            "reading": "Strong return on equity",
-            "score": 20,
-            "max": 20
-          },
-          {
-            "key": "debt_cfo",
-            "label": "Debt & Cash Flow Check",
-            "metric": "Debt/Equity 0.00 (FY26)",
-            "reading": "Nearly debt-free balance sheet | Positive CFO",
-            "score": 15,
-            "max": 15
-          },
-          {
-            "key": "issue_structure",
-            "label": "Issue Structure (Fresh vs OFS)",
-            "metric": "Fresh 0% | OFS 100%",
-            "reading": "100% OFS (no proceeds enter company)",
-            "score": 2,
-            "max": 10
-          },
-          {
-            "key": "quality_balance",
-            "label": "Earnings Consistency",
-            "metric": "3/3 Profitable FYs",
-            "reading": "Profitable & stable track record",
-            "score": 10,
-            "max": 10
-          }
-        ]
-      },
-      "urls": {
-        "en": "https://marketmunafa.com/carlsberg-ipo-review"
-      },
-      "titles": {
-        "en": "Carlsberg India IPO Review 2026: ₹3,891 Cr Revenue, P/E 12.88 & 3-Year Results"
-      },
-      "updated_at": "2026-12-16T00:03:34+05:30"
     },
     {
       "slug": "jswone-ipo-review",
