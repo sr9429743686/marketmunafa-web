@@ -1,10 +1,117 @@
 {
-  "updated_at": "2026-12-19T21:22:56+05:30",
-  "total": 32,
+  "updated_at": "2026-12-19T22:07:00+05:30",
+  "total": 33,
   "hidden_slugs": [
     "maharaja-polyfab-ipo-review"
   ],
   "items": [
+    {
+      "slug": "eco-fuel-system-ipo-review",
+      "company": "ECO FUEL SYSTEM",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "Rs.102 to Rs.108",
+      "issue_size": "60,02,400 Equity Shares (₹61.22 – ₹64.83 Cr)",
+      "lot_size": 0,
+      "open_date": "21-Dec-2026",
+      "close_date": "23-Dec-2026",
+      "registrar": "Check Official RHP",
+      "latest_period": "H1 FY27",
+      "revenue": "₹74.41 Cr",
+      "pat": "₹7.54 Cr",
+      "net_worth": "₹91.08 Cr",
+      "borrowings": "₹1,815.40 Cr",
+      "scorecard": {
+        "score": 69,
+        "max_score": 100,
+        "score_display": "69 / 100",
+        "normalized_pct": 69,
+        "star_rating": 3.5,
+        "star_rating_display": "3.5 / 5",
+        "verdict_code": "balanced",
+        "valuation_code": "reasonable_standalone",
+        "ipo_pe": 13.76,
+        "post_ipo_eps": 7.85,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 14.8,
+        "pat_margin_pct": 13.0,
+        "rev_growth_yoy_pct": 17.3,
+        "pat_growth_yoy_pct": 0.8,
+        "debt_to_equity": 32.98,
+        "fresh_issue_pct": 100.0,
+        "ofs_pct": 0.0,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": "",
+        "cfo_rows": [],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Official RHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "P/E 13.76x (Upper Band ₹108, EPS ₹7.85)",
+            "reading": "Standalone P/E (Listed peers not disclosed in PDF)",
+            "score": 21,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +17.3% YoY | PAT +0.8% YoY",
+            "reading": "Moderate / mixed growth",
+            "score": 13,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 14.80% | PAT Margin 13.00%",
+            "reading": "Moderate return on equity",
+            "score": 13,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 32.98 (FY26)",
+            "reading": "High leverage (Debt > Net Worth)",
+            "score": 4,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 100% | OFS 0%",
+            "reading": "Majority funds go into company growth/debt reduction",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/eco-fuel-system-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/eco-fuel-system-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/eco-fuel-system-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/eco-fuel-system-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/eco-fuel-system-ipo-review"
+      },
+      "titles": {
+        "en": "Eco Fuel System IPO Review 2026: Dates, Price Band & Financials",
+        "gu": "Eco Fuel System IPO Review 2026: ભાવ, ડેટ, ધંધો અને ફાઇનાન્શિયલ માહિતી",
+        "hi": "इको फ्यूल सिस्टम आईपीओ रिव्यू 2026: बिजनेस, फाइनेंशियल और वैल्युएशन",
+        "ta": "Eco Fuel System IPO Review 2026: Dates, Price Band & Financials",
+        "te": "ఎకో ఫ్యూయల్ సిస్టమ్ ఐపీఓ రివ్యూ: ప్రైస్ బ్యాండ్ ₹102-₹108, FY26 PAT ₹12.36 కోట్లు & ఫైనాన్షియల్ స్కోర్"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/eco-fuel-system-ipo-review.jpg",
+      "updated_at": "2026-12-19T22:07:00+05:30"
+    },
     {
       "slug": "phonepe-ipo-review",
       "company": "PhonePe",
