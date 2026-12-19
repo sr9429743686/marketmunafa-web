@@ -31,7 +31,102 @@
       font-family: 'Inter', 'Noto Sans Gujarati', sans-serif;
       line-height: 1.55;
     }
-    .wrap { max-width: 780px; margin: 0 auto; }
+    .wrap { max-width: 780px; margin: 0 auto; display: none; }
+    .wrap.unlocked { display: block; }
+    .auth-overlay {
+      min-height: calc(100vh - 66px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+    .auth-card {
+      width: 100%;
+      max-width: 410px;
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-top: 5px solid #b91c1c;
+      border-radius: 14px;
+      padding: 24px 22px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+      text-align: center;
+    }
+    .auth-icon {
+      width: 54px;
+      height: 54px;
+      margin: 0 auto 12px;
+      border-radius: 50%;
+      background: #fef2f2;
+      color: #b91c1c;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      border: 1.5px solid #fecaca;
+    }
+    .auth-card h2 {
+      margin: 0 0 6px;
+      font-size: 19px;
+      font-weight: 800;
+      color: #0f172a;
+      border: none;
+      padding: 0;
+    }
+    .auth-card p {
+      margin: 0 0 16px;
+      font-size: 13px;
+      color: #475569;
+    }
+    .auth-input-wrap {
+      position: relative;
+      margin-bottom: 12px;
+      text-align: left;
+    }
+    .auth-input-wrap input {
+      padding-right: 44px;
+    }
+    .auth-eye {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      color: #475569;
+      padding: 4px;
+    }
+    .auth-err {
+      margin-top: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #b91c1c;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 8px;
+      padding: 8px 10px;
+      display: none;
+    }
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn-lock {
+      background: rgba(255, 255, 255, 0.14);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .btn-lock:hover { background: rgba(255, 255, 255, 0.24); }
     .hero {
       background: linear-gradient(135deg, #0f172a 0%, #1e293b 65%, #7f1d1d 100%);
       color: #fff;
@@ -264,9 +359,27 @@
   </style>
 </head>
 <body>
-  <div class="wrap">
+  <!-- Password Lock Gate -->
+  <div id="mmAuthGate" class="auth-overlay">
+    <div class="auth-card">
+      <div class="auth-icon">🔒</div>
+      <h2>Market Munafa IPO Admin</h2>
+      <p>આ પેનલ ખોલવા માટે તમારો પાસવર્ડ નાખો.</p>
+      <div class="auth-input-wrap">
+        <input type="password" id="mmPassInput" placeholder="પાસવર્ડ નાખો..." autocomplete="current-password" onkeydown="if(event.key==='Enter') unlockPanel()" />
+        <button type="button" class="auth-eye" onclick="togglePassVisibility()" aria-label="Show password">👁️</button>
+      </div>
+      <button type="button" id="mmUnlockBtn" class="btn btn-primary" onclick="unlockPanel()">🔓 અનલોક કરો</button>
+      <div id="mmAuthErr" class="auth-err"></div>
+    </div>
+  </div>
+
+  <div class="wrap" id="mmMainWrap">
     <div class="hero">
-      <h1>Market Munafa — IPO Uploader &amp; Targeted Update Panel</h1>
+      <div class="hero-top">
+        <h1>Market Munafa — IPO Uploader &amp; Targeted Update Panel</h1>
+        <button type="button" class="btn-lock" onclick="lockPanel()">🔒 લોક કરો</button>
+      </div>
       <p>RHP / DRHP લિંક અથવા PDF અલગથી ઉમેરો, Annual Report અપલોડ કરો અને IPO નો સાચો ભાવ (Price Band) નાખો — બોટ 100% ચોક્કસ P/E, ROE, Debt, Fresh vs OFS અને Fundamental Scorecard સાથે 5 ભાષામાં પોસ્ટ પબ્લિશ કરશે.</p>
     </div>
 
@@ -881,7 +994,7 @@
           const safeName = f.name.replace(/[^A-Za-z0-9._-]+/g, "_");
           const repoPath = `ipo_pdfs/${slugFolder}/rhp_${safeName}`;
           const b64 = await fileToBase64(f);
-          await putRepoFile(repoPath, b64, `ipo: upload ${rhpDocType} pdf ${safeName} for ${company}`);
+          await putRepoFile(repoPath, b64, `ipo: upload ${rhpDocType} pdf ${safeName} for ${company} [skip ci]`);
           uploadedRhpPaths.push(repoPath);
         }
 
@@ -893,7 +1006,7 @@
           const safeName = f.name.replace(/[^A-Za-z0-9._-]+/g, "_");
           const repoPath = `ipo_pdfs/${slugFolder}/${safeName}`;
           const b64 = await fileToBase64(f);
-          await putRepoFile(repoPath, b64, `ipo: upload file ${safeName} for ${company}`);
+          await putRepoFile(repoPath, b64, `ipo: upload file ${safeName} for ${company} [skip ci]`);
           uploadedPaths.push(repoPath);
         }
 
@@ -1239,7 +1352,7 @@
           const safeName = f.name.replace(/[^A-Za-z0-9._-]+/g, "_");
           const repoPath = `ipo_pdfs/${slugFolder}/rhp_${safeName}`;
           const b64 = await fileToBase64(f);
-          await putRepoFile(repoPath, b64, `ipo-update: upload ${rhpDocType} pdf ${safeName} for ${selected.company}`);
+          await putRepoFile(repoPath, b64, `ipo-update: upload ${rhpDocType} pdf ${safeName} for ${selected.company} [skip ci]`);
           uploadedRhpPaths.push(repoPath);
         }
 
@@ -1250,7 +1363,7 @@
           const safeName = f.name.replace(/[^A-Za-z0-9._-]+/g, "_");
           const repoPath = `ipo_pdfs/${slugFolder}/${safeName}`;
           const b64 = await fileToBase64(f);
-          await putRepoFile(repoPath, b64, `ipo-update: upload file ${safeName} for ${selected.company}`);
+          await putRepoFile(repoPath, b64, `ipo-update: upload file ${safeName} for ${selected.company} [skip ci]`);
           uploadedExtraPaths.push(repoPath);
         }
 
@@ -1324,9 +1437,153 @@
       }
     }
 
-    onChangeEditAction();
-    init();
-    loadOldIpoMenu().catch(() => {});
+    const AUTH_SESSION_KEY = "mm_ipo_panel_unlocked_v1";
+    const AUTH_HASH = "2884bbca89afab8973bd02dfb88d531206fefb555348110f526ef56065d34e99";
+    let failedAttempts = 0;
+    let lockUntilMs = 0;
+
+    function sha256Fallback(ascii) {
+      function rightRotate(value, amount) {
+        return (value >>> amount) | (value << (32 - amount));
+      }
+      const mathPow = Math.pow;
+      const maxWord = mathPow(2, 32);
+      let i, j, result = "";
+      const words = [];
+      const asciiBitLength = ascii.length * 8;
+      let hash = [];
+      const k = [];
+      let primeCounter = 0;
+      const isComposite = {};
+      for (let candidate = 2; primeCounter < 64; candidate++) {
+        if (!isComposite[candidate]) {
+          for (i = 0; i < 313; i += candidate) isComposite[i] = candidate;
+          hash[primeCounter] = (mathPow(candidate, 0.5) * maxWord) | 0;
+          k[primeCounter++] = (mathPow(candidate, 1 / 3) * maxWord) | 0;
+        }
+      }
+      ascii += "\x80";
+      while (ascii.length % 64 - 56) ascii += "\x00";
+      for (i = 0; i < ascii.length; i++) {
+        j = ascii.charCodeAt(i);
+        words[i >> 2] |= j << ((3 - i) % 4) * 8;
+      }
+      words[words.length] = (asciiBitLength / maxWord) | 0;
+      words[words.length] = asciiBitLength;
+      for (j = 0; j < words.length;) {
+        const w = words.slice(j, j += 16);
+        const oldHash = hash;
+        hash = hash.slice(0, 8);
+        for (i = 0; i < 64; i++) {
+          const w15 = w[i - 15], w2 = w[i - 2];
+          const a = hash[0], e = hash[4];
+          const temp1 = hash[7]
+            + (rightRotate(e, 6) ^ rightRotate(e, 11) ^ rightRotate(e, 25))
+            + ((e & hash[5]) ^ ((~e) & hash[6]))
+            + k[i]
+            + (w[i] = (i < 16) ? w[i] : (
+              w[i - 16]
+              + (rightRotate(w15, 7) ^ rightRotate(w15, 18) ^ (w15 >>> 3))
+              + w[i - 7]
+              + (rightRotate(w2, 17) ^ rightRotate(w2, 19) ^ (w2 >>> 10))
+            ) | 0);
+          const temp2 = (rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22))
+            + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+          hash = [(temp1 + temp2) | 0].concat(hash);
+          hash[4] = (hash[4] + temp1) | 0;
+        }
+        for (i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+      }
+      for (i = 0; i < 8; i++) {
+        for (j = 3; j + 1; j--) {
+          const b = (hash[i] >> (j * 8)) & 255;
+          result += (b < 16 ? "0" : "") + b.toString(16);
+        }
+      }
+      return result;
+    }
+
+    async function computeSha256Hex(str) {
+      const utf8Bytes = new TextEncoder().encode(str);
+      if (window.crypto && window.crypto.subtle && window.crypto.subtle.digest) {
+        try {
+          const buf = await window.crypto.subtle.digest("SHA-256", utf8Bytes);
+          return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+        } catch (e) {}
+      }
+      let bin = "";
+      for (let i = 0; i < utf8Bytes.length; i++) bin += String.fromCharCode(utf8Bytes[i]);
+      return sha256Fallback(bin);
+    }
+
+    function togglePassVisibility() {
+      const inp = document.getElementById("mmPassInput");
+      inp.type = inp.type === "password" ? "text" : "password";
+    }
+
+    function showPanelUnlocked() {
+      document.getElementById("mmAuthGate").style.display = "none";
+      document.getElementById("mmMainWrap").classList.add("unlocked");
+      onChangeEditAction();
+      init();
+      loadOldIpoMenu().catch(() => {});
+    }
+
+    function lockPanel() {
+      try { sessionStorage.removeItem(AUTH_SESSION_KEY); } catch (e) {}
+      document.getElementById("mmMainWrap").classList.remove("unlocked");
+      document.getElementById("mmAuthGate").style.display = "flex";
+      const inp = document.getElementById("mmPassInput");
+      inp.value = "";
+      inp.type = "password";
+      document.getElementById("mmAuthErr").style.display = "none";
+      inp.focus();
+    }
+
+    async function unlockPanel() {
+      const errBox = document.getElementById("mmAuthErr");
+      const now = Date.now();
+      if (now < lockUntilMs) {
+        const sec = Math.ceil((lockUntilMs - now) / 1000);
+        errBox.textContent = `ઘણા ખોટા પ્રયાસ થયા છે — ${sec} સેકન્ડ પછી ફરી પ્રયાસ કરો.`;
+        errBox.style.display = "block";
+        return;
+      }
+      const val = document.getElementById("mmPassInput").value;
+      if (!val) {
+        errBox.textContent = "કૃપા કરીને પાસવર્ડ નાખો.";
+        errBox.style.display = "block";
+        return;
+      }
+      const digest = await computeSha256Hex(val);
+      if (digest === AUTH_HASH) {
+        failedAttempts = 0;
+        errBox.style.display = "none";
+        try { sessionStorage.setItem(AUTH_SESSION_KEY, AUTH_HASH); } catch (e) {}
+        showPanelUnlocked();
+      } else {
+        failedAttempts++;
+        if (failedAttempts >= 5) {
+          lockUntilMs = Date.now() + 30000;
+          failedAttempts = 0;
+          errBox.textContent = "❌ ખોટો પાસવર્ડ! 30 સેકન્ડ માટે લોક કરવામાં આવ્યું છે.";
+        } else {
+          errBox.textContent = "❌ ખોટો પાસવર્ડ — ફરી સાચો પાસવર્ડ નાખો.";
+        }
+        errBox.style.display = "block";
+      }
+    }
+
+    (function bootAuth() {
+      try {
+        if (sessionStorage.getItem(AUTH_SESSION_KEY) === AUTH_HASH) {
+          showPanelUnlocked();
+          return;
+        }
+      } catch (e) {}
+      const inp = document.getElementById("mmPassInput");
+      if (inp) inp.focus();
+    })();
   </script>
 </body>
 </html>
