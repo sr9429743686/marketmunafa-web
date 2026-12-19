@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Market Munafa — New &amp; Upcoming IPO Uploader</title>
+  <title>Market Munafa — IPO Uploader &amp; Targeted Update Panel</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Gujarati:wght@400;600;700;800&display=swap" rel="stylesheet" />
@@ -95,6 +95,44 @@
       color: var(--brand);
       font-weight: 800;
     }
+    .edit-old-card {
+      border: 1.5px solid #c7d2fe;
+      border-top: 4px solid #4338ca;
+      background: #ffffff;
+    }
+    .edit-old-card h2 {
+      border-left-color: #4338ca;
+      color: #1e1b4b;
+    }
+    .edit-menu-box {
+      background: #eef2ff;
+      border: 1.5px solid #c7d2fe;
+      border-radius: 10px;
+      padding: 14px;
+      margin: 12px 0;
+    }
+    .edit-subpanel {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 14px;
+      margin-top: 12px;
+      display: none;
+    }
+    .edit-subpanel.active { display: block; }
+    .old-ipo-summary {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      font-size: 12.8px;
+      color: #1e293b;
+      display: none;
+    }
+    .btn-indigo { background: #4338ca; color: #fff; width: 100%; }
+    .btn-indigo:hover { background: #3730a3; }
+    .btn-indigo:disabled { opacity: 0.6; cursor: not-allowed; }
     .rhp-highlight {
       background: var(--rhp-bg);
       border: 1.5px solid var(--rhp-border);
@@ -228,7 +266,7 @@
 <body>
   <div class="wrap">
     <div class="hero">
-      <h1>Market Munafa — New &amp; Upcoming IPO Uploader</h1>
+      <h1>Market Munafa — IPO Uploader &amp; Targeted Update Panel</h1>
       <p>RHP / DRHP લિંક અથવા PDF અલગથી ઉમેરો, Annual Report અપલોડ કરો અને IPO નો સાચો ભાવ (Price Band) નાખો — બોટ 100% ચોક્કસ P/E, ROE, Debt, Fresh vs OFS અને Fundamental Scorecard સાથે 5 ભાષામાં પોસ્ટ પબ્લિશ કરશે.</p>
     </div>
 
@@ -388,9 +426,166 @@
       <div id="statusBox" class="status"></div>
     </div>
 
-    <!-- 3. Read-Only Queue Status (New & Upcoming Only — Zero Old IPO Edit) -->
+    <!-- 3. Dedicated Box: Targeted Update Menu for Old Published IPOs -->
+    <div class="card edit-old-card" id="editOldIpoCard">
+      <h2>3. જૂના IPO માં સુધારો કરો (મેનુમાંથી પસંદ કરો — માત્ર એટલું જ સુધરશે)</h2>
+      <p style="margin:0 0 12px; font-size:13px; color:#475569;">
+        અહીંથી તમે કોઈ એક જ જૂનો પબ્લિશ IPO પસંદ કરીને તેમાં <strong>RHP લિંક/PDF, Price Band, EPS, Fresh/OFS %</strong> કે <strong>ફાઇનાન્શિયલ ટેબલ</strong> સુધારી શકો — બોટ માત્ર એ જ IPO નો આખો કોઠો, % અને સ્કોરકાર્ડ ઓટોમેટિક સુધારી દેશે.
+      </p>
+
+      <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-bottom:12px;">
+        <button type="button" class="btn btn-outline btn-sm" onclick="loadOldIpoMenu()">🔄 જૂના IPO લિસ્ટ લોડ કરો</button>
+        <span id="oldIpoCountNote" style="font-size:12.5px; color:#64748b;">પહેલા લિસ્ટ લોડ કરો (ipo_queue.json + લાઈવ IPO Hub).</span>
+      </div>
+
+      <div class="edit-menu-box">
+        <div class="grid-2">
+          <div>
+            <label for="editOldIpoSelect">1. કયો જૂનો IPO સુધારવો છે? *</label>
+            <select id="editOldIpoSelect" onchange="onSelectOldIpo()">
+              <option value="">— પહેલા "જૂના IPO લિસ્ટ લોડ કરો" દબાવો —</option>
+            </select>
+          </div>
+          <div>
+            <label for="editActionMenu">2. શું સુધારવું છે? (સુધારાનું મેનુ) *</label>
+            <select id="editActionMenu" onchange="onChangeEditAction()">
+              <option value="rhp_auto_full">📄 RHP / Prospectus અપડેટ + આખો કોઠો, % &amp; સ્કોરકાર્ડ ઓટો સુધારો</option>
+              <option value="price_valuation">💰 માત્ર Price Band, Lot Size, Dates, EPS &amp; P/E સ્કોરકાર્ડ સુધારો</option>
+              <option value="financials_docs">📊 3-Year ફાઇનાન્શિયલ / Annual Report / Notes સુધારો</option>
+              <option value="auto_fetch_rhp">⚡ ઓટો-ચેક (SEBI/NSE/BSE માંથી આ IPO નો RHP &amp; ભાવ ઓટો લાવો)</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="margin-top:10px;">
+          <label for="editScopeMode">3. કેટલું સુધારવું છે? (ટોકન બચત કંટ્રોલ)</label>
+          <select id="editScopeMode">
+            <option value="tables_scorecard_only">⚡ માત્ર આખો કોઠો, સ્કોરકાર્ડ (%), Star Rating &amp; IPO Hub સુધારો (જૂનો આર્ટિકલ એ જ રહે — 0 આર્ટિકલ ટોકન!)</option>
+            <option value="full_republish">🔄 આખો 5-ભાષાનો આર્ટિકલ + કોઠો + સ્કોરકાર્ડ ફરી લખો</option>
+          </select>
+        </div>
+
+        <div id="oldIpoSummary" class="old-ipo-summary"></div>
+      </div>
+
+      <!-- Menu Panel A: RHP / Prospectus Link + PDF -->
+      <div id="editPanelRhp" class="edit-subpanel active">
+        <div style="font-weight:800; color:#0369a1; margin-bottom:8px; font-size:14px;">📄 RHP / Prospectus અપડેટ (લિંક અથવા PDF — ઓટોમેટિક કોઠો &amp; % સુધરશે)</div>
+        <div class="rhp-quick-links">
+          <a class="rhp-pill" href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&amp;sid=3&amp;ssid=15&amp;smid=11" target="_blank" rel="noopener">SEBI RHP લિસ્ટ ↗</a>
+          <a class="rhp-pill" href="https://www.bsesme.com/Public_Issues/Public_Issues.aspx" target="_blank" rel="noopener">BSE SME Prospectus ↗</a>
+        </div>
+        <div class="grid-2">
+          <div>
+            <label for="editRhpDocType">ડોક્યુમેન્ટનો પ્રકાર</label>
+            <select id="editRhpDocType">
+              <option value="RHP">RHP (Red Herring Prospectus)</option>
+              <option value="Prospectus">Final Prospectus (SME / Fixed Price)</option>
+              <option value="Abridged Prospectus">Abridged Prospectus (નાની PDF)</option>
+              <option value="DRHP">DRHP (Updated Draft)</option>
+            </select>
+          </div>
+          <div>
+            <label for="editRhpPriceBand">નવો Price Band (Optional — ખાલી હોય તો RHP/NSE માંથી ઓટો લેશે)</label>
+            <input type="text" id="editRhpPriceBand" placeholder="દા.ત. ₹93 - ₹98" oninput="updateEditPePreview()" />
+          </div>
+        </div>
+        <div style="margin-top:10px;">
+          <label for="editRhpUrls">🔗 RHP / Prospectus લિંક પેસ્ટ કરો (SEBI પેજ અથવા Direct PDF URL)</label>
+          <textarea id="editRhpUrls" rows="2" placeholder="https://www.sebi.gov.in/filings/public-issues/... અથવા Direct .pdf લિંક"></textarea>
+        </div>
+        <div style="margin-top:10px;">
+          <label for="editRhpFiles">📑 અથવા RHP / Prospectus PDF ફાઈલ અપલોડ કરો (Optional)</label>
+          <input type="file" id="editRhpFiles" accept=".pdf,application/pdf" multiple onchange="renderEditRhpFiles()" />
+          <ul id="editRhpFileList" class="file-list"></ul>
+          <div id="editRhpSizeWarn" class="size-warn">⚠️ 25 MB થી મોટી PDF માટે ઉપર સીધી SEBI / Lead Manager લિંક પેસ્ટ કરવી વધુ સારી રહેશે.</div>
+        </div>
+      </div>
+
+      <!-- Menu Panel B: Price Band, Dates, Lot, EPS, Fresh/OFS % -->
+      <div id="editPanelPrice" class="edit-subpanel">
+        <div style="font-weight:800; color:#b91c1c; margin-bottom:8px; font-size:14px;">💰 Price Band, Dates, Lot Size, EPS &amp; Fresh/OFS % સુધારો</div>
+        <div class="grid-3">
+          <div>
+            <label for="editPriceBand">IPO Price Band (₹)</label>
+            <input type="text" id="editPriceBand" placeholder="દા.ત. ₹400 - ₹420" oninput="updateEditPePreview()" />
+          </div>
+          <div>
+            <label for="editLotSize">Lot Size (શેર)</label>
+            <input type="number" id="editLotSize" min="0" placeholder="દા.ત. 35" oninput="updateEditPePreview()" />
+          </div>
+          <div>
+            <label for="editIssueSize">Issue Size (₹ Cr)</label>
+            <input type="text" id="editIssueSize" placeholder="દા.ત. ₹500 Cr" />
+          </div>
+        </div>
+        <div class="grid-2" style="margin-top:10px;">
+          <div>
+            <label for="editOpenDate">Open Date</label>
+            <input type="text" id="editOpenDate" placeholder="દા.ત. 22 Dec 2026" />
+          </div>
+          <div>
+            <label for="editCloseDate">Close Date</label>
+            <input type="text" id="editCloseDate" placeholder="દા.ત. 24 Dec 2026" />
+          </div>
+        </div>
+        <div class="grid-3" style="margin-top:10px;">
+          <div>
+            <label for="editPostIpoEps">Post-IPO EPS (₹)</label>
+            <input type="number" step="0.01" id="editPostIpoEps" placeholder="દા.ત. 18.50" oninput="updateEditPePreview()" />
+          </div>
+          <div>
+            <label for="editFreshPct">Fresh Issue (%)</label>
+            <input type="number" step="0.1" min="0" max="100" id="editFreshPct" placeholder="દા.ત. 100" oninput="syncEditOfsFromFresh()" />
+          </div>
+          <div>
+            <label for="editOfsPct">OFS (%)</label>
+            <input type="number" step="0.1" min="0" max="100" id="editOfsPct" placeholder="દા.ત. 0" />
+          </div>
+        </div>
+        <div style="margin-top:10px;">
+          <label for="editRegistrar">Official Registrar (Optional)</label>
+          <input type="text" id="editRegistrar" placeholder="દા.ત. KFin Technologies / MUFG Intime / Bigshare" />
+        </div>
+      </div>
+
+      <!-- Menu Panel C: Financial Reports / Notes -->
+      <div id="editPanelDocs" class="edit-subpanel">
+        <div style="font-weight:800; color:#047857; margin-bottom:8px; font-size:14px;">📊 નવા ફાઇનાન્શિયલ રિપોર્ટ / Annual Report / Notes ઉમેરો</div>
+        <div>
+          <label for="editExtraFiles">PDF / DOCX / Screenshot અપલોડ કરો</label>
+          <input type="file" id="editExtraFiles" accept=".pdf,.docx,.txt,.csv,.jpg,.jpeg,.png,.webp" multiple onchange="renderEditExtraFiles()" />
+          <ul id="editExtraFileList" class="file-list"></ul>
+        </div>
+        <div style="margin-top:10px;">
+          <label for="editExtraUrls">અથવા ફાઇનાન્શિયલ / Annual Report લિંક પેસ્ટ કરો</label>
+          <textarea id="editExtraUrls" rows="2" placeholder="https://company.com/annual-report.pdf"></textarea>
+        </div>
+        <div style="margin-top:10px;">
+          <label for="editManualNotes">અથવા નવા આંકડા / નોટ્સ પેસ્ટ કરો (દા.ત. FY26 Revenue, PAT, CFO, Peers P/E)</label>
+          <textarea id="editManualNotes" rows="3" placeholder="દા.ત. FY26 Revenue ₹120 Cr, PAT ₹18 Cr, CFO ₹14 Cr, Fresh Issue 100%, EPS ₹12.4..."></textarea>
+        </div>
+      </div>
+
+      <!-- Menu Panel D: Auto Fetch Official RHP & Price Band for ONLY this 1 IPO -->
+      <div id="editPanelAutoFetch" class="edit-subpanel">
+        <div style="font-weight:800; color:#4338ca; margin-bottom:6px; font-size:14px;">⚡ 1-ક્લિક ઓટો-ચેક (માત્ર આ એક જ IPO માટે)</div>
+        <p style="margin:0; font-size:13px; color:#334155;">
+          તમારે કોઈ લિંક કે ભાવ ટાઈપ કરવાની જરૂર નથી — નીચેનું બટન દબાવતા જ બોટ <strong>માત્ર આ પસંદ કરેલ IPO</strong> માટે SEBI, NSE, BSE અને BSE-SME પરથી સત્તાવાર RHP/Prospectus અને Price Band જાતે શોધીને આખો કોઠો, %, P/E અને સ્કોરકાર્ડ અપડેટ કરી દેશે.
+        </p>
+      </div>
+
+      <div id="editPePreview" class="pe-preview"></div>
+
+      <div style="margin-top:14px;">
+        <button type="button" id="editSubmitBtn" class="btn btn-indigo" onclick="submitOldIpoTargetedUpdate()">✅ પસંદ કરેલ જૂના IPO માં આ સુધારો સેવ કરો અને ઓટો-અપડેટ કરો</button>
+      </div>
+      <div id="editStatusBox" class="status"></div>
+    </div>
+
+    <!-- 4. Read-Only Queue Status -->
     <div class="card">
-      <h2>3. હાલની IPO Queue સ્ટેટસ (માત્ર જોવા માટે)</h2>
+      <h2>4. હાલની IPO Queue સ્ટેટસ (માત્ર જોવા માટે)</h2>
       <div id="queueList" style="font-size:13.5px; color:#475569;">લાઈવ Queue જોવા માટે ઉપર "લાઈવ Queue લોડ કરો" બટન દબાવો.</div>
     </div>
   </div>
@@ -583,6 +778,7 @@
         setStatus("info", "GitHub પરથી ipo_queue.json લોડ થઈ રહ્યું છે...");
         const list = await fetchQueueFromGitHub();
         renderQueue(list);
+        loadOldIpoMenu().catch(() => {});
         setStatus("ok", `કુલ ${list.length} IPO એન્ટ્રી લોડ થઈ ગઈ છે.`);
       } catch (e) {
         setStatus("err", "Queue લોડ કરવામાં ભૂલ: " + e.message);
@@ -767,6 +963,347 @@
       }
     }
 
+    let oldIpoCatalog = [];
+
+    function setEditStatus(type, msg) {
+      const box = document.getElementById("editStatusBox");
+      box.className = "status " + type;
+      box.textContent = msg;
+    }
+
+    function syncEditOfsFromFresh() {
+      const f = parseFloat(document.getElementById("editFreshPct").value);
+      if (!isNaN(f) && f >= 0 && f <= 100) {
+        document.getElementById("editOfsPct").value = (Math.round((100 - f) * 10) / 10).toString();
+      }
+    }
+
+    function updateEditPePreview() {
+      const box = document.getElementById("editPePreview");
+      const action = document.getElementById("editActionMenu").value;
+      const pbRaw = action === "rhp_auto_full"
+        ? (document.getElementById("editRhpPriceBand").value || document.getElementById("editPriceBand").value)
+        : document.getElementById("editPriceBand").value;
+      const upper = parseUpperPrice(pbRaw);
+      const lot = parseInt(document.getElementById("editLotSize").value || "0", 10);
+      const eps = parseFloat(document.getElementById("editPostIpoEps").value);
+      const bits = [];
+      if (upper > 0) bits.push("Upper Band: ₹" + upper.toLocaleString("en-IN"));
+      if (upper > 0 && lot > 0) bits.push("1 Lot: ₹" + Math.round(upper * lot).toLocaleString("en-IN"));
+      if (upper > 0 && !isNaN(eps) && eps > 0) bits.push("નવો IPO P/E: " + (upper / eps).toFixed(2) + "x");
+      if (bits.length) {
+        box.textContent = "સુધારા પછીનું પ્રિવ્યુ: " + bits.join("  |  ");
+        box.style.display = "block";
+      } else {
+        box.style.display = "none";
+      }
+    }
+
+    function renderEditRhpFiles() {
+      const ul = document.getElementById("editRhpFileList");
+      const warn = document.getElementById("editRhpSizeWarn");
+      ul.innerHTML = "";
+      let hasLarge = false;
+      for (const f of Array.from(document.getElementById("editRhpFiles").files || [])) {
+        const mb = f.size / (1024 * 1024);
+        if (mb > 24) hasLarge = true;
+        const li = document.createElement("li");
+        li.textContent = `${f.name} (${mb.toFixed(2)} MB)`;
+        ul.appendChild(li);
+      }
+      warn.style.display = hasLarge ? "block" : "none";
+    }
+
+    function renderEditExtraFiles() {
+      const ul = document.getElementById("editExtraFileList");
+      ul.innerHTML = "";
+      for (const f of Array.from(document.getElementById("editExtraFiles").files || [])) {
+        const li = document.createElement("li");
+        li.textContent = `${f.name} (${(f.size / (1024 * 1024)).toFixed(2)} MB)`;
+        ul.appendChild(li);
+      }
+    }
+
+    function onChangeEditAction() {
+      const act = document.getElementById("editActionMenu").value;
+      document.getElementById("editPanelRhp").classList.toggle("active", act === "rhp_auto_full");
+      document.getElementById("editPanelPrice").classList.toggle("active", act === "price_valuation" || act === "rhp_auto_full");
+      document.getElementById("editPanelDocs").classList.toggle("active", act === "financials_docs");
+      document.getElementById("editPanelAutoFetch").classList.toggle("active", act === "auto_fetch_rhp");
+      updateEditPePreview();
+    }
+
+    async function fetchLiveHubIpos() {
+      try {
+        const resp = await fetch("https://marketmunafa.com/data/ipo-fundamentals.json?t=" + Date.now());
+        if (!resp.ok) return [];
+        const data = await resp.json();
+        return Array.isArray(data) ? data : (Array.isArray(data.items) ? data.items : []);
+      } catch (e) {
+        return [];
+      }
+    }
+
+    async function loadOldIpoMenu() {
+      try {
+        setEditStatus("info", "જૂના પબ્લિશ IPO નું લિસ્ટ લોડ થઈ રહ્યું છે...");
+        const [qList, hubList] = await Promise.all([
+          fetchQueueFromGitHub().catch(() => []),
+          fetchLiveHubIpos().catch(() => []),
+        ]);
+        if (qList.length) renderQueue(qList);
+
+        const bySlug = new Map();
+        for (const q of (qList || [])) {
+          if (!q || !q.slug) continue;
+          const sl = String(q.slug).toLowerCase();
+          bySlug.set(sl, {
+            company: q.company || sl,
+            slug: q.slug,
+            segment: q.segment || "Mainboard",
+            price_band: q.price_band || "",
+            lot_size: q.lot_size || 0,
+            issue_size: q.issue_size || "",
+            open_date: q.open_date || "",
+            close_date: q.close_date || "",
+            post_ipo_eps: q.post_ipo_eps ?? "",
+            fresh_issue_pct: q.fresh_issue_pct ?? "",
+            ofs_pct: q.ofs_pct ?? "",
+            registrar: q.registrar || "",
+            rhp_doc_type: q.rhp_doc_type || "RHP",
+            rhp_urls: Array.isArray(q.rhp_urls) ? q.rhp_urls : (q.rhp_url ? [q.rhp_url] : []),
+            status: q.status || "published",
+            score_display: q.last_score_max ? `Max ${q.last_score_max}` : "",
+            live_url: q.live_url || "",
+          });
+        }
+        for (const hItem of (hubList || [])) {
+          if (!hItem || !hItem.slug) continue;
+          const sl = String(hItem.slug).toLowerCase();
+          const sc = hItem.scorecard || {};
+          const existing = bySlug.get(sl);
+          if (existing) {
+            if (sc.score_display) existing.score_display = sc.score_display + (sc.normalized_pct != null ? ` (${sc.normalized_pct}%)` : "");
+            if (!existing.price_band && hItem.price_band && hItem.price_band !== "To Be Announced") existing.price_band = hItem.price_band;
+            if (!existing.live_url && hItem.urls && hItem.urls.en) existing.live_url = hItem.urls.en;
+          } else {
+            bySlug.set(sl, {
+              company: hItem.company || sl,
+              slug: hItem.slug,
+              segment: hItem.segment || "Mainboard",
+              price_band: (hItem.price_band && hItem.price_band !== "To Be Announced") ? hItem.price_band : "",
+              lot_size: hItem.lot_size || 0,
+              issue_size: hItem.issue_size || "",
+              open_date: hItem.open_date || "",
+              close_date: hItem.close_date || "",
+              post_ipo_eps: sc.post_ipo_eps ?? "",
+              fresh_issue_pct: sc.fresh_issue_pct ?? "",
+              ofs_pct: sc.ofs_pct ?? "",
+              registrar: hItem.registrar || "",
+              rhp_doc_type: "RHP",
+              rhp_urls: [],
+              status: "published",
+              score_display: sc.score_display ? (sc.score_display + (sc.normalized_pct != null ? ` (${sc.normalized_pct}%)` : "")) : "",
+              live_url: (hItem.urls && hItem.urls.en) ? hItem.urls.en : "",
+            });
+          }
+        }
+
+        oldIpoCatalog = Array.from(bySlug.values());
+        const sel = document.getElementById("editOldIpoSelect");
+        sel.innerHTML = '<option value="">— સુધારવા માટે જૂનો IPO પસંદ કરો —</option>';
+        oldIpoCatalog.forEach((it, idx) => {
+          const opt = document.createElement("option");
+          opt.value = String(idx);
+          const scTag = it.score_display ? ` [${it.score_display}]` : "";
+          const pbTag = it.price_band ? ` • ${it.price_band}` : " • TBA";
+          opt.textContent = `${it.company} (${it.segment})${pbTag}${scTag}`;
+          sel.appendChild(opt);
+        });
+        document.getElementById("oldIpoCountNote").textContent = `કુલ ${oldIpoCatalog.length} જૂના IPO લોડ થયા.`;
+        setEditStatus("ok", `✅ કુલ ${oldIpoCatalog.length} જૂના IPO મેનુમાં લોડ થઈ ગયા — હવે જે IPO સુધારવો હોય તે પસંદ કરો.`);
+      } catch (e) {
+        setEditStatus("err", "જૂના IPO લિસ્ટ લોડ કરવામાં ભૂલ: " + e.message);
+      }
+    }
+
+    function onSelectOldIpo() {
+      const idxStr = document.getElementById("editOldIpoSelect").value;
+      const sumBox = document.getElementById("oldIpoSummary");
+      if (idxStr === "" || !oldIpoCatalog[parseInt(idxStr, 10)]) {
+        sumBox.style.display = "none";
+        return;
+      }
+      const it = oldIpoCatalog[parseInt(idxStr, 10)];
+      document.getElementById("editRhpDocType").value = it.rhp_doc_type || "RHP";
+      document.getElementById("editRhpUrls").value = (it.rhp_urls || []).join("
+");
+      document.getElementById("editRhpPriceBand").value = it.price_band || "";
+      document.getElementById("editPriceBand").value = it.price_band || "";
+      document.getElementById("editLotSize").value = it.lot_size || "";
+      document.getElementById("editIssueSize").value = it.issue_size || "";
+      document.getElementById("editOpenDate").value = it.open_date || "";
+      document.getElementById("editCloseDate").value = it.close_date || "";
+      document.getElementById("editPostIpoEps").value = it.post_ipo_eps !== "" && it.post_ipo_eps != null ? it.post_ipo_eps : "";
+      document.getElementById("editFreshPct").value = it.fresh_issue_pct !== "" && it.fresh_issue_pct != null ? it.fresh_issue_pct : "";
+      document.getElementById("editOfsPct").value = it.ofs_pct !== "" && it.ofs_pct != null ? it.ofs_pct : "";
+      document.getElementById("editRegistrar").value = it.registrar || "";
+
+      const rhpTxt = (it.rhp_urls && it.rhp_urls.length) ? `${it.rhp_urls.length} RHP લિંક સેવ છે` : "હજુ RHP લિંક નથી";
+      const scTxt = it.score_display ? ` | હાલનો સ્કોર: <strong>${escapeHtml(it.score_display)}</strong>` : "";
+      const liveLink = it.live_url ? ` &nbsp;<a href="${escapeHtml(it.live_url)}" target="_blank" rel="noopener" style="color:#4338ca;font-weight:700;">લાઈવ પેજ ↗</a>` : "";
+      sumBox.innerHTML = `<strong>${escapeHtml(it.company)}</strong> (${escapeHtml(it.segment)}) | ભાવ: <strong>${escapeHtml(it.price_band || "TBA")}</strong> | ${rhpTxt}${scTxt}${liveLink}`;
+      sumBox.style.display = "block";
+      onChangeEditAction();
+    }
+
+    async function submitOldIpoTargetedUpdate() {
+      const btn = document.getElementById("editSubmitBtn");
+      try {
+        const idxStr = document.getElementById("editOldIpoSelect").value;
+        if (idxStr === "" || !oldIpoCatalog[parseInt(idxStr, 10)]) {
+          throw new Error("પહેલા મેનુમાંથી કોઈ એક જૂનો IPO પસંદ કરો.");
+        }
+        const selected = oldIpoCatalog[parseInt(idxStr, 10)];
+        const action = document.getElementById("editActionMenu").value;
+        const scope = document.getElementById("editScopeMode").value;
+        const slugRaw = selected.slug;
+        const slugFolder = slugRaw.replace(/-ipo-review$/, "") || slugify(selected.company);
+
+        const rhpDocType = document.getElementById("editRhpDocType").value || "RHP";
+        const rhpUrlLines = document.getElementById("editRhpUrls").value.split(/
+?
+/).map(s => s.trim()).filter(s => s.startsWith("http"));
+        const rhpFiles = Array.from(document.getElementById("editRhpFiles").files || []);
+
+        const pbInput = action === "rhp_auto_full"
+          ? (document.getElementById("editRhpPriceBand").value.trim() || document.getElementById("editPriceBand").value.trim())
+          : document.getElementById("editPriceBand").value.trim();
+        const priceBand = formatPriceBand(pbInput);
+        const lotSize = parseInt(document.getElementById("editLotSize").value || "0", 10) || 0;
+        const issueSize = document.getElementById("editIssueSize").value.trim();
+        const openDate = document.getElementById("editOpenDate").value.trim();
+        const closeDate = document.getElementById("editCloseDate").value.trim();
+        const epsRaw = document.getElementById("editPostIpoEps").value.trim();
+        const freshRaw = document.getElementById("editFreshPct").value.trim();
+        const ofsRaw = document.getElementById("editOfsPct").value.trim();
+        const registrar = document.getElementById("editRegistrar").value.trim();
+
+        const extraFiles = Array.from(document.getElementById("editExtraFiles").files || []);
+        const extraUrls = document.getElementById("editExtraUrls").value.split(/
+?
+/).map(s => s.trim()).filter(s => s.startsWith("http"));
+        const extraNotes = (document.getElementById("editManualNotes").value || "").trim();
+
+        if (action === "rhp_auto_full" && !rhpUrlLines.length && !rhpFiles.length && !priceBand && !epsRaw && !freshRaw) {
+          throw new Error("RHP લિંક, RHP PDF અથવા નવો ભાવ / EPS / Fresh% નાખો (અથવા મેનુમાંથી 'ઓટો-ચેક' પસંદ કરો).");
+        }
+        if (action === "price_valuation" && !priceBand && !lotSize && !openDate && !epsRaw && !freshRaw && !ofsRaw && !issueSize) {
+          throw new Error("ઓછામાં ઓછી 1 વિગત (Price Band, Lot, Dates, EPS કે Fresh/OFS %) નાખો.");
+        }
+        if (action === "financials_docs" && !extraFiles.length && !extraUrls.length && !extraNotes) {
+          throw new Error("નવી ફાઈલ, લિંક અથવા ફાઇનાન્શિયલ નોટ્સ નાખો.");
+        }
+
+        btn.disabled = true;
+        saveSettings();
+
+        const uploadedRhpPaths = [];
+        for (let i = 0; i < rhpFiles.length; i++) {
+          const f = rhpFiles[i];
+          setEditStatus("info", `RHP PDF અપલોડ થઈ રહી છે (${i + 1}/${rhpFiles.length}): ${f.name}...`);
+          const safeName = f.name.replace(/[^A-Za-z0-9._-]+/g, "_");
+          const repoPath = `ipo_pdfs/${slugFolder}/rhp_${safeName}`;
+          const b64 = await fileToBase64(f);
+          await putRepoFile(repoPath, b64, `ipo-update: upload ${rhpDocType} pdf ${safeName} for ${selected.company}`);
+          uploadedRhpPaths.push(repoPath);
+        }
+
+        const uploadedExtraPaths = [];
+        for (let i = 0; i < extraFiles.length; i++) {
+          const f = extraFiles[i];
+          setEditStatus("info", `ફાઈલ અપલોડ થઈ રહી છે (${i + 1}/${extraFiles.length}): ${f.name}...`);
+          const safeName = f.name.replace(/[^A-Za-z0-9._-]+/g, "_");
+          const repoPath = `ipo_pdfs/${slugFolder}/${safeName}`;
+          const b64 = await fileToBase64(f);
+          await putRepoFile(repoPath, b64, `ipo-update: upload file ${safeName} for ${selected.company}`);
+          uploadedExtraPaths.push(repoPath);
+        }
+
+        setEditStatus("info", `માત્ર "${selected.company}" માટે ipo_queue.json માં ટાર્ગેટેડ અપડેટ સેવ થઈ રહ્યું છે...`);
+        const list = await fetchQueueFromGitHub();
+        const existingIdx = list.findIndex(x => (x.slug || "").toLowerCase() === slugRaw.toLowerCase());
+        const baseObj = existingIdx >= 0 ? { ...list[existingIdx] } : {
+          company: selected.company,
+          slug: slugRaw,
+          segment: selected.segment || "Mainboard",
+          pdf_paths: [],
+          pdf_urls: [],
+          rhp_pdf_paths: [],
+          rhp_urls: [],
+        };
+
+        if (rhpUrlLines.length) {
+          baseObj.rhp_urls = Array.from(new Set([...rhpUrlLines, ...(baseObj.rhp_urls || [])]));
+          baseObj.rhp_url = baseObj.rhp_urls[0];
+          baseObj.rhp_doc_type = rhpDocType;
+        }
+        if (uploadedRhpPaths.length) {
+          baseObj.rhp_pdf_paths = Array.from(new Set([...uploadedRhpPaths, ...(baseObj.rhp_pdf_paths || [])]));
+          baseObj.rhp_pdf_path = baseObj.rhp_pdf_paths[0];
+          baseObj.rhp_doc_type = rhpDocType;
+        }
+        if (uploadedExtraPaths.length) {
+          baseObj.pdf_paths = Array.from(new Set([...uploadedExtraPaths, ...(baseObj.pdf_paths || [])]));
+        }
+        if (extraUrls.length) {
+          baseObj.pdf_urls = Array.from(new Set([...extraUrls, ...(baseObj.pdf_urls || [])]));
+        }
+        if (extraNotes) baseObj.notes = extraNotes;
+
+        if (priceBand) baseObj.price_band = priceBand;
+        if (lotSize > 0) baseObj.lot_size = lotSize;
+        if (issueSize) baseObj.issue_size = issueSize;
+        if (openDate) baseObj.open_date = openDate;
+        if (closeDate) baseObj.close_date = closeDate;
+        if (epsRaw !== "" && !isNaN(parseFloat(epsRaw))) baseObj.post_ipo_eps = parseFloat(epsRaw);
+        if (freshRaw !== "" && !isNaN(parseFloat(freshRaw))) baseObj.fresh_issue_pct = parseFloat(freshRaw);
+        if (ofsRaw !== "" && !isNaN(parseFloat(ofsRaw))) baseObj.ofs_pct = parseFloat(ofsRaw);
+        if (registrar) baseObj.registrar = registrar;
+
+        baseObj.status = "pending";
+        baseObj.targeted_update = true;
+        baseObj.update_action = action;
+        baseObj.update_scope = scope;
+        baseObj.updated_at = new Date().toISOString();
+
+        if (existingIdx >= 0) {
+          list[existingIdx] = baseObj;
+        } else {
+          list.push(baseObj);
+        }
+
+        await putRepoFile(
+          "ipo_queue.json",
+          toBase64Utf8(JSON.stringify(list, null, 2)),
+          `ipo-targeted-update: ${selected.company} (${action} | ${scope})`
+        );
+        renderQueue(list);
+        const scopeTxt = scope === "tables_scorecard_only"
+          ? "માત્ર આખો કોઠો, સ્કોરકાર્ડ (%), Star Rating અને IPO Hub સુધરશે (જૂનો આર્ટિકલ ટેક્સ્ટ એ જ રહેશે)"
+          : "આખો 5-ભાષાનો આર્ટિકલ + કોઠો + સ્કોરકાર્ડ ફરી પબ્લિશ થશે";
+        setEditStatus("ok", `✅ માત્ર "${selected.company}" માટે સુધારો સેવ થઈ ગયો!
+મેનુ: ${action}
+મોડ: ${scopeTxt}
+GitHub Actions હવે માત્ર આ એક જ IPO ને ઓટોમેટિક અપડેટ કરી દેશે.`);
+      } catch (e) {
+        setEditStatus("err", "❌ સુધારામાં ભૂલ: " + e.message);
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    onChangeEditAction();
     init();
   </script>
 </body>
