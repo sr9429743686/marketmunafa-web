@@ -1,10 +1,124 @@
 {
-  "updated_at": "2026-12-19T22:07:00+05:30",
-  "total": 33,
+  "updated_at": "2026-12-19T23:15:22+05:30",
+  "total": 34,
   "hidden_slugs": [
     "maharaja-polyfab-ipo-review"
   ],
   "items": [
+    {
+      "slug": "navi-ipo-review",
+      "company": "Navi Limited",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "₹3,000.00 Cr",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "MUFG Intime India Private Limited",
+      "latest_period": "H1 FY27",
+      "revenue": "₹2,598.19 Cr",
+      "pat": "-",
+      "net_worth": "₹4,282.35 Cr",
+      "borrowings": "-",
+      "scorecard": {
+        "score": 26,
+        "max_score": 30,
+        "score_display": "Partial Data Only",
+        "normalized_pct": null,
+        "star_rating": null,
+        "star_rating_display": "",
+        "verdict_code": "insufficient_data",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "post_ipo_eps": 33.0,
+        "peer_median_pe": 72.94,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": null,
+        "pat_margin_pct": null,
+        "rev_growth_yoy_pct": 15.1,
+        "pat_growth_yoy_pct": null,
+        "debt_to_equity": null,
+        "fresh_issue_pct": 100.0,
+        "ofs_pct": 0.0,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": "",
+        "cfo_rows": [],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "Poonawalla Fincorp Limited",
+            "pe": 72.94,
+            "roe": 5.26,
+            "revenue": "₹6,790.18 Cr"
+          }
+        ],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +15.1% YoY",
+            "reading": "Consistent growth",
+            "score": 16,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "TBA",
+            "reading": "Net Profit & Net Worth awaited from audited P&L / RHP",
+            "score": null,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "TBA",
+            "reading": "Borrowings & Operating Cash Flow awaited from Balance Sheet / RHP",
+            "score": null,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 100% | OFS 0%",
+            "reading": "Majority funds go into company growth/debt reduction",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "TBA",
+            "reading": "Multi-year PAT & Cash Flow consistency awaited from RHP",
+            "score": null,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/navi-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/navi-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/navi-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/navi-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/navi-ipo-review"
+      },
+      "titles": {
+        "en": "Navi Limited IPO Review: Business Model, ₹3,000 Cr Issue & Financials",
+        "gu": "Navi IPO Review 2026: બિઝનેસ, ₹3,000 કરોડનો ફ્રેશ ઇશ્યૂ અને નાણાકીય આંકડા",
+        "hi": "नवि लिमिटेड आईपीओ रिव्यू: बिजनेस, वित्तीय नतीजे और पूरी जानकारी",
+        "ta": "Navi Limited IPO Review 2026: வணிகம், நிதிநிலை முடிவுகள் & அபாயங்கள்",
+        "te": "నావి లిమిటెడ్ ఐపీఓ రివ్యూ: ₹3,000 కోట్ల ఫ్రెష్ ఇష్యూ, వ్యాపారం మరియు ఆర్థిక ఫలితాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/navi-ipo-review.jpg",
+      "updated_at": "2026-12-19T23:15:21+05:30"
+    },
     {
       "slug": "eco-fuel-system-ipo-review",
       "company": "ECO FUEL SYSTEM",
