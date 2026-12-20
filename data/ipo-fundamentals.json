@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:56:53+05:30",
+  "updated_at": "2026-12-20T14:06:46+05:30",
   "total": 34,
   "hidden_slugs": [
     "maharaja-polyfab-ipo-review"
@@ -21,7 +21,83 @@
       "pat": "-",
       "net_worth": "-",
       "borrowings": "-",
-      "scorecard": null,
+      "scorecard": {
+        "score": 41,
+        "max_score": 45,
+        "score_display": "41 / 45",
+        "normalized_pct": 91,
+        "verdict_code": "strong",
+        "valuation_code": "reasonable_standalone",
+        "valuation_text": "Reasonable Standalone P/E",
+        "ipo_pe": 7.46,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": null,
+        "pat_margin_pct": null,
+        "rev_growth_yoy_pct": null,
+        "pat_growth_yoy_pct": null,
+        "debt_to_equity": null,
+        "fresh_issue_pct": 100.0,
+        "ofs_pct": 0.0,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "positive",
+        "cfo_summary": "Positive Operating Cash Flow across all 3 reported period(s) (Latest: ₹3.62 Cr).",
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "RHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "P/E 7.46x (Upper Band ₹75, EPS ₹10.05)",
+            "reading": "Standalone P/E (Listed peers not disclosed in PDF)",
+            "score": 21,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "TBA",
+            "reading": "Requires at least 2 full fiscal years of Revenue/PAT data",
+            "score": null,
+            "max": null
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "TBA",
+            "reading": "Net Profit & Net Worth awaited from audited P&L / RHP",
+            "score": null,
+            "max": null
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "TBA",
+            "reading": "Borrowings & Operating Cash Flow awaited from Balance Sheet / RHP",
+            "score": null,
+            "max": null
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "Fresh 100% | OFS 0%",
+            "reading": "Majority funds go into company growth/debt reduction",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "2/2 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 10,
+            "max": 10
+          }
+        ]
+      },
       "urls": {
         "en": "https://marketmunafa.com/posts/2026/12/apar-advertisers-ipo-review",
         "gu": "https://marketmunafa.com/gu/posts/2026/12/apar-advertisers-ipo-review",
