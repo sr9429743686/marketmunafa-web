@@ -1,5 +1,16 @@
 User-agent: *
 Allow: /
 
+# કેટેગરી ફિલ્ટર, સર્ચ ક્વેરી અને એડમિન અપલોડ પેજ બ્લોક કરવા
+Disallow: /*?cat=
+Disallow: /*?search=
+Disallow: /*?q=
+Disallow: /ipo-upload
+Disallow: /ipo-upload.html
+
+# AdSense ક્રોલર માટે સંપૂર્ણ એક્સેસ
+User-agent: Mediapartners-Google
+Allow: /
+
 Sitemap: https://marketmunafa.com/sitemap.xml
 Sitemap: https://marketmunafa.com/news-sitemap.xml
