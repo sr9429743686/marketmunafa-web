@@ -465,7 +465,7 @@
             <div>
               <label for="postIpoEps">Post-IPO EPS (₹)</label>
               <input type="number" step="0.01" id="postIpoEps" placeholder="દા.ત. 20.00" oninput="updatePePreview()" />
-              <div class="hint">નાખશો તો P/E સીધું Python થી ગણાશે.</div>
+              <div class="hint">ખાસ Post-IPO EPS નાખો (Pre-IPO નહીં) — P/E અને Valuation Band સીધું ગણાશે.</div>
             </div>
             <div>
               <label for="freshPct">Fresh Issue (%)</label>
@@ -830,7 +830,18 @@
           bits.push(`1 Lot (${lot} શેર — Retail Min): ₹${oneLot.toLocaleString("en-IN")}`);
         }
       }
-      if (upper > 0 && !isNaN(eps) && eps > 0) bits.push("IPO P/E: " + (upper / eps).toFixed(2) + "x");
+      if (upper > 0 && !isNaN(eps) && eps > 0) {
+        const peVal = upper / eps;
+        bits.push("Post-IPO P/E: " + peVal.toFixed(2) + "x");
+        const mults = isSme ? [20, 25, 30] : [25, 35, 45];
+        const capPrice = isSme ? upper * 1.90 : Infinity;
+        const bandStr = mults.map(m => {
+          const p = Math.min(eps * m, capPrice);
+          const pct = Math.round(((p - upper) / upper) * 100);
+          return `${m}x: ₹${p.toFixed(0)} (${pct >= 0 ? "+" : ""}${pct}%)`;
+        }).join(" | ");
+        bits.push("Valuation Band -> " + bandStr);
+      }
       if (bits.length) {
         if (smeLowWarn) {
           box.style.background = "#fffbeb";
