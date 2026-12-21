@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-21-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:03:28+05:30</news:publication_date>
+      <news:title>Filatex Expansion, HCL Tech &amp; IRCTC Dividend: Market News (21 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-21-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:03:28+05:30</news:publication_date>
+      <news:title>Filatex, HCL Tech &amp; IRCTC Stock News: Market Updates (21 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-21-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:03:28+05:30</news:publication_date>
+      <news:title>Filatex India, HCL Tech &amp; IRCTC Stock News (21 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-21-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:03:28+05:30</news:publication_date>
+      <news:title>Filatex India, HCL Tech &amp; SEBI Update: Market News (21 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-21-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T21:03:28+05:30</news:publication_date>
+      <news:title>Filatex, HCL Tech &amp; IRCTC Stock News: Market Updates (21 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-order-wins-21-dec-2026</loc>
     <news:news>
       <news:publication>
@@ -109,61 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T20:56:21+05:30</news:publication_date>
       <news:title>మహారాజా పాలిఫాబ్ ఐపీఓ రివ్యూ: ఆర్థిక ఫలితాలు మరియు వ్యాపార వివరాలు</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-21-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:42:15+05:30</news:publication_date>
-      <news:title>HDFC Bank, RVNL &amp; IIFL Finance: Stock Market News Brief (21 Dec 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-21-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:42:15+05:30</news:publication_date>
-      <news:title>HDFC Bank, Rail Vikas Nigam &amp; IIFL Finance News (21 Dec 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-21-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:42:15+05:30</news:publication_date>
-      <news:title>HDFC बैंक, रेल विकास निगम और IIFL फाइनेंस की बड़ी खबरें (21 दिसंबर 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-21-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:42:15+05:30</news:publication_date>
-      <news:title>HDFC Bank, Rail Vikas Nigam &amp; IIFL Finance News (21 Dec 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-21-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:42:15+05:30</news:publication_date>
-      <news:title>HDFC Bank, Rail Vikas Nigam &amp; SEBI Market News Brief (21 Dec 2026)</news:title>
     </news:news>
   </url>
   <url>
