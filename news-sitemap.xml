@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/stocks-in-news-today-21-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:24:55+05:30</news:publication_date>
+      <news:title>Stocks to Watch Today (21 Dec 2026): ITI, RailTel &amp; Others in Focus</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/stocks-in-news-today-21-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:24:55+05:30</news:publication_date>
+      <news:title>Stocks to Watch Today (21 Dec 2026): ITI, RailTel &amp; LCC Projects in Focus</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/stocks-in-news-today-21-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:24:55+05:30</news:publication_date>
+      <news:title>Stocks in Focus Today (21 Dec 2026): ITI Limited, RailTel &amp; Others in News</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/stocks-in-news-today-21-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:24:55+05:30</news:publication_date>
+      <news:title>Stocks in Focus Today (21 Dec 2026): ITI, RailTel &amp; 6 Companies Update</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/stocks-in-news-today-21-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T10:24:55+05:30</news:publication_date>
+      <news:title>Stocks in Focus Today (21 Dec 2026): ITI Ltd, RailTel &amp; LCC Projects Updates</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/maharaja-polyfab-ipo-review</loc>
     <news:news>
       <news:publication>
@@ -824,116 +879,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T11:08:50+05:30</news:publication_date>
       <news:title>అంజలి లాబ్టెక్ ఐపీఓ రివ్యూ 2026: వ్యాపారం, ఆర్థిక ఫలితాలు మరియు రేటింగ్</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:03:32+05:30</news:publication_date>
-      <news:title>Ujjivan Small Finance, EPL &amp; SEBI Updates: Market News (18 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:03:32+05:30</news:publication_date>
-      <news:title>Ujjivan SFB, EPL &amp; SEBI Updates: Indian Stock Market News (18 Dec 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:03:32+05:30</news:publication_date>
-      <news:title>Ujjivan SFB, Kotak &amp; SEBI Updates: Market News (18 Dec 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:03:32+05:30</news:publication_date>
-      <news:title>EPL, Ujjivan &amp; SEBI Market News: 18 Dec 2026 Share Updates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:03:32+05:30</news:publication_date>
-      <news:title>Ujjivan SFB, Kotak &amp; SEBI Updates: Stock Market News (18 Dec 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:00:10+05:30</news:publication_date>
-      <news:title>Daily Corporate Order Wins Brief: 22 Deals Worth ₹7,443 Cr on 18 Dec 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/today-order-wins-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:00:10+05:30</news:publication_date>
-      <news:title>Daily Order Wins: Adani, Black Box &amp; CPWD જીત્યા ₹7,443 Cr ના મોટા કોન્ટ્રેક્ટ્સ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/today-order-wins-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:00:10+05:30</news:publication_date>
-      <news:title>Daily Corporate Order Wins: Adani, Black Box &amp; Capacit'e Bag ₹7,443 Cr (18 Dec 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/today-order-wins-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:00:10+05:30</news:publication_date>
-      <news:title>Market Munafa: 18 Dec 2026 கார்ப்பரேட் ஆர்டர் விவரங்கள் - ₹7,443 Cr</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/today-order-wins-18-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:00:10+05:30</news:publication_date>
-      <news:title>మార్కెట్ మునాఫా: డిసెంబర్ 18, 2026 కార్పొరేట్ ఆర్డర్ విజయాలు - రూ. 7,443.10 కోట్లు</news:title>
     </news:news>
   </url>
 </urlset>
