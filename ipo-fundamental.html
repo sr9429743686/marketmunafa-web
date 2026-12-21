@@ -538,11 +538,13 @@
       background: #ffffff;
     }
     .val-band-card.pos { background: #f0fdf4; border-color: #bbf7d0; }
+    .val-band-card.flat { background: #fffbeb; border-color: #fde68a; }
     .val-band-card.neg { background: #fef2f2; border-color: #fecaca; }
     .val-band-lbl { font-size: 11.2px; font-weight: 700; color: #475569; }
     .val-band-price { font-size: 17px; font-weight: 900; color: #0f172a; margin: 3px 0; }
     .val-band-diff { font-size: 12px; font-weight: 800; }
     .val-band-card.pos .val-band-diff { color: #15803d; }
+    .val-band-card.flat .val-band-diff { color: #b45309; }
     .val-band-card.neg .val-band-diff { color: #b91c1c; }
     .val-band-note { font-size: 11px; color: #64748b; margin-top: 8px; }
     .peer-box {
@@ -1690,11 +1692,14 @@
       if (!(issuePrice > 0) || !(eps > 0) || isNaN(eps)) return "";
 
       const isSme = String((it && it.segment) || "").toUpperCase() === "SME";
-      const maxCapPe = isSme ? 30 : 45;
+      const ipoPe = +(issuePrice / eps).toFixed(2);
       const rawPeerPe = (typeof sc.peer_median_pe === "number" && sc.peer_median_pe > 0) ? sc.peer_median_pe : null;
-      const benchPe = rawPeerPe ? Math.min(rawPeerPe, maxCapPe) : (isSme ? 25 : 30);
-      const peerCapped = Boolean(rawPeerPe && rawPeerPe > maxCapPe);
-      const ipoPe = (issuePrice / eps).toFixed(2);
+      const roe = (typeof sc.roe_pct === "number" && !isNaN(sc.roe_pct)) ? sc.roe_pct : null;
+      const revG = (typeof sc.rev_growth_yoy_pct === "number" && !isNaN(sc.rev_growth_yoy_pct)) ? sc.rev_growth_yoy_pct : null;
+      const patG = (typeof sc.pat_growth_yoy_pct === "number" && !isNaN(sc.pat_growth_yoy_pct)) ? sc.pat_growth_yoy_pct : null;
+      const de = (typeof sc.debt_to_equity === "number" && !isNaN(sc.debt_to_equity)) ? sc.debt_to_equity : null;
+      const cfoCode = String(sc.cfo_status_code || "");
+      const verdictCode = String(sc.verdict_code || "");
 
       const bandLbls = {
         en: ["Conservative", "Moderate Demand", "Strong Demand"],
@@ -1705,7 +1710,14 @@
       }[state.lang] || ["Conservative", "Moderate Demand", "Strong Demand"];
 
       let scenarios = [];
-      if (sc.valuation_band && sc.valuation_band.applicable && Array.isArray(sc.valuation_band.scenarios) && sc.valuation_band.scenarios.length) {
+      let basisMode = "roe_growth_model";
+      let peerCapped = false;
+      let benchPe = 30;
+
+      if (sc.valuation_band && sc.valuation_band.version === 2 && sc.valuation_band.applicable && Array.isArray(sc.valuation_band.scenarios) && sc.valuation_band.scenarios.length) {
+        basisMode = sc.valuation_band.basis_mode || "roe_growth_model";
+        peerCapped = Boolean(sc.valuation_band.peer_capped);
+        benchPe = Number(sc.valuation_band.benchmark_pe || 30);
         scenarios = sc.valuation_band.scenarios.map((s, idx) => ({
           lbl: bandLbls[idx] || s.label || "Band",
           peM: Number(s.pe),
@@ -1716,15 +1728,66 @@
         }));
       } else {
         let mults;
-        if (isSme && benchPe >= 30) {
-          mults = [[bandLbls[0], 20], [bandLbls[1], 25], [bandLbls[2], 30]];
+        if (rawPeerPe) {
+          const isHighQuality = Boolean((roe != null && roe >= 25) || (revG != null && revG >= 30));
+          const maxCapPe = isSme ? 30 : (isHighQuality ? 60 : 45);
+          benchPe = Math.min(rawPeerPe, maxCapPe);
+          peerCapped = rawPeerPe > maxCapPe;
+          basisMode = peerCapped ? "peer_capped" : "peer_median";
+
+          if (isSme && peerCapped) {
+            mults = [[bandLbls[0], 20], [bandLbls[1], 25], [bandLbls[2], 30]];
+          } else if (peerCapped) {
+            mults = [
+              [bandLbls[0], +(benchPe * 0.75).toFixed(1)],
+              [bandLbls[1], +(benchPe * 0.90).toFixed(1)],
+              [bandLbls[2], +benchPe.toFixed(1)]
+            ];
+          } else {
+            const strongCap = isSme ? 35 : 65;
+            mults = [
+              [bandLbls[0], +(benchPe * 0.85).toFixed(1)],
+              [bandLbls[1], +benchPe.toFixed(1)],
+              [bandLbls[2], +Math.min(strongCap, benchPe * 1.15).toFixed(1)]
+            ];
+          }
         } else {
+          basisMode = "roe_growth_model";
+          let basePe = isSme ? 20 : 25;
+          if (roe != null) {
+            if (roe >= 35) basePe += (isSme ? 8 : 14);
+            else if (roe >= 25) basePe += (isSme ? 6 : 10);
+            else if (roe >= 18) basePe += (isSme ? 4 : 6);
+            else if (roe >= 12) basePe += (isSme ? 2 : 3);
+            else if (roe < 8) basePe -= 4;
+          }
+          if (revG != null) {
+            if (revG >= 40 || (revG >= 25 && patG != null && patG >= 40)) basePe += (isSme ? 6 : 12);
+            else if (revG >= 25) basePe += (isSme ? 4 : 8);
+            else if (revG >= 15) basePe += (isSme ? 2 : 4);
+            else if (revG < 0) basePe -= 5;
+          } else if (patG != null && patG >= 35) {
+            basePe += (isSme ? 3 : 6);
+          }
+          if (roe == null && revG == null && verdictCode === "strong") {
+            basePe += (isSme ? 5 : 10);
+          }
+          if (de != null && de > 1.2) basePe -= 4;
+          if (cfoCode === "negative") basePe -= 4;
+          if (verdictCode === "high_risk") basePe -= 5;
+
+          const minPe = isSme ? 14 : 16;
+          const maxBench = isSme ? 32 : 54;
+          benchPe = +Math.max(minPe, Math.min(maxBench, basePe)).toFixed(1);
+          const strongCap = isSme ? 36 : 65;
+
           mults = [
-            [bandLbls[0], +(benchPe * 0.70).toFixed(1)],
-            [bandLbls[1], +(benchPe * 0.85).toFixed(1)],
-            [bandLbls[2], +benchPe.toFixed(1)]
+            [bandLbls[0], +(benchPe * 0.85).toFixed(1)],
+            [bandLbls[1], +benchPe.toFixed(1)],
+            [bandLbls[2], +Math.min(strongCap, benchPe * 1.20).toFixed(1)]
           ];
         }
+
         const smeCapPrice = isSme ? +(issuePrice * 1.90).toFixed(2) : null;
         scenarios = mults.map(([lbl, peM]) => {
           let implied = +(eps * peM).toFixed(2);
@@ -1740,11 +1803,11 @@
       }
 
       const cardsHtml = scenarios.map(s => {
-        const isPos = s.diff >= 0;
-        const sign = isPos ? "+" : "";
+        const toneCls = s.diff >= 0 ? "pos" : (s.pct >= -5 ? "flat" : "neg");
+        const sign = s.diff >= 0 ? "+" : "";
         const capTxt = s.capped ? " (90% SME Cap)" : "";
         return `
-          <div class="val-band-card ${isPos ? "pos" : "neg"}">
+          <div class="val-band-card ${toneCls}">
             <div class="val-band-lbl">${escapeHtml(s.lbl)} • ${s.peM}x P/E</div>
             <div class="val-band-price">₹${s.implied.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</div>
             <div class="val-band-diff">${sign}₹${s.diff.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} (${sign}${s.pct}%)${capTxt}</div>
@@ -1752,20 +1815,29 @@
         `;
       }).join("");
 
-      const capNote = peerCapped
-        ? ` • Peer Median ${rawPeerPe}x capped to realistic ${isSme ? "SME" : "Mainboard"} limit ${benchPe}x`
-        : "";
+      let subNote = "";
+      if (basisMode === "peer_capped" && rawPeerPe) {
+        subNote = ` • Peer Median ${rawPeerPe}x capped to realistic ${isSme ? "SME" : "Mainboard"} limit ${benchPe}x`;
+      } else if (basisMode === "peer_median" && rawPeerPe) {
+        subNote = ` • Based on Listed Peer Median ${rawPeerPe}x P/E`;
+      } else {
+        subNote = state.lang === "gu"
+          ? ` • લિસ્ટેડ હરીફ ઉપલબ્ધ નથી — ROE અને ગ્રોથ આધારિત વાજબી બેન્ચમાર્ક ${benchPe}x P/E`
+          : (state.lang === "hi"
+            ? ` • लिस्टेड पीयर उपलब्ध नहीं — ROE और ग्रोथ आधारित बेंचमार्क ${benchPe}x P/E`
+            : ` • No listed peers — ROE & Growth-adjusted benchmark ${benchPe}x P/E`);
+      }
 
       const footNote = state.lang === "gu"
-        ? "નોંધ: આ Post-IPO EPS આધારિત ગાણિતિક વેલ્યુએશન રેન્જ છે, અનઓફિશિયલ GMP કે લિસ્ટિંગ ગેરંટી નથી."
+        ? "નોંધ: આ Reported/Post-IPO EPS અને ROE-ગ્રોથ આધારિત ગાણિતિક વેલ્યુએશન રેન્જ છે, અનઓફિશિયલ GMP કે લિસ્ટિંગ ગેરંટી નથી."
         : (state.lang === "hi"
-          ? "नोट: यह Post-IPO EPS आधारित गणितीय वैल्यूएशन रेंज है, अनऑफिशियल GMP या लिस्टिंग गारंटी नहीं।"
-          : "Note: Mathematical valuation reference based on reported EPS and capped P/E multiples — not unofficial GMP or listing guarantee.");
+          ? "नोट: यह Reported/Post-IPO EPS और ROE-ग्रोथ आधारित गणितीय वैल्यूएशन रेंज है, अनऑफिशियल GMP या लिस्टिंग गारंटी नहीं।"
+          : "Note: Mathematical valuation reference based on reported EPS and ROE/growth-adjusted P/E multiples — not unofficial GMP or listing guarantee.");
 
       return `
         <div class="val-band-box">
           <div class="val-band-head">Fundamental Valuation Band (EPS ₹${eps} • Issue P/E ${ipoPe}x)</div>
-          <div class="val-band-sub">Issue Price ₹${issuePrice.toLocaleString("en-IN")} vs realistic P/E multiples${escapeHtml(capNote)}</div>
+          <div class="val-band-sub">Issue Price ₹${issuePrice.toLocaleString("en-IN")} vs realistic P/E multiples${escapeHtml(subNote)}</div>
           <div class="val-band-grid">${cardsHtml}</div>
           <div class="val-band-note">${escapeHtml(footNote)}</div>
         </div>
