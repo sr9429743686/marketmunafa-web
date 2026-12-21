@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T20:56:32+05:30",
+  "updated_at": "2026-12-21T21:02:25+05:30",
   "total": 37,
   "hidden_slugs": [],
   "items": [
@@ -19,7 +19,83 @@
       "pat": "-",
       "net_worth": "-",
       "borrowings": "-",
-      "scorecard": null,
+      "scorecard": {
+        "score": 52,
+        "max_score": 65,
+        "score_display": "52 / 65",
+        "normalized_pct": 80,
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
+        "ipo_pe": null,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 47.75,
+        "pat_margin_pct": 18.33,
+        "rev_growth_yoy_pct": 85.5,
+        "pat_growth_yoy_pct": 156.3,
+        "debt_to_equity": 1.55,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "positive",
+        "cfo_summary": "Positive Operating Cash Flow across all 3 reported period(s) (Latest: ₹5.22 Cr).",
+        "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +5.06 percentage points (13.27% in FY25 to 18.33% in FY26); track whether this pre-IPO margin jump sustains post-listing.",
+        "listed_peers": [],
+        "document_source_label": "Official Company Filing / Annual Report",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": null
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Rev +85.5% YoY | PAT +156.3% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "ROE 47.75% | PAT Margin 18.33%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "Debt/Equity 1.55 (FY26)",
+            "reading": "High leverage (Debt > Net Worth) | Positive CFO",
+            "score": 4,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": null
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
       "urls": {
         "en": "https://marketmunafa.com/posts/2026/12/maharaja-polyfab-ipo-review",
         "gu": "https://marketmunafa.com/gu/posts/2026/12/maharaja-polyfab-ipo-review",
