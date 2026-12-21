@@ -1688,11 +1688,17 @@
     function buildValuationBandHtml(it, sc, t) {
       if (!sc) return "";
       const issuePrice = parseUpperPriceHub(it && it.price_band);
-      const eps = Number(sc.post_ipo_eps);
+      const fyEps = Number(sc.post_ipo_eps);
+      const valEpsRaw = (sc.valuation_eps != null && Number(sc.valuation_eps) > 0) ? Number(sc.valuation_eps) : fyEps;
+      const eps = valEpsRaw;
       if (!(issuePrice > 0) || !(eps > 0) || isNaN(eps)) return "";
 
       const isSme = String((it && it.segment) || "").toUpperCase() === "SME";
       const ipoPe = +(issuePrice / eps).toFixed(2);
+      const fyPeDisp = (sc.ipo_pe != null && Number(sc.ipo_pe) > 0) ? Number(sc.ipo_pe).toFixed(2) : (fyEps > 0 ? (issuePrice / fyEps).toFixed(2) : ipoPe.toFixed(2));
+      const annPeDisp = (sc.annualised_pe != null && Number(sc.annualised_pe) > 0) ? Number(sc.annualised_pe).toFixed(2) : null;
+      const annPerDisp = sc.annualised_period ? String(sc.annualised_period) : "";
+      const epsBasisDisp = (sc.valuation_band && sc.valuation_band.eps_basis) || sc.valuation_eps_basis || sc.eps_basis || "Post-IPO EPS";
       const rawPeerPe = (typeof sc.peer_median_pe === "number" && sc.peer_median_pe > 0) ? sc.peer_median_pe : null;
       const roe = (typeof sc.roe_pct === "number" && !isNaN(sc.roe_pct)) ? sc.roe_pct : null;
       const revG = (typeof sc.rev_growth_yoy_pct === "number" && !isNaN(sc.rev_growth_yoy_pct)) ? sc.rev_growth_yoy_pct : null;
@@ -1714,7 +1720,7 @@
       let peerCapped = false;
       let benchPe = 30;
 
-      if (sc.valuation_band && sc.valuation_band.version === 2 && sc.valuation_band.applicable && Array.isArray(sc.valuation_band.scenarios) && sc.valuation_band.scenarios.length) {
+      if (sc.valuation_band && Number(sc.valuation_band.version || 0) >= 2 && sc.valuation_band.applicable && Array.isArray(sc.valuation_band.scenarios) && sc.valuation_band.scenarios.length) {
         basisMode = sc.valuation_band.basis_mode || "roe_growth_model";
         peerCapped = Boolean(sc.valuation_band.peer_capped);
         benchPe = Number(sc.valuation_band.benchmark_pe || 30);
@@ -1834,9 +1840,13 @@
           ? "नोट: यह Reported/Post-IPO EPS और ROE-ग्रोथ आधारित गणितीय वैल्यूएशन रेंज है, अनऑफिशियल GMP या लिस्टिंग गारंटी नहीं।"
           : "Note: Mathematical valuation reference based on reported EPS and ROE/growth-adjusted P/E multiples — not unofficial GMP or listing guarantee.");
 
+      const peHeadPart = (annPeDisp && annPerDisp)
+        ? `FY P/E ${fyPeDisp}x | ${escapeHtml(annPerDisp)} Ann. P/E ${annPeDisp}x`
+        : `Issue P/E ${ipoPe}x`;
+
       return `
         <div class="val-band-box">
-          <div class="val-band-head">Fundamental Valuation Band (EPS ₹${eps} • Issue P/E ${ipoPe}x)</div>
+          <div class="val-band-head">Fundamental Valuation Band (${escapeHtml(epsBasisDisp)} ₹${eps.toFixed(2)} • ${peHeadPart})</div>
           <div class="val-band-sub">Issue Price ₹${issuePrice.toLocaleString("en-IN")} vs realistic P/E multiples${escapeHtml(subNote)}</div>
           <div class="val-band-grid">${cardsHtml}</div>
           <div class="val-band-note">${escapeHtml(footNote)}</div>
@@ -1992,7 +2002,7 @@
               <td>${escapeHtml(it.price_band || "TBA")}</td>
               <td>${escapeHtml(datesStr)}</td>
               <td>${scoreTxt}</td>
-              <td>${sc.ipo_pe != null ? escapeHtml(sc.ipo_pe + "x") : "TBA"}</td>
+              <td>${sc.ipo_pe != null ? escapeHtml(sc.ipo_pe + "x") + (sc.annualised_pe != null ? `<div style="font-size:11px;color:#047857;font-weight:700;">Ann: ${escapeHtml(sc.annualised_pe + "x")}</div>` : "") : "TBA"}</td>
               <td>${sc.roe_pct != null ? escapeHtml(sc.roe_pct + "%") : "—"}</td>
               <td>${sc.debt_to_equity != null ? escapeHtml(String(sc.debt_to_equity)) : "—"}</td>
               <td><a class="tbl-link" href="${escapeHtml(url)}">${escapeHtml(t.readBtn)}</a></td>
