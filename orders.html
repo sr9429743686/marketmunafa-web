@@ -2,11 +2,21 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N1L369CWM4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N1L369CWM4');
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <title>Corporate Order Wins &amp; Contract Tracker | Market Munafa</title>
   <meta name="description" content="Track verified NSE &amp; BSE corporate order wins, repeat order winners across 1M, 3M, 6M &amp; 1Y, debt-free companies, largest contracts, and execution timelines on Market Munafa." />
+  <meta name="author" content="Sachin Patel" />
   <link rel="canonical" href="https://marketmunafa.com/orders" />
+  <link rel="alternate" type="application/rss+xml" title="Market Munafa RSS Feed" href="https://marketmunafa.com/rss.xml" />
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" sizes="48x48" href="https://marketmunafa.com/logo.png?v=2" />
@@ -17,8 +27,72 @@
   <meta property="og:site_name" content="Market Munafa" />
   <meta property="og:title" content="Corporate Order Wins &amp; Contract Tracker | Market Munafa" />
   <meta property="og:description" content="Verified NSE/BSE corporate order wins across 1M, 3M, 6M, and 1Y with repeat-order &amp; debt-free company filters, execution timelines, and order-to-MCap ratios." />
+  <meta property="og:locale" content="en_IN" />
   <meta property="og:url" content="https://marketmunafa.com/orders" />
   <meta property="og:image" content="https://marketmunafa.com/logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Corporate Order Wins &amp; Contract Tracker | Market Munafa" />
+  <meta name="twitter:description" content="Track verified NSE/BSE corporate order wins, repeat winners across 1M–1Y, debt-free companies, and Order-to-MCap ratios." />
+
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Corporate Order Wins & Contract Tracker — Market Munafa",
+      "url": "https://marketmunafa.com/orders",
+      "inLanguage": "en-IN",
+      "description": "Verified NSE & BSE corporate order wins across 1M, 3M, 6M, and 1Y with repeat-order and debt-free company filters, execution timelines, and order-to-MCap ratios.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Market Munafa",
+        "url": "https://marketmunafa.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://marketmunafa.com/logo.png"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://marketmunafa.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Corporate Order Wins Tracker", "item": "https://marketmunafa.com/orders"}
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where does Market Munafa source corporate order win data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every contract listed in the Market Munafa Order Tracker is compiled from official Regulation 30 corporate announcements filed by listed Indian companies on NSE India and BSE India."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the Order-to-Market-Cap (Order / MCap) ratio important?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Order-to-Market-Cap measures the size of a newly won contract relative to the company's total equity valuation. A ₹200 crore contract can be transformational for a ₹500 crore small-cap firm while remaining routine for a ₹50,000 crore large-cap enterprise."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the Debt-Free filter show in the Order Tracker?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Debt-Free 1M, 3M, 6M, and 1Y views filter for listed companies winning fresh domestic or export contracts while maintaining minimal or zero balance-sheet debt."
+          }
+        }
+      ]
+    }
+  ]
+  </script>
 
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2926661046211880" crossorigin="anonymous"></script>
@@ -666,6 +740,75 @@
     }
     footer a { color: var(--brand-blue); margin: 0 8px; font-weight: 600; }
 
+
+    .seo-guide-card {
+      margin-top: 28px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 24px 26px;
+      box-shadow: var(--card-shadow);
+    }
+    .seo-guide-card h2 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text-heading);
+      margin: 0 0 10px;
+      padding-left: 12px;
+      border-left: 4px solid var(--brand-emerald);
+    }
+    .seo-guide-card h3 {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--text-heading);
+      margin: 18px 0 8px;
+    }
+    .seo-guide-card p {
+      font-size: 14.2px;
+      color: #334155;
+      line-height: 1.72;
+      margin-bottom: 12px;
+    }
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 12px 0 18px;
+    }
+    .guide-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 13px 14px;
+    }
+    .guide-box strong { display: block; font-size: 13.8px; color: var(--text-heading); margin-bottom: 4px; }
+    .guide-box span { display: block; font-size: 13px; color: var(--text-muted); line-height: 1.55; }
+    .ord-faq-list { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+    .ord-faq-item {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .ord-faq-item strong { display: block; font-size: 14px; color: var(--text-heading); margin-bottom: 4px; }
+    .ord-faq-item p { margin: 0; font-size: 13.5px; color: var(--text-muted); }
+    .ord-disclaimer {
+      margin-top: 16px;
+      padding: 13px 15px;
+      background: #fefce8;
+      border: 1px solid #fde047;
+      border-left: 4px solid #eab308;
+      border-radius: 8px;
+      font-size: 13px;
+      color: #713f12;
+    }
+    body.dark-mode .seo-guide-card { background: #161d28 !important; border-color: #253041 !important; }
+    body.dark-mode .seo-guide-card h2, body.dark-mode .seo-guide-card h3,
+    body.dark-mode .guide-box strong, body.dark-mode .ord-faq-item strong { color: #f3f4f6 !important; }
+    body.dark-mode .seo-guide-card p, body.dark-mode .guide-box span, body.dark-mode .ord-faq-item p { color: #cbd5e1 !important; }
+    body.dark-mode .guide-box, body.dark-mode .ord-faq-item { background: #0f141c !important; border-color: #253041 !important; }
+    body.dark-mode .ord-disclaimer { background: #27200a !important; border-color: #854d0e !important; color: #fef08a !important; }
+
     @media (max-width: 820px) {
       .container { padding: 0 10px; margin-top: 14px; }
       .page-head h1 { font-size: 20px; }
@@ -773,20 +916,20 @@
     <div class="mm-drawer-grp">Live Dashboards &amp; Tools</div>
     <ul class="mm-drawer-links">
       <li><a href="https://marketmunafa.com/orders">Corporate Order Wins Tracker</a></li>
-<li><a href="/live-buying">Live Buying</a></li>
-<li><a href="/ipo-fundamental">IPO Fundamental</a></li>
+<li><a href="https://marketmunafa.com/live-buying">Live Buying</a></li>
+<li><a href="https://marketmunafa.com/ipo-fundamental">IPO Fundamental Hub</a></li>
       <li><a href="https://marketmunafa.com/results">Quarterly Results Dashboard</a></li>
       <li><a href="https://marketmunafa.com/tools">Free Stock Market Calculators</a></li>
     </ul>
     <div class="mm-drawer-grp">News Sections</div>
     <ul class="mm-drawer-links">
       <li><a href="https://marketmunafa.com/">Top Headlines</a></li>
-      <li><a href="https://marketmunafa.com/?cat=ORDER%20WINS">Order Wins</a></li>
-      <li><a href="https://marketmunafa.com/?cat=STOCKS%20RESULT">Quarterly Results</a></li>
-      <li><a href="https://marketmunafa.com/?cat=INTRADAY">Intraday &amp; Nifty Pivots</a></li>
-      <li><a href="https://marketmunafa.com/?cat=IPO">IPO &amp; Listings</a></li>
-      <li><a href="https://marketmunafa.com/?cat=GOLD">Gold &amp; Silver</a></li>
-      <li><a href="https://marketmunafa.com/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a></li>
+      <li><a href="https://marketmunafa.com/?cat=ORDER%20WINS" rel="nofollow">Order Wins</a></li>
+      <li><a href="https://marketmunafa.com/?cat=STOCKS%20RESULT" rel="nofollow">Quarterly Results</a></li>
+      <li><a href="https://marketmunafa.com/?cat=INTRADAY" rel="nofollow">Intraday &amp; Nifty Pivots</a></li>
+      <li><a href="https://marketmunafa.com/?cat=IPO" rel="nofollow">IPO &amp; Listings</a></li>
+      <li><a href="https://marketmunafa.com/?cat=GOLD" rel="nofollow">Gold &amp; Silver</a></li>
+      <li><a href="https://marketmunafa.com/?cat=BANK%20CREDIT%20CARDS" rel="nofollow">Bank / Credit Cards</a></li>
     </ul>
     <div class="mm-drawer-grp">Policies &amp; Info</div>
     <ul class="mm-drawer-links">
@@ -821,15 +964,15 @@
   <nav class="mm-sec-strip" aria-label="Main Navigation">
     <div class="mm-sec-in">
       <a href="https://marketmunafa.com/">Top News</a>
-      <a href="https://marketmunafa.com/?cat=ORDER%20WINS">Order Wins</a>
-      <a href="https://marketmunafa.com/?cat=STOCKS%20RESULT">Results</a>
-      <a href="https://marketmunafa.com/?cat=INTRADAY">Nifty &amp; Intraday</a>
-      <a href="https://marketmunafa.com/?cat=IPO">IPO</a>
-      <a href="https://marketmunafa.com/?cat=GOLD">Gold &amp; Silver</a>
-      <a href="https://marketmunafa.com/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a>
+      <a href="https://marketmunafa.com/?cat=ORDER%20WINS" rel="nofollow">Order Wins</a>
+      <a href="https://marketmunafa.com/?cat=STOCKS%20RESULT" rel="nofollow">Results</a>
+      <a href="https://marketmunafa.com/?cat=INTRADAY" rel="nofollow">Nifty &amp; Intraday</a>
+      <a href="https://marketmunafa.com/?cat=IPO" rel="nofollow">IPO</a>
+      <a href="https://marketmunafa.com/?cat=GOLD" rel="nofollow">Gold &amp; Silver</a>
+      <a href="https://marketmunafa.com/?cat=BANK%20CREDIT%20CARDS" rel="nofollow">Bank / Credit Cards</a>
       <a class="mm-tool-link mm-active" href="https://marketmunafa.com/orders">Order Tracker &#8599;</a>
-<a class="mm-tool-link mm-" href="/live-buying">Live Buying</a>
-<a class="mm-tool-link mm-" href="/ipo-fundamental">IPO Fundamental</a>
+<a class="mm-tool-link" href="https://marketmunafa.com/live-buying">Live Buying</a>
+<a class="mm-tool-link" href="https://marketmunafa.com/ipo-fundamental">IPO Fundamental &#8599;</a>
       <a class="mm-tool-link" href="https://marketmunafa.com/results">Results Hub &#8599;</a>
       <a class="mm-tool-link" href="https://marketmunafa.com/tools">Calculators &#8599;</a>
     </div>
@@ -943,6 +1086,51 @@
     </div>
 
     <div class="load-more-wrap" id="load-more-wrap"></div>
+
+    <section class="seo-guide-card" aria-label="Corporate Order Tracker Methodology and FAQ">
+      <h2>How to Analyse NSE &amp; BSE Corporate Order Wins</h2>
+      <p>
+        Under SEBI Regulation 30, listed Indian companies are required to disclose material domestic and international work orders, EPC contracts, defence awards, and Letters of Award (LoAs) on <strong>NSE India</strong> and <strong>BSE India</strong>. The Market Munafa Order Tracker organizes these official exchange filings into structured company cards so retail investors can evaluate contract significance in seconds.
+      </p>
+      <div class="guide-grid">
+        <div class="guide-box">
+          <strong>Order-to-Market-Cap Ratio</strong>
+          <span>Compares single or cumulative order value (in ₹ Crore) against the company's market capitalisation to measure how meaningful a contract is relative to business size.</span>
+        </div>
+        <div class="guide-box">
+          <strong>Repeat Order Winners (1M–1Y)</strong>
+          <span>Identifies listed businesses winning multiple back-to-back contracts across 1 month, 3 months, 6 months, or 1 year rather than isolated one-time announcements.</span>
+        </div>
+        <div class="guide-box">
+          <strong>Debt-Free Order Winners</strong>
+          <span>Filters companies securing new EPC, defence, solar, railway, or manufacturing orders while keeping balance-sheet debt minimal or zero.</span>
+        </div>
+        <div class="guide-box">
+          <strong>Execution Timeline Context</strong>
+          <span>An ₹800 crore contract executed over 12 months impacts near-term revenue very differently than a multi-year contract spread across 5 to 7 years.</span>
+        </div>
+      </div>
+
+      <h3>Frequently Asked Questions</h3>
+      <div class="ord-faq-list">
+        <div class="ord-faq-item">
+          <strong>How often is the Corporate Order Wins Tracker updated?</strong>
+          <p>The tracker updates automatically as verified NSE and BSE Regulation 30 order announcements are processed by the Market Munafa filings desk.</p>
+        </div>
+        <div class="ord-faq-item">
+          <strong>Are tax orders, penalties, or non-binding MoUs included here?</strong>
+          <p>No. Our verification filter excludes GST/tax demand notices, regulatory penalties, share pledges, and routine paperwork so the dashboard focuses on genuine business contracts and work orders.</p>
+        </div>
+        <div class="ord-faq-item">
+          <strong>Where can I check company fundamentals and IPO reviews?</strong>
+          <p>You can pair order-book updates with our <a href="https://marketmunafa.com/results">Quarterly Results Dashboard</a>, <a href="https://marketmunafa.com/ipo-fundamental">IPO Fundamental Hub</a>, and free <a href="https://marketmunafa.com/tools">Stock Market Calculators</a>.</p>
+        </div>
+      </div>
+
+      <div class="ord-disclaimer">
+        <strong>Educational Disclaimer:</strong> Corporate order values, execution periods, and ratios shown on this page are compiled from public NSE/BSE exchange disclosures for informational and educational study only. Market Munafa is not a SEBI-registered investment adviser; always verify full exchange filings before making any financial decision.
+      </div>
+    </section>
   </main>
 
   <!-- MM_UNIFIED_CHROME_FTR_START -->
@@ -950,6 +1138,7 @@
   <div class="mm-ftr-title">Market <span>Munafa</span></div>
   <p>&copy; 2026 Market Munafa &bull; Independent Indian Equity News &amp; Financial Data</p>
   <div class="mm-ftr-links">
+    <a href="https://marketmunafa.com/ipo-fundamental">IPO Hub</a>
     <a href="https://marketmunafa.com/orders">Order Tracker</a>
     <a href="https://marketmunafa.com/results">Results Hub</a>
     <a href="https://marketmunafa.com/tools">Calculators</a>
