@@ -1,8 +1,150 @@
 {
-  "updated_at": "2026-12-21T15:24:14+05:30",
-  "total": 35,
+  "updated_at": "2026-12-21T16:19:00+05:30",
+  "total": 36,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "transline-technologies-ipo-review",
+      "company": "Transline Technologies",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "₹265",
+      "issue_size": "429 Equity Shares (₹0.01 Cr)",
+      "lot_size": 56,
+      "open_date": "28 Dec 2026",
+      "close_date": "30 Dec 2026",
+      "registrar": "Check Official RHP",
+      "latest_period": "FY25",
+      "revenue": "₹371.08 Cr",
+      "pat": "₹48.33 Cr",
+      "net_worth": "₹178.56 Cr",
+      "borrowings": "₹86.08 Cr",
+      "scorecard": {
+        "score": 64,
+        "max_score": 100,
+        "score_display": "64 / 100",
+        "normalized_pct": 64,
+        "star_rating": 3.0,
+        "star_rating_display": "3.0 / 5",
+        "verdict_code": "balanced",
+        "valuation_code": "expensive",
+        "ipo_pe": 48.71,
+        "post_ipo_eps": 5.44,
+        "peer_median_pe": 31.27,
+        "pe_vs_peer_pct": 55.8,
+        "implied_fair_value_inr": 170.11,
+        "roe_pct": 27.07,
+        "pat_margin_pct": 13.02,
+        "rev_growth_yoy_pct": 64.3,
+        "pat_growth_yoy_pct": 36.3,
+        "debt_to_equity": 0.48,
+        "fresh_issue_pct": 0.0,
+        "ofs_pct": 100.0,
+        "promoter_holding_pre_pct": 67.41,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "negative",
+        "cfo_summary": "Negative Operating Cash Flow across reported period(s) (Latest: -₹81.07 Cr) — watch cash conversion vs reported profit.",
+        "cfo_rows": [
+          {
+            "period": "FY25",
+            "cfo_str": "-₹81.07 Cr",
+            "cfo_cr": -81.07
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "-₹37.59 Cr",
+            "cfo_cr": -37.59
+          },
+          {
+            "period": "FY23",
+            "cfo_str": "-₹0.78 Cr",
+            "cfo_cr": -0.78
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "Nelco Limited",
+            "pe": 212.58,
+            "roe": 7.58,
+            "revenue": "₹3,048.70 Cr"
+          },
+          {
+            "name": "Orient Technologies Ltd",
+            "pe": 24.86,
+            "roe": 19.98,
+            "revenue": "₹8,395.30 Cr"
+          },
+          {
+            "name": "Allied Digital Services Ltd",
+            "pe": 31.27,
+            "roe": 5.44,
+            "revenue": "₹8,070.70 Cr"
+          }
+        ],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "P/E 48.71x (Upper Band ₹265, EPS ₹5.44)",
+            "reading": "55.8% above Peer Median (31.3x)",
+            "score": 6,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +64.3% YoY | PAT +36.3% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 27.07% | PAT Margin 13.02%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.48 (FY25)",
+            "reading": "Comfortable, manageable debt | Negative CFO",
+            "score": 10,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 0% | OFS 100%",
+            "reading": "100% OFS (no proceeds enter company)",
+            "score": 2,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Mixed signals — review risks carefully",
+            "score": 6,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/transline-technologies-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/transline-technologies-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/transline-technologies-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/transline-technologies-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/transline-technologies-ipo-review"
+      },
+      "titles": {
+        "en": "Transline Technologies IPO Review: 100% OFS Structure, P/E 48.71x & Balance-Sheet Position",
+        "gu": "ટ્રાન્સલાઇન ટેક્નોલોજીસ IPO રિવ્યૂ: પ્રાઇસ બેન્ડ, નાણાકીય આંકડા અને જોખમ",
+        "hi": "ट्रांसलाइन टेक्नोलॉजीज आईपीओ रिव्यू: बिजनेस, वित्तीय नतीजे और जोखिम",
+        "ta": "Transline Technologies IPO Review 2026: வணிகம், நிதி நிலை முக்கிய அபாயங்கள்",
+        "te": "ట్రాన్స్‌లైన్ టెక్నాలజీస్ ఐపిఓ రివ్యూ 2026: వ్యాపారం, ఆర్థిక ఫలితాలు & రిస్కులు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/transline-technologies-ipo-review.jpg",
+      "updated_at": "2026-12-21T16:18:59+05:30"
+    },
     {
       "slug": "svatantra-microfin-prospectus-ipo-review",
       "company": "Svatantra Microfin Limited - Prospectus",
