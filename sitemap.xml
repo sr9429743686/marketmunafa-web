@@ -2,43 +2,48 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://marketmunafa.com/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://marketmunafa.com/ipo-fundamental</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/orders</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/results</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/tools</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://marketmunafa.com/about</loc>
-    <lastmod>2026-11-29</lastmod>
-    <priority>0.6</priority>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/contact</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://marketmunafa.com/privacy</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://marketmunafa.com/disclaimer</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/11/hfcl-technical-data-29-nov-2026-s1-16321-and-r1-17712-pivots-203933</loc>
-    <lastmod>2026-11-29</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/11/tata-steel-intraday-pivots-29-nov-2026-s1-16283-r1-16583-204021</loc>
-    <lastmod>2026-11-29</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/11/hal-share-price-intraday-technical-pivot-data-for-29-nov-2026-204112</loc>
-    <lastmod>2026-11-29</lastmod>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://marketmunafa.com/posts/2026/11/apl-apollo-tubes-board-to-review-stakeholder-feedback-on-tata-steel-235452</loc>
@@ -52,11 +57,6 @@
   </url>
   <url>
     <loc>https://marketmunafa.com/posts/2026/11/timex-group-hindustan-zinc-mobavenue-ai-tech-financial-performance-d-111235</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/11/nifty-50-bank-nifty-15-active-stocks-intraday-pivot-data-30-nov-2026-113047</loc>
     <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
@@ -162,11 +162,6 @@
   </url>
   <url>
     <loc>https://marketmunafa.com/posts/2026/12/foseco-crucible-open-offer-rhi-magnesita-triggers-270-crore-buyout-085637</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/nifty-50-bank-nifty-15-active-stocks-intraday-pivot-data-01-dec-2026-100623</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
   </url>
@@ -416,11 +411,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://marketmunafa.com/posts/2026/12/nifty-50-bank-nifty-live-levels-pivot-data-pre-open-trends-03-dec-2026-091805</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://marketmunafa.com/posts/2026/12/blue-cloud-softech-solutions-ltd-bags-state-agency-ai-platform-order-093511</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
@@ -453,11 +443,6 @@
   <url>
     <loc>https://marketmunafa.com/posts/2026/12/prostarm-info-systems-ltd-reports-sep-2026-revenue-of-rs-12001-cr-223706</loc>
     <lastmod>2026-12-03</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/market-munafa-intraday-technical-pivot-data-report-for-04-dec-2026-091806</loc>
-    <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -546,11 +531,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://marketmunafa.com/posts/2026/12/market-munafa-nifty-50-at-25721-and-bank-nifty-pivots-for-dec-07-2026-090951</loc>
-    <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://marketmunafa.com/posts/2026/12/refex-industries-bags-2816-cr-pond-ash-order-from-power-ministry-psu-112054</loc>
     <lastmod>2026-12-07</lastmod>
     <priority>0.8</priority>
@@ -583,31 +563,6 @@
   <url>
     <loc>https://marketmunafa.com/posts/2026/12/mstc-bags-35-62-crore-e-auction-contract-from-coal-india-193115</loc>
     <lastmod>2026-12-07</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/nifty-50-bank-nifty-pivot-zones-nse-pre-open-stock-buying-on-08-dec-094258</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/nifty-50-bank-nifty-pivot-zones-nse-pre-open-stock-buying-on-08-dec-094258</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/nifty-50-bank-nifty-pivot-zones-nse-pre-open-stock-buying-on-08-dec-094258</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/nifty-50-bank-nifty-pivot-zones-nse-pre-open-stock-buying-on-08-dec-094258</loc>
-    <lastmod>2026-12-08</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/nifty-50-bank-nifty-pivot-zones-nse-pre-open-stock-buying-on-08-dec-094258</loc>
-    <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -1011,46 +966,21 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://marketmunafa.com/posts/2026/12/nifty-50-at-25891-2-and-bank-nifty-at-64102-4-intraday-pivot-desk-briefing-091948</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/nifty-50-at-25891-2-and-bank-nifty-at-64102-4-intraday-pivot-desk-briefing-091948</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/nifty-50-at-25891-2-and-bank-nifty-at-64102-4-intraday-pivot-desk-briefing-091948</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/nifty-50-at-25891-2-and-bank-nifty-at-64102-4-intraday-pivot-desk-briefing-091948</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/nifty-50-at-25891-2-and-bank-nifty-at-64102-4-intraday-pivot-desk-briefing-091948</loc>
-    <lastmod>2026-12-10</lastmod>
-    <priority>0.8</priority>
-  </url>
-          <url>
     <loc>https://marketmunafa.com/posts/2026/12/jash-engineering-wins-14-crore-international-order-from-fullin-6c9bd7</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/jash-engineering-wins-14-crore-international-order-from-fullin-6c9bd7</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/jash-engineering-wins-14-crore-international-order-from-fullin-6c9bd7</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/jash-engineering-wins-14-crore-international-order-from-fullin-6c9bd7</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
@@ -1060,22 +990,22 @@
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/marine-electricals-bags-rs-25-93-crore-orders-from-adaniconnex-6ae7d9</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/marine-electricals-bags-rs-25-93-crore-orders-from-adaniconnex-6ae7d9</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/marine-electricals-bags-rs-25-93-crore-orders-from-adaniconnex-6ae7d9</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/marine-electricals-bags-rs-25-93-crore-orders-from-adaniconnex-6ae7d9</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
@@ -1085,22 +1015,22 @@
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/ptc-industries-secures-iaf-aerial-bomb-project-sanction-order-3414f8</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/ptc-industries-secures-iaf-aerial-bomb-project-sanction-order-3414f8</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/ptc-industries-secures-iaf-aerial-bomb-project-sanction-order-3414f8</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/ptc-industries-secures-iaf-aerial-bomb-project-sanction-order-3414f8</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
@@ -1110,42 +1040,42 @@
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/bharat-electronics-wins-rs-755-crore-defence-orders-for-ew-and-3e0c5b</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/bharat-electronics-wins-rs-755-crore-defence-orders-for-ew-and-3e0c5b</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/bharat-electronics-wins-rs-755-crore-defence-orders-for-ew-and-3e0c5b</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/bharat-electronics-wins-rs-755-crore-defence-orders-for-ew-and-3e0c5b</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/om-power-bags-ntpc-renewable-energy-wind-project-contract-in-g-1afc9f</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/om-power-bags-ntpc-renewable-energy-wind-project-contract-in-g-1afc9f</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/om-power-bags-ntpc-renewable-energy-wind-project-contract-in-g-1afc9f</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/om-power-bags-ntpc-renewable-energy-wind-project-contract-in-g-1afc9f</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
@@ -1160,22 +1090,22 @@
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/ceinsys-tech-bags-rs-11-92-crore-order-from-t-second-india-for-7e49e1</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/ceinsys-tech-bags-rs-11-92-crore-order-from-t-second-india-for-7e49e1</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/ceinsys-tech-bags-rs-11-92-crore-order-from-t-second-india-for-7e49e1</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/ceinsys-tech-bags-rs-11-92-crore-order-from-t-second-india-for-7e49e1</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
@@ -1185,22 +1115,22 @@
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/rossell-techsys-wins-over-usd-6-7m-semiconductor-order-30cf8d</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/rossell-techsys-wins-over-usd-6-7m-semiconductor-order-30cf8d</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/rossell-techsys-wins-over-usd-6-7m-semiconductor-order-30cf8d</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/rossell-techsys-wins-over-usd-6-7m-semiconductor-order-30cf8d</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
@@ -1210,22 +1140,22 @@
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/highway-infrastructure-bags-108-crore-toll-collection-contract-169a7e</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/highway-infrastructure-bags-108-crore-toll-collection-contract-169a7e</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/highway-infrastructure-bags-108-crore-toll-collection-contract-169a7e</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/highway-infrastructure-bags-108-crore-toll-collection-contract-169a7e</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
@@ -1235,72 +1165,47 @@
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/lalbaba-engineering-ipo-review-001836</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/lalbaba-engineering-ipo-review-001836</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/lalbaba-engineering-ipo-review-001836</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/lalbaba-engineering-ipo-review-001836</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/lalbaba-engineering-ipo-review-001836</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
-    <loc>https://marketmunafa.com/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-11</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-        <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-11</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-      <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-11</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-    <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-11</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
   <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-11</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-          <url>
     <loc>https://marketmunafa.com/posts/2026/12/patel-engineering-bags-4-534-cr-bhutan-hydro-order-from-dhpl-e1399f</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/patel-engineering-bags-4-534-cr-bhutan-hydro-order-from-dhpl-e1399f</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/patel-engineering-bags-4-534-cr-bhutan-hydro-order-from-dhpl-e1399f</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/patel-engineering-bags-4-534-cr-bhutan-hydro-order-from-dhpl-e1399f</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
@@ -1310,22 +1215,22 @@
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/railtel-secures-rs-525-cr-indian-navy-contract-for-communicati-f51314</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/railtel-secures-rs-525-cr-indian-navy-contract-for-communicati-f51314</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/railtel-secures-rs-525-cr-indian-navy-contract-for-communicati-f51314</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/railtel-secures-rs-525-cr-indian-navy-contract-for-communicati-f51314</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
@@ -1335,22 +1240,22 @@
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/shalimar-paints-subsidiary-wins-138-cr-daman-ganga-barrage-epc-183629</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/shalimar-paints-subsidiary-wins-138-cr-daman-ganga-barrage-epc-183629</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/shalimar-paints-subsidiary-wins-138-cr-daman-ganga-barrage-epc-183629</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/shalimar-paints-subsidiary-wins-138-cr-daman-ganga-barrage-epc-183629</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
@@ -1385,22 +1290,22 @@
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/vinyas-innovative-wins-rs-6-07-crore-pcba-order-from-larsen-an-025cc1</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/vinyas-innovative-wins-rs-6-07-crore-pcba-order-from-larsen-an-025cc1</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/vinyas-innovative-wins-rs-6-07-crore-pcba-order-from-larsen-an-025cc1</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/vinyas-innovative-wins-rs-6-07-crore-pcba-order-from-larsen-an-025cc1</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
@@ -1410,22 +1315,22 @@
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/cupid-bags-wbidc-land-order-for-new-healthcare-unit-in-west-be-c399ed</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/cupid-bags-wbidc-land-order-for-new-healthcare-unit-in-west-be-c399ed</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/cupid-bags-wbidc-land-order-for-new-healthcare-unit-in-west-be-c399ed</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/cupid-bags-wbidc-land-order-for-new-healthcare-unit-in-west-be-c399ed</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
@@ -1435,22 +1340,22 @@
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/crompton-bags-rs-53-2-cr-solar-rooftop-order-from-nredcap-in-a-6ca38f</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/crompton-bags-rs-53-2-cr-solar-rooftop-order-from-nredcap-in-a-6ca38f</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/crompton-bags-rs-53-2-cr-solar-rooftop-order-from-nredcap-in-a-6ca38f</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/crompton-bags-rs-53-2-cr-solar-rooftop-order-from-nredcap-in-a-6ca38f</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
@@ -1460,22 +1365,22 @@
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/paras-healthcare-wins-varanasi-hospital-contract-from-rlda-2011f3</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/paras-healthcare-wins-varanasi-hospital-contract-from-rlda-2011f3</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/paras-healthcare-wins-varanasi-hospital-contract-from-rlda-2011f3</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/paras-healthcare-wins-varanasi-hospital-contract-from-rlda-2011f3</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
@@ -1485,22 +1390,22 @@
     <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/gold-silver-rates-crude-usd-inr-macro-update-2026-12-12</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/gold-silver-rates-crude-usd-inr-macro-update-2026-12-12</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/gold-silver-rates-crude-usd-inr-macro-update-2026-12-12</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/gold-silver-rates-crude-usd-inr-macro-update-2026-12-12</loc>
     <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
@@ -1510,47 +1415,47 @@
     <lastmod>2026-12-12</lastmod>
     <priority>0.8</priority>
   </url>
-                  <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-13</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-              <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-13</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-13</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-13</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-13</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/atomberg-technologies-lalbaba-engineering-ipo-subscription-2026-12-13</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/atomberg-technologies-lalbaba-engineering-ipo-subscription-2026-12-13</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/atomberg-technologies-lalbaba-engineering-ipo-subscription-2026-12-13</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/atomberg-technologies-lalbaba-engineering-ipo-subscription-2026-12-13</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
@@ -1560,37 +1465,37 @@
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-                  <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/lalbaba-engineering-ipo-review</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-              <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/lalbaba-engineering-ipo-review</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/lalbaba-engineering-ipo-review</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/lalbaba-engineering-ipo-review</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/ndr-invit-trust-ipo-review</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/ndr-invit-trust-ipo-review</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/ndr-invit-trust-ipo-review</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
@@ -1600,57 +1505,57 @@
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-                        <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/anjali-labtech-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-                    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/anjali-labtech-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-                <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/anjali-labtech-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/anjali-labtech-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-                  <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/ujin-pharma-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-              <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/ujin-pharma-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/ujin-pharma-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/ujin-pharma-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/appl-containers-ipo-review</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/appl-containers-ipo-review</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/appl-containers-ipo-review</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
@@ -1660,22 +1565,22 @@
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-                          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/social-worth-technologies-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-                    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/social-worth-technologies-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/social-worth-technologies-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/social-worth-technologies-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -1685,22 +1590,22 @@
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/atomberg-technologies-ipo-review</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/atomberg-technologies-ipo-review</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/atomberg-technologies-ipo-review</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/atomberg-technologies-ipo-review</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
@@ -1710,57 +1615,57 @@
     <lastmod>2026-12-13</lastmod>
     <priority>0.8</priority>
   </url>
-                              <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/oravel-stays-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-                      <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/oravel-stays-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-              <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/oravel-stays-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-                                <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/alps-digital-devices-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-                        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/alps-digital-devices-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-                <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/alps-digital-devices-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/alps-digital-devices-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/gift-nifty-pre-market-outlook-nifty-sensex-cues-2026-12-14</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/gift-nifty-pre-market-outlook-nifty-sensex-cues-2026-12-14</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/gift-nifty-pre-market-outlook-nifty-sensex-cues-2026-12-14</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/gift-nifty-pre-market-outlook-nifty-sensex-cues-2026-12-14</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -1770,32 +1675,32 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/social-worth-technologies-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/oravel-stays-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/dasra-healthcare-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/dasra-healthcare-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/dasra-healthcare-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/dasra-healthcare-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -1805,7 +1710,7 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/anjali-labtech-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
@@ -1815,27 +1720,27 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/ujin-pharma-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/black-box-bags-rs-5-000-crore-data-centre-order-from-global-hy-1d1010</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/black-box-bags-rs-5-000-crore-data-centre-order-from-global-hy-1d1010</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/black-box-bags-rs-5-000-crore-data-centre-order-from-global-hy-1d1010</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/black-box-bags-rs-5-000-crore-data-centre-order-from-global-hy-1d1010</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -1845,42 +1750,17 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
-    <loc>https://marketmunafa.com/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-14</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.8</priority>
-  </url>
-        <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-14</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.8</priority>
-  </url>
-      <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-14</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.8</priority>
-  </url>
-    <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-14</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.8</priority>
-  </url>
   <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-14</loc>
-    <lastmod>2026-12-14</lastmod>
-    <priority>0.8</priority>
-  </url>
-        <url>
     <loc>https://marketmunafa.com/posts/2026/12/veritas-finance-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/veritas-finance-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/veritas-finance-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -1890,17 +1770,17 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/integris-medtech-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/integris-medtech-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/integris-medtech-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -1910,22 +1790,22 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/pace-digitek-bags-rs-1-073-74-crore-coal-india-battery-energy-e02f90</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/pace-digitek-bags-rs-1-073-74-crore-coal-india-battery-energy-e02f90</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/pace-digitek-bags-rs-1-073-74-crore-coal-india-battery-energy-e02f90</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/pace-digitek-bags-rs-1-073-74-crore-coal-india-battery-energy-e02f90</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -1935,17 +1815,17 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-14</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-14</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-14</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -1955,22 +1835,22 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/rites-secures-rs-27-54-cr-western-railway-deal-5d51b8</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/rites-secures-rs-27-54-cr-western-railway-deal-5d51b8</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/rites-secures-rs-27-54-cr-western-railway-deal-5d51b8</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/rites-secures-rs-27-54-cr-western-railway-deal-5d51b8</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -1980,22 +1860,22 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/dynacons-systems-bags-122-07-crore-it-contract-from-bhel-08804a</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/dynacons-systems-bags-122-07-crore-it-contract-from-bhel-08804a</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/dynacons-systems-bags-122-07-crore-it-contract-from-bhel-08804a</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/dynacons-systems-bags-122-07-crore-it-contract-from-bhel-08804a</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -2005,22 +1885,22 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/powerica-wins-50-mw-wind-project-order-from-guvnl-in-gujarat-998745</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/powerica-wins-50-mw-wind-project-order-from-guvnl-in-gujarat-998745</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/powerica-wins-50-mw-wind-project-order-from-guvnl-in-gujarat-998745</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/powerica-wins-50-mw-wind-project-order-from-guvnl-in-gujarat-998745</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -2030,22 +1910,22 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/dcx-systems-bags-61-50-crore-export-and-domestic-orders-for-ki-1cbe77</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/dcx-systems-bags-61-50-crore-export-and-domestic-orders-for-ki-1cbe77</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/dcx-systems-bags-61-50-crore-export-and-domestic-orders-for-ki-1cbe77</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/dcx-systems-bags-61-50-crore-export-and-domestic-orders-for-ki-1cbe77</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -2055,22 +1935,22 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/aurionpro-bags-58-cr-southeast-asian-bank-order-223304</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/aurionpro-bags-58-cr-southeast-asian-bank-order-223304</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/aurionpro-bags-58-cr-southeast-asian-bank-order-223304</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/aurionpro-bags-58-cr-southeast-asian-bank-order-223304</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -2080,22 +1960,22 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/fii-dii-data-bulk-block-deals-nse-bse-2026-12-14</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/fii-dii-data-bulk-block-deals-nse-bse-2026-12-14</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/fii-dii-data-bulk-block-deals-nse-bse-2026-12-14</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/fii-dii-data-bulk-block-deals-nse-bse-2026-12-14</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -2105,22 +1985,22 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/parle-global-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/parle-global-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/parle-global-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/parle-global-ipo-review</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -2155,22 +2035,22 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/acs-technologies-bags-rs-88-19-crore-smart-metering-order-3bf8d9</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/acs-technologies-bags-rs-88-19-crore-smart-metering-order-3bf8d9</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/acs-technologies-bags-rs-88-19-crore-smart-metering-order-3bf8d9</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/acs-technologies-bags-rs-88-19-crore-smart-metering-order-3bf8d9</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -2180,22 +2060,22 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/asian-energy-bags-rs-80-crore-onshore-kg-basin-deal-from-lng-b-afc87c</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/asian-energy-bags-rs-80-crore-onshore-kg-basin-deal-from-lng-b-afc87c</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/asian-energy-bags-rs-80-crore-onshore-kg-basin-deal-from-lng-b-afc87c</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/asian-energy-bags-rs-80-crore-onshore-kg-basin-deal-from-lng-b-afc87c</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
@@ -2205,22 +2085,22 @@
     <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/phonepe-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/phonepe-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/phonepe-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/phonepe-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
@@ -2250,47 +2130,22 @@
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
-    <loc>https://marketmunafa.com/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-15</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-        <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-15</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-      <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-15</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-    <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-15</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.8</priority>
-  </url>
   <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/nifty-50-bank-nifty-intraday-levels-2026-12-15</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-          <url>
     <loc>https://marketmunafa.com/posts/2026/12/kpil-bags-2-534-crore-new-orders-in-t-d-and-building-sectors-325581</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/kpil-bags-2-534-crore-new-orders-in-t-d-and-building-sectors-325581</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/kpil-bags-2-534-crore-new-orders-in-t-d-and-building-sectors-325581</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/kpil-bags-2-534-crore-new-orders-in-t-d-and-building-sectors-325581</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
@@ -2325,22 +2180,22 @@
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/jswone-ipo-review</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/jswone-ipo-review</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/jswone-ipo-review</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/jswone-ipo-review</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
@@ -2395,22 +2250,22 @@
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/gpt-infraprojects-rs-120-95-crore-railway-signalling-contract-357e80</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/gpt-infraprojects-rs-120-95-crore-railway-signalling-contract-357e80</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/gpt-infraprojects-rs-120-95-crore-railway-signalling-contract-357e80</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/gpt-infraprojects-rs-120-95-crore-railway-signalling-contract-357e80</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
@@ -2420,22 +2275,22 @@
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/refex-industries-bags-243-58-cr-ash-handling-order-from-psu-po-544757</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/refex-industries-bags-243-58-cr-ash-handling-order-from-psu-po-544757</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/refex-industries-bags-243-58-cr-ash-handling-order-from-psu-po-544757</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/refex-industries-bags-243-58-cr-ash-handling-order-from-psu-po-544757</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
@@ -2445,22 +2300,22 @@
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/advait-energy-bags-usd-45-672-order-from-ducab-aluminium-compa-253a60</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/advait-energy-bags-usd-45-672-order-from-ducab-aluminium-compa-253a60</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/advait-energy-bags-usd-45-672-order-from-ducab-aluminium-compa-253a60</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/advait-energy-bags-usd-45-672-order-from-ducab-aluminium-compa-253a60</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
@@ -2470,22 +2325,22 @@
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/bondada-eng-wins-81-60-crore-epc-contract-from-avudari-enginee-cd0d1f</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/bondada-eng-wins-81-60-crore-epc-contract-from-avudari-enginee-cd0d1f</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/bondada-eng-wins-81-60-crore-epc-contract-from-avudari-enginee-cd0d1f</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/bondada-eng-wins-81-60-crore-epc-contract-from-avudari-enginee-cd0d1f</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
@@ -2515,42 +2370,42 @@
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/gold-silver-rates-crude-usd-inr-macro-update-2026-12-15</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/gold-silver-rates-crude-usd-inr-macro-update-2026-12-15</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/gold-silver-rates-crude-usd-inr-macro-update-2026-12-15</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/gold-silver-rates-crude-usd-inr-macro-update-2026-12-15</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/h-g-infra-wins-rec-power-transmission-order-worth-rs-7-470-cr-a477f7</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/h-g-infra-wins-rec-power-transmission-order-worth-rs-7-470-cr-a477f7</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/h-g-infra-wins-rec-power-transmission-order-worth-rs-7-470-cr-a477f7</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/h-g-infra-wins-rec-power-transmission-order-worth-rs-7-470-cr-a477f7</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
@@ -2560,22 +2415,22 @@
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/sical-logistics-bags-rs-115-crore-coal-transport-contract-from-baef0a</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/sical-logistics-bags-rs-115-crore-coal-transport-contract-from-baef0a</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/sical-logistics-bags-rs-115-crore-coal-transport-contract-from-baef0a</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/sical-logistics-bags-rs-115-crore-coal-transport-contract-from-baef0a</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
@@ -2585,22 +2440,22 @@
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/ltts-bags-415-cr-50m-cybersecurity-contract-from-global-tech-g-286130</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/ltts-bags-415-cr-50m-cybersecurity-contract-from-global-tech-g-286130</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/ltts-bags-415-cr-50m-cybersecurity-contract-from-global-tech-g-286130</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/ltts-bags-415-cr-50m-cybersecurity-contract-from-global-tech-g-286130</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
@@ -2610,22 +2465,22 @@
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/sugs-lloyd-order-book</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/sugs-lloyd-order-book</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/sugs-lloyd-order-book</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/sugs-lloyd-order-book</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
@@ -2635,22 +2490,22 @@
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/saatvik-green-order-book</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/saatvik-green-order-book</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/saatvik-green-order-book</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/saatvik-green-order-book</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
@@ -2660,22 +2515,22 @@
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/new-order-deep-cuts</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/new-order-deep-cuts</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/new-order-deep-cuts</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/new-order-deep-cuts</loc>
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
@@ -2685,47 +2540,47 @@
     <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/carlsberg-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/carlsberg-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/carlsberg-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/carlsberg-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/carlsberg-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/intraday-stocks-for-today-2026-12-16</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/intraday-stocks-for-today-2026-12-16</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/intraday-stocks-for-today-2026-12-16</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/intraday-stocks-for-today-2026-12-16</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
@@ -2735,22 +2590,22 @@
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/anlon-technology-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/anlon-technology-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/anlon-technology-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/anlon-technology-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
@@ -2760,22 +2615,22 @@
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/pace-digitek-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/pace-digitek-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/pace-digitek-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/pace-digitek-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
@@ -2785,22 +2640,22 @@
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/sadhana-nitrochem-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/sadhana-nitrochem-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/sadhana-nitrochem-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/sadhana-nitrochem-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
@@ -2810,22 +2665,22 @@
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/sillverton-industries-ipo-ipo-review</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/sillverton-industries-ipo-ipo-review</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/sillverton-industries-ipo-ipo-review</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/sillverton-industries-ipo-ipo-review</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
@@ -2835,22 +2690,22 @@
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/hotel-polo-towers-limited-red-herring-prospectus-ipo-review</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/hotel-polo-towers-limited-red-herring-prospectus-ipo-review</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/hotel-polo-towers-limited-red-herring-prospectus-ipo-review</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/hotel-polo-towers-limited-red-herring-prospectus-ipo-review</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
@@ -2865,27 +2720,27 @@
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/ndr-invit-trust-invit-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/ndr-invit-trust-invit-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/ndr-invit-trust-invit-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/ndr-invit-trust-invit-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/ndr-invit-trust-invit-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
@@ -2895,22 +2750,22 @@
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/sk-minerals-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/sk-minerals-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/sk-minerals-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/sk-minerals-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
@@ -2920,22 +2775,22 @@
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/atlanta-electricals-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/atlanta-electricals-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/atlanta-electricals-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/atlanta-electricals-new-order</loc>
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
@@ -2945,22 +2800,22 @@
     <lastmod>2026-12-16</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/welspun-corp-order</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/welspun-corp-order</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/welspun-corp-order</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/welspun-corp-order</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
@@ -2970,22 +2825,22 @@
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/intraday-stocks-for-today-2026-12-17</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/intraday-stocks-for-today-2026-12-17</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/intraday-stocks-for-today-2026-12-17</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/intraday-stocks-for-today-2026-12-17</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
@@ -2995,22 +2850,22 @@
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/krystal-integrated-services-order</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/krystal-integrated-services-order</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/krystal-integrated-services-order</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/krystal-integrated-services-order</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
@@ -3020,22 +2875,22 @@
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/anondita-medicare-order-book</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/anondita-medicare-order-book</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/anondita-medicare-order-book</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/anondita-medicare-order-book</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
@@ -3045,22 +2900,22 @@
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/om-power-order-book</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-        <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/om-power-order-book</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/om-power-order-book</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/om-power-order-book</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
@@ -3070,102 +2925,102 @@
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-order-wins-17-dec-2026</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/today-order-wins-17-dec-2026</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/today-order-wins-17-dec-2026</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/today-order-wins-17-dec-2026</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/today-order-wins-17-dec-2026</loc>
     <lastmod>2026-12-17</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/apar-advertisers-ipo-review</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/apar-advertisers-ipo-review</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/apar-advertisers-ipo-review</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/apar-advertisers-ipo-review</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
-      <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/apar-advertisers-ipo-review</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/harit-industries-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/harit-industries-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/harit-industries-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/harit-industries-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/harit-industries-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-                  <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-order-wins-18-dec-2026</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
-                  <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/today-order-wins-18-dec-2026</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
-                  <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/today-order-wins-18-dec-2026</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
-                  <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/today-order-wins-18-dec-2026</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
-                  <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/today-order-wins-18-dec-2026</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
@@ -3195,127 +3050,127 @@
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
-                <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
-                <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
-                <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
-                <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
-                <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-18-dec-2026</loc>
     <lastmod>2026-12-18</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/sagar-defence-engineering-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/sagar-defence-engineering-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/sagar-defence-engineering-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/sagar-defence-engineering-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/sagar-defence-engineering-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/krishna-buildspace-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/krishna-buildspace-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/krishna-buildspace-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/krishna-buildspace-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/krishna-buildspace-ipo-review</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/maharaja-polyfab-ipo-review</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/maharaja-polyfab-ipo-review</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/maharaja-polyfab-ipo-review</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/maharaja-polyfab-ipo-review</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/maharaja-polyfab-ipo-review</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-19-dec-2026</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-19-dec-2026</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-19-dec-2026</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-19-dec-2026</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-          <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-19-dec-2026</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
@@ -3345,27 +3200,27 @@
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-            <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-order-wins-19-dec-2026</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-            <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/today-order-wins-19-dec-2026</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-            <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/today-order-wins-19-dec-2026</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-            <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/today-order-wins-19-dec-2026</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-            <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/today-order-wins-19-dec-2026</loc>
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
@@ -3425,27 +3280,27 @@
     <lastmod>2026-12-19</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-20-dec-2026</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-20-dec-2026</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-20-dec-2026</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-20-dec-2026</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-20-dec-2026</loc>
     <lastmod>2026-12-20</lastmod>
     <priority>0.8</priority>
@@ -3475,52 +3330,52 @@
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-21-dec-2026</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-21-dec-2026</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-21-dec-2026</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-21-dec-2026</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-21-dec-2026</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-order-wins-21-dec-2026</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/today-order-wins-21-dec-2026</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/today-order-wins-21-dec-2026</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/ta/posts/2026/12/today-order-wins-21-dec-2026</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
-    <url>
+  <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/today-order-wins-21-dec-2026</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
@@ -3547,6 +3402,31 @@
   </url>
   <url>
     <loc>https://marketmunafa.com/te/posts/2026/12/rbi-banking-updates-loan-rates-credit-cards-india-2026-12-21</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-21</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-21</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-21</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-21</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/corporate-actions-dividend-bonus-split-buyback-2026-12-21</loc>
     <lastmod>2026-12-21</lastmod>
     <priority>0.8</priority>
   </url>
