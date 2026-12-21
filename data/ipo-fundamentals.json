@@ -1,8 +1,144 @@
 {
-  "updated_at": "2026-12-21T16:19:00+05:30",
-  "total": 36,
+  "updated_at": "2026-12-21T16:41:11+05:30",
+  "total": 37,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "conceptia-technologies-ipo-review",
+      "company": "Conceptia Technologies",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "₹81",
+      "issue_size": "21 Equity Shares (₹0.00 Cr)",
+      "lot_size": 1600,
+      "open_date": "28 Dec 2026",
+      "close_date": "30 Dec 2026",
+      "registrar": "Check Official RHP",
+      "latest_period": "FY26",
+      "revenue": "₹91.78 Cr",
+      "pat": "₹6.03 Cr",
+      "net_worth": "₹21.27 Cr",
+      "borrowings": "₹4.30 Cr",
+      "scorecard": {
+        "score": 95,
+        "max_score": 100,
+        "score_display": "95 / 100",
+        "normalized_pct": 95,
+        "star_rating": 5.0,
+        "star_rating_display": "5.0 / 5",
+        "verdict_code": "strong",
+        "valuation_code": "undervalued",
+        "ipo_pe": 9.45,
+        "post_ipo_eps": 8.57,
+        "peer_median_pe": 124.44,
+        "pe_vs_peer_pct": -92.4,
+        "implied_fair_value_inr": 1066.45,
+        "roe_pct": 28.35,
+        "pat_margin_pct": 6.57,
+        "rev_growth_yoy_pct": 47.6,
+        "pat_growth_yoy_pct": 236.9,
+        "debt_to_equity": 0.2,
+        "fresh_issue_pct": 100.0,
+        "ofs_pct": 0.0,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "mixed",
+        "cfo_summary": "Mixed Operating Cash Flow (2 positive, 1 negative periods; Latest: ₹362.77 Lakhs).",
+        "cfo_rows": [
+          {
+            "period": "FY26",
+            "cfo_str": "₹362.77 Lakhs",
+            "cfo_cr": 3.6277
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "-₹186.91 Lakhs",
+            "cfo_cr": -1.8691
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "₹399.98 Lakhs",
+            "cfo_cr": 3.9998
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "ASM Technologies Limited",
+            "pe": 137.48,
+            "roe": 19.79,
+            "revenue": "₹53,650.90 Lakhs"
+          },
+          {
+            "name": "AXISCADES Technologies Limited",
+            "pe": 111.41,
+            "roe": 9.89,
+            "revenue": "₹1,18,173.35 Lakhs"
+          }
+        ],
+        "document_source_label": "Official RHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "P/E 9.45x (Upper Band ₹81, EPS ₹8.57)",
+            "reading": "92.4% below Peer Median (124.4x)",
+            "score": 24,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +47.6% YoY | PAT +236.9% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 28.35% | PAT Margin 6.57%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.20 (FY26)",
+            "reading": "Comfortable, manageable debt",
+            "score": 13,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 100% | OFS 0%",
+            "reading": "Majority funds go into company growth/debt reduction",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/conceptia-technologies-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/conceptia-technologies-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/conceptia-technologies-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/conceptia-technologies-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/conceptia-technologies-ipo-review"
+      },
+      "titles": {
+        "en": "Conceptia Technologies IPO Review 2026: Dates, Financials, P/E & Risks",
+        "gu": "કોન્સેપ્ટિયા ટેક્નોલોજીસ IPO રિવ્યૂ: ધંધો, 3 વર્ષના આંકડા અને જોખમ",
+        "hi": "कॉन्सेप्चिया टेक्नोलॉजीज आईपीओ रिव्यू: बिजनेस, और जरूरी बातें",
+        "ta": "Conceptia Technologies IPO Review: வணிகம், 3 ஆண்டு முடிவுகள் & அபாயங்கள்",
+        "te": "కాన్సెప్టియా టెక్నాలజీస్ IPO రివ్యూ: ధర బ్యాండ్ ₹81, ఆర్థిక ఫలితాలు కీలక వివరాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/conceptia-technologies-ipo-review.jpg",
+      "updated_at": "2026-12-21T16:41:10+05:30"
+    },
     {
       "slug": "transline-technologies-ipo-review",
       "company": "Transline Technologies",
