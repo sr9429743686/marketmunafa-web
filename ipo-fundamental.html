@@ -508,6 +508,43 @@
       color: #92400e;
     }
     .sc-extra-alert strong { color: #92400e; }
+    .val-band-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #0f172a;
+      border-radius: 9px;
+      padding: 12px 13px;
+    }
+    .val-band-head {
+      font-size: 13px;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 3px;
+    }
+    .val-band-sub {
+      font-size: 12px;
+      color: #475569;
+      margin-bottom: 10px;
+    }
+    .val-band-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 9px;
+    }
+    .val-band-card {
+      border-radius: 8px;
+      padding: 9px 11px;
+      border: 1px solid #e2e8f0;
+      background: #ffffff;
+    }
+    .val-band-card.pos { background: #f0fdf4; border-color: #bbf7d0; }
+    .val-band-card.neg { background: #fef2f2; border-color: #fecaca; }
+    .val-band-lbl { font-size: 11.2px; font-weight: 700; color: #475569; }
+    .val-band-price { font-size: 17px; font-weight: 900; color: #0f172a; margin: 3px 0; }
+    .val-band-diff { font-size: 12px; font-weight: 800; }
+    .val-band-card.pos .val-band-diff { color: #15803d; }
+    .val-band-card.neg .val-band-diff { color: #b91c1c; }
+    .val-band-note { font-size: 11px; color: #64748b; margin-top: 8px; }
     .peer-box {
       margin-top: 12px;
       border: 1px solid #e2e8f0;
@@ -1639,10 +1676,109 @@
         </div>
       `;
     }
-    function buildExtraBlocksHtml(sc, t) {
+    function parseUpperPriceHub(bandStr) {
+      const nums = (String(bandStr || "").match(/\d+(?:,\d+)*(?:\.\d+)?/g) || [])
+        .map(s => parseFloat(s.replace(/,/g, "")))
+        .filter(n => !isNaN(n) && n > 0);
+      return nums.length ? Math.max(...nums) : 0;
+    }
+
+    function buildValuationBandHtml(it, sc, t) {
+      if (!sc) return "";
+      const issuePrice = parseUpperPriceHub(it && it.price_band);
+      const eps = Number(sc.post_ipo_eps);
+      if (!(issuePrice > 0) || !(eps > 0) || isNaN(eps)) return "";
+
+      const isSme = String((it && it.segment) || "").toUpperCase() === "SME";
+      const maxCapPe = isSme ? 30 : 45;
+      const rawPeerPe = (typeof sc.peer_median_pe === "number" && sc.peer_median_pe > 0) ? sc.peer_median_pe : null;
+      const benchPe = rawPeerPe ? Math.min(rawPeerPe, maxCapPe) : (isSme ? 25 : 30);
+      const peerCapped = Boolean(rawPeerPe && rawPeerPe > maxCapPe);
+      const ipoPe = (issuePrice / eps).toFixed(2);
+
+      const bandLbls = {
+        en: ["Conservative", "Moderate Demand", "Strong Demand"],
+        gu: ["સાધારણ ડિમાન્ડ", "સારી ડિમાન્ડ", "ઊંચી ડિમાન્ડ"],
+        hi: ["साधारण डिमांड", "अच्छी डिमांड", "मजबूत डिमांड"],
+        ta: ["சாதாரண தேவை", "நல்ல தேவை", "அதிக தேவை"],
+        te: ["సాధారణ డిమాండ్", "మంచి డిమాండ్", "అధిక డిమాండ్"]
+      }[state.lang] || ["Conservative", "Moderate Demand", "Strong Demand"];
+
+      let scenarios = [];
+      if (sc.valuation_band && sc.valuation_band.applicable && Array.isArray(sc.valuation_band.scenarios) && sc.valuation_band.scenarios.length) {
+        scenarios = sc.valuation_band.scenarios.map((s, idx) => ({
+          lbl: bandLbls[idx] || s.label || "Band",
+          peM: Number(s.pe),
+          implied: Number(s.implied_price),
+          diff: Number(s.diff_rs),
+          pct: Number(s.diff_pct),
+          capped: Boolean(s.capped)
+        }));
+      } else {
+        let mults;
+        if (isSme && benchPe >= 30) {
+          mults = [[bandLbls[0], 20], [bandLbls[1], 25], [bandLbls[2], 30]];
+        } else {
+          mults = [
+            [bandLbls[0], +(benchPe * 0.70).toFixed(1)],
+            [bandLbls[1], +(benchPe * 0.85).toFixed(1)],
+            [bandLbls[2], +benchPe.toFixed(1)]
+          ];
+        }
+        const smeCapPrice = isSme ? +(issuePrice * 1.90).toFixed(2) : null;
+        scenarios = mults.map(([lbl, peM]) => {
+          let implied = +(eps * peM).toFixed(2);
+          let capped = false;
+          if (smeCapPrice && implied > smeCapPrice) {
+            implied = smeCapPrice;
+            capped = true;
+          }
+          const diff = +(implied - issuePrice).toFixed(2);
+          const pct = +((diff / issuePrice) * 100).toFixed(1);
+          return { lbl, peM, implied, diff, pct, capped };
+        });
+      }
+
+      const cardsHtml = scenarios.map(s => {
+        const isPos = s.diff >= 0;
+        const sign = isPos ? "+" : "";
+        const capTxt = s.capped ? " (90% SME Cap)" : "";
+        return `
+          <div class="val-band-card ${isPos ? "pos" : "neg"}">
+            <div class="val-band-lbl">${escapeHtml(s.lbl)} • ${s.peM}x P/E</div>
+            <div class="val-band-price">₹${s.implied.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</div>
+            <div class="val-band-diff">${sign}₹${s.diff.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} (${sign}${s.pct}%)${capTxt}</div>
+          </div>
+        `;
+      }).join("");
+
+      const capNote = peerCapped
+        ? ` • Peer Median ${rawPeerPe}x capped to realistic ${isSme ? "SME" : "Mainboard"} limit ${benchPe}x`
+        : "";
+
+      const footNote = state.lang === "gu"
+        ? "નોંધ: આ Post-IPO EPS આધારિત ગાણિતિક વેલ્યુએશન રેન્જ છે, અનઓફિશિયલ GMP કે લિસ્ટિંગ ગેરંટી નથી."
+        : (state.lang === "hi"
+          ? "नोट: यह Post-IPO EPS आधारित गणितीय वैल्यूएशन रेंज है, अनऑफिशियल GMP या लिस्टिंग गारंटी नहीं।"
+          : "Note: Mathematical valuation reference based on reported EPS and capped P/E multiples — not unofficial GMP or listing guarantee.");
+
+      return `
+        <div class="val-band-box">
+          <div class="val-band-head">Fundamental Valuation Band (EPS ₹${eps} • Issue P/E ${ipoPe}x)</div>
+          <div class="val-band-sub">Issue Price ₹${issuePrice.toLocaleString("en-IN")} vs realistic P/E multiples${escapeHtml(capNote)}</div>
+          <div class="val-band-grid">${cardsHtml}</div>
+          <div class="val-band-note">${escapeHtml(footNote)}</div>
+        </div>
+      `;
+    }
+
+    function buildExtraBlocksHtml(it, sc, t) {
       if (!sc) return "";
       const notes = [];
-      if (sc.implied_fair_value_inr != null && Number(sc.implied_fair_value_inr) > 0) {
+      const valBandHtml = buildValuationBandHtml(it, sc, t);
+      if (valBandHtml) {
+        notes.push(valBandHtml);
+      } else if (sc.implied_fair_value_inr != null && Number(sc.implied_fair_value_inr) > 0) {
         const fv = Number(sc.implied_fair_value_inr).toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
         const detail = (sc.post_ipo_eps != null && sc.peer_median_pe != null)
           ? ` (EPS ₹${sc.post_ipo_eps} × Peer Median P/E ${sc.peer_median_pe}x)`
@@ -1875,7 +2011,7 @@
             </div>
 
             ${tableBlock}
-            ${buildExtraBlocksHtml(sc, t)}
+            ${buildExtraBlocksHtml(it, sc, t)}
             ${buildStarStripHtml(it, sc, vText, vColor, t)}
             <div class="sc-footer">
               <div class="sc-source-box">
