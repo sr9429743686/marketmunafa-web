@@ -546,6 +546,7 @@
     .val-band-card.pos .val-band-diff { color: #15803d; }
     .val-band-card.flat .val-band-diff { color: #b45309; }
     .val-band-card.neg .val-band-diff { color: #b91c1c; }
+    .val-band-sme-note { margin-top: 9px; padding: 7px 10px; background: #fffbeb; border: 1px solid #fde68a; border-radius: 6px; font-size: 11.5px; color: #92400e; font-weight: 600; }
     .val-band-note { font-size: 11px; color: #64748b; margin-top: 8px; }
     .peer-box {
       margin-top: 12px;
@@ -1720,7 +1721,9 @@
       let peerCapped = false;
       let benchPe = 30;
 
-      if (sc.valuation_band && Number(sc.valuation_band.version || 0) >= 2 && sc.valuation_band.applicable && Array.isArray(sc.valuation_band.scenarios) && sc.valuation_band.scenarios.length) {
+      const smeCapPrice = isSme ? +(issuePrice * 1.90).toFixed(2) : null;
+
+      if (sc.valuation_band && Number(sc.valuation_band.version || 0) >= 4 && sc.valuation_band.applicable && Array.isArray(sc.valuation_band.scenarios) && sc.valuation_band.scenarios.length) {
         basisMode = sc.valuation_band.basis_mode || "roe_growth_model";
         peerCapped = Boolean(sc.valuation_band.peer_capped);
         benchPe = Number(sc.valuation_band.benchmark_pe || 30);
@@ -1730,7 +1733,7 @@
           implied: Number(s.implied_price),
           diff: Number(s.diff_rs),
           pct: Number(s.diff_pct),
-          capped: Boolean(s.capped)
+          exceedsSmeCap: Boolean(s.exceeds_sme_day1_cap || (smeCapPrice && Number(s.implied_price) > smeCapPrice))
         }));
       } else {
         let mults;
@@ -1794,29 +1797,24 @@
           ];
         }
 
-        const smeCapPrice = isSme ? +(issuePrice * 1.90).toFixed(2) : null;
         scenarios = mults.map(([lbl, peM]) => {
-          let implied = +(eps * peM).toFixed(2);
-          let capped = false;
-          if (smeCapPrice && implied > smeCapPrice) {
-            implied = smeCapPrice;
-            capped = true;
-          }
+          const implied = +(eps * peM).toFixed(2);
+          const exceedsSmeCap = Boolean(smeCapPrice && implied > smeCapPrice);
           const diff = +(implied - issuePrice).toFixed(2);
           const pct = +((diff / issuePrice) * 100).toFixed(1);
-          return { lbl, peM, implied, diff, pct, capped };
+          return { lbl, peM, implied, diff, pct, exceedsSmeCap };
         });
       }
 
+      const anyExceedsSmeCap = Boolean(isSme && smeCapPrice && scenarios.some(s => s.exceedsSmeCap));
       const cardsHtml = scenarios.map(s => {
         const toneCls = s.diff >= 0 ? "pos" : (s.pct >= -5 ? "flat" : "neg");
         const sign = s.diff >= 0 ? "+" : "";
-        const capTxt = s.capped ? " (90% SME Cap)" : "";
         return `
           <div class="val-band-card ${toneCls}">
             <div class="val-band-lbl">${escapeHtml(s.lbl)} • ${s.peM}x P/E</div>
             <div class="val-band-price">₹${s.implied.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</div>
-            <div class="val-band-diff">${sign}₹${s.diff.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} (${sign}${s.pct}%)${capTxt}</div>
+            <div class="val-band-diff">${sign}₹${s.diff.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} (${sign}${s.pct}%)</div>
           </div>
         `;
       }).join("");
@@ -1844,11 +1842,27 @@
         ? `FY P/E ${fyPeDisp}x | ${escapeHtml(annPerDisp)} Ann. P/E ${annPeDisp}x`
         : `Issue P/E ${ipoPe}x`;
 
+      let smeCapBanner = "";
+      if (anyExceedsSmeCap && smeCapPrice) {
+        const capPriceFmt = `₹${smeCapPrice.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+        const smeCapTxt = state.lang === "gu"
+          ? `SME લિસ્ટિંગ નિયમ: NSE/BSE SME IPO પહેલા દિવસે વધુમાં વધુ +90% (${capPriceFmt}) સુધી જ લિસ્ટ થઈ શકે છે — ઉપરના આંકડા શુદ્ધ ફંડામેન્ટલ ફેર વેલ્યુ છે.`
+          : (state.lang === "hi"
+            ? `SME लिस्टिंग नियम: NSE/BSE SME IPO पहले दिन अधिकतम +90% (${capPriceFmt}) तक ही लिस्ट हो सकता है — ऊपर दिए गए आंकड़े शुद्ध फंडामेंटल फेयर वैल्यू हैं।`
+            : (state.lang === "ta"
+              ? `SME விதி குறிப்பு: NSE/BSE SME IPO முதல் நாளில் அதிகபட்சம் +90% (${capPriceFmt}) வரை மட்டுமே பட்டியலிடப்படும் — மேலே உள்ளவை அடிப்படை நியாய மதிப்பு.`
+              : (state.lang === "te"
+                ? `SME లిస్టింగ్ నియమం: NSE/BSE SME IPO మొదటి రోజు గరిష్టంగా +90% (${capPriceFmt}) వరకు మాత్రమే లిస్ట్ అవుతుంది — పైన ఉన్నవి అసలు ఫండమెంటల్ ఫెయిర్ వాల్యూ.`
+                : `SME Listing Rule: NSE/BSE SME IPOs are capped at +90% (${capPriceFmt}) on listing day — figures above show pure mathematical fair value.`)));
+        smeCapBanner = `<div class="val-band-sme-note">${escapeHtml(smeCapTxt)}</div>`;
+      }
+
       return `
         <div class="val-band-box">
           <div class="val-band-head">Fundamental Valuation Band (${escapeHtml(epsBasisDisp)} ₹${eps.toFixed(2)} • ${peHeadPart})</div>
           <div class="val-band-sub">Issue Price ₹${issuePrice.toLocaleString("en-IN")} vs realistic P/E multiples${escapeHtml(subNote)}</div>
           <div class="val-band-grid">${cardsHtml}</div>
+          ${smeCapBanner}
           <div class="val-band-note">${escapeHtml(footNote)}</div>
         </div>
       `;
