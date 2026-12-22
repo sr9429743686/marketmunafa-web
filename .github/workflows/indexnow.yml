@@ -1,0 +1,193 @@
+name: IndexNow Auto Ping (Bing & Yandex)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.html'
+      - '.github/workflows/indexnow.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-ping
+  cancel-in-progress: false
+
+jobs:
+  ping-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout marketmunafa-web
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Submit New/Updated URLs to IndexNow
+        env:
+          INDEXNOW_KEY: "e46d9c76d8b2f204780548f20a189e79"
+          SITE_HOST: "marketmunafa.com"
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
+        run: |
+          python3 - <<'PYEOF'
+          import json
+          import os
+          import subprocess
+          import urllib.error
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          HOST = os.environ["SITE_HOST"].strip()
+          KEY = os.environ["INDEXNOW_KEY"].strip()
+          EVENT_NAME = os.environ.get("EVENT_NAME", "push")
+          BEFORE_SHA = os.environ.get("BEFORE_SHA", "").strip()
+          AFTER_SHA = os.environ.get("AFTER_SHA", "HEAD").strip()
+          COMMIT_MSG = os.environ.get("COMMIT_MSG", "").strip()
+
+          KEY_FILE = Path(f"{KEY}.txt")
+          if not KEY_FILE.exists():
+              print(f"ERROR: Root key file {KEY_FILE} missing! Upload {KEY}.txt containing only the key first.")
+              raise SystemExit(1)
+
+          SKIP_NAMES = {
+              "live-buying.html",
+              "ipo-fundamental-admin.html",
+              "orders-admin.html",
+              "ipo-upload.html",
+              "404.html",
+          }
+          SKIP_DIRS = {".git", ".github", "node_modules", "data", "images", "thumbs", "assets"}
+
+
+          def html_path_to_url(rel_path: str) -> str | None:
+              norm = rel_path.replace("\\", "/").lstrip("./")
+              p = Path(norm)
+              if not norm.lower().endswith(".html"):
+                  return None
+              if any(part.lower() in SKIP_DIRS for part in p.parts[:-1]):
+                  return None
+              name_low = p.name.lower()
+              if name_low in SKIP_NAMES or name_low.endswith("-admin.html") or name_low.startswith("google"):
+                  return None
+              if not Path(norm).exists():
+                  return None
+              if name_low == "index.html":
+                  parent = p.parent.as_posix()
+                  return f"https://{HOST}/" if parent == "." else f"https://{HOST}/{parent}/"
+              clean = norm[:-5]
+              return f"https://{HOST}/{clean}"
+
+
+          def urls_from_sitemap(limit: int = 500) -> list[str]:
+              sm = Path("sitemap.xml")
+              if not sm.exists():
+                  return []
+              try:
+                  root = ET.fromstring(sm.read_bytes())
+              except Exception as exc:
+                  print(f"sitemap.xml parse warning: {exc}")
+                  return []
+              found = []
+              for loc in root.iter():
+                  if loc.tag.rsplit("}", 1)[-1].lower() == "loc" and loc.text:
+                      u = loc.text.strip()
+                      if u.startswith(f"https://{HOST}"):
+                          found.append(u)
+              return list(dict.fromkeys(found))[:limit]
+
+
+          def changed_html_urls() -> list[str]:
+              if COMMIT_MSG.startswith("nav & ipo-hub: sync menu"):
+                  print("Menu-sync commit skipped to avoid re-pinging unchanged pages.")
+                  return []
+              diff_range = None
+              zero_sha = "0" * 40
+              if BEFORE_SHA and BEFORE_SHA != zero_sha:
+                  chk = subprocess.run(["git", "cat-file", "-e", BEFORE_SHA], capture_output=True)
+                  if chk.returncode == 0:
+                      diff_range = [BEFORE_SHA, AFTER_SHA]
+              if diff_range is None:
+                  chk2 = subprocess.run(["git", "rev-parse", "--verify", "HEAD~1"], capture_output=True)
+                  if chk2.returncode == 0:
+                      diff_range = ["HEAD~1", "HEAD"]
+              if diff_range is None:
+                  return []
+              res = subprocess.run(
+                  ["git", "diff", "--name-only", "--diff-filter=AM", diff_range[0], diff_range[1]],
+                  capture_output=True,
+                  text=True,
+                  check=True,
+              )
+              urls = []
+              for line in res.stdout.splitlines():
+                  u = html_path_to_url(line.strip())
+                  if u:
+                      urls.append(u)
+              return list(dict.fromkeys(urls))
+
+
+          if EVENT_NAME == "workflow_dispatch":
+              target_urls = urls_from_sitemap(500)
+              if not target_urls:
+                  target_urls = changed_html_urls()
+          else:
+              target_urls = changed_html_urls()
+
+          if not target_urls:
+              print("No new or updated HTML post URLs to submit.")
+              raise SystemExit(0)
+
+          print(f"Submitting {len(target_urls)} URL(s) to IndexNow...")
+          for u in target_urls[:30]:
+              print(f"  -> {u}")
+          if len(target_urls) > 30:
+              print(f"  ... and {len(target_urls) - 30} more")
+
+          key_location = f"https://{HOST}/{KEY}.txt"
+          endpoint = "https://api.indexnow.org/indexnow"
+          failed = False
+
+          for i in range(0, len(target_urls), 1000):
+              batch = target_urls[i : i + 1000]
+              payload = json.dumps({
+                  "host": HOST,
+                  "key": KEY,
+                  "keyLocation": key_location,
+                  "urlList": batch,
+              }).encode("utf-8")
+              req = urllib.request.Request(
+                  endpoint,
+                  data=payload,
+                  method="POST",
+                  headers={
+                      "Content-Type": "application/json; charset=utf-8",
+                      "User-Agent": "MarketMunafa-IndexNow/1.0",
+                  },
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=20) as resp:
+                      print(f"Batch {i // 1000 + 1}: HTTP {resp.status} OK ({len(batch)} URLs)")
+                      if resp.status not in (200, 202):
+                          failed = True
+              except urllib.error.HTTPError as exc:
+                  body = exc.read().decode("utf-8", errors="ignore")[:300]
+                  print(f"Batch {i // 1000 + 1}: HTTP {exc.code} — {body}")
+                  failed = True
+              except Exception as exc:
+                  print(f"Batch {i // 1000 + 1}: Error — {exc}")
+                  failed = True
+
+          if failed:
+              raise SystemExit(1)
+          print("IndexNow submission completed cleanly!")
+          PYEOF
