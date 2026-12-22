@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:14:27+05:30",
+  "updated_at": "2026-12-22T18:30:00+05:30",
   "total": 40,
   "hidden_slugs": [],
   "items": [
@@ -17,13 +17,13 @@
       "latest_period": "H1 FY27",
       "revenue": "₹646.84 Cr",
       "pat": "₹44.23 Cr",
-      "net_worth": "₹2.43 Cr",
+      "net_worth": "₹181.77 Cr",
       "borrowings": "₹314.13 Cr",
       "scorecard": {
-        "score": 52,
-        "max_score": 70,
-        "score_display": "52 / 70",
-        "normalized_pct": 74,
+        "score": 66,
+        "max_score": 100,
+        "score_display": "66 / 100",
+        "normalized_pct": 66,
         "star_rating": 3.5,
         "star_rating_display": "3.5 / 5",
         "verdict_code": "balanced",
@@ -60,42 +60,42 @@
           "basis_mode": "roe_growth_model",
           "peer_capped": false,
           "raw_peer_pe": null,
-          "benchmark_pe": 35.0,
+          "benchmark_pe": 22.0,
           "scenarios": [
             {
               "label": "Conservative",
-              "pe": 29.8,
-              "implied_price": 3006.82,
-              "diff_rs": 2900.82,
-              "diff_pct": 2736.6,
+              "pe": 18.7,
+              "implied_price": 1886.83,
+              "diff_rs": 1780.83,
+              "diff_pct": 1680.0,
               "capped": false,
               "exceeds_sme_day1_cap": false
             },
             {
               "label": "Moderate Demand",
-              "pe": 35.0,
-              "implied_price": 3531.5,
-              "diff_rs": 3425.5,
-              "diff_pct": 3231.6,
+              "pe": 22.0,
+              "implied_price": 2219.8,
+              "diff_rs": 2113.8,
+              "diff_pct": 1994.2,
               "capped": false,
               "exceeds_sme_day1_cap": false
             },
             {
               "label": "Strong Demand",
-              "pe": 42.0,
-              "implied_price": 4237.8,
-              "diff_rs": 4131.8,
-              "diff_pct": 3897.9,
+              "pe": 26.4,
+              "implied_price": 2663.76,
+              "diff_rs": 2557.76,
+              "diff_pct": 2413.0,
               "capped": false,
               "exceeds_sme_day1_cap": false
             }
           ]
         },
-        "roe_pct": 1377.62,
+        "roe_pct": 21.05,
         "pat_margin_pct": 4.71,
-        "rev_growth_yoy_pct": null,
-        "pat_growth_yoy_pct": null,
-        "debt_to_equity": 111.1,
+        "rev_growth_yoy_pct": -2.5,
+        "pat_growth_yoy_pct": -2.8,
+        "debt_to_equity": 1.7,
         "fresh_issue_pct": 50.0,
         "ofs_pct": 50.0,
         "promoter_holding_pre_pct": null,
@@ -122,21 +122,21 @@
           },
           {
             "key": "growth",
-            "metric": "TBA",
-            "reading": "Requires at least 2 full fiscal years of Revenue/PAT data",
-            "score": null,
+            "metric": "Rev -2.5% YoY | PAT -2.8% YoY",
+            "reading": "Slowdown or earnings pressure",
+            "score": 4,
             "max": 20
           },
           {
             "key": "profitability",
-            "metric": "ROE 1377.62% | PAT Margin 4.71%",
+            "metric": "ROE 21.05% | PAT Margin 4.71%",
             "reading": "Strong return on equity",
             "score": 20,
             "max": 20
           },
           {
             "key": "debt_cfo",
-            "metric": "Debt/Equity 111.10 (FY26)",
+            "metric": "Debt/Equity 1.70 (FY26)",
             "reading": "High leverage (Debt > Net Worth) | Positive CFO",
             "score": 4,
             "max": 15
@@ -150,9 +150,9 @@
           },
           {
             "key": "quality_balance",
-            "metric": "TBA",
-            "reading": "Multi-year PAT & Cash Flow consistency awaited from RHP",
-            "score": null,
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 10,
             "max": 10
           }
         ]
@@ -172,7 +172,7 @@
         "te": "ఓస్వాల్ కేబుల్స్ IPO రివ్యూ 2026: వ్యాపారం, ఆర్థిక ఫలితాలు & ముఖ్యమైన రిస్కులు"
       },
       "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/oswal-cables-ipo-review.jpg",
-      "updated_at": "2026-12-22T18:14:26+05:30"
+      "updated_at": "2026-12-22T18:30:00+05:30"
     },
     {
       "slug": "shriram-food-industry-ipo-review",
