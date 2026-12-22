@@ -1,8 +1,213 @@
 {
-  "updated_at": "2026-12-22T11:56:42+05:30",
-  "total": 39,
+  "updated_at": "2026-12-22T14:30:05+05:30",
+  "total": 40,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "shriram-food-industry-ipo-review",
+      "company": "Shriram Food Industry",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "₹57",
+      "issue_size": "150 Equity Shares (₹0.00 Cr)",
+      "lot_size": 260,
+      "open_date": "28 Dec 2026",
+      "close_date": "30 Dec 2026",
+      "registrar": "Check Official RHP",
+      "latest_period": "H1 FY27",
+      "revenue": "₹507.22 Cr",
+      "pat": "₹13.76 Cr",
+      "net_worth": "-",
+      "borrowings": "₹22.78 Cr",
+      "scorecard": {
+        "score": 45,
+        "max_score": 85,
+        "score_display": "45 / 85",
+        "normalized_pct": 53,
+        "star_rating": 2.5,
+        "star_rating_display": "2.5 / 5",
+        "verdict_code": "caution",
+        "valuation_code": "expensive",
+        "ipo_pe": 14.81,
+        "annualised_period": "H1 FY27",
+        "annualised_months": 6,
+        "annualised_eps": 3.28,
+        "annualised_pe": 17.38,
+        "valuation_eps": 3.28,
+        "valuation_pe": 17.38,
+        "valuation_eps_basis": "H1 FY27 Ann. EPS",
+        "blend_mode": "interim_annualised",
+        "post_ipo_eps": 3.85,
+        "pre_ipo_eps": 3.85,
+        "eps_basis": "Pre-IPO EPS",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": 11.47,
+        "pe_vs_peer_pct": 51.5,
+        "implied_fair_value_inr": 37.62,
+        "valuation_band": {
+          "version": 4,
+          "applicable": true,
+          "issue_price": 57.0,
+          "eps": 3.28,
+          "eps_basis": "H1 FY27 Ann. EPS",
+          "ipo_pe": 17.38,
+          "fy_pe": 14.81,
+          "annualised_pe": 17.38,
+          "annualised_period": "H1 FY27",
+          "is_sme": false,
+          "sme_day1_cap_price": null,
+          "any_exceeds_sme_cap": false,
+          "basis_mode": "peer_median",
+          "peer_capped": false,
+          "raw_peer_pe": 11.47,
+          "benchmark_pe": 11.47,
+          "scenarios": [
+            {
+              "label": "Conservative",
+              "pe": 9.7,
+              "implied_price": 31.82,
+              "diff_rs": -25.18,
+              "diff_pct": -44.2,
+              "capped": false,
+              "exceeds_sme_day1_cap": false
+            },
+            {
+              "label": "Moderate Demand",
+              "pe": 11.5,
+              "implied_price": 37.72,
+              "diff_rs": -19.28,
+              "diff_pct": -33.8,
+              "capped": false,
+              "exceeds_sme_day1_cap": false
+            },
+            {
+              "label": "Strong Demand",
+              "pe": 13.2,
+              "implied_price": 43.3,
+              "diff_rs": -13.7,
+              "diff_pct": -24.0,
+              "capped": false,
+              "exceeds_sme_day1_cap": false
+            }
+          ]
+        },
+        "roe_pct": 18.23,
+        "pat_margin_pct": 2.4,
+        "rev_growth_yoy_pct": -1.0,
+        "pat_growth_yoy_pct": -24.3,
+        "debt_to_equity": null,
+        "fresh_issue_pct": 80.3,
+        "ofs_pct": 19.7,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "mixed",
+        "cfo_summary": "Mixed Operating Cash Flow (2 positive, 2 negative periods; Latest: -₹69.81 Cr).",
+        "cfo_rows": [
+          {
+            "period": "H1 FY27",
+            "cfo_str": "-₹69.81 Cr",
+            "cfo_cr": -69.81
+          },
+          {
+            "period": "FY26",
+            "cfo_str": "₹88.68 Cr",
+            "cfo_cr": 88.68
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "-₹155.34 Cr",
+            "cfo_cr": -155.34
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "₹61.31 Cr",
+            "cfo_cr": 61.31
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "Sarveshwar Foods Limited",
+            "pe": 11.66,
+            "roe": 8.14,
+            "revenue": "₹1,34,560.14 Lakhs"
+          },
+          {
+            "name": "Chaman Lal Setia Exports Limited",
+            "pe": 11.47,
+            "roe": 14.61,
+            "revenue": "₹1,43,957.73 Lakhs"
+          },
+          {
+            "name": "GRM Overseas Limited",
+            "pe": 9.51,
+            "roe": 14.22,
+            "revenue": "₹1,76,919.60 Lakhs"
+          }
+        ],
+        "document_source_label": "Official RHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "FY26 P/E 14.81x | H1 FY27 Ann. P/E 17.38x (Upper Band ₹57, EPS ₹3.85 / Ann. ₹3.28)",
+            "reading": "51.5% above Peer Median (11.5x)",
+            "score": 6,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev -1.0% YoY | PAT -24.3% YoY",
+            "reading": "Slowdown or earnings pressure",
+            "score": 4,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 18.23% | PAT Margin 2.40%",
+            "reading": "Healthy capital efficiency",
+            "score": 17,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "TBA",
+            "reading": "Borrowings & Operating Cash Flow awaited from Balance Sheet / RHP",
+            "score": null,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 80% | OFS 20%",
+            "reading": "Majority funds go into company growth/debt reduction",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/shriram-food-industry-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/shriram-food-industry-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/shriram-food-industry-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/shriram-food-industry-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/shriram-food-industry-ipo-review"
+      },
+      "titles": {
+        "en": "Shriram Food Industry IPO Review: Dates, Price Band ₹57, Financials & Risks",
+        "gu": "શ્રીરામ ફૂડ ઇન્ડસ્ટ્રી IPO રિવ્યૂ: પ્રાઇસ બેન્ડ ₹57, ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ",
+        "hi": "Shriram Food Industry IPO Review: बिजनेस, वित्तीय नतीजे और जोखिम",
+        "ta": "ஸ்ரீராம் ஃபுட் இண்டஸ்ட்ரி ஐபிஓ விமர்சனம்: வணிகம், 3 ஆண்டு முடிவுகள் & அபாயங்கள்",
+        "te": "శ్రీరామ్ ఫుడ్ ఇండస్ట్రీ ఐపీఓ రివ్యూ 2026: ధర రూ.57, ఆర్థిక ఫలితాలు మరియు ముఖ్యమైన రిస్కులు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/shriram-food-industry-ipo-review.jpg",
+      "updated_at": "2026-12-22T14:30:04+05:30"
+    },
     {
       "slug": "oswal-cables-ipo-review",
       "company": "Oswal Cables",
