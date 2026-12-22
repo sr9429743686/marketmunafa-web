@@ -1,8 +1,179 @@
 {
-  "updated_at": "2026-12-22T14:30:05+05:30",
+  "updated_at": "2026-12-22T18:14:27+05:30",
   "total": 40,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "oswal-cables-ipo-review",
+      "company": "Oswal Cables",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "₹106",
+      "issue_size": "435 Equity Shares (₹0.00 Cr)",
+      "lot_size": 141,
+      "open_date": "28 Dec 2026",
+      "close_date": "30 Dec 2026",
+      "registrar": "MUFG Intime India Private Limited",
+      "latest_period": "H1 FY27",
+      "revenue": "₹646.84 Cr",
+      "pat": "₹44.23 Cr",
+      "net_worth": "₹2.43 Cr",
+      "borrowings": "₹314.13 Cr",
+      "scorecard": {
+        "score": 52,
+        "max_score": 70,
+        "score_display": "52 / 70",
+        "normalized_pct": 74,
+        "star_rating": 3.5,
+        "star_rating_display": "3.5 / 5",
+        "verdict_code": "balanced",
+        "valuation_code": "reasonable_standalone",
+        "ipo_pe": 3.21,
+        "annualised_period": "H1 FY27",
+        "annualised_months": 6,
+        "annualised_eps": 100.9,
+        "annualised_pe": 1.05,
+        "valuation_eps": 100.9,
+        "valuation_pe": 1.05,
+        "valuation_eps_basis": "H1 FY27 Ann. EPS",
+        "blend_mode": "interim_annualised",
+        "post_ipo_eps": 33.0,
+        "pre_ipo_eps": 33.0,
+        "eps_basis": "Pre-IPO EPS",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "valuation_band": {
+          "version": 4,
+          "applicable": true,
+          "issue_price": 106.0,
+          "eps": 100.9,
+          "eps_basis": "H1 FY27 Ann. EPS",
+          "ipo_pe": 1.05,
+          "fy_pe": 3.21,
+          "annualised_pe": 1.05,
+          "annualised_period": "H1 FY27",
+          "is_sme": false,
+          "sme_day1_cap_price": null,
+          "any_exceeds_sme_cap": false,
+          "basis_mode": "roe_growth_model",
+          "peer_capped": false,
+          "raw_peer_pe": null,
+          "benchmark_pe": 35.0,
+          "scenarios": [
+            {
+              "label": "Conservative",
+              "pe": 29.8,
+              "implied_price": 3006.82,
+              "diff_rs": 2900.82,
+              "diff_pct": 2736.6,
+              "capped": false,
+              "exceeds_sme_day1_cap": false
+            },
+            {
+              "label": "Moderate Demand",
+              "pe": 35.0,
+              "implied_price": 3531.5,
+              "diff_rs": 3425.5,
+              "diff_pct": 3231.6,
+              "capped": false,
+              "exceeds_sme_day1_cap": false
+            },
+            {
+              "label": "Strong Demand",
+              "pe": 42.0,
+              "implied_price": 4237.8,
+              "diff_rs": 4131.8,
+              "diff_pct": 3897.9,
+              "capped": false,
+              "exceeds_sme_day1_cap": false
+            }
+          ]
+        },
+        "roe_pct": 1377.62,
+        "pat_margin_pct": 4.71,
+        "rev_growth_yoy_pct": null,
+        "pat_growth_yoy_pct": null,
+        "debt_to_equity": 111.1,
+        "fresh_issue_pct": 50.0,
+        "ofs_pct": 50.0,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "positive",
+        "cfo_summary": "Positive Operating Cash Flow across all 1 reported period(s) (Latest: ₹52.50 Cr).",
+        "cfo_rows": [
+          {
+            "period": "Period 1",
+            "cfo_str": "₹52.50 Cr",
+            "cfo_cr": 52.5
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Official RHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "FY26 P/E 3.21x | H1 FY27 Ann. P/E 1.05x (Upper Band ₹106, EPS ₹33.00 / Ann. ₹100.90)",
+            "reading": "Standalone P/E (includes H1 FY27 annualised run-rate; no listed peers)",
+            "score": 21,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "TBA",
+            "reading": "Requires at least 2 full fiscal years of Revenue/PAT data",
+            "score": null,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 1377.62% | PAT Margin 4.71%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 111.10 (FY26)",
+            "reading": "High leverage (Debt > Net Worth) | Positive CFO",
+            "score": 4,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 50% | OFS 50%",
+            "reading": "Balanced mix of Fresh Issue and OFS",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "TBA",
+            "reading": "Multi-year PAT & Cash Flow consistency awaited from RHP",
+            "score": null,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/oswal-cables-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/oswal-cables-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/oswal-cables-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/oswal-cables-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/oswal-cables-ipo-review"
+      },
+      "titles": {
+        "en": "Oswal Cables IPO Review: Price Band ₹106, 3-Year Financials & Key Risks",
+        "gu": "ઓસ્વાલ કેબલ્સ IPO રિવ્યૂ: પ્રાઈસ બેન્ડ ₹106, ધંધો અને ફાયનાન્શિયલ આંકડા",
+        "hi": "ओसवाल केबल्स आईपीओ रिव्यू: बिजनेस, वित्तीय नतीजे और जोखिम विश्लेषण",
+        "ta": "ஓஸ்வால் கேபிள்ஸ் ஐபிஓ விமர்சனம் 2026: தேதிகள், விலை வரம்பு ₹106, நிதி நிலை மற்றும் ஆபத்துகள்",
+        "te": "ఓస్వాల్ కేబుల్స్ IPO రివ్యూ 2026: వ్యాపారం, ఆర్థిక ఫలితాలు & ముఖ్యమైన రిస్కులు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/oswal-cables-ipo-review.jpg",
+      "updated_at": "2026-12-22T18:14:26+05:30"
+    },
     {
       "slug": "shriram-food-industry-ipo-review",
       "company": "Shriram Food Industry",
@@ -207,211 +378,6 @@
       },
       "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/shriram-food-industry-ipo-review.jpg",
       "updated_at": "2026-12-22T14:30:04+05:30"
-    },
-    {
-      "slug": "oswal-cables-ipo-review",
-      "company": "Oswal Cables",
-      "segment": "Mainboard",
-      "status_hint": "upcoming",
-      "price_band": "₹106",
-      "issue_size": "435 Equity Shares (₹0.00 Cr)",
-      "lot_size": 141,
-      "open_date": "28 Dec 2026",
-      "close_date": "30 Dec 2026",
-      "registrar": "MUFG Intime India Private Limited",
-      "latest_period": "H1 FY27",
-      "revenue": "₹646.84 Cr",
-      "pat": "₹44.23 Cr",
-      "net_worth": "₹181.77 Cr",
-      "borrowings": "₹314.13 Cr",
-      "scorecard": {
-        "score": 67,
-        "max_score": 100,
-        "score_display": "67 / 100",
-        "normalized_pct": 67,
-        "star_rating": 3.5,
-        "star_rating_display": "3.5 / 5",
-        "verdict_code": "balanced",
-        "valuation_code": "undervalued",
-        "ipo_pe": 3.21,
-        "annualised_period": "H1 FY27",
-        "annualised_months": 6,
-        "annualised_eps": 100.9,
-        "annualised_pe": 1.05,
-        "valuation_eps": 100.9,
-        "valuation_pe": 1.05,
-        "valuation_eps_basis": "H1 FY27 Ann. EPS",
-        "blend_mode": "interim_annualised",
-        "post_ipo_eps": 33.0,
-        "pre_ipo_eps": 33.0,
-        "eps_basis": "Pre-IPO EPS",
-        "post_ipo_market_cap_cr": null,
-        "peer_median_pe": 63.8,
-        "pe_vs_peer_pct": -98.4,
-        "implied_fair_value_inr": 6437.42,
-        "valuation_band": {
-          "version": 4,
-          "applicable": true,
-          "issue_price": 106.0,
-          "eps": 100.9,
-          "eps_basis": "H1 FY27 Ann. EPS",
-          "ipo_pe": 1.05,
-          "fy_pe": 3.21,
-          "annualised_pe": 1.05,
-          "annualised_period": "H1 FY27",
-          "is_sme": false,
-          "sme_day1_cap_price": null,
-          "any_exceeds_sme_cap": false,
-          "basis_mode": "peer_capped",
-          "peer_capped": true,
-          "raw_peer_pe": 63.8,
-          "benchmark_pe": 45.0,
-          "scenarios": [
-            {
-              "label": "Conservative",
-              "pe": 33.8,
-              "implied_price": 3410.42,
-              "diff_rs": 3304.42,
-              "diff_pct": 3117.4,
-              "capped": false,
-              "exceeds_sme_day1_cap": false
-            },
-            {
-              "label": "Moderate Demand",
-              "pe": 40.5,
-              "implied_price": 4086.45,
-              "diff_rs": 3980.45,
-              "diff_pct": 3755.1,
-              "capped": false,
-              "exceeds_sme_day1_cap": false
-            },
-            {
-              "label": "Strong Demand",
-              "pe": 45.0,
-              "implied_price": 4540.5,
-              "diff_rs": 4434.5,
-              "diff_pct": 4183.5,
-              "capped": false,
-              "exceeds_sme_day1_cap": false
-            }
-          ]
-        },
-        "roe_pct": 21.05,
-        "pat_margin_pct": 4.71,
-        "rev_growth_yoy_pct": -2.5,
-        "pat_growth_yoy_pct": -2.8,
-        "debt_to_equity": 1.7,
-        "fresh_issue_pct": 50.0,
-        "ofs_pct": 50.0,
-        "promoter_holding_pre_pct": null,
-        "promoter_holding_post_pct": null,
-        "cfo_status_code": "mixed",
-        "cfo_summary": "Mixed Operating Cash Flow (3 positive, 1 negative periods; Latest: ₹7.10 Cr).",
-        "cfo_rows": [
-          {
-            "period": "H1 FY27",
-            "cfo_str": "₹7.10 Cr",
-            "cfo_cr": 7.1
-          },
-          {
-            "period": "FY26",
-            "cfo_str": "-₹525.01 Cr",
-            "cfo_cr": -525.01
-          },
-          {
-            "period": "FY25",
-            "cfo_str": "₹492.17 Cr",
-            "cfo_cr": 492.17
-          },
-          {
-            "period": "FY24",
-            "cfo_str": "₹168.14 Cr",
-            "cfo_cr": 168.14
-          }
-        ],
-        "pre_ipo_margin_jump_alert": null,
-        "listed_peers": [
-          {
-            "name": "Diamond Power Infrastructure Limited",
-            "pe": 140.1,
-            "roe": -26.18,
-            "revenue": "₹19,101.02 million"
-          },
-          {
-            "name": "Apar Industries Limited",
-            "pe": 63.8,
-            "roe": 18.11,
-            "revenue": "₹2,29,021.20 million"
-          },
-          {
-            "name": "KEI Industries Limited",
-            "pe": 38.56,
-            "roe": 13.78,
-            "revenue": "₹1,17,477.65 million"
-          }
-        ],
-        "document_source_label": "Official RHP PDF",
-        "rows": [
-          {
-            "key": "valuation",
-            "metric": "FY26 P/E 3.21x | H1 FY27 Ann. P/E 1.05x (Upper Band ₹106, EPS ₹33.00 / Ann. ₹100.90)",
-            "reading": "98.4% below Peer Median (63.8x)",
-            "score": 24,
-            "max": 25
-          },
-          {
-            "key": "growth",
-            "metric": "Rev -2.5% YoY | PAT -2.8% YoY",
-            "reading": "Slowdown or earnings pressure",
-            "score": 4,
-            "max": 20
-          },
-          {
-            "key": "profitability",
-            "metric": "ROE 21.05% | PAT Margin 4.71%",
-            "reading": "Strong return on equity",
-            "score": 20,
-            "max": 20
-          },
-          {
-            "key": "debt_cfo",
-            "metric": "Debt/Equity 1.70 (FY26)",
-            "reading": "High leverage (Debt > Net Worth)",
-            "score": 4,
-            "max": 15
-          },
-          {
-            "key": "issue_structure",
-            "metric": "Fresh 50% | OFS 50%",
-            "reading": "Balanced mix of Fresh Issue and OFS",
-            "score": 7,
-            "max": 10
-          },
-          {
-            "key": "quality_balance",
-            "metric": "3/3 Profitable FYs",
-            "reading": "Profitable & stable track record",
-            "score": 8,
-            "max": 10
-          }
-        ]
-      },
-      "urls": {
-        "en": "https://marketmunafa.com/posts/2026/12/oswal-cables-ipo-review",
-        "gu": "https://marketmunafa.com/gu/posts/2026/12/oswal-cables-ipo-review",
-        "hi": "https://marketmunafa.com/hi/posts/2026/12/oswal-cables-ipo-review",
-        "ta": "https://marketmunafa.com/ta/posts/2026/12/oswal-cables-ipo-review",
-        "te": "https://marketmunafa.com/te/posts/2026/12/oswal-cables-ipo-review"
-      },
-      "titles": {
-        "en": "Oswal Cables IPO Review: Price Band ₹106, 3-Year Financials & Key Risks",
-        "gu": "ઓસ્વાલ કેબલ્સ IPO રિવ્યૂ: પ્રાઈસ બેન્ડ ₹106, ધંધો અને ફાયનાન્શિયલ આંકડા",
-        "hi": "ओसवाल केबल्स आईपीओ रिव्यू: बिजनेस, वित्तीय नतीजे और जोखिम विश्लेषण",
-        "ta": "ஓஸ்வால் கேபிள்ஸ் ஐபிஓ விமர்சனம் 2026: தேதிகள், விலை வரம்பு ₹106, நிதி நிலை மற்றும் ஆபத்துகள்",
-        "te": "ఓస్వాల్ కేబుల్స్ IPO రివ్యూ 2026: వ్యాపారం, ఆర్థిక ఫలితాలు & ముఖ్యమైన రిస్కులు"
-      },
-      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/oswal-cables-ipo-review.jpg",
-      "updated_at": "2026-12-22T11:56:42+05:30"
     },
     {
       "slug": "acko-technology-ipo-ipo-review",
