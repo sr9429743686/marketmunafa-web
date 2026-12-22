@@ -961,7 +961,7 @@
 
       <h3>Mainboard vs. SME IPO Checklist for Retail Investors</h3>
       <p>
-        While Mainboard IPO retail applications generally start near ₹14,000–₹15,000 for 1 lot, <strong>SME IPOs</strong> on NSE Emerge and BSE SME require a significantly higher minimum retail ticket size (typically 2 lots, often exceeding ₹2,00,000) and carry lower post-listing liquidity. Always compare valuation, debt load, working capital intensity, and promoter holding before evaluating any Mainboard or SME issue.
+        While Mainboard IPO retail applications generally start near ₹14,000–₹15,000 for 1 lot, <strong>SME IPOs</strong> on NSE Emerge and BSE SME require a significantly higher minimum retail ticket size (₹1,00,000–₹2,00,000+ depending on applicable SEBI framework & lot rules) and carry lower post-listing liquidity. Always compare valuation, debt load, working capital intensity, and promoter holding before evaluating any Mainboard or SME issue.
       </p>
 
       <h3>Frequently Asked Questions</h3>
@@ -1584,12 +1584,22 @@
       for (const [k, defMax] of STANDARD_PARAM_ORDER) {
         if (byKey.has(k)) {
           const r = byKey.get(k);
-          finalRows.push({
-            label: t.rowLbls[k] || r.label || k,
-            metric: r.metric || "TBA",
-            reading: r.reading || (t.tbaRowReadings && t.tbaRowReadings[k]) || "",
-            scoreStr: (r.score != null && (r.max != null || defMax)) ? `${r.score} / ${r.max != null ? r.max : defMax}` : (r.score_str || "—")
-          });
+          let rMetric = r.metric || "TBA";
+          let rReading = r.reading || (t.tbaRowReadings && t.tbaRowReadings[k]) || "";
+          let rScoreStr = (r.score != null && (r.max != null || defMax)) ? `${r.score} / ${r.max != null ? r.max : defMax}` : (r.score_str || "—");
+          if (k === "valuation") {
+            const _effPe = (sc.valuation_pe != null && Number(sc.valuation_pe) > 0) ? Number(sc.valuation_pe) : Number(sc.ipo_pe || 0);
+            if (_effPe > 0 && _effPe < 4.5) {
+              rMetric = "TBA (Verify RHP Post-IPO EPS)";
+              rReading = state.lang === "gu"
+                ? "RHP મુજબ Post-IPO EPS ની ચકાસણી બાકી (અસામાન્ય P/E ફિલ્ટર કરેલ છે)"
+                : (state.lang === "hi"
+                  ? "RHP के अनुसार Post-IPO EPS जांच शेष (असामान्य P/E फिल्टर किया गया)"
+                  : "Post-IPO EPS verification pending from RHP (anomalous <4.5x P/E filtered)");
+              rScoreStr = "—";
+            }
+          }
+          finalRows.push({ label: t.rowLbls[k] || r.label || k, metric: rMetric, reading: rReading, scoreStr: rScoreStr });
           continue;
         }
         // Synthesize from flat scorecard metrics if present, else show clean TBA row (all 6 parameters always visible!)
@@ -1696,6 +1706,16 @@
 
       const isSme = String((it && it.segment) || "").toUpperCase() === "SME";
       const ipoPe = +(issuePrice / eps).toFixed(2);
+      const valBlockedNotice = () => {
+        const msg = state.lang === "gu"
+          ? "વેલ્યુએશન બેન્ડ હોલ્ડ પર: RHP મુજબ Post-IPO EPS વેરિફિકેશન બાકી છે (અસામાન્ય P/E આંકડાને અહીં ફિલ્ટર કરવામાં આવ્યા છે)."
+          : (state.lang === "hi"
+            ? "वैल्यूएशन बैंड होल्ड पर: RHP के अनुसार Post-IPO EPS सत्यापन शेष है (असामान्य P/E आंकड़ों को सुरक्षित रूप से रोका गया है)।"
+            : "Valuation Band paused: Post-IPO EPS from the official RHP is under verification (anomalous P/E readings are automatically filtered).");
+        return `<div class="sc-extra-box sc-extra-alert"><strong>${escapeHtml(t.valMeterLbl)}:</strong> ${escapeHtml(msg)}</div>`;
+      };
+      if (sc.valuation_band && sc.valuation_band.sanity_blocked) return valBlockedNotice();
+      if (!(ipoPe >= 4.5 && ipoPe <= 500)) return valBlockedNotice();
       const fyPeDisp = (sc.ipo_pe != null && Number(sc.ipo_pe) > 0) ? Number(sc.ipo_pe).toFixed(2) : (fyEps > 0 ? (issuePrice / fyEps).toFixed(2) : ipoPe.toFixed(2));
       const annPeDisp = (sc.annualised_pe != null && Number(sc.annualised_pe) > 0) ? Number(sc.annualised_pe).toFixed(2) : null;
       const annPerDisp = sc.annualised_period ? String(sc.annualised_period) : "";
@@ -1806,6 +1826,9 @@
         });
       }
 
+      const midPct = scenarios.length >= 2 ? scenarios[1].pct : (scenarios.length ? scenarios[0].pct : 0);
+      const maxPct = scenarios.length ? Math.max(...scenarios.map(s => Number(s.pct || 0))) : 0;
+      if (midPct > 150 || maxPct > 250) return valBlockedNotice();
       const anyExceedsSmeCap = Boolean(isSme && smeCapPrice && scenarios.some(s => s.exceedsSmeCap));
       const cardsHtml = scenarios.map(s => {
         const toneCls = s.diff >= 0 ? "pos" : (s.pct >= -5 ? "flat" : "neg");
@@ -1874,15 +1897,21 @@
       const valBandHtml = buildValuationBandHtml(it, sc, t);
       if (valBandHtml) {
         notes.push(valBandHtml);
-      } else if (sc.implied_fair_value_inr != null && Number(sc.implied_fair_value_inr) > 0) {
-        const fv = Number(sc.implied_fair_value_inr).toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-        const detail = (sc.post_ipo_eps != null && sc.peer_median_pe != null)
-          ? ` (EPS ₹${sc.post_ipo_eps} × Peer Median P/E ${sc.peer_median_pe}x)`
-          : "";
-        notes.push(`<div class="sc-extra-box"><strong>${escapeHtml(t.peerFairLbl)}:</strong> ₹${escapeHtml(fv)}${escapeHtml(detail)}</div>`);
+      } else if (sc.implied_fair_value_inr != null && Number(sc.implied_fair_value_inr) > 0 && !(sc.valuation_band && sc.valuation_band.sanity_blocked)) {
+        const _ipChk = parseUpperPriceHub(it && it.price_band);
+        const _fvNum = Number(sc.implied_fair_value_inr);
+        const _fvSane = !(_ipChk > 0 && _fvNum > _ipChk * 3.0);
+        if (_fvSane) {
+          const fv = _fvNum.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+          const detail = (sc.post_ipo_eps != null && sc.peer_median_pe != null)
+            ? ` (EPS ₹${sc.post_ipo_eps} × Peer Median P/E ${sc.peer_median_pe}x)`
+            : "";
+          notes.push(`<div class="sc-extra-box"><strong>${escapeHtml(t.peerFairLbl)}:</strong> ₹${escapeHtml(fv)}${escapeHtml(detail)}</div>`);
+        }
       }
       if (sc.cfo_summary) {
-        const cfoCls = sc.cfo_status_code === "positive" ? "sc-extra-cfo-pos" : (sc.cfo_status_code === "negative" ? "sc-extra-cfo-neg" : "sc-extra-cfo-mix");
+        const _cfoHasNeg = /-\s*₹|\(\s*\d|negative/i.test(String(sc.cfo_summary));
+        const cfoCls = (sc.cfo_status_code === "negative" || _cfoHasNeg) ? "sc-extra-cfo-neg" : (sc.cfo_status_code === "positive" ? "sc-extra-cfo-pos" : "sc-extra-cfo-mix");
         notes.push(`<div class="sc-extra-box ${cfoCls}"><strong>${escapeHtml(t.cfoLbl)}:</strong> ${escapeHtml(sc.cfo_summary)}</div>`);
       }
       if (sc.pre_ipo_margin_jump_alert) {
