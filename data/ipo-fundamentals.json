@@ -1,8 +1,181 @@
 {
-  "updated_at": "2026-12-21T21:02:25+05:30",
-  "total": 37,
+  "updated_at": "2026-12-22T09:41:42+05:30",
+  "total": 38,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "acko-technology-ipo-ipo-review",
+      "company": "Acko Technology",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "Fresh Issue aggregating up to ₹1,250.00 Cr and Offer for Sale of up to 19,000,000 Equity Shares",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "Check Official RHP",
+      "latest_period": "H1 FY27",
+      "revenue": "-",
+      "pat": "-₹114.15 Cr",
+      "net_worth": "₹2,044.40 Cr",
+      "borrowings": "₹349.25 Cr",
+      "scorecard": {
+        "score": 24,
+        "max_score": 55,
+        "score_display": "24 / 55",
+        "normalized_pct": 44,
+        "star_rating": 2.0,
+        "star_rating_display": "2.0 / 5",
+        "verdict_code": "caution",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "annualised_period": null,
+        "annualised_months": null,
+        "annualised_eps": null,
+        "annualised_pe": null,
+        "valuation_eps": 31.0,
+        "valuation_pe": null,
+        "valuation_eps_basis": "Pre-IPO EPS",
+        "blend_mode": "full_fy",
+        "post_ipo_eps": 31.0,
+        "pre_ipo_eps": 31.0,
+        "eps_basis": "Pre-IPO EPS",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": 42.64,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "valuation_band": {
+          "applicable": false
+        },
+        "roe_pct": -12.48,
+        "pat_margin_pct": -7.65,
+        "rev_growth_yoy_pct": null,
+        "pat_growth_yoy_pct": null,
+        "debt_to_equity": 0.17,
+        "fresh_issue_pct": 50.0,
+        "ofs_pct": 50.0,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "mixed",
+        "cfo_summary": "Mixed Operating Cash Flow (2 positive, 2 negative periods; Latest: ₹171.22 Cr).",
+        "cfo_rows": [
+          {
+            "period": "H1 FY27",
+            "cfo_str": "₹171.22 Cr",
+            "cfo_cr": 171.22
+          },
+          {
+            "period": "FY26",
+            "cfo_str": "₹311.80 Cr",
+            "cfo_cr": 311.8
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "-₹115.22 Cr",
+            "cfo_cr": -115.22
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "-₹114.76 Cr",
+            "cfo_cr": -114.76
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "ICICI Lombard General Insurance Company Limited",
+            "pe": 30.14,
+            "roe": 16.49,
+            "revenue": "₹25,894.94 Cr"
+          },
+          {
+            "name": "Go Digit General Insurance Limited",
+            "pe": 42.64,
+            "roe": 11.87,
+            "revenue": "₹10,197.23 Cr"
+          },
+          {
+            "name": "The New India Assurance Company Limited",
+            "pe": 16.24,
+            "roe": 5.73,
+            "revenue": "₹46,688.91 Cr"
+          },
+          {
+            "name": "Niva Bupa Health Insurance Company Limited",
+            "pe": 103.3,
+            "roe": 4.06,
+            "revenue": "₹6,473.67 Cr"
+          },
+          {
+            "name": "Star Health and Allied Insurance Company Limited",
+            "pe": 64.88,
+            "roe": 7.34,
+            "revenue": "₹17,370.92 Cr"
+          }
+        ],
+        "document_source_label": "Official RHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "TBA",
+            "reading": "Requires at least 2 full fiscal years of Revenue/PAT data",
+            "score": null,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE -12.48% | PAT Margin -7.65%",
+            "reading": "Negative ROE (loss-making)",
+            "score": 2,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.17 (FY26)",
+            "reading": "Comfortable, manageable debt",
+            "score": 13,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 50% | OFS 50%",
+            "reading": "Balanced mix of Fresh Issue and OFS",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "0/3 Profitable FYs",
+            "reading": "Earnings volatility / loss risk",
+            "score": 2,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/acko-technology-ipo-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/acko-technology-ipo-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/acko-technology-ipo-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/acko-technology-ipo-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/acko-technology-ipo-ipo-review"
+      },
+      "titles": {
+        "en": "Acko Technology IPO Review: 3-Year Financials, Debt, Risks & Business Model",
+        "gu": "Acko Technology IPO રિવ્યૂ: ધંધો, 3 વર્ષના રિઝલ્ટ અને જોખમ",
+        "hi": "एको टेक्नोलॉजी आईपीओ रिव्यू: बिजनेस, वित्तीय नतीजे और मुख्य जोखिम",
+        "ta": "அக்கோ டெக்னாலஜி ஐபிஓ விமர்சனம்: வணிகம், நிதி முடிவுகள் & முக்கிய ஆபத்துகள்",
+        "te": "అకో టెక్నాలజీ ఐపీఓ రివ్యూ 2026: వ్యాపారం, ఆర్థిక ఫలితాలు & రిస్కులు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/acko-technology-ipo-ipo-review.jpg",
+      "updated_at": "2026-12-22T09:41:42+05:30"
+    },
     {
       "slug": "maharaja-polyfab-ipo-review",
       "company": "Maharaja Polyfab",
