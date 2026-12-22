@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-22-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:56:24+05:30</news:publication_date>
+      <news:title>ICICI Bank, M&amp;M, Thomas Cook &amp; NSE News: Market Update (22 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-22-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:56:24+05:30</news:publication_date>
+      <news:title>Thomas Cook, ICICI Bank, Oravel Stays &amp; NSE IPO Updates (22 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-22-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:56:24+05:30</news:publication_date>
+      <news:title>Pricol Demerger, Thomas Cook NCLT &amp; Thomas Cook Share News (22 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-22-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:56:24+05:30</news:publication_date>
+      <news:title>ICICI Bank, Axis Bank &amp; Thomas Cook News: Market Brief (22 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-22-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T15:56:24+05:30</news:publication_date>
+      <news:title>Pricol, M&amp;M, Thomas Cook &amp; NSE News: Market Brief (22 Dec 2026)</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-order-wins-22-dec-2026</loc>
     <news:news>
       <news:publication>
@@ -164,61 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T14:29:51+05:30</news:publication_date>
       <news:title>శ్రీరామ్ ఫుడ్ ఇండస్ట్రీ ఐపీఓ రివ్యూ 2026: ధర రూ.57, ఆర్థిక ఫలితాలు మరియు ముఖ్యమైన రిస్కులు</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T13:00:41+05:30</news:publication_date>
-      <news:title>Tata Tech Results, Shriram Finance &amp; Krystal QIP: Market News (22 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T13:00:41+05:30</news:publication_date>
-      <news:title>Tata Tech, Shriram Finance &amp; Krystal QIP: Market News (22 Dec 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T13:00:41+05:30</news:publication_date>
-      <news:title>Tata Tech, Shriram Finance &amp; Pricol Demerger News (22 Dec 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T13:00:41+05:30</news:publication_date>
-      <news:title>பங்குச்சந்தை முக்கிய அப்டேட்டுகள்: டாடா டெக், ஸ்ரீராம் ஃபைனான்ஸ் நிலவரங்கள்</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T13:00:41+05:30</news:publication_date>
-      <news:title>Tata Technologies, Shriram Finance &amp; Krystal QIP: Market News (22 Dec 2026)</news:title>
     </news:news>
   </url>
   <url>
