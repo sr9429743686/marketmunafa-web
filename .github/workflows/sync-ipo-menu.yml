@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: sync-ipo-fundamental
+  cancel-in-progress: false
+
 jobs:
   sync-ipo-fundamental-links:
     runs-on: ubuntu-latest
@@ -19,7 +23,7 @@ jobs:
       - name: Checkout marketmunafa-web
         uses: actions/checkout@v4
         with:
-          fetch-depth: 1
+          fetch-depth: 0
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -897,7 +901,20 @@ jobs:
           if [ -n "$(git status --porcelain)" ]; then
             git add -A
             git commit -m "nav & ipo-hub: sync menu, banners & fundamental scorecards [skip ci]"
-            git push
+            PUSHED=0
+            for i in 1 2 3 4; do
+              if git pull --rebase --autostash -X ours origin main && git push origin main; then
+                PUSHED=1
+                break
+              fi
+              git rebase --abort 2>/dev/null || true
+              echo "Push conflict detected — retrying ($i/4)..."
+              sleep 4
+            done
+            if [ "$PUSHED" -ne 1 ]; then
+              echo "Failed to push after 4 attempts."
+              exit 1
+            fi
           else
             echo "All menus, banners and scorecards are already up to date."
           fi
