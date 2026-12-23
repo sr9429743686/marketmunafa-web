@@ -352,8 +352,24 @@
     }
     .badge-pending { background: #fef3c7; color: #92400e; }
     .badge-published { background: #dcfce7; color: #166534; }
+    .badge-failed { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+    .badge-stale { background: #e2e8f0; color: #475569; }
     .badge-rhp { background: #e0f2fe; color: #0369a1; }
     .badge-drhp-stage { background: #ffedd5; color: #9a3412; border: 1px solid #fdba74; }
+    .btn-danger-outline { background: #fff; color: #b91c1c; border: 1.5px solid #fca5a5; }
+    .btn-danger-outline:hover { background: #fef2f2; }
+    .btn-retry-outline { background: #fff; color: #0369a1; border: 1.5px solid #7dd3fc; }
+    .btn-retry-outline:hover { background: #f0f9ff; }
+    .q-err-note {
+      margin-top: 6px;
+      padding: 6px 9px;
+      border-radius: 6px;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      color: #991b1b;
+      font-size: 12px;
+      font-weight: 600;
+    }
     .stage-preview-pill {
       margin-top: 6px;
       padding: 6px 10px;
@@ -374,6 +390,32 @@
       color: #065f46;
       display: block;
     }
+    .stage-preview-pill.stage-custom {
+      background: #eef2ff;
+      border: 1px solid #a5b4fc;
+      color: #3730a3;
+      display: block;
+    }
+    .slug-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 5px;
+    }
+    .slug-label-row label { margin-bottom: 0; }
+    .slug-mini-btn {
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      color: #334155;
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    .slug-mini-btn:hover { background: #e2e8f0; }
     .upgrade-slug-box {
       background: #fefce8;
       border: 1.5px solid #fde047;
@@ -449,8 +491,11 @@
           <input type="text" id="companyName" placeholder="દા.ત. ABC Engineering Limited" oninput="autoSlug()" />
         </div>
         <div>
-          <label for="ipoSlug">SEO URL Slug (ઓટો બદલાશે)</label>
-          <input type="text" id="ipoSlug" placeholder="abc-engineering-ipo-udrhp-filing / -ipo-review" />
+          <div class="slug-label-row">
+            <label for="ipoSlug">SEO URL Slug (Custom લખી શકો)</label>
+            <button type="button" class="slug-mini-btn" onclick="resetNewSlugToAuto()">🔄 ઓટો</button>
+          </div>
+          <input type="text" id="ipoSlug" placeholder="abc-engineering-sebi-drhp-filing" oninput="onManualNewSlugEdit()" />
           <div id="newIpoStagePill" class="stage-preview-pill"></div>
         </div>
         <div>
@@ -615,23 +660,29 @@
           </select>
         </div>
 
-        <!-- Stage-2 Upgrade Slug & Title Control Box -->
+        <!-- Slug & Custom URL Control Box (Works for Stage-2 Upgrade AND Any Custom Slug Change!) -->
         <div id="editUpgradeBox" class="upgrade-slug-box">
-          <div style="font-weight:800; color:#854d0e; font-size:13.5px; margin-bottom:8px;">
-            🚀 Stage-2 અપગ્રેડ: Slug, ટાઇટલ અને થમ્બનેલ ઓટો બદલાશે!
+          <div id="editSlugBoxHeading" style="font-weight:800; color:#854d0e; font-size:13.5px; margin-bottom:8px;">
+            🔗 URL Slug સેટિંગ (તમારી મરજી મુજબ Custom Slug લખી શકો!)
           </div>
           <div class="grid-2">
             <div>
-              <label for="editTargetSlugMode">નવો SEO Slug સ્ટાઈલ પસંદ કરો</label>
+              <label for="editTargetSlugMode">SEO Slug સ્ટાઈલ પસંદ કરો</label>
               <select id="editTargetSlugMode" onchange="updateTargetSlugPreview()">
-                <option value="review">-ipo-review (દા.ત. chandan-steel-ipo-review)</option>
-                <option value="review_gmp">-ipo-review-gmp (દા.ત. chandan-steel-ipo-review-gmp)</option>
-                <option value="custom">કસ્ટમ Slug (જાતે લખો)</option>
+                <option value="keep_current">🔒 હાલનો જ Slug રાખો (કોઈ ફેરફાર નહીં)</option>
+                <option value="auto_varied">✨ ઓટો અલગ Slug (Stage-2 અપગ્રેડ માટે ભલામણ)</option>
+                <option value="custom">✏️ Custom Slug (જાતે લખો / બદલો)</option>
+                <option value="ipo-review-analysis">-ipo-review-analysis</option>
+                <option value="ipo-price-band-review">-ipo-price-band-review</option>
+                <option value="ipo-review-gmp-details">-ipo-review-gmp-details</option>
+                <option value="ipo-dates-valuation-review">-ipo-dates-valuation-review</option>
+                <option value="ipo-review">-ipo-review</option>
+                <option value="ipo-review-gmp">-ipo-review-gmp</option>
               </select>
             </div>
             <div>
-              <label for="editTargetSlugInput">નવો લાઈવ URL Slug</label>
-              <input type="text" id="editTargetSlugInput" placeholder="chandan-steel-ipo-review" />
+              <label for="editTargetSlugInput">લાઈવ URL Slug (સીધું એડિટ કરી શકો)</label>
+              <input type="text" id="editTargetSlugInput" placeholder="your-custom-ipo-slug" oninput="onManualEditTargetSlug()" />
             </div>
           </div>
           <div id="editSlugArrowNote" class="hint" style="margin-top:6px; color:#713f12; font-weight:700;"></div>
@@ -763,10 +814,14 @@
       <div id="editStatusBox" class="status"></div>
     </div>
 
-    <!-- 4. Read-Only Queue Status -->
+    <!-- 4. Live Queue Manager (View, Retry Failed, Delete Wrong Entries) -->
     <div class="card">
-      <h2>4. હાલની IPO Queue સ્ટેટસ (માત્ર જોવા માટે)</h2>
-      <div id="queueList" style="font-size:13.5px; color:#475569;">લાઈવ Queue જોવા માટે ઉપર "લાઈવ Queue લોડ કરો" બટન દબાવો.</div>
+      <h2>4. હાલની IPO Queue સ્ટેટસ અને મેનેજર</h2>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+        <button type="button" class="btn btn-outline btn-sm" onclick="loadQueue()">🔄 Queue રિફ્રેશ કરો</button>
+      </div>
+      <div id="queueActionStatus" class="status"></div>
+      <div id="queueList" style="font-size:13.5px; color:#475569; margin-top:8px;">લાઈવ Queue જોવા માટે ઉપર "Queue રિફ્રેશ કરો" બટન દબાવો.</div>
     </div>
   </div>
 
@@ -841,45 +896,161 @@
         .slice(0, 42);
     }
 
+    const STAGE1_DRHP_SUFFIXES = [
+      "sebi-drhp-filing",
+      "drhp-ipo-details",
+      "files-drhp-for-ipo",
+      "drhp-financials-overview",
+      "ipo-drhp-filing",
+    ];
+    const STAGE1_UDRHP_SUFFIXES = [
+      "sebi-udrhp-filing",
+      "udrhp-ipo-details",
+      "files-udrhp-for-ipo",
+      "udrhp-financials-overview",
+      "ipo-udrhp-filing",
+    ];
+    const STAGE2_REVIEW_SUFFIXES = [
+      "ipo-review-analysis",
+      "ipo-price-band-review",
+      "ipo-review-gmp-details",
+      "ipo-dates-valuation-review",
+      "ipo-review",
+    ];
+    const ALL_STAGE1_SUFFIXES = [...STAGE1_UDRHP_SUFFIXES, ...STAGE1_DRHP_SUFFIXES, "udrhp-filing", "drhp-filing"];
+    const ALL_STAGE2_SUFFIXES = [...STAGE2_REVIEW_SUFFIXES, "ipo-review-gmp", "ipo-gmp-review", "ipo-gmp"];
+
+    function simpleSlugHash(str) {
+      let h = 0;
+      const s = String(str || "");
+      for (let i = 0; i < s.length; i++) {
+        h = ((h << 5) - h + s.charCodeAt(i)) | 0;
+      }
+      return Math.abs(h);
+    }
+
+    function extractIpoSlugSuffix(slugStr) {
+      const s = String(slugStr || "").trim().toLowerCase().replace(/\.html?$/, "").split("/").pop();
+      const allSfx = [...ALL_STAGE1_SUFFIXES, ...ALL_STAGE2_SUFFIXES].sort((a, b) => b.length - a.length);
+      for (const sfx of allSfx) {
+        if (s.endsWith("-" + sfx)) return sfx;
+      }
+      return "";
+    }
+
     function stripIpoSlugSuffix(slugStr) {
-      return String(slugStr || "")
-        .trim()
-        .toLowerCase()
-        .replace(/\.html?$/, "")
-        .replace(/-(?:ipo-)?(?:udrhp-filing|drhp-filing|udrhp|drhp|review-gmp|gmp-review|review|gmp)$/i, "")
+      let s = String(slugStr || "").trim().toLowerCase().replace(/\.html?$/, "").split("/").pop();
+      const allSfx = [...ALL_STAGE1_SUFFIXES, ...ALL_STAGE2_SUFFIXES].sort((a, b) => b.length - a.length);
+      for (const sfx of allSfx) {
+        if (s.endsWith("-" + sfx)) {
+          s = s.slice(0, -(sfx.length + 1));
+          break;
+        }
+      }
+      return s
+        .replace(/-(?:ipo-)?(?:sebi-udrhp-filing|sebi-drhp-filing|udrhp-filing|drhp-filing|udrhp|drhp|review-gmp-details|review-analysis|price-band-review|dates-valuation-review|review-gmp|gmp-review|review|gmp)$/i, "")
         .replace(/^-+|-+$/g, "");
     }
 
     function isDrhpFilingSlug(slugStr) {
-      return /-(?:udrhp|drhp)-filing$/i.test(String(slugStr || "").trim());
+      const s = String(slugStr || "").trim().toLowerCase().replace(/\.html?$/, "").split("/").pop();
+      return ALL_STAGE1_SUFFIXES.some(sfx => s.endsWith("-" + sfx));
+    }
+
+    function pickVariedSlug(cleanRoot, isStage1, docType) {
+      const root = (stripIpoSlugSuffix(cleanRoot) || slugify(cleanRoot)).slice(0, 38).replace(/-+$/g, "");
+      if (!root) return "";
+      const docU = String(docType || "RHP").toUpperCase();
+      const pool = isStage1
+        ? (docU === "UDRHP" ? STAGE1_UDRHP_SUFFIXES : STAGE1_DRHP_SUFFIXES)
+        : STAGE2_REVIEW_SUFFIXES;
+      const recentUsed = new Set(
+        (currentQueue || []).slice(-3).map(x => extractIpoSlugSuffix(x && x.slug)).filter(Boolean)
+      );
+      const seed = simpleSlugHash(`${root}|${isStage1 ? "drhp" : "rev"}|${docU}`);
+      let chosen = pool[seed % pool.length];
+      if (recentUsed.has(chosen)) {
+        for (let off = 1; off < pool.length; off++) {
+          const cand = pool[(seed + off) % pool.length];
+          if (!recentUsed.has(cand)) { chosen = cand; break; }
+        }
+      }
+      return `${root}-${chosen}`;
+    }
+
+    let isNewSlugCustom = false;
+
+    function cleanCustomSlug(raw) {
+      return String(raw || "")
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9-]+/g, "-")
+        .replace(/-{2,}/g, "-")
+        .replace(/^-+|-+$/g, "")
+        .slice(0, 68);
+    }
+
+    function updateNewSlugPill(docType, customMode, slugVal) {
+      const pill = document.getElementById("newIpoStagePill");
+      if (!pill) return;
+      const docU = String(docType || "RHP").toUpperCase();
+      const isDrhpStage = (docU === "DRHP" || docU === "UDRHP");
+      if (!slugVal) {
+        pill.className = "stage-preview-pill";
+        pill.textContent = "";
+        return;
+      }
+      if (customMode) {
+        const warnDrhp = (isDrhpStage && /(?:review|gmp)/i.test(slugVal))
+          ? " ⚠️ (DRHP/UDRHP માં 'review' કે 'gmp' ટાળવું સારું)"
+          : "";
+        pill.className = "stage-preview-pill stage-custom";
+        pill.textContent = `✏️ Custom Slug લોક છે: /${slugVal} (બોટ બદલશે નહીં)${warnDrhp}`;
+      } else if (isDrhpStage) {
+        pill.className = "stage-preview-pill stage-drhp";
+        pill.textContent = `📄 Stage-1 (${docU}): અલગ ઓટો Slug + "${docU} ફાઈલિંગ" ટાઇટલ (જરૂર હોય તો ઉપર સીધો Custom લખો)`;
+      } else {
+        pill.className = "stage-preview-pill stage-review";
+        pill.textContent = `🚀 Stage-2 (Final ${docU}): અલગ ઓટો Slug + "IPO રિવ્યુ & GMP" ટાઇટલ (જરૂર હોય તો ઉપર સીધો Custom લખો)`;
+      }
+    }
+
+    function onManualNewSlugEdit() {
+      const val = document.getElementById("ipoSlug").value.trim();
+      const docType = (document.getElementById("rhpDocType") && document.getElementById("rhpDocType").value || "RHP").toUpperCase();
+      if (!val) {
+        isNewSlugCustom = false;
+        updateNewSlugPill(docType, false, "");
+        return;
+      }
+      isNewSlugCustom = true;
+      updateNewSlugPill(docType, true, cleanCustomSlug(val));
+    }
+
+    function resetNewSlugToAuto() {
+      isNewSlugCustom = false;
+      autoSlug();
     }
 
     function autoSlug() {
       const name = document.getElementById("companyName").value;
       const base = slugify(name);
       const docType = (document.getElementById("rhpDocType") && document.getElementById("rhpDocType").value || "RHP").toUpperCase();
-      const pbVal = (document.getElementById("priceBand") && document.getElementById("priceBand").value || "").trim();
-      const pill = document.getElementById("newIpoStagePill");
-      if (!base) {
-        document.getElementById("ipoSlug").value = "";
-        if (pill) { pill.className = "stage-preview-pill"; pill.textContent = ""; }
+      if (isNewSlugCustom) {
+        const curSlug = cleanCustomSlug(document.getElementById("ipoSlug").value);
+        updateNewSlugPill(docType, true, curSlug);
         return;
       }
-      const isDrhpStage = (docType === "DRHP" || docType === "UDRHP") && !pbVal;
-      if (isDrhpStage) {
-        const tag = docType === "UDRHP" ? "udrhp-filing" : "drhp-filing";
-        document.getElementById("ipoSlug").value = `${base}-ipo-${tag}`;
-        if (pill) {
-          pill.className = "stage-preview-pill stage-drhp";
-          pill.textContent = `📄 Stage-1: "${docType} સબમિટ / IPO મંજૂરી" ટાઇટલ + ${docType} FILED થમ્બનેલ બનશે`;
-        }
-      } else {
-        document.getElementById("ipoSlug").value = `${base}-ipo-review`;
-        if (pill) {
-          pill.className = "stage-preview-pill stage-review";
-          pill.textContent = `🚀 Stage-2: "IPO રિવ્યુ & GMP" ટાઇટલ + IPO REVIEW | GMP થમ્બનેલ બનશે`;
-        }
+      if (!base) {
+        document.getElementById("ipoSlug").value = "";
+        updateNewSlugPill(docType, false, "");
+        return;
       }
+      // STRICT RULE: DRHP / UDRHP ALWAYS stays Stage-1 (NEVER IPO Review / GMP before Final RHP!)
+      const isDrhpStage = (docType === "DRHP" || docType === "UDRHP");
+      const generated = pickVariedSlug(base, isDrhpStage, docType);
+      document.getElementById("ipoSlug").value = generated;
+      updateNewSlugPill(docType, false, generated);
     }
 
     function syncOfsFromFresh() {
@@ -1069,6 +1240,69 @@
       }
     }
 
+    function setQueueActionStatus(type, msg) {
+      const box = document.getElementById("queueActionStatus");
+      if (!box) return;
+      box.className = "status " + type;
+      box.textContent = msg;
+    }
+
+    async function deleteQueueItem(origIdx) {
+      const target = currentQueue[origIdx];
+      if (!target) return;
+      const cname = target.company || target.slug || "IPO";
+      if (!confirm(`શું તમે "${cname}" ને ipo_queue.json માંથી હટાવવા માંગો છો?`)) return;
+      try {
+        setQueueActionStatus("info", `"${cname}" Queue માંથી હટાવાઈ રહ્યું છે...`);
+        const fresh = await fetchQueueFromGitHub();
+        const delSlug = String(target.slug || "").toLowerCase();
+        const delComp = String(target.company || "").toLowerCase();
+        const nextList = fresh.filter((x, i) => {
+          if (delSlug && String(x.slug || "").toLowerCase() === delSlug) return false;
+          if (!delSlug && delComp && String(x.company || "").toLowerCase() === delComp) return false;
+          return i !== origIdx || (delSlug && String(x.slug || "").toLowerCase() !== delSlug);
+        });
+        await putRepoFile(
+          "ipo_queue.json",
+          toBase64Utf8(JSON.stringify(nextList, null, 2)),
+          `ipo-queue: remove ${cname} [skip ci]`
+        );
+        currentQueue = nextList;
+        renderQueue(nextList);
+        loadOldIpoMenu().catch(() => {});
+        setQueueActionStatus("ok", `✅ "${cname}" સફળતાપૂર્વક ipo_queue.json માંથી હટાવી દીધું છે.`);
+      } catch (e) {
+        setQueueActionStatus("err", "❌ હટાવવામાં ભૂલ: " + e.message);
+      }
+    }
+
+    async function retryQueueItem(origIdx) {
+      const target = currentQueue[origIdx];
+      if (!target) return;
+      const cname = target.company || target.slug || "IPO";
+      try {
+        setQueueActionStatus("info", `"${cname}" ફરી pending સેટ થઈ રહ્યું છે...`);
+        const fresh = await fetchQueueFromGitHub();
+        const delSlug = String(target.slug || "").toLowerCase();
+        const idx = fresh.findIndex(x => String(x.slug || "").toLowerCase() === delSlug);
+        const useIdx = idx >= 0 ? idx : origIdx;
+        if (!fresh[useIdx]) throw new Error("IPO એન્ટ્રી મળી નહીં.");
+        fresh[useIdx].status = "pending";
+        delete fresh[useIdx].verification_errors;
+        delete fresh[useIdx].verification_checked_at;
+        await putRepoFile(
+          "ipo_queue.json",
+          toBase64Utf8(JSON.stringify(fresh, null, 2)),
+          `ipo-queue: retry ${cname}`
+        );
+        currentQueue = fresh;
+        renderQueue(fresh);
+        setQueueActionStatus("ok", `✅ "${cname}" ફરી pending થઈ ગયું છે — GitHub Actions હવે ફરી ચલાવશે.`);
+      } catch (e) {
+        setQueueActionStatus("err", "❌ Retry માં ભૂલ: " + e.message);
+      }
+    }
+
     function renderQueue(list) {
       const el = document.getElementById("queueList");
       if (!list.length) {
@@ -1081,11 +1315,16 @@
         const div = document.createElement("div");
         div.className = "queue-item";
         const st = (it.status || "pending").toLowerCase();
-        const badgeCls = st === "published" ? "badge-published" : "badge-pending";
+        const badgeCls = st === "published"
+          ? "badge-published"
+          : (st === "verification_failed"
+            ? "badge-failed"
+            : (st === "skipped_stale" || st === "skipped" ? "badge-stale" : "badge-pending"));
         const pb = it.price_band ? `ભાવ: <strong>${escapeHtml(it.price_band)}</strong>` : "ભાવ: TBA";
         const dt = it.open_date ? ` | તારીખ: ${escapeHtml(it.open_date)} – ${escapeHtml(it.close_date || "TBA")}` : "";
         const lot = it.lot_size ? ` | Lot: ${it.lot_size}` : "";
         const eps = it.post_ipo_eps ? ` | EPS: ₹${it.post_ipo_eps}` : "";
+        const fdate = it.filing_date ? ` | Filing: ${escapeHtml(it.filing_date)}` : "";
 
         const rhpLinksCnt = (it.rhp_urls || []).length || (it.rhp_url ? 1 : 0);
         const rhpPdfsCnt = (it.rhp_pdf_paths || []).length || (it.rhp_pdf_path ? 1 : 0);
@@ -1099,6 +1338,16 @@
           ? `${stageBadgeHtml} <span class="badge badge-rhp">${escapeHtml(rhpType)}: ${rhpLinksCnt} Link / ${rhpPdfsCnt} PDF</span>`
           : `${stageBadgeHtml} <span style="color:#94a3b8;font-size:12px;">RHP: નથી</span>`;
 
+        const errHtml = (Array.isArray(it.verification_errors) && it.verification_errors.length)
+          ? `<div class="q-err-note">⚠️ ${escapeHtml(it.verification_errors.slice(0, 2).join(" | "))}</div>`
+          : "";
+        const liveBtnHtml = it.live_url
+          ? `<a class="btn btn-outline btn-sm" style="text-decoration:none;" href="${escapeHtml(it.live_url)}" target="_blank" rel="noopener">લાઈવ પોસ્ટ જુઓ ↗</a>`
+          : "";
+        const retryBtnHtml = (st === "verification_failed" || st === "skipped_stale" || st === "skipped")
+          ? `<button type="button" class="btn btn-retry-outline btn-sm" onclick="retryQueueItem(${origIdx})">🔄 ફરી ચલાવો</button>`
+          : "";
+
         div.innerHTML = `
           <div class="queue-top">
             <div><strong>${escapeHtml(it.company || "Unnamed")}</strong> <span style="color:#64748b;font-size:12px;">(${escapeHtml(it.segment || "Mainboard")})</span></div>
@@ -1107,9 +1356,14 @@
               <span class="badge ${badgeCls}">${escapeHtml(st)}</span>
             </div>
           </div>
-          <div class="meta-line">${pb}${lot}${eps}${dt}</div>
-          <div class="meta-line" style="color:#64748b;">Slug: ${escapeHtml(it.slug || "-")} | Other Docs: ${(it.pdf_paths || []).length + (it.pdf_urls || []).length}</div>
-          ${it.live_url ? `<div style="margin-top:8px;"><a class="btn btn-outline btn-sm" style="text-decoration:none;" href="${escapeHtml(it.live_url)}" target="_blank" rel="noopener">લાઈવ પોસ્ટ જુઓ ↗</a></div>` : ""}
+          <div class="meta-line">${pb}${lot}${eps}${dt}${fdate}</div>
+          <div class="meta-line" style="color:#64748b;">Slug: <code>${escapeHtml(it.slug || "-")}</code> | Other Docs: ${(it.pdf_paths || []).length + (it.pdf_urls || []).length}</div>
+          ${errHtml}
+          <div style="margin-top:8px; display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+            ${liveBtnHtml}
+            ${retryBtnHtml}
+            <button type="button" class="btn btn-danger-outline btn-sm" onclick="deleteQueueItem(${origIdx})">🗑️ Queue માંથી હટાવો</button>
+          </div>
         `;
         el.appendChild(div);
       });
@@ -1124,12 +1378,15 @@
       try {
         const company = document.getElementById("companyName").value.trim();
         if (!company) throw new Error("કૃપા કરીને કંપનીનું નામ લખો.");
-        const rhpDocTypePre = document.getElementById("rhpDocType").value || "RHP";
-        const pbPre = formatPriceBand(document.getElementById("priceBand").value);
-        const defaultSuffix = ((rhpDocTypePre === "UDRHP" || rhpDocTypePre === "DRHP") && !pbPre)
-          ? (rhpDocTypePre === "UDRHP" ? "-ipo-udrhp-filing" : "-ipo-drhp-filing")
-          : "-ipo-review";
-        const slugRaw = document.getElementById("ipoSlug").value.trim() || (slugify(company) + defaultSuffix);
+        const rhpDocTypePre = (document.getElementById("rhpDocType").value || "RHP").toUpperCase();
+        const isDrhpStageUpload = (rhpDocTypePre === "UDRHP" || rhpDocTypePre === "DRHP");
+        const autoGeneratedSlug = pickVariedSlug(slugify(company), isDrhpStageUpload, rhpDocTypePre);
+        const typedSlugClean = cleanCustomSlug(document.getElementById("ipoSlug").value);
+        const userLockedCustomSlug = Boolean(typedSlugClean) && (isNewSlugCustom || typedSlugClean !== autoGeneratedSlug);
+        let slugRaw = typedSlugClean || autoGeneratedSlug;
+        if (!userLockedCustomSlug && isDrhpStageUpload && !isDrhpFilingSlug(slugRaw)) {
+          slugRaw = autoGeneratedSlug;
+        }
         const slugFolder = stripIpoSlugSuffix(slugRaw) || slugify(company);
         const segment = document.getElementById("ipoSegment").value;
         const priceBand = formatPriceBand(document.getElementById("priceBand").value);
@@ -1195,7 +1452,10 @@
         const entry = {
           company,
           slug: slugRaw,
+          custom_slug_locked: userLockedCustomSlug,
           segment,
+          rhp_doc_type: rhpDocType,
+          ipo_post_stage: isDrhpStageUpload ? "drhp_filing" : "ipo_review",
           pdf_paths: uploadedPaths,
           pdf_urls: urlLines,
           rhp_pdf_paths: uploadedRhpPaths,
@@ -1203,8 +1463,6 @@
           status: "pending",
           added_at: new Date().toISOString(),
         };
-
-        if (rhpUrlLines.length || uploadedRhpPaths.length) entry.rhp_doc_type = rhpDocType;
         if (rhpUrlLines.length) entry.rhp_url = rhpUrlLines[0];
         if (uploadedRhpPaths.length) entry.rhp_pdf_path = uploadedRhpPaths[0];
         if (priceBand) entry.price_band = priceBand;
@@ -1219,7 +1477,10 @@
         if (manualNotes) entry.notes = manualNotes;
 
 
-        const existingIdx = list.findIndex(x => (x.slug || "").toLowerCase() === slugRaw.toLowerCase());
+        const existingIdx = list.findIndex(x => {
+          const xs = String(x.slug || "").toLowerCase();
+          return xs === slugRaw.toLowerCase() || (stripIpoSlugSuffix(xs) === slugFolder && slugFolder.length >= 3);
+        });
         if (existingIdx >= 0) {
           const prev = list[existingIdx];
           const prevStatus = String(prev.status || "").toLowerCase();
@@ -1309,6 +1570,30 @@
       }
     }
 
+    function refreshEditSlugArrowNote(it) {
+      const arrowNote = document.getElementById("editSlugArrowNote");
+      const inp = document.getElementById("editTargetSlugInput");
+      if (!arrowNote || !it) return;
+      const targetVal = cleanCustomSlug(inp.value);
+      const isCustomSel = document.getElementById("editTargetSlugMode").value === "custom";
+      if (it.slug && targetVal && it.slug.toLowerCase() !== targetVal.toLowerCase()) {
+        arrowNote.textContent = `🔀 જૂનો URL: /${it.slug}  ➡️  નવો ${isCustomSel ? "Custom " : ""}URL: /${targetVal} (જૂના URL પર ઓટો SEO Redirect સેટ થશે!)`;
+      } else {
+        arrowNote.textContent = `🔒 હાલનો જ URL રહેશે: /${targetVal || it.slug} (બદલવું હોય તો ઉપરના બોક્સમાં સીધું Custom Slug લખો)`;
+      }
+    }
+
+    function onManualEditTargetSlug() {
+      const modeEl = document.getElementById("editTargetSlugMode");
+      if (modeEl && modeEl.value !== "custom") {
+        modeEl.value = "custom";
+      }
+      const idxStr = document.getElementById("editOldIpoSelect").value;
+      if (idxStr !== "" && oldIpoCatalog[parseInt(idxStr, 10)]) {
+        refreshEditSlugArrowNote(oldIpoCatalog[parseInt(idxStr, 10)]);
+      }
+    }
+
     function updateTargetSlugPreview() {
       const idxStr = document.getElementById("editOldIpoSelect").value;
       const modeSel = document.getElementById("editTargetSlugMode").value;
@@ -1319,23 +1604,19 @@
         return;
       }
       const it = oldIpoCatalog[parseInt(idxStr, 10)];
-      const root = stripIpoSlugSuffix(it.slug) || slugify(it.company);
-      if (modeSel === "review") {
-        inp.value = `${root}-ipo-review`;
-        inp.readOnly = true;
-      } else if (modeSel === "review_gmp") {
-        inp.value = `${root}-ipo-review-gmp`;
-        inp.readOnly = true;
+      const root = (stripIpoSlugSuffix(it.slug) || slugify(it.company)).slice(0, 38).replace(/-+$/g, "");
+      inp.readOnly = false;
+      if (modeSel === "keep_current") {
+        inp.value = it.slug || pickVariedSlug(root, Boolean(it.is_drhp_stage), it.rhp_doc_type || "RHP");
+      } else if (modeSel === "auto_varied") {
+        inp.value = pickVariedSlug(root, false, "RHP");
+      } else if (modeSel === "custom") {
+        if (!inp.value.trim()) inp.value = it.slug || pickVariedSlug(root, false, "RHP");
+        inp.focus();
       } else {
-        inp.readOnly = false;
-        if (!inp.value || isDrhpFilingSlug(inp.value)) inp.value = `${root}-ipo-review`;
+        inp.value = `${root}-${modeSel}`;
       }
-      const targetVal = inp.value.trim();
-      if (it.slug && targetVal && it.slug.toLowerCase() !== targetVal.toLowerCase()) {
-        arrowNote.textContent = `🔀 જૂનો URL: /${it.slug}  ➡️  નવો URL: /${targetVal} (જૂના URL પર ઓટો SEO Redirect + નવી "IPO REVIEW | GMP" થમ્બનેલ બનશે)`;
-      } else {
-        arrowNote.textContent = `✨ નવી "IPO REVIEW | GMP" થમ્બનેલ + નવું ટાઇટલ & કોઠો અપડેટ થશે (/${targetVal})`;
-      }
+      refreshEditSlugArrowNote(it);
     }
 
     function onChangeEditAction() {
@@ -1348,15 +1629,23 @@
       document.getElementById("editPanelPrice").classList.toggle("active", act === "price_valuation" || act === "rhp_auto_full" || act === "upgrade_to_review_gmp");
       document.getElementById("editPanelDocs").classList.toggle("active", act === "financials_docs");
       document.getElementById("editPanelAutoFetch").classList.toggle("active", act === "auto_fetch_rhp");
-      document.getElementById("editUpgradeBox").classList.toggle("active", isUpgradeFlow);
+      // Always show Slug box once an IPO is selected so user can set a Custom Slug for ANY edit or upgrade!
+      document.getElementById("editUpgradeBox").classList.toggle("active", Boolean(selItem));
 
+      const slugHeading = document.getElementById("editSlugBoxHeading");
+      const modeEl = document.getElementById("editTargetSlugMode");
       if (isUpgradeFlow) {
+        if (slugHeading) slugHeading.textContent = "🚀 Stage-2 અપગ્રેડ + Custom Slug (જરૂર હોય તો સીધું એડિટ કરો)";
+        if (modeEl && modeEl.value === "keep_current") modeEl.value = "auto_varied";
         document.getElementById("editScopeMode").value = "full_republish";
         if (act === "upgrade_to_review_gmp" && document.getElementById("editRhpDocType").value !== "Prospectus") {
           document.getElementById("editRhpDocType").value = "RHP";
         }
-        updateTargetSlugPreview();
+      } else {
+        if (slugHeading) slugHeading.textContent = "🔗 URL Slug સેટિંગ (જૂનો જ રાખવો હોય તો એમ જ રાખો, બદલવો હોય તો Custom લખો)";
+        if (modeEl && modeEl.value === "auto_varied") modeEl.value = "keep_current";
       }
+      if (selItem) updateTargetSlugPreview();
       updateEditPePreview();
     }
 
@@ -1548,11 +1837,16 @@
         const slugFolder = stripIpoSlugSuffix(oldSlug) || slugify(selected.company);
 
         const isUpgradeFlow = (action === "upgrade_to_review_gmp") || Boolean(selected.is_drhp_stage);
-        let targetSlug = oldSlug;
-        if (isUpgradeFlow) {
-          const customTarget = (document.getElementById("editTargetSlugInput").value || "").trim().toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "");
-          targetSlug = customTarget || `${slugFolder}-ipo-review`;
-          // Stage-2 upgrade ALWAYS needs full_republish so Title, Slug, Thumbnail & 5 languages upgrade cleanly!
+        const targetSlugMode = document.getElementById("editTargetSlugMode").value;
+        const typedTarget = cleanCustomSlug(document.getElementById("editTargetSlugInput").value);
+        let targetSlug = typedTarget || oldSlug;
+        if (isUpgradeFlow && (!targetSlug || targetSlug === oldSlug && isDrhpFilingSlug(oldSlug))) {
+          targetSlug = pickVariedSlug(slugFolder, false, "RHP");
+        }
+        const isSlugChanged = Boolean(oldSlug && targetSlug && oldSlug !== targetSlug);
+        const isCustomTargetSlug = (targetSlugMode === "custom") || (isSlugChanged && !ALL_STAGE2_SUFFIXES.some(sfx => targetSlug.endsWith("-" + sfx)) && !ALL_STAGE1_SUFFIXES.some(sfx => targetSlug.endsWith("-" + sfx)));
+        if (isUpgradeFlow || isSlugChanged) {
+          // Changing URL Slug or Stage-2 upgrade needs full_republish so new Slug, Redirect, Title & Thumbnail publish cleanly!
           scope = "full_republish";
         }
 
@@ -1583,8 +1877,8 @@
         if (action === "upgrade_to_review_gmp" && !rhpUrlLines.length && !rhpFiles.length && !priceBand && !openDate && !lotSize) {
           throw new Error("અપગ્રેડ માટે ઓછામાં ઓછો નવો Price Band, RHP લિંક/PDF અથવા તારીખો નાખો.");
         }
-        if (action === "price_valuation" && !priceBand && !lotSize && !openDate && !epsRaw && !freshRaw && !ofsRaw && !issueSize) {
-          throw new Error("ઓછામાં ઓછી 1 વિગત (Price Band, Lot, Dates, EPS કે Fresh/OFS %) નાખો.");
+        if (action === "price_valuation" && !isSlugChanged && !priceBand && !lotSize && !openDate && !epsRaw && !freshRaw && !ofsRaw && !issueSize) {
+          throw new Error("ઓછામાં ઓછી 1 વિગત (Price Band, Lot, Dates, EPS, Fresh/OFS % અથવા નવો Custom Slug) નાખો.");
         }
         if (action === "financials_docs" && !extraFiles.length && !extraUrls.length && !extraNotes) {
           throw new Error("નવી ફાઈલ, લિંક અથવા ફાઇનાન્શિયલ નોટ્સ નાખો.");
@@ -1632,9 +1926,14 @@
         };
 
         baseObj.slug = targetSlug;
+        if (isCustomTargetSlug || targetSlugMode === "custom") {
+          baseObj.custom_slug_locked = true;
+        } else if (targetSlugMode === "keep_current" && oldSlug) {
+          baseObj.custom_slug_locked = true;
+        }
         if (oldSlug && oldSlug !== targetSlug) {
           baseObj.upgraded_from_slug = oldSlug;
-          baseObj.ipo_post_stage = "ipo_review";
+          if (isUpgradeFlow) baseObj.ipo_post_stage = "ipo_review";
         }
         if (rhpUrlLines.length) {
           baseObj.rhp_urls = Array.from(new Set([...rhpUrlLines, ...(baseObj.rhp_urls || [])]));
