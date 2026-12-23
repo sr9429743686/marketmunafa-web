@@ -1,8 +1,43 @@
 {
-  "updated_at": "2026-12-23T16:52:28+05:30",
-  "total": 47,
+  "updated_at": "2026-12-23T16:53:10+05:30",
+  "total": 48,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "neptune-holidays-ipo-review",
+      "company": "Neptune Holidays Limited",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "68.00 - 72.00",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "2026-12-21T00:00:00",
+      "close_date": "2026-12-23T00:00:00",
+      "registrar": "Check Official RHP",
+      "latest_period": "",
+      "revenue": "-",
+      "pat": "-",
+      "net_worth": "-",
+      "borrowings": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/neptune-holidays-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/neptune-holidays-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/neptune-holidays-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/neptune-holidays-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/neptune-holidays-ipo-review"
+      },
+      "titles": {
+        "en": "Neptune Holidays IPO Review & GMP: Price Band, Dates, 3-Year Results & Valuation",
+        "gu": "Neptune Holidays IPO રિવ્યુ અને GMP: પ્રાઇસ બેન્ડ ₹68-₹72 અને તારીખો",
+        "hi": "नेप्च्यून हॉलिडेज IPO रिव्यू और GMP: प्राइस बैंड, तारीखें और बिजनेस मॉडल",
+        "ta": "நெப்டியூன் ஹாலிடேஸ் ஐபிஓ ர: பிரைஸ் பேண்ட், தேதிகள் மற்றும் வணிக விவரங்கள்",
+        "te": "నెప్ట్యూన్ హోలిడేస్ IPO రివ్యూ: ప్రైస్ బ్యాండ్, తేదీలు & వ్యాపార వివరాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/neptune-holidays-ipo-review.jpg",
+      "updated_at": "2026-12-23T16:53:09+05:30",
+      "ipo_post_stage": "ipo_review"
+    },
     {
       "slug": "niks-technology-ipo-review",
       "company": "NIKS TECHNOLOGY LTD",
