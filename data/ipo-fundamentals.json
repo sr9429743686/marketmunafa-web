@@ -1,8 +1,151 @@
 {
-  "updated_at": "2026-12-23T12:02:23+05:30",
-  "total": 41,
+  "updated_at": "2026-12-23T12:54:45+05:30",
+  "total": 42,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "chandan-steel-ipo-drhp-filing",
+      "company": "Chandan Steel Limited",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "Fresh Issue aggregating up to ₹530.00 million and Offer for Sale of up to 12,145,724 Equity Shares",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "Check Official RHP",
+      "latest_period": "H1 FY27",
+      "revenue": "₹1,293.86 Cr",
+      "pat": "₹129.14 Cr",
+      "net_worth": "₹1,419.20 Cr",
+      "borrowings": "₹243.09 Cr",
+      "scorecard": {
+        "score": 67,
+        "max_score": 75,
+        "score_display": "67 / 75",
+        "normalized_pct": 89,
+        "star_rating": 4.5,
+        "star_rating_display": "4.5 / 5",
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "annualised_period": "H1 FY27",
+        "annualised_months": 6,
+        "annualised_eps": 23.82,
+        "annualised_pe": null,
+        "valuation_eps": 23.82,
+        "valuation_pe": null,
+        "valuation_eps_basis": "H1 FY27 Ann. EPS",
+        "blend_mode": "interim_annualised",
+        "post_ipo_eps": 20.24,
+        "pre_ipo_eps": 20.24,
+        "eps_basis": "Pre-IPO EPS",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "valuation_band": {
+          "applicable": false
+        },
+        "roe_pct": 17.01,
+        "pat_margin_pct": 9.81,
+        "rev_growth_yoy_pct": 24.8,
+        "pat_growth_yoy_pct": 21.0,
+        "debt_to_equity": 0.18,
+        "fresh_issue_pct": 50.0,
+        "ofs_pct": 50.0,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "positive",
+        "cfo_summary": "Positive Operating Cash Flow across all 4 reported period(s) (Latest: ₹102.48 Cr).",
+        "cfo_rows": [
+          {
+            "period": "H1 FY27",
+            "cfo_str": "₹102.48 Cr",
+            "cfo_cr": 102.48
+          },
+          {
+            "period": "FY26",
+            "cfo_str": "₹40.38 Cr",
+            "cfo_cr": 40.38
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "₹131.49 Cr",
+            "cfo_cr": 131.49
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "₹38.09 Cr",
+            "cfo_cr": 38.09
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +24.8% YoY | PAT +21.0% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 17.01% | PAT Margin 9.81%",
+            "reading": "Healthy capital efficiency",
+            "score": 17,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.18 (FY26)",
+            "reading": "Comfortable, manageable debt | Positive CFO",
+            "score": 13,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 50% | OFS 50%",
+            "reading": "Balanced mix of Fresh Issue and OFS",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 10,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/chandan-steel-ipo-drhp-filing",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/chandan-steel-ipo-drhp-filing",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/chandan-steel-ipo-drhp-filing",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/chandan-steel-ipo-drhp-filing",
+        "te": "https://marketmunafa.com/te/posts/2026/12/chandan-steel-ipo-drhp-filing"
+      },
+      "titles": {
+        "en": "Chandan Steel Files DRHP for IPO Approval: Check 3-Year Results & Fundamentals",
+        "gu": "Chandan Steel દ્વારા IPO મંજૂરી માટે DRHP સબમિટ: જાણો 3 વર્ષના રિઝલ્ટ્સ, ફંડામેન્ટલ્સ અને જોખમ",
+        "hi": "चंदन स्टील लिमिटेड ने IPO मंजूरी के लिए DRHP जमा किया: जानें 3 साल के नतीजे और फंडामेंटल्स",
+        "ta": "சந்தன் ஸ்டீல் ஐபிஓ DRHP தாக்கல்: 3 ஆண்டு முடிவுகள், நிதி நிலவரம் மற்றும் அடிப்படைகள்",
+        "te": "చందన్ స్టీల్ లిమిటెడ్ ఐపిఓ కోసం డీఆర్హెచ్‌పి దాఖలు: 3 సంవత్సరాల ఫలితాలు మరియు ఫండమెంటల్స్"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/chandan-steel-ipo-drhp-filing.jpg",
+      "updated_at": "2026-12-23T12:54:45+05:30",
+      "ipo_post_stage": "drhp_filing"
+    },
     {
       "slug": "supreet-chemicals-ipo-review",
       "company": "Supreet Chemicals Limited",
