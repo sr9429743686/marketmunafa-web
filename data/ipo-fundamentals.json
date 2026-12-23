@@ -1,8 +1,43 @@
 {
-  "updated_at": "2026-12-23T16:49:51+05:30",
-  "total": 44,
+  "updated_at": "2026-12-23T16:50:45+05:30",
+  "total": 45,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "hittco-tools-ipo-review",
+      "company": "HITTCO TOOLS LTD",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "₹15.30",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "2026-12-22T00:00:00",
+      "close_date": "2027-01-05T00:00:00",
+      "registrar": "Check Official RHP",
+      "latest_period": "",
+      "revenue": "-",
+      "pat": "-",
+      "net_worth": "-",
+      "borrowings": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/hittco-tools-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/hittco-tools-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/hittco-tools-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/hittco-tools-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/hittco-tools-ipo-review"
+      },
+      "titles": {
+        "en": "Hittco Tools IPO Review & GMP: Price Band, Dates & Results",
+        "gu": "Hittco Tools IPO રિવ્યુ અને GMP: પ્રાઇસ બેન્ડ, તારીખ અને 3 વર્ષના રિઝલ્ટ્સ",
+        "hi": "हिट्टको टूल्स IPO रिव्यू और GMP: प्राइस बैंड, तारीखें, नतीजे और विश्लेषण",
+        "ta": "Hittco Tools IPO Review & GMP: விலை பேண்ட், தேதிகள், 3 ஆண்டு முடிவுகள்",
+        "te": "హిట్ట்கో టూల్స్ ఐపీఓ రివ్యూ & జీఎంపీ: ధర, తేదీలు, వివరాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/hittco-tools-ipo-review.jpg",
+      "updated_at": "2026-12-23T16:50:44+05:30",
+      "ipo_post_stage": "ipo_review"
+    },
     {
       "slug": "anirit-ventures-ipo-review",
       "company": "ANIRIT VENTURES LTD",
