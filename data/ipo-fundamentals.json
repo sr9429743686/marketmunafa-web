@@ -1,8 +1,43 @@
 {
-  "updated_at": "2026-12-23T16:51:40+05:30",
-  "total": 46,
+  "updated_at": "2026-12-23T16:52:28+05:30",
+  "total": 47,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "niks-technology-ipo-review",
+      "company": "NIKS TECHNOLOGY LTD",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "₹136.00",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "2026-12-16T00:00:00",
+      "close_date": "2026-12-30T00:00:00",
+      "registrar": "Check Official RHP",
+      "latest_period": "",
+      "revenue": "-",
+      "pat": "-",
+      "net_worth": "-",
+      "borrowings": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/niks-technology-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/niks-technology-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/niks-technology-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/niks-technology-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/niks-technology-ipo-review"
+      },
+      "titles": {
+        "en": "Niks Technology IPO Review & GMP: Price Band, Dates, 3-Year Results & Valuation",
+        "gu": "Niks Technology IPO Review & GMP: Price Band, Dates, 3-Year Results & Valuation",
+        "hi": "Niks Technology IPO Review & GMP: Price Band, Dates, 3-Year Results & Valuation",
+        "ta": "Niks Technology IPO Review & GMP: Price Band, Dates, 3-Year Results & Valuation",
+        "te": "Niks Technology IPO Review & GMP: Price Band, Dates, 3-Year Results & Valuation"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/niks-technology-ipo-review.jpg",
+      "updated_at": "2026-12-23T16:52:27+05:30",
+      "ipo_post_stage": "ipo_review"
+    },
     {
       "slug": "icl-fincorp-ipo-review",
       "company": "ICL FINCORP LIMITED",
