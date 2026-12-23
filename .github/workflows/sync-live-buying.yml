@@ -2,10 +2,6 @@ name: Sync Live Top Buying Stocks (5-Min Whole Market)
 
 on:
   workflow_dispatch:
-  schedule:
-    # Runs every 5 minutes during NSE market hours (Mon-Fri 9:15 AM - 3:35 PM IST = 03:45 - 10:05 UTC)
-    - cron: '*/5 3-10 * * 1-5'
-
 permissions:
   contents: write
 
