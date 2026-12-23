@@ -1,8 +1,43 @@
 {
-  "updated_at": "2026-12-23T16:27:13+05:30",
-  "total": 43,
+  "updated_at": "2026-12-23T16:49:51+05:30",
+  "total": 44,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "anirit-ventures-ipo-review",
+      "company": "ANIRIT VENTURES LTD",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "2026-12-18T00:00:00",
+      "close_date": "2027-01-01T00:00:00",
+      "registrar": "Check Official RHP",
+      "latest_period": "",
+      "revenue": "-",
+      "pat": "-",
+      "net_worth": "-",
+      "borrowings": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/anirit-ventures-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/anirit-ventures-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/anirit-ventures-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/anirit-ventures-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/anirit-ventures-ipo-review"
+      },
+      "titles": {
+        "en": "Anirit Ventures IPO Review & GMP: Price Band, Dates, 3-Year Results & Fundamentals",
+        "gu": "ANIRIT VENTURES IPO રિવ્યુ અને GMP: પ્રાઇસ બેન્ડ, તારીખ, 3 વર્ષના રિઝલ્ટ્સ અને ફંડામેન્ટલ્સ",
+        "hi": "अनिरीत वेंचर्स IPO रिव्यू और GMP: प्राइस बैंड, तारीखें और 3 साल के नतीजे",
+        "ta": "அனிரித் வென்ச்சர்ஸ் IPO விமர்சனம்: பிரைஸ் பேண்ட், தேதிகள், 3 ஆண்டு முடிவுகள் மற்றும் GMP",
+        "te": "అనిరిట్ వెంచర్స్ ఐపిఓ రివ్యూ: తేదీలు, ప్రైస్ బ్యాండ్ మరియు వ్యాపార వివరాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/anirit-ventures-ipo-review.jpg",
+      "updated_at": "2026-12-23T16:49:50+05:30",
+      "ipo_post_stage": "ipo_review"
+    },
     {
       "slug": "shriram-food-industry-ipo-review",
       "company": "Shriram Food Industry",
