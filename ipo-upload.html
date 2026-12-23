@@ -1274,7 +1274,7 @@
     function updateEditPePreview() {
       const box = document.getElementById("editPePreview");
       const action = document.getElementById("editActionMenu").value;
-      const pbRaw = action === "rhp_auto_full"
+      const pbRaw = (action === "rhp_auto_full" || action === "upgrade_to_review_gmp")
         ? (document.getElementById("editRhpPriceBand").value || document.getElementById("editPriceBand").value)
         : document.getElementById("editPriceBand").value;
       const upper = parseUpperPrice(pbRaw);
@@ -1685,16 +1685,11 @@
         );
         renderQueue(list);
         const upgradeMsg = (oldSlug && oldSlug !== targetSlug)
-          ? `
-🔀 Slug અપગ્રેડ: /${oldSlug} ➡️ /${targetSlug}
-🖼️ નવી "IPO REVIEW | GMP" થમ્બનેલ + નવા 5-ભાષાના ટાઇટલ ઓટો બનશે અને જૂના URL પર રિડાયરેક્ટ સેટ થશે!`
+          ? `\n🔀 Slug અપગ્રેડ: /${oldSlug} ➡️ /${targetSlug}\n🖼️ નવી "IPO REVIEW | GMP" થમ્બનેલ + નવા 5-ભાષાના ટાઇટલ ઓટો બનશે અને જૂના URL પર રિડાયરેક્ટ સેટ થશે!`
           : (scope === "tables_scorecard_only"
-            ? "
-⚡ માત્ર આખો કોઠો, સ્કોરકાર્ડ (%), Star Rating + નવી થમ્બનેલ સુધરશે (0 આર્ટિકલ ટોકન)"
-            : "
-🔄 આખો 5-ભાષાનો આર્ટિકલ + નવું ટાઇટલ + નવી થમ્બનેલ ફરી પબ્લિશ થશે");
-        setEditStatus("ok", `✅ માત્ર "${selected.company}" માટે સુધારો સેવ થઈ ગયો!${upgradeMsg}
-હવે GitHub Actions ઓટોમેટિક અપડેટ કરી દેશે.`);
+            ? "\n⚡ માત્ર આખો કોઠો, સ્કોરકાર્ડ (%), Star Rating + નવી થમ્બનેલ સુધરશે (0 આર્ટિકલ ટોકન)"
+            : "\n🔄 આખો 5-ભાષાનો આર્ટિકલ + નવું ટાઇટલ + નવી થમ્બનેલ ફરી પબ્લિશ થશે");
+        setEditStatus("ok", `✅ માત્ર "${selected.company}" માટે સુધારો સેવ થઈ ગયો!${upgradeMsg}\nહવે GitHub Actions ઓટોમેટિક અપડેટ કરી દેશે.`);
       } catch (e) {
         setEditStatus("err", "❌ સુધારામાં ભૂલ: " + e.message);
       } finally {
