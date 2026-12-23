@@ -1,8 +1,43 @@
 {
-  "updated_at": "2026-12-23T16:50:45+05:30",
-  "total": 45,
+  "updated_at": "2026-12-23T16:51:40+05:30",
+  "total": 46,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "icl-fincorp-ipo-review",
+      "company": "ICL FINCORP LIMITED",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "2026-12-18T10:00:00",
+      "close_date": "2027-01-01T17:00:00",
+      "registrar": "Cameo Corporate Services Limited",
+      "latest_period": "",
+      "revenue": "-",
+      "pat": "-",
+      "net_worth": "-",
+      "borrowings": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/icl-fincorp-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/icl-fincorp-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/icl-fincorp-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/icl-fincorp-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/icl-fincorp-ipo-review"
+      },
+      "titles": {
+        "en": "ICL Fincorp IPO Review & GMP: Price Band, Dates, 3-Year Results",
+        "gu": "ICL Fincorp IPO રિવ્યુ અને GMP: પ્રાઇસ બેન્ડ, તારીખ અને ફાઇનાન્શિયલ રિઝલ્ટ્સ",
+        "hi": "ICL Fincorp IPO रिव्यू और GMP: प्राइस बैंड, तारीखें और 3 साल के नतीजे",
+        "ta": "ICL Fincorp IPO விமர்சனம்: பிரைஸ் பேண்ட், தேதி, 3 ஆண்டு முடிவுகள் & அடிப்படைகள்",
+        "te": "ICL ఫిన్‌కార్ప్ IPO రివ్యూ మరియు GMP: ప్రైస్ బ్యాండ్, తేదీ, 3 సంవత్సరాల ఫలితాలు & ఫండమెంటల్స్"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/icl-fincorp-ipo-review.jpg",
+      "updated_at": "2026-12-23T16:51:39+05:30",
+      "ipo_post_stage": "ipo_review"
+    },
     {
       "slug": "hittco-tools-ipo-review",
       "company": "HITTCO TOOLS LTD",
