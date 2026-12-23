@@ -1,7 +1,55 @@
 {
   "active_quarter": "Q2 FY27",
-  "updated_at": "23 Dec 2026, 04:12 PM IST",
+  "updated_at": "24 Dec 2026, 12:44 AM IST",
   "results": [
+    {
+      "company": "Swara Baby Products Ltd",
+      "screener_slug": "/company/swara/consolidated/",
+      "basis": "Consolidated",
+      "cmp": 93.8,
+      "market_cap": 2670.0,
+      "roe": 20.3,
+      "roce": 16.1,
+      "debt_to_equity": 0.91,
+      "fundamental_score": 18.2,
+      "is_debt_free": false,
+      "curr_q_label": "Sep 2026",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026",
+      "prev_yoy_label": "Prev Yr",
+      "rev_curr": 407.0,
+      "rev_qoq_prev": 333.0,
+      "rev_yoy_prev": null,
+      "gp_curr": 48.0,
+      "gp_qoq_prev": 41.0,
+      "gp_yoy_prev": null,
+      "np_curr": 22.0,
+      "np_qoq_prev": 17.0,
+      "np_yoy_prev": null,
+      "quarterly_history": [
+        {
+          "q": "Sep 25",
+          "net_profit": 16.0
+        },
+        {
+          "q": "Jun 26",
+          "net_profit": 17.0
+        },
+        {
+          "q": "Sep 26",
+          "net_profit": 22.0
+        }
+      ],
+      "rev_qoq": 22.2,
+      "rev_yoy": null,
+      "gp_qoq": 17.1,
+      "gp_yoy": null,
+      "net_profit_qoq": 29.4,
+      "net_profit_yoy": null,
+      "post_url": "https://marketmunafa.com/posts/2026/12/today-quarterly-results-23-dec-2026",
+      "date": "2026-12-23",
+      "date_display": "23 Dec 2026"
+    },
     {
       "company": "Veritas Finance Ltd",
       "screener_slug": "/company/id/1286332/consolidated/",
