@@ -1,8 +1,220 @@
 {
-  "updated_at": "2026-12-22T23:27:10+05:30",
-  "total": 40,
+  "updated_at": "2026-12-23T12:02:23+05:30",
+  "total": 41,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "supreet-chemicals-ipo-review",
+      "company": "Supreet Chemicals Limited",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "Rs.134 to Rs.142",
+      "issue_size": "\"Initial Public Offering comprising of Fresh Issue",
+      "lot_size": 105,
+      "open_date": "22-Dec-2026",
+      "close_date": "24-Dec-2026",
+      "registrar": "MUFG Intime India Private Limited",
+      "latest_period": "Q1 FY27",
+      "revenue": "₹106.26 Cr",
+      "pat": "₹25.25 Cr",
+      "net_worth": "₹319.35 Cr",
+      "borrowings": "₹144.84 Cr",
+      "scorecard": {
+        "score": 86,
+        "max_score": 100,
+        "score_display": "86 / 100",
+        "normalized_pct": 86,
+        "star_rating": 4.5,
+        "star_rating_display": "4.5 / 5",
+        "verdict_code": "strong",
+        "valuation_code": "undervalued",
+        "ipo_pe": 22.36,
+        "annualised_period": "Q1 FY27",
+        "annualised_months": 3,
+        "annualised_eps": 11.02,
+        "annualised_pe": 12.89,
+        "valuation_eps": 8.68,
+        "valuation_pe": 16.36,
+        "valuation_eps_basis": "Blended EPS (FY26 + Q1 FY27 Ann.)",
+        "blend_mode": "q1_blended",
+        "post_ipo_eps": 6.35,
+        "pre_ipo_eps": 9.17,
+        "eps_basis": "Post-IPO EPS (Auto)",
+        "post_ipo_market_cap_cr": 1301.55,
+        "peer_median_pe": 37.74,
+        "pe_vs_peer_pct": -56.7,
+        "implied_fair_value_inr": 327.58,
+        "valuation_band": {
+          "version": 5,
+          "applicable": true,
+          "issue_price": 142.0,
+          "eps": 8.68,
+          "eps_basis": "Blended EPS (FY26 + Q1 FY27 Ann.)",
+          "ipo_pe": 16.36,
+          "fy_pe": 22.36,
+          "annualised_pe": 12.89,
+          "annualised_period": "Q1 FY27",
+          "is_sme": false,
+          "sme_day1_cap_price": null,
+          "any_exceeds_sme_cap": false,
+          "basis_mode": "peer_median",
+          "peer_capped": false,
+          "raw_peer_pe": 37.74,
+          "benchmark_pe": 37.74,
+          "scenarios": [
+            {
+              "label": "Conservative",
+              "pe": 32.1,
+              "implied_price": 278.63,
+              "diff_rs": 136.63,
+              "diff_pct": 96.2,
+              "capped": false,
+              "exceeds_sme_day1_cap": false
+            },
+            {
+              "label": "Moderate Demand",
+              "pe": 37.7,
+              "implied_price": 327.24,
+              "diff_rs": 185.24,
+              "diff_pct": 130.5,
+              "capped": false,
+              "exceeds_sme_day1_cap": false
+            },
+            {
+              "label": "Strong Demand",
+              "pe": 43.4,
+              "implied_price": 376.71,
+              "diff_rs": 234.71,
+              "diff_pct": 165.3,
+              "capped": false,
+              "exceeds_sme_day1_cap": false
+            }
+          ]
+        },
+        "roe_pct": 19.79,
+        "pat_margin_pct": 14.29,
+        "rev_growth_yoy_pct": 12.3,
+        "pat_growth_yoy_pct": 12.1,
+        "debt_to_equity": 0.66,
+        "fresh_issue_pct": 100.0,
+        "ofs_pct": 0.0,
+        "promoter_holding_pre_pct": 68.16,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "positive",
+        "cfo_summary": "Positive Operating Cash Flow across all 3 reported period(s) (Latest: ₹54.10 Cr).",
+        "cfo_rows": [
+          {
+            "period": "FY26",
+            "cfo_str": "₹54.10 Cr",
+            "cfo_cr": 54.1
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "₹41.21 Cr",
+            "cfo_cr": 41.21
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "₹8.64 Cr",
+            "cfo_cr": 8.64
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "Deepak Nitrite Ltd",
+            "pe": 38.01,
+            "roe": 9.81,
+            "revenue": "-"
+          },
+          {
+            "name": "Aarti Industries Ltd",
+            "pe": 37.74,
+            "roe": 7.25,
+            "revenue": "-"
+          },
+          {
+            "name": "Atul Ltd",
+            "pe": 21.96,
+            "roe": 11.47,
+            "revenue": "-"
+          },
+          {
+            "name": "Balaji Amines Ltd",
+            "pe": 37.05,
+            "roe": 8.75,
+            "revenue": "-"
+          },
+          {
+            "name": "Alkyl Amines Chemicals Ltd",
+            "pe": 44.98,
+            "roe": 12.26,
+            "revenue": "-"
+          }
+        ],
+        "document_source_label": "Official RHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "FY26 P/E 22.36x | Q1 FY27 Ann. P/E 12.89x (Upper Band ₹142, EPS ₹6.35 / Ann. ₹11.02)",
+            "reading": "56.7% below Peer Median (37.7x)",
+            "score": 24,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +12.3% YoY | PAT +12.1% YoY",
+            "reading": "Consistent growth",
+            "score": 16,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 19.79% | PAT Margin 14.29%",
+            "reading": "Healthy capital efficiency",
+            "score": 17,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.66 (FY26)",
+            "reading": "Moderate leverage | Positive CFO",
+            "score": 9,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 100% | OFS 0%",
+            "reading": "Majority funds go into company growth/debt reduction",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 10,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/supreet-chemicals-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/supreet-chemicals-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/supreet-chemicals-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/supreet-chemicals-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/supreet-chemicals-ipo-review"
+      },
+      "titles": {
+        "en": "Supreet Chemicals IPO Review: Price Band ₹134-₹142, P/E & 3-Year Results",
+        "gu": "સુપ્રીત કેમિકલ્સ IPO રિવ્યૂ: પ્રાઈસ બેન્ડ ₹134-₹142, વેલ્યુએશન અને ફાઈનાન્શિયલ ડેટા",
+        "hi": "सुप्रीत केमिकल्स आईपीओ रिव्यू: प्राइस बैंड, वित्तीय नतीजे और बिजनेस मॉडल",
+        "ta": "Supreet Chemicals IPO Review: விலைப் பேண்டு, PE விகிதம் & முழுமையான நிதி விவரங்கள்",
+        "te": "సుప్రీత్ కెమికల్స్ ఐపీఓ రివ్యూ: ప్రైస్ బ్యాండ్, విలువ & ఫైనాన్షియల్స్"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/supreet-chemicals-ipo-review.jpg",
+      "updated_at": "2026-12-23T12:02:23+05:30"
+    },
     {
       "slug": "oswal-cables-ipo-review",
       "company": "Oswal Cables",
