@@ -140,7 +140,7 @@
   {
     "id": "ord_9bf3ccd9ae",
     "company_name": "Apsis Aerocom Limited",
-    "short_company_name": "Apsis Aerocom",
+    "short_company_name": "Apsis Aerocom Limited",
     "order_value_cr": 28.86,
     "order_value_display": "₹28.86 Cr",
     "client_name": "A local customer in Defence segment",
@@ -153,14 +153,11 @@
     "debt_to_equity": null,
     "is_debt_free": false,
     "ratio_pct": 3.95,
-    "source": "NSE Announcement",
-    "date": "24 Dec 2026",
-    "iso_date": "2026-12-24T12:00:46+05:30",
-    "event_ts": 1798085383.0,
-    "added_ts": 1798093846.395198,
-    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-24-dec-2026#ord_9bf3ccd9ae",
+    "source": "NSE/BSE Filing",
     "filing_url": "https://nsearchives.nseindia.in/corporate/APSIS2025_24122026093919_Dislcosure_under_Reg30_Work_order_23122026.pdf",
-    "verified": true
+    "iso_date": "2026-12-24T12:00:46+05:30",
+    "verified": true,
+    "article_url": "https://marketmunafa.com/posts/2026/12/bondada-engineering-5601-cr-order-wins-24-dec-2026#ord_9bf3ccd9ae"
   },
   {
     "id": "ord_b0eada41dc",
