@@ -118,7 +118,7 @@
   {
     "id": "ord_cd2f4dc676",
     "company_name": "Pace Digitek Limited",
-    "short_company_name": "Pace Digitek",
+    "short_company_name": "Pace Digitek Limited",
     "order_value_cr": 367.33,
     "order_value_display": "₹367.33 Cr",
     "client_name": "G R Infraprojects Limited",
@@ -131,14 +131,11 @@
     "debt_to_equity": null,
     "is_debt_free": false,
     "ratio_pct": 10.03,
-    "source": "NSE Announcement",
-    "date": "24 Dec 2026",
-    "iso_date": "2026-12-24T13:12:56+05:30",
-    "event_ts": 1798096584.0,
-    "added_ts": 1798098176.6047747,
-    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-24-dec-2026#ord_cd2f4dc676",
+    "source": "NSE/BSE Filing",
     "filing_url": "https://nsearchives.nseindia.in/corporate/PACE_24122026124610_Order_Intimation-GR_Infra.pdf",
-    "verified": true
+    "iso_date": "2026-12-24T13:12:56+05:30",
+    "verified": true,
+    "article_url": "https://marketmunafa.com/posts/2026/12/bondada-engineering-5601-cr-order-wins-24-dec-2026#ord_cd2f4dc676"
   },
   {
     "id": "ord_9bf3ccd9ae",
