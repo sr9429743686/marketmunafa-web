@@ -5,9 +5,18 @@
     <link>https://marketmunafa.com/</link>
     <description>Indian Stock Market, NSE/BSE Order Wins, Quarterly Results, Intraday Pivots &amp; IPO News</description>
     <language>en-in</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:54:08 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:55:00 +0530</lastBuildDate>
     <atom:link href="https://marketmunafa.com/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Tata Steel Advances Amalgamation Plan for Group Entities on NSE (24 Dec)</title>
+      <link>https://marketmunafa.com/posts/2026/12/tata-steel-amalgamation-merger-24-dec-2026</link>
+      <guid isPermaLink="true">https://marketmunafa.com/posts/2026/12/tata-steel-amalgamation-merger-24-dec-2026</guid>
+      <pubDate>Thu, 24 Dec 2026 11:54:59 +0530</pubDate>
+      <category>STOCK NEWS</category>
+      <description>Tata Steel has officially updated the stock exchanges regarding its ongoing amalgamation and merger schemes for group subsidiaries.</description>
+      <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/tata-steel-amalgamation-merger-24-dec-2026.jpg" medium="image" width="1280" height="720" />
+    </item>
     <item>
       <title>Tata Steel Amalgamation, Carlsberg IPO &amp; Can Fin Dividend (24 Dec)</title>
       <link>https://marketmunafa.com/posts/2026/12/today-stock-market-news-24-dec-2026</link>
@@ -268,15 +277,6 @@
       <category>INTRADAY</category>
       <description>Track official NSE and BSE corporate announcements for December 21, 2026. Review verified order wins from ITI Limited, RailTel, LCC Projects, and more.</description>
       <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/stocks-in-news-today-21-dec-2026.jpg" medium="image" width="1280" height="720" />
-    </item>
-    <item>
-      <title>Affle 3I &amp; Milestone Gears: Stock Market News Brief (20 Dec 2026)</title>
-      <link>https://marketmunafa.com/posts/2026/12/today-stock-market-news-20-dec-2026</link>
-      <guid isPermaLink="true">https://marketmunafa.com/posts/2026/12/today-stock-market-news-20-dec-2026</guid>
-      <pubDate>Sun, 20 Dec 2026 19:58:20 +0530</pubDate>
-      <category>MARKET NEWS</category>
-      <description>Catch today's essential Indian stock market updates featuring Affle 3I acquisition filings and Milestone Gears board meeting schedules.</description>
-      <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/today-stock-market-news-20-dec-2026.jpg" medium="image" width="1280" height="720" />
     </item>
   </channel>
 </rss>
