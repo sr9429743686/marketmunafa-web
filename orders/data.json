@@ -2,7 +2,7 @@
   {
     "id": "ord_8910a70050",
     "company_name": "Qualitek Labs Limited",
-    "short_company_name": "Qualitek Labs",
+    "short_company_name": "Qualitek Labs Limited",
     "order_value_cr": 8.9,
     "order_value_display": "₹8.90 Cr",
     "client_name": "JSW Utkal Steel Limited",
@@ -15,14 +15,11 @@
     "debt_to_equity": null,
     "is_debt_free": false,
     "ratio_pct": 1.45,
-    "source": "BSE Announcement",
-    "date": "24 Dec 2026",
-    "iso_date": "2026-12-24T14:23:29+05:30",
-    "event_ts": 1798099254.48,
-    "added_ts": 1798102409.612537,
-    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-24-dec-2026#ord_8910a70050",
+    "source": "NSE/BSE Filing",
     "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fb2ac178-ce70-4ba3-8d1f-25403ab8af53.pdf",
-    "verified": true
+    "iso_date": "2026-12-24T14:23:29+05:30",
+    "verified": true,
+    "article_url": "https://marketmunafa.com/posts/2026/12/bondada-engineering-5601-cr-order-wins-24-dec-2026#ord_8910a70050"
   },
   {
     "id": "ord_1b52fca12e",
