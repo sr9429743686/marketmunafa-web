@@ -725,11 +725,187 @@
       font-size: 12px;
     }
 
+    /* OJAS-Style Responsive Breaking News Table */
+    .bn-box {
+      display: none;
+      width: 100%;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      margin-bottom: 20px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    }
+    .bn-head {
+      background: var(--accent);
+      color: #ffffff;
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .bn-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .bn-live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #fde047;
+      flex-shrink: 0;
+      box-shadow: 0 0 6px rgba(253, 224, 71, 0.9);
+      animation: bnPulse 1.4s ease-in-out infinite;
+    }
+    .bn-box.is-paused .bn-live-dot {
+      animation: none;
+      opacity: 0.65;
+    }
+    @keyframes bnPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    .bn-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .bn-count {
+      font-size: 11px;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+      padding: 2px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .bn-pause-btn {
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      padding: 4px 11px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 0.15s ease;
+    }
+    .bn-pause-btn:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+    .bn-pause-btn.paused {
+      background: #ffffff;
+      color: var(--accent);
+      border-color: #ffffff;
+    }
+    .bn-viewport {
+      height: 215px;
+      overflow-y: auto;
+      overflow-x: hidden;
+      background: var(--paper);
+      scrollbar-width: thin;
+      scrollbar-color: var(--rule) transparent;
+      -webkit-overflow-scrolling: touch;
+    }
+    .bn-viewport::-webkit-scrollbar { width: 5px; }
+    .bn-viewport::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 4px; }
+    .bn-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+    .bn-table tr {
+      border-bottom: 1px solid var(--rule);
+      transition: background 0.15s ease;
+    }
+    .bn-table tr:hover {
+      background: var(--paper-alt);
+    }
+    .bn-table td {
+      padding: 9px 12px;
+      vertical-align: middle;
+    }
+    .bn-col-no {
+      width: 38px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--accent);
+      padding-right: 4px !important;
+    }
+    .bn-col-title {
+      width: auto;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+    }
+    .bn-link {
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.42;
+      color: var(--accent-blue);
+      display: inline;
+    }
+    .bn-link:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    .bn-new-tag {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 5px;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      background: var(--accent);
+      color: #ffffff;
+      border-radius: 3px;
+      vertical-align: middle;
+    }
+    .bn-mob-meta {
+      display: none;
+      margin-top: 3px;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .bn-col-meta {
+      width: 245px;
+      text-align: right;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .bn-cat-pill {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--paper-alt);
+      border: 1px solid var(--rule);
+      padding: 1px 6px;
+      border-radius: 3px;
+      margin-right: 6px;
+    }
+
     /* Responsive Breakpoints */
     @media (max-width: 1020px) {
       .front-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
       .front-right-col { grid-column: 1 / -1; border-left: none; padding-left: 0; border-top: 1px solid var(--rule); padding-top: 20px; }
       .latest-grid { grid-template-columns: repeat(2, 1fr); }
+      .bn-col-meta { width: 190px; }
     }
     @media (max-width: 760px) {
       .edition-in { padding: 5px 12px; }
@@ -745,6 +921,14 @@
       .cat-col-lead img { width: 120px; height: 74px; }
       .latest-grid { grid-template-columns: 1fr; gap: 14px; }
       .ftr-grid { grid-template-columns: 1fr; gap: 20px; }
+      .bn-head { padding: 7px 10px; }
+      .bn-title { font-size: 12.5px; }
+      .bn-viewport { height: 195px; }
+      .bn-table td { padding: 8px 10px; }
+      .bn-col-no { width: 30px; padding-left: 8px !important; }
+      .bn-col-meta { display: none; }
+      .bn-mob-meta { display: block; }
+      .bn-link { font-size: 13.5px; }
     }
   </style>
 </head>
@@ -865,6 +1049,24 @@
         <button type="button" onclick="resetHome()" style="margin-left:10px;background:none;border:1px solid var(--rule);color:var(--ink);padding:3px 9px;border-radius:4px;font-size:12px;font-weight:700;cursor:pointer;">Home</button>
       </div>
     </div>
+
+    <!-- OJAS-Style Breaking News Table (Latest 15 Posts, Pause/Play, Auto-Language Sync) -->
+    <section class="bn-box" id="mm-breaking-box" aria-label="Breaking News">
+      <div class="bn-head">
+        <div class="bn-title-wrap">
+          <span class="bn-live-dot" aria-hidden="true"></span>
+          <span class="bn-title">Breaking News</span>
+          <span class="bn-count" id="bn-count-badge">Latest 15</span>
+        </div>
+        <button type="button" class="bn-pause-btn" id="bn-toggle-btn" aria-pressed="false" title="Pause or Resume Breaking News">&#10074;&#10074; Pause</button>
+      </div>
+      <div class="bn-viewport" id="bn-viewport">
+        <table class="bn-table" aria-label="Latest 15 Breaking News Posts">
+          <tbody id="bn-tbody-primary"></tbody>
+          <tbody id="bn-tbody-clone" aria-hidden="true"></tbody>
+        </table>
+      </div>
+    </section>
 
     <!-- Front Page 3-Column Newspaper Grid -->
     <section class="front-grid" id="front-grid">
@@ -1221,7 +1423,113 @@
       }
     }
 
+    var BN_PAUSED = false;
+    var BN_HOVERED = false;
+    var BN_TOUCH_HOLD_UNTIL = 0;
+    var BN_SCROLL_Y = 0;
+    var BN_RAF_ID = null;
+    var BN_LAST_TS = 0;
+    var BN_SPEED_PX_SEC = 28;
+
+    function updateBreakingPauseBtn() {
+      var btn = document.getElementById("bn-toggle-btn");
+      var box = document.getElementById("mm-breaking-box");
+      if (!btn || !box) return;
+      btn.classList.toggle("paused", BN_PAUSED);
+      box.classList.toggle("is-paused", BN_PAUSED);
+      btn.setAttribute("aria-pressed", BN_PAUSED ? "true" : "false");
+      btn.innerHTML = BN_PAUSED ? "&#9654; Play" : "&#10074;&#10074; Pause";
+    }
+
+    function stopBreakingScrollLoop() {
+      if (BN_RAF_ID) {
+        cancelAnimationFrame(BN_RAF_ID);
+        BN_RAF_ID = null;
+      }
+      BN_LAST_TS = 0;
+    }
+
+    function startBreakingScrollLoop() {
+      if (BN_RAF_ID) return;
+      BN_LAST_TS = 0;
+      function step(ts) {
+        var vp = document.getElementById("bn-viewport");
+        var primary = document.getElementById("bn-tbody-primary");
+        var box = document.getElementById("mm-breaking-box");
+        if (!vp || !primary || !box || box.style.display === "none") {
+          BN_RAF_ID = null;
+          return;
+        }
+        if (BN_LAST_TS && !BN_PAUSED && !BN_HOVERED && !document.hidden && Date.now() >= BN_TOUCH_HOLD_UNTIL) {
+          var singleH = primary.offsetHeight;
+          if (singleH > vp.clientHeight + 2) {
+            var dt = Math.min((ts - BN_LAST_TS) / 1000, 0.1);
+            BN_SCROLL_Y += dt * BN_SPEED_PX_SEC;
+            if (BN_SCROLL_Y >= singleH) {
+              BN_SCROLL_Y -= singleH;
+            }
+            vp.scrollTop = BN_SCROLL_Y;
+          }
+        }
+        BN_LAST_TS = ts;
+        BN_RAF_ID = requestAnimationFrame(step);
+      }
+      BN_RAF_ID = requestAnimationFrame(step);
+    }
+
+    function renderBreakingNews() {
+      var box = document.getElementById("mm-breaking-box");
+      var primary = document.getElementById("bn-tbody-primary");
+      var clone = document.getElementById("bn-tbody-clone");
+      var vp = document.getElementById("bn-viewport");
+      var badge = document.getElementById("bn-count-badge");
+      if (!box || !primary || !clone || !vp) return;
+
+      var isHome = (ACTIVE_CAT === "ALL" && !SEARCH_QUERY);
+      if (!isHome || !ALL_POSTS.length) {
+        box.style.display = "none";
+        stopBreakingScrollLoop();
+        return;
+      }
+
+      var latest15 = ALL_POSTS.slice(0, 15);
+      if (badge) badge.textContent = "Latest " + latest15.length;
+
+      var rowsHtml = latest15.map(function(raw, idx) {
+        var p = locPost(raw);
+        var cat = displayCatName(p.labels[0] || "MARKET NEWS");
+        var newTag = idx < 3 ? '<span class="bn-new-tag">NEW</span>' : '';
+        return '<tr>' +
+          '<td class="bn-col-no">' + (idx + 1) + '.</td>' +
+          '<td class="bn-col-title">' +
+            '<a class="bn-link" href="' + esc(p.url) + '">' + esc(p.title) + '</a>' + newTag +
+            '<div class="bn-mob-meta">' + esc(cat) + (p.date ? ' &bull; ' + esc(p.date) : '') + '</div>' +
+          '</td>' +
+          '<td class="bn-col-meta"><span class="bn-cat-pill">' + esc(cat) + '</span>' + esc(p.date) + '</td>' +
+        '</tr>';
+      }).join("");
+
+      var prevScroll = vp.scrollTop;
+      primary.innerHTML = rowsHtml;
+      box.style.display = "block";
+
+      if (primary.offsetHeight > vp.clientHeight + 2) {
+        clone.innerHTML = rowsHtml;
+        var maxH = primary.offsetHeight;
+        BN_SCROLL_Y = prevScroll >= maxH ? (prevScroll % maxH) : prevScroll;
+        vp.scrollTop = BN_SCROLL_Y;
+        startBreakingScrollLoop();
+      } else {
+        clone.innerHTML = "";
+        BN_SCROLL_Y = 0;
+        vp.scrollTop = 0;
+        stopBreakingScrollLoop();
+      }
+      updateBreakingPauseBtn();
+    }
+
     function renderAllViews() {
+      renderBreakingNews();
       renderFrontPage();
       renderCategoryBlocks();
       renderArchiveGrid();
@@ -1324,6 +1632,42 @@
         var opened = d.classList.toggle("open");
         if (opened) document.getElementById("search-input").focus();
       });
+
+      // OJAS-Style Breaking News Pause/Play + Hover/Touch Controls
+      var bnToggleBtn = document.getElementById("bn-toggle-btn");
+      var bnViewport = document.getElementById("bn-viewport");
+      if (bnToggleBtn) {
+        bnToggleBtn.addEventListener("click", function() {
+          BN_PAUSED = !BN_PAUSED;
+          if (!BN_PAUSED && bnViewport) {
+            BN_SCROLL_Y = bnViewport.scrollTop;
+            BN_TOUCH_HOLD_UNTIL = 0;
+          }
+          updateBreakingPauseBtn();
+        });
+      }
+      if (bnViewport) {
+        bnViewport.addEventListener("mouseenter", function() { BN_HOVERED = true; });
+        bnViewport.addEventListener("mouseleave", function() {
+          BN_HOVERED = false;
+          BN_SCROLL_Y = bnViewport.scrollTop;
+        });
+        bnViewport.addEventListener("touchstart", function() {
+          BN_TOUCH_HOLD_UNTIL = Date.now() + 3000;
+        }, { passive: true });
+        bnViewport.addEventListener("touchend", function() {
+          BN_SCROLL_Y = bnViewport.scrollTop;
+          BN_TOUCH_HOLD_UNTIL = Date.now() + 2000;
+        }, { passive: true });
+        bnViewport.addEventListener("wheel", function() {
+          BN_TOUCH_HOLD_UNTIL = Date.now() + 2200;
+        }, { passive: true });
+        bnViewport.addEventListener("scroll", function() {
+          if (BN_PAUSED || BN_HOVERED || Date.now() < BN_TOUCH_HOLD_UNTIL) {
+            BN_SCROLL_Y = bnViewport.scrollTop;
+          }
+        }, { passive: true });
+      }
 
       // Dark Mode Toggle
       var darkBtn = document.getElementById("dark-mode-btn");
