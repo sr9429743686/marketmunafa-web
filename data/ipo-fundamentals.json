@@ -1078,6 +1078,108 @@
       "updated_at": "2026-12-23T12:02:23+05:30"
     },
     {
+      "slug": "oswal-cables-ipo-review",
+      "company": "Oswal Cables",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "₹106",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "scorecard": {
+        "score": 38,
+        "max_score": 75,
+        "score_display": "38 / 75",
+        "normalized_pct": 51,
+        "verdict_code": "caution",
+        "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
+        "ipo_pe": null,
+        "post_ipo_eps": null,
+        "peer_median_pe": null,
+        "implied_fair_value_inr": null,
+        "roe_pct": 21.05,
+        "pat_margin_pct": 4.71,
+        "rev_growth_yoy_pct": -2.5,
+        "pat_growth_yoy_pct": -2.8,
+        "debt_to_equity": 1.7,
+        "fresh_issue_pct": 50.0,
+        "ofs_pct": 50.0,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "negative",
+        "cfo_summary": "Negative Operating Cash Flow across reported period(s) (Latest: -₹52.50 Cr) — watch cash conversion vs reported profit.",
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "Peer Group Dynamic Cables Limited",
+            "pe": 154.31,
+            "roe": 14.58,
+            "revenue": "₹39.80 Cr"
+          }
+        ],
+        "document_source_label": "Official Company Filing / Annual Report",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": null
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Rev -2.5% YoY | PAT -2.8% YoY",
+            "reading": "Slowdown or earnings pressure",
+            "score": 4,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "ROE 21.05% | PAT Margin 4.71%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "Debt/Equity 1.70 (FY26)",
+            "reading": "High leverage (Debt > Net Worth) | Negative CFO",
+            "score": 1,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "Fresh 50% | OFS 50%",
+            "reading": "Balanced mix of Fresh Issue and OFS",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Mixed signals — review risks carefully",
+            "score": 6,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/oswal-cables-ipo-review"
+      },
+      "titles": {
+        "en": "Oswal Cables IPO Review: Price Band ₹106, 3-Year Financials & Key Risks"
+      },
+      "updated_at": "2026-12-22T23:27:01+05:30"
+    },
+    {
       "slug": "acko-technology-ipo-ipo-review",
       "company": "Acko Technology",
       "segment": "Mainboard",
