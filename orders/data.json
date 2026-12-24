@@ -231,7 +231,7 @@
   {
     "id": "ord_7aaff1407f",
     "company_name": "Vivid Electromech Limited",
-    "short_company_name": "Vivid Electromech",
+    "short_company_name": "Vivid Electromech Limited",
     "order_value_cr": 33.98,
     "order_value_display": "₹33.98 Cr",
     "client_name": "Colossus Infra-Projects Pvt. Ltd. and Prime Steel Mills Limited",
@@ -244,14 +244,11 @@
     "debt_to_equity": null,
     "is_debt_free": false,
     "ratio_pct": 4.62,
-    "source": "NSE Announcement",
-    "date": "24 Dec 2026",
-    "iso_date": "2026-12-24T09:00:08+05:30",
-    "event_ts": 1798081065.0,
-    "added_ts": 1798083008.0721762,
-    "article_url": "https://marketmunafa.com/posts/2026/12/today-order-wins-24-dec-2026#ord_7aaff1407f",
+    "source": "NSE/BSE Filing",
     "filing_url": "https://nsearchives.nseindia.in/corporate/VIVID_24122026082732_Intimation_of_Order_24-12-2026.pdf",
-    "verified": true
+    "iso_date": "2026-12-24T09:00:08+05:30",
+    "verified": true,
+    "article_url": "https://marketmunafa.com/posts/2026/12/bondada-engineering-5601-cr-order-wins-24-dec-2026#ord_7aaff1407f"
   },
   {
     "id": "ord_a62e122c84",
