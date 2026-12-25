@@ -14,7 +14,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <title>Quarterly Financial Results Dashboard (NSE/BSE) | Market Munafa</title>
-  <meta name="description" content="Track verified Indian stock market quarterly financial results: Revenue, Gross Profit, Net Profit (PAT), YoY &amp; QoQ growth, quarterly profit trends, and debt-free performers on Market Munafa." />
+  <meta name="description" content="Track verified Indian stock market quarterly financial results: Revenue, Gross Profit, Net Profit (PAT), YoY &amp; QoQ growth, multi-quarter earnings trend charts, and debt-free performers on Market Munafa." />
   <link rel="canonical" href="https://marketmunafa.com/results" />
 
   <link rel="icon" type="image/png" sizes="48x48" href="https://marketmunafa.com/logo.png?v=2" />
@@ -25,7 +25,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Market Munafa" />
   <meta property="og:title" content="Quarterly Financial Results Dashboard (NSE/BSE) | Market Munafa" />
-  <meta property="og:description" content="Track verified NSE &amp; BSE quarterly financial results, YoY &amp; QoQ revenue and net profit growth, and debt-free companies on Market Munafa." />
+  <meta property="og:description" content="Track verified NSE &amp; BSE quarterly financial results, YoY &amp; QoQ revenue and net profit growth, multi-quarter trend charts, and debt-free companies on Market Munafa." />
   <meta property="og:url" content="https://marketmunafa.com/results" />
   <meta property="og:image" content="https://marketmunafa.com/logo.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -36,7 +36,7 @@
     "@type": "CollectionPage",
     "name": "Quarterly Financial Results Dashboard",
     "url": "https://marketmunafa.com/results",
-    "description": "Verified NSE & BSE quarterly financial results with Revenue, Gross Profit, Net Profit, YoY & QoQ growth, and debt-free filters.",
+    "description": "Verified NSE & BSE quarterly financial results with Revenue, Gross Profit, Net Profit, YoY & QoQ growth, multi-quarter bar charts, and debt-free filters.",
     "publisher": {
       "@type": "Organization",
       "name": "Market Munafa",
@@ -88,6 +88,13 @@
       --green-border: #a7f3d0;
       --up: #15803d;
       --dn: #b91c1c;
+      /* Multi-Quarter Chart Theme Colors (Market Munafa Editorial Palette) */
+      --ch-rev: #111827;
+      --ch-gp: #1d4ed8;
+      --ch-pat: #15803d;
+      --ch-loss: #b91c1c;
+      --ch-grid: #e5e7eb;
+      --ch-axis: #9ca3af;
       --serif: 'Merriweather', 'Noto Sans Gujarati', 'Noto Sans Devanagari', Georgia, serif;
       --sans: 'Inter', 'Noto Sans Gujarati', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
     }
@@ -109,6 +116,12 @@
       --green-border: #166534;
       --up: #4ade80;
       --dn: #f87171;
+      --ch-rev: #e2e8f0;
+      --ch-gp: #60a5fa;
+      --ch-pat: #4ade80;
+      --ch-loss: #f87171;
+      --ch-grid: #253041;
+      --ch-axis: #475569;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -229,12 +242,7 @@
     }
     .dash-sub strong { color: var(--ink); }
 
-    .hero-right {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .hero-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .seg-toggle {
       display: inline-flex;
       border: 1px solid var(--rule);
@@ -252,10 +260,7 @@
       cursor: pointer;
       font-family: inherit;
     }
-    .seg-btn.active {
-      background: var(--ink);
-      color: var(--paper);
-    }
+    .seg-btn.active { background: var(--ink); color: var(--paper); }
 
     /* 4 Newspaper KPI Cards */
     .kpi-grid {
@@ -323,16 +328,8 @@
       transition: border-color 0.15s ease, color 0.15s ease;
     }
     .tab-btn:hover { border-color: var(--accent); color: var(--accent); }
-    .tab-btn.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
-    body.dark-mode .tab-btn.active {
-      background: #dc2626;
-      border-color: #dc2626;
-      color: #ffffff;
-    }
+    .tab-btn.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+    body.dark-mode .tab-btn.active { background: #dc2626; border-color: #dc2626; color: #ffffff; }
 
     .controls-row {
       display: flex;
@@ -341,12 +338,7 @@
       flex-wrap: wrap;
       gap: 10px;
     }
-    .search-wrap {
-      display: flex;
-      gap: 8px;
-      flex: 1;
-      min-width: 220px;
-    }
+    .search-wrap { display: flex; gap: 8px; flex: 1; min-width: 220px; }
     .search-input {
       flex: 1;
       padding: 8px 13px;
@@ -393,30 +385,26 @@
       cursor: pointer;
       font-family: inherit;
     }
-    .cmp-pill.active {
-      background: var(--ink);
-      color: var(--paper);
-    }
+    .cmp-pill.active { background: var(--ink); color: var(--paper); }
 
-    /* Results Cards Grid */
+    /* Spacious 2-Column Editorial Cards Grid (Optimal width for Multi-Quarter Grouped Charts) */
     .cards-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
     }
-    @media (max-width: 1020px) { .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (max-width: 680px) { .cards-grid { grid-template-columns: minmax(0, 1fr); } }
+    @media (max-width: 820px) { .cards-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; } }
 
     .res-card {
       background: var(--paper);
       border: 1px solid var(--rule);
       border-left: 4px solid var(--accent);
       border-radius: 6px;
-      padding: 15px 16px;
+      padding: 16px 17px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 11px;
+      gap: 12px;
       min-width: 0;
       transition: border-color 0.15s ease, box-shadow 0.15s ease;
     }
@@ -431,16 +419,12 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 11.2px;
+      font-size: 11.4px;
       font-weight: 700;
       color: var(--muted);
       margin-bottom: 4px;
     }
-    .card-date {
-      color: var(--accent);
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-    }
+    .card-date { color: var(--accent); text-transform: uppercase; letter-spacing: 0.4px; }
     .card-head {
       display: flex;
       justify-content: space-between;
@@ -452,7 +436,7 @@
     }
     .comp-name {
       font-family: var(--serif);
-      font-size: 16px;
+      font-size: 17px;
       font-weight: 900;
       line-height: 1.3;
       color: var(--ink);
@@ -468,7 +452,7 @@
       font-variant-numeric: tabular-nums;
       background: var(--paper-alt);
       border: 1px solid var(--rule);
-      padding: 2px 7px;
+      padding: 2px 8px;
       border-radius: 4px;
     }
 
@@ -476,7 +460,7 @@
     .m-table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 13px;
+      font-size: 13.2px;
       margin-bottom: 12px;
       font-variant-numeric: tabular-nums;
     }
@@ -504,175 +488,70 @@
     .neg { color: var(--dn) !important; font-weight: 800; }
     .neu { color: var(--muted) !important; font-weight: 600; }
 
-    /* Multi-Metric Grouped Bar Chart (Revenue, Gross Profit & Net Profit) */
+    /* Multi-Quarter SVG Earnings Trend Chart (Exact Screenshot Style + Theme Colors) */
     .chart-box {
       background: var(--paper-alt);
       border: 1px solid var(--rule);
-      border-radius: 5px;
-      padding: 9px 10px 8px;
+      border-radius: 6px;
+      padding: 12px 10px 8px;
     }
-    .chart-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 6px;
-      margin-bottom: 6px;
-      flex-wrap: wrap;
-    }
-    .chart-title {
-      font-size: 11px;
+    .chart-main-title {
+      text-align: center;
+      font-family: var(--sans);
+      font-size: 12.5px;
       font-weight: 800;
-      color: var(--ink-soft);
-    }
-    .chart-tabs {
-      display: inline-flex;
-      border: 1px solid var(--rule);
-      border-radius: 4px;
-      overflow: hidden;
-      background: var(--paper);
-    }
-    .chart-tab {
-      border: none;
-      background: transparent;
-      color: var(--muted);
-      font-size: 10px;
-      font-weight: 700;
-      padding: 2px 7px;
-      cursor: pointer;
-      font-family: inherit;
-    }
-    .chart-tab.active {
-      background: var(--ink);
-      color: var(--paper);
+      color: var(--ink);
+      margin-bottom: 7px;
+      letter-spacing: -0.1px;
     }
     .chart-legend {
       display: flex;
+      justify-content: center;
+      align-items: center;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 14px;
       margin-bottom: 8px;
-      font-size: 10px;
+      font-size: 11px;
       font-weight: 700;
-      color: var(--muted);
+      color: var(--ink-soft);
     }
     .leg-item {
       display: inline-flex;
       align-items: center;
-      gap: 4px;
+      gap: 5px;
     }
-    .leg-dot {
-      width: 8px;
+    .leg-swatch {
+      width: 20px;
       height: 8px;
-      border-radius: 2px;
+      border-radius: 1.5px;
       display: inline-block;
     }
-    .leg-rev { background: var(--accent-blue); }
-    .leg-gp { background: #d97706; }
-    .leg-pat { background: var(--up); }
-    .leg-loss { background: var(--dn); }
-    .leg-prev { background: #94a3b8; }
-    body.dark-mode .leg-gp { background: #f59e0b; }
+    .sw-rev { background: var(--ch-rev); }
+    .sw-gp { background: var(--ch-gp); }
+    .sw-pat { background: var(--ch-pat); }
+    .sw-loss { background: var(--ch-loss); }
 
-    .bars-wrap {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-around;
-      gap: 6px;
-    }
-    .bar-col {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      min-width: 0;
-    }
-    .bar-num {
-      font-size: 9.8px;
-      font-weight: 800;
-      color: var(--ink);
-      margin-bottom: 3px;
-      white-space: nowrap;
-      font-variant-numeric: tabular-nums;
-    }
-    .bar-track {
+    .svg-chart-wrap {
       width: 100%;
-      height: 62px;
-      display: flex;
-      align-items: flex-end;
-      justify-content: center;
-      border-bottom: 1px solid var(--rule);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
     }
-    .bar-fill {
-      width: 72%;
-      max-width: 28px;
-      border-radius: 3px 3px 0 0;
-      min-height: 5px;
-    }
-    .bar-rev { background: var(--accent-blue); }
-    .bar-gp { background: #d97706; }
-    body.dark-mode .bar-gp { background: #f59e0b; }
-    .bar-pos { background: var(--up); }
-    .bar-neg { background: var(--dn); }
-    .bar-prev { opacity: 0.42; }
-
-    /* Grouped Multi-Bar Columns */
-    .grp-wrap {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-around;
-      gap: 8px;
-    }
-    .grp-col {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      min-width: 0;
-    }
-    .grp-bars {
+    .mm-svg-chart {
       width: 100%;
-      height: 76px;
-      display: flex;
-      align-items: flex-end;
-      justify-content: center;
-      gap: 4px;
-      padding: 0 2px;
-      border-bottom: 1px solid var(--rule);
+      height: auto;
+      display: block;
+      font-family: var(--sans);
     }
-    .sub-bar {
-      flex: 1;
-      max-width: 24px;
-      height: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: flex-end;
-      min-width: 0;
-    }
-    .sub-num {
-      font-size: 9.2px;
-      font-weight: 800;
-      color: var(--ink);
-      margin-bottom: 2px;
-      white-space: nowrap;
-      font-variant-numeric: tabular-nums;
-    }
-    .sub-num.muted-num { color: var(--muted); font-weight: 700; }
-    .sub-fill {
-      width: 100%;
-      border-radius: 3px 3px 0 0;
-      min-height: 5px;
-    }
-    .bar-lbl {
-      font-size: 9.8px;
-      font-weight: 700;
-      color: var(--muted);
-      margin-top: 4px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      max-width: 100%;
-      text-align: center;
-    }
+    .mm-svg-chart .grid-line { stroke: var(--ch-grid); stroke-width: 1; }
+    .mm-svg-chart .axis-line { stroke: var(--ch-axis); stroke-width: 1.2; }
+    .mm-svg-chart .tick-lbl { fill: var(--muted); font-size: 10px; font-weight: 600; }
+    .mm-svg-chart .x-lbl { fill: var(--ink-soft); font-size: 10.5px; font-weight: 700; }
+    .mm-svg-chart .bar-val-lbl { fill: var(--ink); font-size: 9.8px; font-weight: 800; }
+    .mm-svg-chart .bar-val-neg { fill: var(--ch-loss); font-size: 9.8px; font-weight: 800; }
+    .mm-svg-chart .fill-rev { fill: var(--ch-rev); }
+    .mm-svg-chart .fill-gp { fill: var(--ch-gp); }
+    .mm-svg-chart .fill-pat { fill: var(--ch-pat); }
+    .mm-svg-chart .fill-loss { fill: var(--ch-loss); }
 
     /* Card Footer */
     .card-foot {
@@ -874,7 +753,7 @@
       <li><a href="/live-buying">Live Buying Tracker</a></li>
       <li><a href="/ipo-fundamental">IPO Fundamental Hub</a></li>
       <li><a href="/results">Quarterly Results Dashboard</a></li>
-      <li><a href="/tools">Free Stock Market Calculators</a></li>
+      <li><a href="https://marketmunafa.com/tools.html">Free Stock Market Calculators</a></li>
     </ul>
     <div class="drawer-grp-title">News Sections</div>
     <ul class="drawer-links">
@@ -942,7 +821,7 @@
       <a class="sec-tool-link" href="/live-buying">Live Buying &#8599;</a>
       <a class="sec-tool-link" href="/ipo-fundamental">IPO Hub &#8599;</a>
       <a class="sec-tool-link active-tab" href="/results">Results Hub &#8599;</a>
-      <a class="sec-tool-link" href="/tools">Calculators &#8599;</a>
+      <a class="sec-tool-link" href="https://marketmunafa.com/tools.html">Calculators &#8599;</a>
     </div>
   </nav>
 
@@ -1033,7 +912,7 @@
       </table>
     </section>
 
-    <!-- See More Button (12 cards per batch = clean 2 & 3 column rows) -->
+    <!-- Load More Button -->
     <div class="see-more-wrap" id="seeMoreWrap" style="display:none;">
       <button class="see-more-btn" id="seeMoreBtn" type="button">Load More Results</button>
     </div>
@@ -1070,7 +949,7 @@
           <li><a href="/live-buying">Live Buying Tracker</a></li>
           <li><a href="/ipo-fundamental">IPO Fundamental Hub</a></li>
           <li><a href="/results">Results Dashboard</a></li>
-          <li><a href="/tools">Free Calculators</a></li>
+          <li><a href="https://marketmunafa.com/tools.html">Free Calculators</a></li>
           <li><a href="/about">About Us</a></li>
           <li><a href="/contact">Contact</a></li>
           <li><a href="/privacy">Privacy Policy</a></li>
@@ -1086,6 +965,7 @@
 
   <script>
     (function () {
+      var FUNDAMENTALS_URL = "https://marketmunafa.com/tools.html";
       var PAGE_SIZE = 12;
       var ALL_RESULTS = [];
       var ACTIVE_FILTER = "latest";
@@ -1117,6 +997,17 @@
         return n.toLocaleString("en-IN", { maximumFractionDigits: 2 });
       }
 
+      function fmtChartVal(v) {
+        var n = toNumOrNull(v);
+        if (n === null) return "";
+        var abs = Math.abs(n);
+        var sign = n < 0 ? "-" : "";
+        if (abs >= 100000) return sign + (abs / 1000).toFixed(0) + "k";
+        if (abs >= 10000) return sign + (abs / 1000).toFixed(1).replace(/\.0$/, "") + "k";
+        if (abs >= 100) return sign + Math.round(abs).toLocaleString("en-IN");
+        return sign + Number(abs.toFixed(1));
+      }
+
       function isDigestPlaceholderName(name) {
         var s = String(name || "").trim();
         return /^(?:daily|today'?s)\s+(?:quarterly\s+|corporate\s+)?(?:financial\s+)?results?(?:\s+digest)?$/i.test(s);
@@ -1130,6 +1021,11 @@
           .trim();
       }
 
+      function shortChartCompany(name) {
+        var s = String(name || "").replace(/\b(limited|ltd\.?|private|pvt\.?|co\.?)\b/gi, "").replace(/\s+/g, " ").trim();
+        return s.length > 32 ? (s.slice(0, 30).trim() + "...") : s;
+      }
+
       function parseDateMs(item) {
         var raw = item.iso_date || item.date || item.date_display || "";
         var t = Date.parse(raw);
@@ -1141,10 +1037,11 @@
         var m = s.match(/(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*[\s'-]*(\d{2,4})/i);
         if (!m) return null;
         var monMap = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+        var monDisp = { 1: "Jan", 2: "Feb", 3: "Mar", 4: "Apr", 5: "May", 6: "Jun", 7: "Jul", 8: "Aug", 9: "Sep", 10: "Oct", 11: "Nov", 12: "Dec" };
         var mon = monMap[m[1].toLowerCase().slice(0, 3)];
         var yr = parseInt(m[2], 10);
         if (yr < 100) yr += 2000;
-        return { mon: mon, yr: yr, idx: yr * 12 + mon };
+        return { mon: mon, yr: yr, idx: yr * 12 + mon, label: monDisp[mon] + " " + yr };
       }
 
       function calcSafeGrowth(curr, prev) {
@@ -1180,13 +1077,12 @@
         };
       }
 
-      // Enrich missing YoY / QoQ Net Profit & Prev labels from quarterly_history + fix Standalone (S) badge
+      // Enrich missing YoY / QoQ values from quarterly_history + fix Standalone (S) badge
       function enrichResultRecord(raw) {
         var item = Object.assign({}, raw);
         var hist = Array.isArray(item.quarterly_history) ? item.quarterly_history : [];
         var currQ = parseQuarterLabel(item.curr_q_label || (hist.length ? hist[hist.length - 1].q : ""));
 
-        // Detect Standalone "(S)" label accurately when basis defaulted to Consolidated
         var currLblStr = String(item.curr_q_label || "");
         if (/\(S\)/i.test(currLblStr) && (!item.basis || /^consolidated$/i.test(String(item.basis).trim()))) {
           item._basis_display = "Standalone";
@@ -1205,30 +1101,28 @@
             if (diff === 3) qoqMatch = h;
           });
 
-          // Fill missing YoY Net Profit & label from history (e.g. Swara Baby, Crystal Crop!)
           if (toNumOrNull(item.np_yoy_prev) === null && yoyMatch && toNumOrNull(yoyMatch.net_profit) !== null) {
             item.np_yoy_prev = toNumOrNull(yoyMatch.net_profit);
             if (!item.prev_yoy_label || /^prev\s*yr$/i.test(String(item.prev_yoy_label).trim())) {
               item.prev_yoy_label = yoyMatch.q;
             }
           }
-          if (toNumOrNull(item.rev_yoy_prev) === null && yoyMatch && toNumOrNull(yoyMatch.revenue || yoyMatch.sales) !== null) {
-            item.rev_yoy_prev = toNumOrNull(yoyMatch.revenue || yoyMatch.sales);
+          if (toNumOrNull(item.rev_yoy_prev) === null && yoyMatch && toNumOrNull(yoyMatch.revenue !== undefined ? yoyMatch.revenue : yoyMatch.sales) !== null) {
+            item.rev_yoy_prev = toNumOrNull(yoyMatch.revenue !== undefined ? yoyMatch.revenue : yoyMatch.sales);
           }
           if (toNumOrNull(item.net_profit_yoy) === null && toNumOrNull(item.np_yoy_prev) !== null) {
             var gY = calcSafeGrowth(item.np_curr, item.np_yoy_prev);
             if (gY) item.net_profit_yoy = gY.pct !== undefined ? gY.pct : gY.sortVal;
           }
 
-          // Fill missing QoQ Net Profit & label from history (e.g. Veritas Finance!)
           if (toNumOrNull(item.np_qoq_prev) === null && qoqMatch && toNumOrNull(qoqMatch.net_profit) !== null) {
             item.np_qoq_prev = toNumOrNull(qoqMatch.net_profit);
             if (!item.prev_qoq_label || /^prev\s*qtr$/i.test(String(item.prev_qoq_label).trim())) {
               item.prev_qoq_label = qoqMatch.q;
             }
           }
-          if (toNumOrNull(item.rev_qoq_prev) === null && qoqMatch && toNumOrNull(qoqMatch.revenue || qoqMatch.sales) !== null) {
-            item.rev_qoq_prev = toNumOrNull(qoqMatch.revenue || qoqMatch.sales);
+          if (toNumOrNull(item.rev_qoq_prev) === null && qoqMatch && toNumOrNull(qoqMatch.revenue !== undefined ? qoqMatch.revenue : qoqMatch.sales) !== null) {
+            item.rev_qoq_prev = toNumOrNull(qoqMatch.revenue !== undefined ? qoqMatch.revenue : qoqMatch.sales);
           }
           if (toNumOrNull(item.net_profit_qoq) === null && toNumOrNull(item.np_qoq_prev) !== null) {
             var gQ = calcSafeGrowth(item.np_curr, item.np_qoq_prev);
@@ -1243,7 +1137,7 @@
         if (toNumOrNull(item.np_yoy_prev) !== null) sc += 3;
         if (toNumOrNull(item.rev_yoy_prev) !== null) sc += 3;
         if (toNumOrNull(item.cmp) !== null) sc += 2;
-        if (item.post_url && !/\/tools(?:#|$)/i.test(item.post_url)) sc += 2;
+        if (item.post_url && !/\/tools(?:\.html|#|$)/i.test(item.post_url)) sc += 2;
         if (Array.isArray(item.quarterly_history)) sc += Math.min(4, item.quarterly_history.length);
         return sc;
       }
@@ -1266,11 +1160,6 @@
         var clean = ordered.map(function (k) { return byKey[k]; });
         clean.sort(function (a, b) { return parseDateMs(b) - parseDateMs(a); });
         return clean;
-      }
-
-      function screenerUrl(companyName) {
-        var q = encodeURIComponent(String(companyName || "").replace(/\b(limited|ltd\.?)\b/gi, "").trim());
-        return "https://www.screener.in/search/?q=" + q;
       }
 
       function getFilteredList() {
@@ -1317,147 +1206,212 @@
         document.getElementById("kpi-top").textContent = topGrowth !== null ? ((topGrowth > 0 ? "+" : "") + topGrowth.toFixed(1) + "%") : "—";
       }
 
-      function fmtShortChartNum(v) {
-        var n = toNumOrNull(v);
-        if (n === null) return "";
-        var abs = Math.abs(n);
-        var sign = n < 0 ? "-" : "";
-        if (abs >= 10000) return sign + (abs / 1000).toFixed(1).replace(/\.0$/, "") + "k";
-        if (abs >= 1000) return sign + Math.round(abs).toLocaleString("en-IN");
-        if (abs >= 100) return sign + Math.round(abs);
-        return sign + Number(abs.toFixed(1));
+      // Compute clean Y-axis step size (e.g., 20, 50, 100, 200, 500...)
+      function computeNiceStep(range, targetTicks) {
+        if (range <= 0) return 10;
+        var rough = range / Math.max(2, targetTicks);
+        var pow10 = Math.pow(10, Math.floor(Math.log(rough) / Math.LN10));
+        var norm = rough / pow10;
+        var niceNorm = norm <= 1 ? 1 : (norm <= 2 ? 2 : (norm <= 2.5 ? 2.5 : (norm <= 5 ? 5 : 10)));
+        return niceNorm * pow10;
       }
 
-      function buildBarChartHtml(item, m) {
+      // Build unified multi-quarter dataset (merging quarterly_history + current + YoY/QoQ prev figures)
+      function collectMultiQuarterSeries(item) {
+        var byIdx = {};
+        var fallbackOrder = [];
+
+        function upsertQuarter(rawLabel, rev, gp, np) {
+          var pq = parseQuarterLabel(rawLabel);
+          var key = pq ? ("q_" + pq.idx) : ("raw_" + String(rawLabel || "").trim().toLowerCase());
+          var cleanLbl = pq ? pq.label : String(rawLabel || "").replace(/\s*\([sc]\)/gi, "").trim();
+          if (!cleanLbl) return;
+          if (!byIdx[key]) {
+            byIdx[key] = {
+              idx: pq ? pq.idx : (100000 + fallbackOrder.length),
+              label: cleanLbl,
+              rev: null,
+              gp: null,
+              np: null
+            };
+            fallbackOrder.push(key);
+          }
+          var entry = byIdx[key];
+          var rN = toNumOrNull(rev);
+          var gN = toNumOrNull(gp);
+          var pN = toNumOrNull(np);
+          if (rN !== null) entry.rev = rN;
+          if (gN !== null) entry.gp = gN;
+          if (pN !== null) entry.np = pN;
+        }
+
         var hist = Array.isArray(item.quarterly_history) ? item.quarterly_history : [];
-        var revCurr = toNumOrNull(item.rev_curr);
-        var gpCurr = toNumOrNull(m.gpCurr);
-        var npCurr = toNumOrNull(item.np_curr);
-        var revPrev = toNumOrNull(m.revPrev);
-        var gpPrev = toNumOrNull(m.gpPrev);
-        var npPrev = toNumOrNull(m.npPrev);
-
-        // Check if quarterly_history has multi-quarter Revenue + Gross Profit data
-        var richHist = hist.slice(-4).map(function (h) {
-          var r = toNumOrNull(h.revenue !== undefined ? h.revenue : (h.sales !== undefined ? h.sales : h.rev));
-          var g = toNumOrNull(h.gross_profit !== undefined ? h.gross_profit : (h.operating_profit !== undefined ? h.operating_profit : (h.gp !== undefined ? h.gp : h.op)));
-          var p = toNumOrNull(h.net_profit !== undefined ? h.net_profit : h.pat);
-          return { q: h.q || "", rev: r, gp: g, np: p };
+        hist.forEach(function (h) {
+          if (!h || !h.q) return;
+          var r = h.revenue !== undefined ? h.revenue : (h.sales !== undefined ? h.sales : h.rev);
+          var g = h.gross_profit !== undefined ? h.gross_profit : (h.ebitda !== undefined ? h.ebitda : (h.operating_profit !== undefined ? h.operating_profit : (h.gp !== undefined ? h.gp : h.op)));
+          var p = h.net_profit !== undefined ? h.net_profit : h.pat;
+          upsertQuarter(h.q, r, g, p);
         });
-        var multiQtrHasAll = richHist.filter(function (x) { return x.rev !== null && x.gp !== null && x.np !== null; }).length >= 2;
 
-        var multiHtml = "";
-        var chartSubtitle = "";
+        var gpCurr = toNumOrNull(item.gp_curr) !== null ? item.gp_curr : item.op_curr;
+        var gpYoyPrev = toNumOrNull(item.gp_yoy_prev) !== null ? item.gp_yoy_prev : item.op_yoy_prev;
+        var gpQoqPrev = toNumOrNull(item.gp_qoq_prev) !== null ? item.gp_qoq_prev : item.op_qoq_prev;
 
-        if (multiQtrHasAll) {
-          // Case A: Multi-Quarter Grouped Bar Chart (Revenue + Gross Profit + Net Profit per quarter)
-          var allValsA = [];
-          richHist.forEach(function (x) {
-            if (x.rev !== null) allValsA.push(Math.abs(x.rev));
-            if (x.gp !== null) allValsA.push(Math.abs(x.gp));
-            if (x.np !== null) allValsA.push(Math.abs(x.np));
-          });
-          var maxA = Math.max.apply(null, allValsA.concat([1]));
-          chartSubtitle = "Last " + richHist.length + " Qtrs (₹ Cr)";
-          multiHtml = '<div class="chart-legend">' +
-              '<span class="leg-item"><i class="leg-dot leg-rev"></i>Revenue</span>' +
-              '<span class="leg-item"><i class="leg-dot leg-gp"></i>Gross Profit</span>' +
-              '<span class="leg-item"><i class="leg-dot leg-pat"></i>Net Profit</span>' +
-            '</div><div class="grp-wrap">' +
-            richHist.map(function (x) {
-              var bRev = x.rev !== null ? ('<div class="sub-bar" title="Revenue: ₹' + esc(fmtNum(x.rev)) + ' Cr"><div class="sub-num">' + esc(fmtShortChartNum(x.rev)) + '</div><div class="sub-fill bar-rev" style="height:' + Math.max(10, Math.round((Math.abs(x.rev) / maxA) * 76)) + '%;"></div></div>') : "";
-              var bGp = x.gp !== null ? ('<div class="sub-bar" title="Gross Profit: ₹' + esc(fmtNum(x.gp)) + ' Cr"><div class="sub-num">' + esc(fmtShortChartNum(x.gp)) + '</div><div class="sub-fill bar-gp" style="height:' + Math.max(10, Math.round((Math.abs(x.gp) / maxA) * 76)) + '%;"></div></div>') : "";
-              var bNp = x.np !== null ? ('<div class="sub-bar" title="Net Profit: ₹' + esc(fmtNum(x.np)) + ' Cr"><div class="sub-num">' + esc(fmtShortChartNum(x.np)) + '</div><div class="sub-fill ' + (x.np >= 0 ? "bar-pos" : "bar-neg") + '" style="height:' + Math.max(10, Math.round((Math.abs(x.np) / maxA) * 76)) + '%;"></div></div>') : "";
-              return '<div class="grp-col"><div class="grp-bars">' + bRev + bGp + bNp + '</div><div class="bar-lbl">' + esc(x.q) + '</div></div>';
-            }).join("") + '</div>';
-        } else {
-          // Case B: Guaranteed 3-Metric Bar Chart (Revenue, Gross Profit & Net Profit — Prev vs Current Quarter!)
-          var metrics = [
-            { lbl: "Revenue", curr: revCurr, prev: revPrev, cls: "bar-rev" },
-            { lbl: "Gross Profit", curr: gpCurr, prev: gpPrev, cls: "bar-gp" },
-            { lbl: "Net Profit", curr: npCurr, prev: npPrev, cls: (npCurr !== null && npCurr < 0) ? "bar-neg" : "bar-pos", prevCls: (npPrev !== null && npPrev < 0) ? "bar-neg" : "bar-pos" }
-          ].filter(function (mt) { return mt.curr !== null || mt.prev !== null; });
-
-          if (!metrics.length) return "";
-          var hasAnyPrev = metrics.some(function (mt) { return mt.prev !== null; });
-          var allValsB = [];
-          metrics.forEach(function (mt) {
-            if (mt.curr !== null) allValsB.push(Math.abs(mt.curr));
-            if (mt.prev !== null) allValsB.push(Math.abs(mt.prev));
-          });
-          var maxB = Math.max.apply(null, allValsB.concat([1]));
-          var currShort = String(item.curr_q_label || "Curr").replace(/\s*\([sc]\)/i, "");
-          var prevShort = String(m.prevLbl || (COMPARE_MODE === "yoy" ? "Prev Yr" : "Prev Qtr")).replace(/\s*\([sc]\)/i, "");
-          chartSubtitle = hasAnyPrev ? (prevShort + " vs " + currShort + " (₹ Cr)") : (currShort + " (₹ Cr)");
-
-          var legendB = '<div class="chart-legend">' +
-            '<span class="leg-item"><i class="leg-dot leg-rev"></i>Revenue</span>' +
-            '<span class="leg-item"><i class="leg-dot leg-gp"></i>Gross Profit</span>' +
-            '<span class="leg-item"><i class="leg-dot leg-pat"></i>Net Profit</span>' +
-            (hasAnyPrev ? '<span class="leg-item"><i class="leg-dot leg-prev"></i>' + esc(prevShort) + ' (Light)</span>' : '') +
-          '</div>';
-
-          var groupsB = metrics.map(function (mt) {
-            var pBar = "";
-            if (mt.prev !== null) {
-              var pH = Math.max(10, Math.round((Math.abs(mt.prev) / maxB) * 76));
-              pBar = '<div class="sub-bar" title="' + esc(mt.lbl + " (" + prevShort + "): ₹" + fmtNum(mt.prev) + " Cr") + '">' +
-                '<div class="sub-num muted-num">' + esc(fmtShortChartNum(mt.prev)) + '</div>' +
-                '<div class="sub-fill ' + (mt.prevCls || mt.cls) + ' bar-prev" style="height:' + pH + '%;"></div>' +
-              '</div>';
-            }
-            var cBar = "";
-            if (mt.curr !== null) {
-              var cH = Math.max(10, Math.round((Math.abs(mt.curr) / maxB) * 76));
-              cBar = '<div class="sub-bar" title="' + esc(mt.lbl + " (" + currShort + "): ₹" + fmtNum(mt.curr) + " Cr") + '">' +
-                '<div class="sub-num">' + esc(fmtShortChartNum(mt.curr)) + '</div>' +
-                '<div class="sub-fill ' + mt.cls + '" style="height:' + cH + '%;"></div>' +
-              '</div>';
-            }
-            return '<div class="grp-col">' +
-              '<div class="grp-bars">' + pBar + cBar + '</div>' +
-              '<div class="bar-lbl">' + esc(mt.lbl) + '</div>' +
-            '</div>';
-          }).join("");
-
-          multiHtml = legendB + '<div class="grp-wrap">' + groupsB + '</div>';
+        if (item.prev_yoy_label && !/^prev\s*yr$/i.test(String(item.prev_yoy_label).trim())) {
+          upsertQuarter(item.prev_yoy_label, item.rev_yoy_prev, gpYoyPrev, item.np_yoy_prev);
+        }
+        if (item.prev_qoq_label && !/^prev\s*qtr$/i.test(String(item.prev_qoq_label).trim())) {
+          upsertQuarter(item.prev_qoq_label, item.rev_qoq_prev, gpQoqPrev, item.np_qoq_prev);
+        }
+        if (item.curr_q_label) {
+          upsertQuarter(item.curr_q_label, item.rev_curr, gpCurr, item.np_curr);
         }
 
-        // Optional Secondary Panel: 6-Quarter Net Profit Trend (1-click toggle right on the card)
-        var hasPatTrend = hist.length >= 2;
-        var trendHtml = "";
-        if (hasPatTrend) {
-          var recent = hist.slice(-6);
-          var maxP = Math.max.apply(null, recent.map(function (h) { return Math.abs(toNumOrNull(h.net_profit) || 0); }).concat([1]));
-          var pCols = recent.map(function (h) {
-            var val = toNumOrNull(h.net_profit) || 0;
-            var pct = Math.max(12, Math.round((Math.abs(val) / maxP) * 100));
-            var cls = val >= 0 ? "bar-pos" : "bar-neg";
-            return '<div class="bar-col">' +
-              '<div class="bar-num">' + esc(fmtShortChartNum(val)) + '</div>' +
-              '<div class="bar-track"><div class="bar-fill ' + cls + '" style="height:' + pct + '%;"></div></div>' +
-              '<div class="bar-lbl">' + esc(h.q) + '</div>' +
-            '</div>';
-          }).join("");
-          trendHtml = '<div class="chart-panel-pat" style="display:none;">' +
-            '<div class="bars-wrap">' + pCols + '</div>' +
-          '</div>';
+        var points = Object.keys(byIdx).map(function (k) { return byIdx[k]; })
+          .filter(function (pt) { return pt.rev !== null || pt.gp !== null || pt.np !== null; });
+        points.sort(function (a, b) { return a.idx - b.idx; });
+        return points.slice(-5);
+      }
+
+      // Exact Screenshot-Style SVG Multi-Quarter Grouped Bar Chart (Revenue, Gross Profit, Net Profit)
+      function buildMultiQuarterSvgChart(item) {
+        var pts = collectMultiQuarterSeries(item);
+        if (!pts.length) return "";
+
+        var allNums = [];
+        var hasLoss = false;
+        pts.forEach(function (pt) {
+          if (pt.rev !== null) allNums.push(pt.rev);
+          if (pt.gp !== null) allNums.push(pt.gp);
+          if (pt.np !== null) {
+            allNums.push(pt.np);
+            if (pt.np < 0) hasLoss = true;
+          }
+        });
+        if (!allNums.length) return "";
+
+        var rawMax = Math.max.apply(null, allNums.concat([0]));
+        var rawMin = Math.min.apply(null, allNums.concat([0]));
+        var spanRaw = Math.max(1, rawMax - rawMin);
+        var step = computeNiceStep(spanRaw, 5);
+        var yMax = Math.ceil((rawMax * 1.14) / step) * step;
+        if (yMax <= rawMax) yMax += step;
+        var yMin = rawMin < 0 ? (Math.floor((rawMin * 1.14) / step) * step) : 0;
+        var ySpan = Math.max(1, yMax - yMin);
+
+        var W = 520;
+        var H = 228;
+        var padL = 44;
+        var padR = 14;
+        var padT = 18;
+        var padB = 28;
+        var plotW = W - padL - padR;
+        var plotH = H - padT - padB;
+
+        function yPos(val) {
+          return padT + ((yMax - val) / ySpan) * plotH;
+        }
+        var yZero = yPos(0);
+
+        var svgParts = [];
+
+        // Horizontal gridlines & Y-axis ticks
+        var tickCount = Math.round((yMax - yMin) / step);
+        if (tickCount > 9) {
+          step = computeNiceStep(yMax - yMin, 5);
+          tickCount = Math.round((yMax - yMin) / step);
+        }
+        for (var ti = 0; ti <= tickCount + 1; ti++) {
+          var tv = yMin + ti * step;
+          if (tv > yMax + step * 0.01) break;
+          var ty = yPos(tv);
+          svgParts.push(
+            '<line class="grid-line" x1="' + padL + '" y1="' + ty.toFixed(1) + '" x2="' + (W - padR) + '" y2="' + ty.toFixed(1) + '" />' +
+            '<text class="tick-lbl" x="' + (padL - 7) + '" y="' + (ty + 3.5).toFixed(1) + '" text-anchor="end">' + esc(fmtChartVal(tv)) + '</text>'
+          );
         }
 
-        var switcherHtml = hasPatTrend
-          ? '<div class="chart-tabs">' +
-              '<button type="button" class="chart-tab active" data-ctab="all">Rev &middot; GP &middot; PAT</button>' +
-              '<button type="button" class="chart-tab" data-ctab="pat">PAT Trend (' + Math.min(6, hist.length) + 'Q)</button>' +
-            '</div>'
-          : '<span style="font-size:10.5px;color:var(--muted);font-weight:700;">' + esc(chartSubtitle) + '</span>';
+        // Left Y-axis & zero baseline
+        svgParts.push('<line class="axis-line" x1="' + padL + '" y1="' + padT + '" x2="' + padL + '" y2="' + (H - padB) + '" />');
+        svgParts.push('<line class="axis-line" x1="' + padL + '" y1="' + yZero.toFixed(1) + '" x2="' + (W - padR) + '" y2="' + yZero.toFixed(1) + '" />');
+
+        // Vertical group dividers + Grouped Bars per quarter
+        var nGroups = pts.length;
+        var groupW = plotW / nGroups;
+        var barGap = 3;
+        var maxBarW = nGroups <= 2 ? 32 : (nGroups === 3 ? 26 : 21);
+
+        for (var gi = 0; gi < nGroups; gi++) {
+          var pt = pts[gi];
+          var gxLeft = padL + gi * groupW;
+          var gxCenter = gxLeft + groupW / 2;
+
+          // Subtle vertical gridline separating quarters (matches screenshot)
+          if (gi > 0) {
+            svgParts.push('<line class="grid-line" x1="' + gxLeft.toFixed(1) + '" y1="' + padT + '" x2="' + gxLeft.toFixed(1) + '" y2="' + (H - padB) + '" />');
+          }
+
+          var bars = [];
+          if (pt.rev !== null) bars.push({ val: pt.rev, fill: "fill-rev", name: "Revenue" });
+          if (pt.gp !== null) bars.push({ val: pt.gp, fill: pt.gp < 0 ? "fill-loss" : "fill-gp", name: "Gross Profit" });
+          if (pt.np !== null) bars.push({ val: pt.np, fill: pt.np < 0 ? "fill-loss" : "fill-pat", name: "Net Profit" });
+
+          var nb = bars.length;
+          var barW = Math.min(maxBarW, Math.max(10, Math.floor((groupW * 0.78 - (nb - 1) * barGap) / Math.max(1, nb))));
+          var totalGrpW = nb * barW + (nb - 1) * barGap;
+          var startX = gxCenter - totalGrpW / 2;
+
+          for (var bi = 0; bi < nb; bi++) {
+            var b = bars[bi];
+            var bx = startX + bi * (barW + barGap);
+            var yv = yPos(b.val);
+            var ry, rh, lblY, lblCls;
+            if (b.val >= 0) {
+              ry = yv;
+              rh = Math.max(2, yZero - yv);
+              lblY = Math.max(padT - 3, ry - 4);
+              lblCls = "bar-val-lbl";
+            } else {
+              ry = yZero;
+              rh = Math.max(2, yv - yZero);
+              lblY = Math.min(H - padB - 2, ry + rh + 10);
+              lblCls = "bar-val-neg";
+            }
+            svgParts.push(
+              '<g>' +
+                '<title>' + esc(pt.label + " • " + b.name + ": ₹" + fmtNum(b.val) + " Cr") + '</title>' +
+                '<rect class="' + b.fill + '" x="' + bx.toFixed(1) + '" y="' + ry.toFixed(1) + '" width="' + barW + '" height="' + rh.toFixed(1) + '" rx="1.5" />' +
+                '<text class="' + lblCls + '" x="' + (bx + barW / 2).toFixed(1) + '" y="' + lblY.toFixed(1) + '" text-anchor="middle">' + esc(fmtChartVal(b.val)) + '</text>' +
+              '</g>'
+            );
+          }
+
+          // Quarter X-axis label
+          svgParts.push(
+            '<text class="x-lbl" x="' + gxCenter.toFixed(1) + '" y="' + (H - 8) + '" text-anchor="middle">' + esc(pt.label) + '</text>'
+          );
+        }
+
+        // Right border line for clean chart frame
+        svgParts.push('<line class="grid-line" x1="' + (W - padR) + '" y1="' + padT + '" x2="' + (W - padR) + '" y2="' + (H - padB) + '" />');
+
+        var titleText = shortChartCompany(item.company) + " - Multi-Quarter Trend (Rs. Cr.)";
+        var lossLegend = hasLoss ? '<span class="leg-item"><i class="leg-swatch sw-loss"></i>Net Loss</span>' : "";
 
         return '<div class="chart-box">' +
-          '<div class="chart-head">' +
-            '<span class="chart-title">' + esc(hasPatTrend ? chartSubtitle : "Revenue, Gross Profit & Net Profit") + '</span>' +
-            switcherHtml +
+          '<div class="chart-main-title">' + esc(titleText) + '</div>' +
+          '<div class="chart-legend">' +
+            '<span class="leg-item"><i class="leg-swatch sw-rev"></i>Revenue</span>' +
+            '<span class="leg-item"><i class="leg-swatch sw-gp"></i>Gross Profit</span>' +
+            '<span class="leg-item"><i class="leg-swatch sw-pat"></i>Net Profit</span>' +
+            lossLegend +
           '</div>' +
-          '<div class="chart-panel-all">' + multiHtml + '</div>' +
-          trendHtml +
+          '<div class="svg-chart-wrap">' +
+            '<svg class="mm-svg-chart" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(titleText) + '">' +
+              svgParts.join("") +
+            '</svg>' +
+          '</div>' +
         '</div>';
       }
 
@@ -1484,8 +1438,8 @@
 
       function renderCard(item) {
         var m = getRowMetrics(item);
-        var hasReport = Boolean(item.post_url && !/\/tools(?:#|$)/i.test(item.post_url));
-        var postHref = hasReport ? item.post_url : screenerUrl(item.company);
+        var hasReport = Boolean(item.post_url && !/\/tools(?:\.html|#|$)/i.test(item.post_url));
+        var postHref = hasReport ? item.post_url : FUNDAMENTALS_URL;
         var cmpNum = toNumOrNull(item.cmp);
         var cmpHtml = cmpNum !== null ? ('<span class="cmp-val">₹' + esc(fmtNum(cmpNum)) + '</span>') : "";
         var dfBadge = item.is_debt_free ? '<span class="pill pill-df">Debt-Free</span>' : "";
@@ -1498,7 +1452,7 @@
               '<span>₹ Crore</span>' +
             '</div>' +
             '<div class="card-head">' +
-              '<a class="comp-name" href="' + esc(postHref) + '"' + (hasReport ? '' : ' target="_blank" rel="nofollow noopener"') + '>' + esc(item.company) + '</a>' +
+              '<a class="comp-name" href="' + esc(postHref) + '">' + esc(item.company) + '</a>' +
               cmpHtml +
             '</div>' +
             '<table class="m-table">' +
@@ -1514,7 +1468,7 @@
                 '<tr><td>Net Profit</td><td>' + esc(fmtNum(item.np_curr)) + '</td><td>' + esc(fmtNum(m.npPrev)) + '</td><td class="' + m.npG.cls + '">' + esc(m.npG.text) + '</td></tr>' +
               '</tbody>' +
             '</table>' +
-            buildBarChartHtml(item, m) +
+            buildMultiQuarterSvgChart(item) +
           '</div>' +
           '<div class="card-foot">' +
             '<div class="badge-row">' +
@@ -1523,7 +1477,7 @@
             '</div>' +
             '<div class="foot-actions">' +
               reportBtn +
-              '<a class="act-btn" href="' + esc(screenerUrl(item.company)) + '" target="_blank" rel="nofollow noopener">Fundamentals &#8599;</a>' +
+              '<a class="act-btn" href="' + FUNDAMENTALS_URL + '">Fundamentals &#8599;</a>' +
             '</div>' +
           '</div>' +
         '</article>';
@@ -1531,11 +1485,11 @@
 
       function renderTableRow(item) {
         var m = getRowMetrics(item);
-        var hasReport = Boolean(item.post_url && !/\/tools(?:#|$)/i.test(item.post_url));
+        var hasReport = Boolean(item.post_url && !/\/tools(?:\.html|#|$)/i.test(item.post_url));
         var cmpNum = toNumOrNull(item.cmp);
         var links = [];
         if (hasReport) links.push('<a class="tbl-link" href="' + esc(item.post_url) + '">Report &#8599;</a>');
-        links.push('<a class="tbl-link" href="' + esc(screenerUrl(item.company)) + '" target="_blank" rel="nofollow noopener">Screener &#8599;</a>');
+        links.push('<a class="tbl-link" href="' + FUNDAMENTALS_URL + '">Fundamentals &#8599;</a>');
 
         return '<tr>' +
           '<td style="white-space:nowrap;">' + esc(item.date_display || item.date || "—") + '</td>' +
@@ -1682,21 +1636,6 @@
         });
         setCompareMode("yoy");
       });
-      document.getElementById("cardsGrid").addEventListener("click", function (ev) {
-        var tab = ev.target && ev.target.closest ? ev.target.closest(".chart-tab") : null;
-        if (!tab) return;
-        var box = tab.closest(".chart-box");
-        if (!box) return;
-        var target = tab.getAttribute("data-ctab");
-        box.querySelectorAll(".chart-tab").forEach(function (b) {
-          b.classList.toggle("active", b === tab);
-        });
-        var pAll = box.querySelector(".chart-panel-all");
-        var pPat = box.querySelector(".chart-panel-pat");
-        if (pAll) pAll.style.display = (target === "all") ? "block" : "none";
-        if (pPat) pPat.style.display = (target === "pat") ? "block" : "none";
-      });
-
       document.getElementById("seeMoreBtn").addEventListener("click", function () {
         VISIBLE_COUNT += PAGE_SIZE;
         renderAll();
