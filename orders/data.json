@@ -49,7 +49,7 @@
   {
     "id": "ord_88852931d4",
     "company_name": "Cryogenic Ogs Ltd",
-    "short_company_name": "Cryogenic Ogs",
+    "short_company_name": "Cryogenic Ogs Ltd",
     "order_value_cr": 9.77,
     "order_value_display": "₹9.77 Cr",
     "client_name": "A Multinational Company (Solar inverter and energy-solutions manufacturer)",
@@ -62,14 +62,11 @@
     "debt_to_equity": null,
     "is_debt_free": false,
     "ratio_pct": 1.98,
-    "source": "BSE Announcement",
-    "date": "25 Dec 2026",
-    "iso_date": "2026-12-25T14:36:15+05:30",
-    "event_ts": 1798189194.39,
-    "added_ts": 1798189575.44788,
-    "article_url": "https://marketmunafa.com/posts/2026/12/railtel-corporation-14-cr-order-wins-25-dec-2026#ord_88852931d4",
+    "source": "NSE/BSE Filing",
     "filing_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/11e42e86-b1ef-4f29-bd68-2ab7ae487ffc.pdf",
-    "verified": true
+    "iso_date": "2026-12-25T14:36:15+05:30",
+    "verified": true,
+    "article_url": "https://marketmunafa.com/posts/2026/12/railtel-corporation-14-cr-order-wins-25-dec-2026#ord_88852931d4"
   },
   {
     "id": "ord_d19f11fdbc",
