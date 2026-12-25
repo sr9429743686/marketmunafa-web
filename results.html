@@ -504,22 +504,74 @@
     .neg { color: var(--dn) !important; font-weight: 800; }
     .neu { color: var(--muted) !important; font-weight: 600; }
 
-    /* Fixed-Proportion Mini Bar Chart */
+    /* Multi-Metric Grouped Bar Chart (Revenue, Gross Profit & Net Profit) */
     .chart-box {
       background: var(--paper-alt);
       border: 1px solid var(--rule);
       border-radius: 5px;
       padding: 9px 10px 8px;
     }
-    .chart-title {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--muted);
-      margin-bottom: 8px;
+    .chart-head {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
     }
+    .chart-title {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--ink-soft);
+    }
+    .chart-tabs {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 4px;
+      overflow: hidden;
+      background: var(--paper);
+    }
+    .chart-tab {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .chart-tab.active {
+      background: var(--ink);
+      color: var(--paper);
+    }
+    .chart-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .leg-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .leg-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 2px;
+      display: inline-block;
+    }
+    .leg-rev { background: var(--accent-blue); }
+    .leg-gp { background: #d97706; }
+    .leg-pat { background: var(--up); }
+    .leg-loss { background: var(--dn); }
+    .leg-prev { background: #94a3b8; }
+    body.dark-mode .leg-gp { background: #f59e0b; }
+
     .bars-wrap {
       display: flex;
       align-items: flex-end;
@@ -534,7 +586,7 @@
       min-width: 0;
     }
     .bar-num {
-      font-size: 10.2px;
+      font-size: 9.8px;
       font-weight: 800;
       color: var(--ink);
       margin-bottom: 3px;
@@ -543,29 +595,83 @@
     }
     .bar-track {
       width: 100%;
-      height: 54px;
+      height: 62px;
       display: flex;
       align-items: flex-end;
       justify-content: center;
       border-bottom: 1px solid var(--rule);
     }
     .bar-fill {
-      width: 68%;
-      max-width: 26px;
+      width: 72%;
+      max-width: 28px;
       border-radius: 3px 3px 0 0;
       min-height: 5px;
     }
+    .bar-rev { background: var(--accent-blue); }
+    .bar-gp { background: #d97706; }
+    body.dark-mode .bar-gp { background: #f59e0b; }
     .bar-pos { background: var(--up); }
     .bar-neg { background: var(--dn); }
+    .bar-prev { opacity: 0.42; }
+
+    /* Grouped Multi-Bar Columns */
+    .grp-wrap {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-around;
+      gap: 8px;
+    }
+    .grp-col {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 0;
+    }
+    .grp-bars {
+      width: 100%;
+      height: 76px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 4px;
+      padding: 0 2px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .sub-bar {
+      flex: 1;
+      max-width: 24px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      min-width: 0;
+    }
+    .sub-num {
+      font-size: 9.2px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 2px;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    .sub-num.muted-num { color: var(--muted); font-weight: 700; }
+    .sub-fill {
+      width: 100%;
+      border-radius: 3px 3px 0 0;
+      min-height: 5px;
+    }
     .bar-lbl {
       font-size: 9.8px;
-      font-weight: 600;
+      font-weight: 700;
       color: var(--muted);
       margin-top: 4px;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
       max-width: 100%;
+      text-align: center;
     }
 
     /* Card Footer */
@@ -1211,25 +1317,147 @@
         document.getElementById("kpi-top").textContent = topGrowth !== null ? ((topGrowth > 0 ? "+" : "") + topGrowth.toFixed(1) + "%") : "—";
       }
 
-      function buildBarChartHtml(history) {
-        if (!Array.isArray(history) || !history.length) return "";
-        var recent = history.slice(-6);
-        var maxAbs = Math.max.apply(null, recent.map(function (h) { return Math.abs(toNumOrNull(h.net_profit) || 0); }).concat([1]));
+      function fmtShortChartNum(v) {
+        var n = toNumOrNull(v);
+        if (n === null) return "";
+        var abs = Math.abs(n);
+        var sign = n < 0 ? "-" : "";
+        if (abs >= 10000) return sign + (abs / 1000).toFixed(1).replace(/\.0$/, "") + "k";
+        if (abs >= 1000) return sign + Math.round(abs).toLocaleString("en-IN");
+        if (abs >= 100) return sign + Math.round(abs);
+        return sign + Number(abs.toFixed(1));
+      }
 
-        var cols = recent.map(function (h) {
-          var val = toNumOrNull(h.net_profit) || 0;
-          var pct = Math.max(12, Math.round((Math.abs(val) / maxAbs) * 100));
-          var cls = val >= 0 ? "bar-pos" : "bar-neg";
-          return '<div class="bar-col">' +
-            '<div class="bar-num">' + esc(fmtNum(val)) + '</div>' +
-            '<div class="bar-track"><div class="bar-fill ' + cls + '" style="height:' + pct + '%;"></div></div>' +
-            '<div class="bar-lbl">' + esc(h.q) + '</div>' +
+      function buildBarChartHtml(item, m) {
+        var hist = Array.isArray(item.quarterly_history) ? item.quarterly_history : [];
+        var revCurr = toNumOrNull(item.rev_curr);
+        var gpCurr = toNumOrNull(m.gpCurr);
+        var npCurr = toNumOrNull(item.np_curr);
+        var revPrev = toNumOrNull(m.revPrev);
+        var gpPrev = toNumOrNull(m.gpPrev);
+        var npPrev = toNumOrNull(m.npPrev);
+
+        // Check if quarterly_history has multi-quarter Revenue + Gross Profit data
+        var richHist = hist.slice(-4).map(function (h) {
+          var r = toNumOrNull(h.revenue !== undefined ? h.revenue : (h.sales !== undefined ? h.sales : h.rev));
+          var g = toNumOrNull(h.gross_profit !== undefined ? h.gross_profit : (h.operating_profit !== undefined ? h.operating_profit : (h.gp !== undefined ? h.gp : h.op)));
+          var p = toNumOrNull(h.net_profit !== undefined ? h.net_profit : h.pat);
+          return { q: h.q || "", rev: r, gp: g, np: p };
+        });
+        var multiQtrHasAll = richHist.filter(function (x) { return x.rev !== null && x.gp !== null && x.np !== null; }).length >= 2;
+
+        var multiHtml = "";
+        var chartSubtitle = "";
+
+        if (multiQtrHasAll) {
+          // Case A: Multi-Quarter Grouped Bar Chart (Revenue + Gross Profit + Net Profit per quarter)
+          var allValsA = [];
+          richHist.forEach(function (x) {
+            if (x.rev !== null) allValsA.push(Math.abs(x.rev));
+            if (x.gp !== null) allValsA.push(Math.abs(x.gp));
+            if (x.np !== null) allValsA.push(Math.abs(x.np));
+          });
+          var maxA = Math.max.apply(null, allValsA.concat([1]));
+          chartSubtitle = "Last " + richHist.length + " Qtrs (₹ Cr)";
+          multiHtml = '<div class="chart-legend">' +
+              '<span class="leg-item"><i class="leg-dot leg-rev"></i>Revenue</span>' +
+              '<span class="leg-item"><i class="leg-dot leg-gp"></i>Gross Profit</span>' +
+              '<span class="leg-item"><i class="leg-dot leg-pat"></i>Net Profit</span>' +
+            '</div><div class="grp-wrap">' +
+            richHist.map(function (x) {
+              var bRev = x.rev !== null ? ('<div class="sub-bar" title="Revenue: ₹' + esc(fmtNum(x.rev)) + ' Cr"><div class="sub-num">' + esc(fmtShortChartNum(x.rev)) + '</div><div class="sub-fill bar-rev" style="height:' + Math.max(10, Math.round((Math.abs(x.rev) / maxA) * 76)) + '%;"></div></div>') : "";
+              var bGp = x.gp !== null ? ('<div class="sub-bar" title="Gross Profit: ₹' + esc(fmtNum(x.gp)) + ' Cr"><div class="sub-num">' + esc(fmtShortChartNum(x.gp)) + '</div><div class="sub-fill bar-gp" style="height:' + Math.max(10, Math.round((Math.abs(x.gp) / maxA) * 76)) + '%;"></div></div>') : "";
+              var bNp = x.np !== null ? ('<div class="sub-bar" title="Net Profit: ₹' + esc(fmtNum(x.np)) + ' Cr"><div class="sub-num">' + esc(fmtShortChartNum(x.np)) + '</div><div class="sub-fill ' + (x.np >= 0 ? "bar-pos" : "bar-neg") + '" style="height:' + Math.max(10, Math.round((Math.abs(x.np) / maxA) * 76)) + '%;"></div></div>') : "";
+              return '<div class="grp-col"><div class="grp-bars">' + bRev + bGp + bNp + '</div><div class="bar-lbl">' + esc(x.q) + '</div></div>';
+            }).join("") + '</div>';
+        } else {
+          // Case B: Guaranteed 3-Metric Bar Chart (Revenue, Gross Profit & Net Profit — Prev vs Current Quarter!)
+          var metrics = [
+            { lbl: "Revenue", curr: revCurr, prev: revPrev, cls: "bar-rev" },
+            { lbl: "Gross Profit", curr: gpCurr, prev: gpPrev, cls: "bar-gp" },
+            { lbl: "Net Profit", curr: npCurr, prev: npPrev, cls: (npCurr !== null && npCurr < 0) ? "bar-neg" : "bar-pos", prevCls: (npPrev !== null && npPrev < 0) ? "bar-neg" : "bar-pos" }
+          ].filter(function (mt) { return mt.curr !== null || mt.prev !== null; });
+
+          if (!metrics.length) return "";
+          var hasAnyPrev = metrics.some(function (mt) { return mt.prev !== null; });
+          var allValsB = [];
+          metrics.forEach(function (mt) {
+            if (mt.curr !== null) allValsB.push(Math.abs(mt.curr));
+            if (mt.prev !== null) allValsB.push(Math.abs(mt.prev));
+          });
+          var maxB = Math.max.apply(null, allValsB.concat([1]));
+          var currShort = String(item.curr_q_label || "Curr").replace(/\s*\([sc]\)/i, "");
+          var prevShort = String(m.prevLbl || (COMPARE_MODE === "yoy" ? "Prev Yr" : "Prev Qtr")).replace(/\s*\([sc]\)/i, "");
+          chartSubtitle = hasAnyPrev ? (prevShort + " vs " + currShort + " (₹ Cr)") : (currShort + " (₹ Cr)");
+
+          var legendB = '<div class="chart-legend">' +
+            '<span class="leg-item"><i class="leg-dot leg-rev"></i>Revenue</span>' +
+            '<span class="leg-item"><i class="leg-dot leg-gp"></i>Gross Profit</span>' +
+            '<span class="leg-item"><i class="leg-dot leg-pat"></i>Net Profit</span>' +
+            (hasAnyPrev ? '<span class="leg-item"><i class="leg-dot leg-prev"></i>' + esc(prevShort) + ' (Light)</span>' : '') +
           '</div>';
-        }).join("");
+
+          var groupsB = metrics.map(function (mt) {
+            var pBar = "";
+            if (mt.prev !== null) {
+              var pH = Math.max(10, Math.round((Math.abs(mt.prev) / maxB) * 76));
+              pBar = '<div class="sub-bar" title="' + esc(mt.lbl + " (" + prevShort + "): ₹" + fmtNum(mt.prev) + " Cr") + '">' +
+                '<div class="sub-num muted-num">' + esc(fmtShortChartNum(mt.prev)) + '</div>' +
+                '<div class="sub-fill ' + (mt.prevCls || mt.cls) + ' bar-prev" style="height:' + pH + '%;"></div>' +
+              '</div>';
+            }
+            var cBar = "";
+            if (mt.curr !== null) {
+              var cH = Math.max(10, Math.round((Math.abs(mt.curr) / maxB) * 76));
+              cBar = '<div class="sub-bar" title="' + esc(mt.lbl + " (" + currShort + "): ₹" + fmtNum(mt.curr) + " Cr") + '">' +
+                '<div class="sub-num">' + esc(fmtShortChartNum(mt.curr)) + '</div>' +
+                '<div class="sub-fill ' + mt.cls + '" style="height:' + cH + '%;"></div>' +
+              '</div>';
+            }
+            return '<div class="grp-col">' +
+              '<div class="grp-bars">' + pBar + cBar + '</div>' +
+              '<div class="bar-lbl">' + esc(mt.lbl) + '</div>' +
+            '</div>';
+          }).join("");
+
+          multiHtml = legendB + '<div class="grp-wrap">' + groupsB + '</div>';
+        }
+
+        // Optional Secondary Panel: 6-Quarter Net Profit Trend (1-click toggle right on the card)
+        var hasPatTrend = hist.length >= 2;
+        var trendHtml = "";
+        if (hasPatTrend) {
+          var recent = hist.slice(-6);
+          var maxP = Math.max.apply(null, recent.map(function (h) { return Math.abs(toNumOrNull(h.net_profit) || 0); }).concat([1]));
+          var pCols = recent.map(function (h) {
+            var val = toNumOrNull(h.net_profit) || 0;
+            var pct = Math.max(12, Math.round((Math.abs(val) / maxP) * 100));
+            var cls = val >= 0 ? "bar-pos" : "bar-neg";
+            return '<div class="bar-col">' +
+              '<div class="bar-num">' + esc(fmtShortChartNum(val)) + '</div>' +
+              '<div class="bar-track"><div class="bar-fill ' + cls + '" style="height:' + pct + '%;"></div></div>' +
+              '<div class="bar-lbl">' + esc(h.q) + '</div>' +
+            '</div>';
+          }).join("");
+          trendHtml = '<div class="chart-panel-pat" style="display:none;">' +
+            '<div class="bars-wrap">' + pCols + '</div>' +
+          '</div>';
+        }
+
+        var switcherHtml = hasPatTrend
+          ? '<div class="chart-tabs">' +
+              '<button type="button" class="chart-tab active" data-ctab="all">Rev &middot; GP &middot; PAT</button>' +
+              '<button type="button" class="chart-tab" data-ctab="pat">PAT Trend (' + Math.min(6, hist.length) + 'Q)</button>' +
+            '</div>'
+          : '<span style="font-size:10.5px;color:var(--muted);font-weight:700;">' + esc(chartSubtitle) + '</span>';
 
         return '<div class="chart-box">' +
-          '<div class="chart-title"><span>Quarterly Net Profit Trend (₹ Cr)</span><span>Last ' + recent.length + ' Qtrs</span></div>' +
-          '<div class="bars-wrap">' + cols + '</div>' +
+          '<div class="chart-head">' +
+            '<span class="chart-title">' + esc(hasPatTrend ? chartSubtitle : "Revenue, Gross Profit & Net Profit") + '</span>' +
+            switcherHtml +
+          '</div>' +
+          '<div class="chart-panel-all">' + multiHtml + '</div>' +
+          trendHtml +
         '</div>';
       }
 
@@ -1286,7 +1514,7 @@
                 '<tr><td>Net Profit</td><td>' + esc(fmtNum(item.np_curr)) + '</td><td>' + esc(fmtNum(m.npPrev)) + '</td><td class="' + m.npG.cls + '">' + esc(m.npG.text) + '</td></tr>' +
               '</tbody>' +
             '</table>' +
-            buildBarChartHtml(item.quarterly_history) +
+            buildBarChartHtml(item, m) +
           '</div>' +
           '<div class="card-foot">' +
             '<div class="badge-row">' +
@@ -1454,6 +1682,21 @@
         });
         setCompareMode("yoy");
       });
+      document.getElementById("cardsGrid").addEventListener("click", function (ev) {
+        var tab = ev.target && ev.target.closest ? ev.target.closest(".chart-tab") : null;
+        if (!tab) return;
+        var box = tab.closest(".chart-box");
+        if (!box) return;
+        var target = tab.getAttribute("data-ctab");
+        box.querySelectorAll(".chart-tab").forEach(function (b) {
+          b.classList.toggle("active", b === tab);
+        });
+        var pAll = box.querySelector(".chart-panel-all");
+        var pPat = box.querySelector(".chart-panel-pat");
+        if (pAll) pAll.style.display = (target === "all") ? "block" : "none";
+        if (pPat) pPat.style.display = (target === "pat") ? "block" : "none";
+      });
+
       document.getElementById("seeMoreBtn").addEventListener("click", function () {
         VISIBLE_COUNT += PAGE_SIZE;
         renderAll();
