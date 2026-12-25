@@ -1,219 +1,376 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
   <title>Order Tracker Admin | Market Munafa</title>
   <link rel="icon" type="image/png" href="https://marketmunafa.com/logo.png?v=2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&display=swap" rel="stylesheet" />
   <style>
+    :root {
+      --paper: #ffffff;
+      --paper-alt: #f7f8fa;
+      --ink: #111827;
+      --ink-soft: #374151;
+      --muted: #6b7280;
+      --rule: #e5e7eb;
+      --rule-strong: #111827;
+      --accent: #b91c1c;
+      --accent-soft: #fef2f2;
+      --accent-border: #fecaca;
+      --accent-blue: #1d4ed8;
+      --accent-green: #047857;
+      --green-soft: #ecfdf5;
+      --green-border: #a7f3d0;
+      --amber-soft: #fffbeb;
+      --amber-border: #fde68a;
+      --amber-text: #92400e;
+      --up: #15803d;
+      --dn: #b91c1c;
+      --serif: 'Merriweather', Georgia, serif;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+    body.dark-mode {
+      color-scheme: dark;
+      --paper: #0f141c;
+      --paper-alt: #161d28;
+      --ink: #f3f4f6;
+      --ink-soft: #d1d5db;
+      --muted: #9ca3af;
+      --rule: #253041;
+      --rule-strong: #f3f4f6;
+      --accent: #f87171;
+      --accent-soft: #2a1215;
+      --accent-border: #7f1d1d;
+      --accent-blue: #60a5fa;
+      --accent-green: #34d399;
+      --green-soft: #0f291e;
+      --green-border: #166534;
+      --amber-soft: #292011;
+      --amber-border: #92400e;
+      --amber-text: #fde68a;
+      --up: #4ade80;
+      --dn: #f87171;
+    }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; background: #0f172a; color: #0f172a; min-height: 100vh; }
+    html, body { width: 100%; background: var(--paper-alt); color: var(--ink); font-family: var(--sans); font-size: 14px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
 
-    /* Login Box */
-    .login-wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 16px; }
+    /* Login View */
+    .login-wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 18px; background: var(--paper-alt); }
     .login-card {
-      background: #ffffff; width: 100%; max-width: 390px; border-radius: 14px;
-      padding: 28px 24px; box-shadow: 0 12px 32px rgba(0,0,0,0.35); border-top: 4px solid #facc15;
+      background: var(--paper); width: 100%; max-width: 400px; border-radius: 8px;
+      padding: 28px 24px; border: 1px solid var(--rule); border-top: 4px solid var(--accent);
+      box-shadow: 0 10px 28px rgba(17, 24, 39, 0.08);
     }
-    .login-card h1 { font-size: 21px; margin-bottom: 6px; color: #0f172a; }
-    .login-card p { font-size: 13px; color: #64748b; margin-bottom: 18px; }
-    .field { margin-bottom: 14px; }
-    .field label { display: block; font-size: 12.5px; font-weight: 700; color: #334155; margin-bottom: 5px; }
-    .field input, .field select, .field textarea {
-      width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; outline: none;
-    }
-    .field input:focus, .field select:focus, .field textarea:focus { border-color: #1d4ed8; }
+    .login-brand { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+    .login-brand img { width: 34px; height: 34px; border-radius: 6px; }
+    .login-brand h1 { font-family: var(--serif); font-size: 21px; font-weight: 900; color: var(--ink); }
+    .login-brand h1 span { color: var(--accent); }
+    .login-sub { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+    .err-msg { color: var(--dn); font-size: 12.8px; font-weight: 700; margin-top: 9px; display: none; }
+
+    /* Masthead */
+    .admin-shell { display: none; min-height: 100vh; padding-bottom: 48px; }
+    .masthead { background: var(--paper); border-bottom: 2px solid var(--rule-strong); position: sticky; top: 0; z-index: 80; }
+    .mast-in { max-width: 1240px; margin: 0 auto; padding: 10px 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .mast-left { display: flex; align-items: center; gap: 10px; }
+    .mast-left img { width: 30px; height: 30px; border-radius: 6px; }
+    .mast-title { font-family: var(--serif); font-size: 19px; font-weight: 900; color: var(--ink); line-height: 1.1; }
+    .mast-title span { color: var(--accent); }
+    .mast-badge { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border); padding: 2px 7px; border-radius: 4px; }
+    .mast-right { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+
+    .nav-strip { background: var(--paper); border-bottom: 1px solid var(--rule); }
+    .nav-in { max-width: 1240px; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+    .nav-in::-webkit-scrollbar { display: none; }
+    .nav-in a { padding: 9px 11px; font-size: 12.6px; font-weight: 700; color: var(--ink-soft); white-space: nowrap; border-bottom: 2.5px solid transparent; }
+    .nav-in a:hover { color: var(--accent); }
+    .nav-in a.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+    /* Buttons & Inputs */
     .btn {
-      display: inline-block; padding: 10px 16px; border: none; border-radius: 8px;
-      font-size: 13.5px; font-weight: 700; cursor: pointer; transition: 0.15s;
+      display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+      padding: 8px 13px; border-radius: 5px; border: 1px solid var(--rule);
+      background: var(--paper); color: var(--ink); font-size: 12.8px; font-weight: 700;
+      cursor: pointer; font-family: inherit; white-space: nowrap; transition: all 0.15s ease;
     }
-    .btn-primary { background: #1d4ed8; color: #ffffff; }
-    .btn-primary:hover { background: #1e40af; }
-    .btn-green { background: #059669; color: #ffffff; }
-    .btn-green:hover { background: #047857; }
-    .btn-amber { background: #d97706; color: #ffffff; }
-    .btn-red { background: #dc2626; color: #ffffff; }
-    .btn-gray { background: #e2e8f0; color: #0f172a; }
-    .err-msg { color: #dc2626; font-size: 13px; font-weight: 600; margin-top: 8px; display: none; }
+    .btn:hover { border-color: var(--rule-strong); }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-red { background: #b91c1c; border-color: #b91c1c; color: #ffffff !important; }
+    .btn-red:hover { background: #991b1b; border-color: #991b1b; }
+    .btn-green { background: #15803d; border-color: #15803d; color: #ffffff !important; }
+    .btn-green:hover { background: #166534; border-color: #166534; }
+    .btn-blue { background: #1d4ed8; border-color: #1d4ed8; color: #ffffff !important; }
+    .btn-sm { padding: 5px 9px; font-size: 11.8px; }
+    .icon-btn { width: 34px; height: 34px; padding: 0; }
 
-    /* Admin Dashboard */
-    .admin-shell { display: none; background: #f1f5f9; min-height: 100vh; padding-bottom: 40px; }
-    .admin-bar {
-      background: #0b1b34; color: #ffffff; padding: 14px 18px; border-bottom: 3px solid #facc15;
-      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+    .field { display: flex; flex-direction: column; gap: 4px; }
+    .field label { font-size: 11.5px; font-weight: 700; color: var(--ink-soft); }
+    .field input, .field select, .field textarea {
+      width: 100%; padding: 8px 10px; border: 1px solid var(--rule); border-radius: 5px;
+      background: var(--paper); color: var(--ink); font-size: 13.5px; font-family: inherit; outline: none;
     }
-    .admin-bar h2 { font-size: 18px; color: #facc15; }
-    .admin-wrap { max-width: 1200px; margin: 18px auto; padding: 0 14px; }
-    .panel {
-      background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px;
-      margin-bottom: 16px; box-shadow: 0 2px 8px rgba(15,23,42,0.05);
-    }
-    .gh-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; align-items: end; }
-    .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
-    .toolbar-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-    .status-banner {
-      padding: 10px 14px; border-radius: 8px; font-size: 13px; font-weight: 600;
-      margin-bottom: 12px; display: none;
-    }
-    .status-ok { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
-    .status-err { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
-    .status-info { background: #e0f2fe; color: #075985; border: 1px solid #7dd3fc; }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--accent); }
 
-    .table-scroll { width: 100%; overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; font-size: 13px; }
-    th { background: #0f172a; color: #ffffff; padding: 10px 8px; text-align: left; white-space: nowrap; }
-    td { padding: 9px 8px; border-bottom: 1px solid #e2e8f0; vertical-align: middle; }
-    tr.needs-review td { background: #fffbeb; }
-    .pill { display: inline-block; padding: 2px 7px; border-radius: 5px; font-size: 11px; font-weight: 700; }
-    .pill-df { background: #dcfce7; color: #166534; }
-    .pill-warn { background: #fef3c7; color: #92400e; }
-    .pill-ok { background: #e0f2fe; color: #0369a1; }
+    /* Layout */
+    .wrap { max-width: 1240px; margin: 18px auto; padding: 0 14px; }
+    .status-bar {
+      padding: 10px 14px; border-radius: 6px; font-size: 13px; font-weight: 700;
+      margin-bottom: 14px; display: none;
+    }
+    .st-ok { background: var(--green-soft); color: var(--accent-green); border: 1px solid var(--green-border); border-left: 4px solid var(--up); }
+    .st-err { background: var(--accent-soft); color: var(--dn); border: 1px solid var(--accent-border); border-left: 4px solid var(--dn); }
+    .st-info { background: var(--amber-soft); color: var(--amber-text); border: 1px solid var(--amber-border); border-left: 4px solid #d97706; }
+
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 14px; }
+    .kpi-card { background: var(--paper); border: 1px solid var(--rule); border-top: 3px solid var(--ink); border-radius: 6px; padding: 11px 14px; }
+    .kpi-card.k-red { border-top-color: var(--accent); }
+    .kpi-card.k-green { border-top-color: var(--accent-green); }
+    .kpi-card.k-blue { border-top-color: var(--accent-blue); }
+    .kpi-lbl { font-size: 10.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); }
+    .kpi-val { font-family: var(--serif); font-size: 20px; font-weight: 900; color: var(--ink); margin-top: 2px; font-variant-numeric: tabular-nums; }
+
+    .panel { background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; padding: 15px 16px; margin-bottom: 14px; }
+    .panel-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; padding-bottom: 9px; border-bottom: 1px solid var(--rule); }
+    .panel-title { font-family: var(--serif); font-size: 15px; font-weight: 900; color: var(--ink); }
+    .gh-grid { display: grid; grid-template-columns: 1.5fr 1fr 0.7fr; gap: 10px; align-items: end; }
+
+    .toolbar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+    .tool-grp { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .search-box { padding: 8px 11px; border: 1px solid var(--rule); border-radius: 5px; background: var(--paper-alt); color: var(--ink); font-size: 13px; min-width: 210px; outline: none; }
+    .search-box:focus { border-color: var(--accent); background: var(--paper); }
+
+    .filter-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .f-pill { padding: 4px 10px; border-radius: 4px; border: 1px solid var(--rule); background: var(--paper-alt); color: var(--ink-soft); font-size: 11.8px; font-weight: 700; cursor: pointer; font-family: inherit; }
+    .f-pill.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+
+    /* Table */
+    .table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--rule); border-radius: 6px; }
+    table { width: 100%; min-width: 860px; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+    th { background: #111827; color: #ffffff; padding: 9px 10px; text-align: left; font-size: 12px; font-weight: 700; border-bottom: 2.5px solid #b91c1c; white-space: nowrap; }
+    td { padding: 9px 10px; border-bottom: 1px solid var(--rule); vertical-align: middle; color: var(--ink-soft); }
+    tbody tr:nth-child(even) td { background: var(--paper-alt); }
+    tr.needs-review td { background: var(--amber-soft) !important; }
+    td strong { color: var(--ink); }
+
+    .pill { display: inline-block; padding: 2px 7px; border-radius: 3px; font-size: 10.8px; font-weight: 700; border: 1px solid var(--rule); background: var(--paper); color: var(--ink-soft); cursor: pointer; }
+    .pill-df { background: var(--accent-soft); color: var(--accent); border-color: var(--accent-border); }
+    .pill-ok { background: var(--green-soft); color: var(--accent-green); border-color: var(--green-border); }
+    .pill-warn { background: var(--amber-soft); color: var(--amber-text); border-color: var(--amber-border); }
 
     /* Modal */
-    .modal-bg {
-      display: none; position: fixed; inset: 0; background: rgba(15, 23, 42, 0.72);
-      z-index: 999; align-items: center; justify-content: center; padding: 14px;
-    }
+    .modal-bg { display: none; position: fixed; inset: 0; background: rgba(0, 0, 0, 0.58); z-index: 999; align-items: center; justify-content: center; padding: 12px; }
+    .modal-bg.open { display: flex; }
     .modal-card {
-      background: #ffffff; width: 100%; max-width: 680px; max-height: 92vh; overflow-y: auto;
-      border-radius: 12px; padding: 20px; box-shadow: 0 14px 40px rgba(0,0,0,0.35);
+      background: var(--paper); color: var(--ink); width: 100%; max-width: 760px; max-height: 92vh;
+      overflow-y: auto; border-radius: 8px; border: 1px solid var(--rule); border-top: 4px solid var(--accent);
+      padding: 20px; box-shadow: 0 18px 46px rgba(0, 0, 0, 0.35);
     }
-    .modal-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .modal-hdr { display: flex; justify-content: space-between; align-items: center; padding-bottom: 11px; margin-bottom: 14px; border-bottom: 1px solid var(--rule); }
+    .modal-hdr h3 { font-family: var(--serif); font-size: 18px; font-weight: 900; }
+    .modal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 11px; }
+    .span-2 { grid-column: span 2; }
     .full-col { grid-column: 1 / -1; }
-    @media (max-width: 640px) { .modal-grid { grid-template-columns: 1fr; } }
+
+    .unsaved-dot { display: none; font-size: 11.5px; font-weight: 800; background: var(--amber-soft); color: var(--amber-text); border: 1px solid var(--amber-border); padding: 3px 8px; border-radius: 4px; }
+    .unsaved-dot.show { display: inline-block; }
+
+    @media (max-width: 900px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .gh-grid, .modal-grid { grid-template-columns: repeat(2, 1fr); }
+      .span-2 { grid-column: 1 / -1; }
+    }
+    @media (max-width: 600px) {
+      .gh-grid, .modal-grid { grid-template-columns: 1fr; }
+      .search-box { min-width: 100%; }
+      .mast-title { font-size: 16.5px; }
+    }
   </style>
 </head>
 <body>
+  <script>
+    if (localStorage.getItem("mm_dark") === "1") { document.body.classList.add("dark-mode"); }
+  </script>
 
   <!-- Login View -->
   <div class="login-wrap" id="login-view">
     <form class="login-card" onsubmit="attemptLogin(event)">
-      <h1>Market Munafa Admin</h1>
-      <p>Authorized access to manage &amp; verify Corporate Order Tracker data.</p>
-      <div class="field">
+      <div class="login-brand">
+        <img src="https://marketmunafa.com/logo.png?v=2" alt="Market Munafa" />
+        <h1>Market <span>Munafa</span></h1>
+      </div>
+      <p class="login-sub">Order Tracker Admin — Edit, clean duplicates/junk, upload JSON &amp; publish live to GitHub.</p>
+      <div class="field" style="margin-bottom:14px;">
         <label for="admin-pwd">Admin Password</label>
         <input id="admin-pwd" type="password" placeholder="Enter admin password" required autocomplete="current-password" />
       </div>
-      <button type="submit" class="btn btn-primary" style="width:100%;">Unlock Admin Panel</button>
+      <button type="submit" class="btn btn-red" style="width:100%; padding:10px;">Unlock Order Admin</button>
       <div class="err-msg" id="login-err">Incorrect password. Please try again.</div>
     </form>
   </div>
 
   <!-- Admin Dashboard View -->
   <div class="admin-shell" id="admin-view">
-    <div class="admin-bar">
-      <h2>Market Munafa — Order Tracker Admin</h2>
-      <div style="display:flex; gap:8px;">
-        <a href="/orders" target="_blank" class="btn btn-gray">View Live Page &#8599;</a>
-        <button type="button" class="btn btn-red" onclick="logoutAdmin()">Logout</button>
+    <header class="masthead">
+      <div class="mast-in">
+        <div class="mast-left">
+          <img src="https://marketmunafa.com/logo.png?v=2" alt="Market Munafa" />
+          <div class="mast-title">Market <span>Munafa</span></div>
+          <span class="mast-badge">Orders Admin</span>
+          <span class="unsaved-dot" id="unsaved-badge">Unsaved Changes</span>
+        </div>
+        <div class="mast-right">
+          <a href="/orders" target="_blank" class="btn btn-sm">View Live Orders &#8599;</a>
+          <button type="button" class="btn btn-sm icon-btn" id="dark-mode-btn" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">&#9790;</button>
+          <button type="button" class="btn btn-sm btn-red" onclick="logoutAdmin()">Logout</button>
+        </div>
       </div>
-    </div>
+    </header>
 
-    <div class="admin-wrap">
-      <div id="status-banner" class="status-banner"></div>
+    <nav class="nav-strip">
+      <div class="nav-in">
+        <a href="/orders-admin.html" class="active">Orders Admin</a>
+        <a href="/results-admin.html">Results Admin</a>
+        <a href="/orders" target="_blank">Live Orders Page &#8599;</a>
+        <a href="/results" target="_blank">Live Results Page &#8599;</a>
+        <a href="/" target="_blank">Homepage &#8599;</a>
+      </div>
+    </nav>
+
+    <main class="wrap">
+      <div id="status-banner" class="status-bar"></div>
+
+      <!-- KPI Strip -->
+      <section class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-lbl">Total Orders</div>
+          <div class="kpi-val" id="kpi-total">0</div>
+        </div>
+        <div class="kpi-card k-green">
+          <div class="kpi-lbl">Cumulative Value</div>
+          <div class="kpi-val" id="kpi-val">₹0 Cr</div>
+        </div>
+        <div class="kpi-card k-blue">
+          <div class="kpi-lbl">Verified Orders</div>
+          <div class="kpi-val" id="kpi-verified">0</div>
+        </div>
+        <div class="kpi-card k-red">
+          <div class="kpi-lbl">Needs Review / Junk</div>
+          <div class="kpi-val" id="kpi-review">0</div>
+        </div>
+      </section>
 
       <!-- GitHub Publish Settings -->
-      <div class="panel">
-        <div style="font-size:14px; font-weight:800; margin-bottom:10px; color:#0f172a;">GitHub Live Publish Settings (Saved Only on Your Device)</div>
+      <section class="panel">
+        <div class="panel-head">
+          <div class="panel-title">GitHub Live Publish Settings (Saved Only on Your Device)</div>
+          <div class="tool-grp">
+            <button type="button" class="btn btn-sm" onclick="saveGhConfig(true)">Save &amp; Reload GitHub</button>
+            <button type="button" class="btn btn-sm btn-green" id="top-pub-btn" onclick="publishToGithub()">&#128190; Save &amp; Publish Live</button>
+          </div>
+        </div>
         <div class="gh-grid">
-          <div class="field" style="margin:0;">
+          <div class="field">
+            <label>GitHub Personal Access Token (WEB_GH_TOKEN)</label>
+            <input id="gh-token" type="password" placeholder="ghp_... (for direct publish)" />
+          </div>
+          <div class="field">
             <label>Repository</label>
             <input id="gh-repo" type="text" value="sr9429743686/marketmunafa-web" />
           </div>
-          <div class="field" style="margin:0;">
+          <div class="field">
             <label>Branch</label>
             <input id="gh-branch" type="text" value="main" />
           </div>
-          <div class="field" style="margin:0;">
-            <label>GitHub Personal Access Token</label>
-            <input id="gh-token" type="password" placeholder="ghp_... (for direct publish)" />
-          </div>
-          <div>
-            <button type="button" class="btn btn-gray" onclick="saveGhConfig()">Save Token Locally</button>
-          </div>
         </div>
-      </div>
+      </section>
 
-      <!-- Main Toolbar -->
-      <div class="panel">
+      <!-- Main Orders Table Panel -->
+      <section class="panel">
         <div class="toolbar">
-          <div class="toolbar-group">
-            <button type="button" class="btn btn-primary" onclick="openModal(-1)">+ Add Order</button>
-            <button type="button" class="btn btn-amber" onclick="syncFromWebsitePosts()">Sync Past Posts</button>
-            <button type="button" class="btn btn-gray" onclick="removeDuplicates()">Remove Duplicates</button>
-            <input id="admin-search" type="text" placeholder="Filter orders..." oninput="renderAdminTable()" style="padding:9px 11px; border:1px solid #cbd5e1; border-radius:8px; font-size:13px;" />
+          <div class="tool-grp">
+            <button type="button" class="btn btn-red" onclick="openModal(-1)">+ Add Order</button>
+            <button type="button" class="btn" onclick="cleanJunkAndDuplicates()">&#10024; Clean Junk &amp; Duplicates</button>
+            <button type="button" class="btn" onclick="autoFixRatios()">Auto-Calc Ratios</button>
+            <input id="admin-search" class="search-box" type="search" placeholder="Search company, client, scope..." oninput="renderAdminTable()" />
           </div>
-          <div class="toolbar-group">
-            <button type="button" class="btn btn-gray" onclick="downloadJson()">Download JSON</button>
-            <button type="button" class="btn btn-green" onclick="publishToGithub()">Save &amp; Publish Live</button>
+          <div class="tool-grp">
+            <label class="btn" style="cursor:pointer;">
+              &#128228; Upload JSON
+              <input type="file" id="jsonFileIn" accept=".json,application/json" style="display:none;" onchange="importJsonFile(event)" />
+            </label>
+            <button type="button" class="btn" onclick="downloadJson()">&#128229; Backup JSON</button>
+            <button type="button" class="btn btn-green" id="main-pub-btn" onclick="publishToGithub()">Save &amp; Publish Live</button>
           </div>
         </div>
 
-        <div class="table-scroll">
+        <div class="filter-pills" id="filterPills">
+          <button type="button" class="f-pill active" data-f="all" onclick="setFilter('all', this)">All Orders</button>
+          <button type="button" class="f-pill" data-f="review" onclick="setFilter('review', this)">Needs Review</button>
+          <button type="button" class="f-pill" data-f="verified" onclick="setFilter('verified', this)">Verified</button>
+          <button type="button" class="f-pill" data-f="df" onclick="setFilter('df', this)">Debt-Free</button>
+          <button type="button" class="f-pill" data-f="undisclosed" onclick="setFilter('undisclosed', this)">Undisclosed Value</button>
+        </div>
+
+        <div class="table-wrap">
           <table>
             <thead>
               <tr>
                 <th>Date</th>
-                <th>Company</th>
-                <th>Order Value (₹ Cr)</th>
-                <th>Client</th>
+                <th>Company &amp; Cap</th>
+                <th>Order Value</th>
+                <th>CMP / MCap / Ratio</th>
+                <th>Client / Authority</th>
                 <th>Timeline</th>
-                <th>Cap / Debt</th>
                 <th>Status</th>
                 <th>Actions</th>
               </tr>
             </thead>
             <tbody id="admin-tbody">
-              <tr><td colspan="8" style="text-align:center; padding:24px;">Loading orders/data.json...</td></tr>
+              <tr><td colspan="8" style="text-align:center; padding:26px;">Loading orders/data.json...</td></tr>
             </tbody>
           </table>
         </div>
-      </div>
-    </div>
+      </section>
+    </main>
   </div>
 
   <!-- Add / Edit Order Modal -->
   <div class="modal-bg" id="edit-modal">
     <form class="modal-card" onsubmit="saveModalOrder(event)">
-      <h3 id="modal-title" style="margin-bottom:14px; font-size:18px;">Edit Order</h3>
+      <div class="modal-hdr">
+        <h3 id="modal-title">Edit Order</h3>
+        <button type="button" class="btn btn-sm" onclick="closeModal()">&times; Close</button>
+      </div>
       <input type="hidden" id="edit-index" value="-1" />
       <div class="modal-grid">
-        <div class="field">
+        <div class="field span-2">
           <label>Company Name *</label>
-          <input id="f-company" type="text" required />
+          <input id="f-company" type="text" required placeholder="e.g. RailTel Corporation of India Limited" />
         </div>
         <div class="field">
-          <label>Order Value (in ₹ Crore) *</label>
-          <input id="f-value" type="number" step="0.01" min="0" required />
+          <label>Announcement Date *</label>
+          <input id="f-date" type="date" required />
         </div>
+
         <div class="field">
-          <label>Client / Awarding Authority</label>
-          <input id="f-client" type="text" placeholder="e.g. Ministry of Defence / MSEDCL" />
-        </div>
-        <div class="field">
-          <label>Execution Timeline / Duration</label>
-          <input id="f-timeline" type="text" placeholder="e.g. 18 Months / By FY28" />
-        </div>
-        <div class="field">
-          <label>Order Nature</label>
-          <select id="f-nature">
-            <option value="Domestic">Domestic</option>
-            <option value="International">International</option>
-          </select>
-        </div>
-        <div class="field">
-          <label>Market Cap Category</label>
-          <select id="f-cap">
-            <option value="Large Cap">Large Cap</option>
-            <option value="Mid Cap">Mid Cap</option>
-            <option value="Small Cap">Small Cap</option>
-          </select>
+          <label>Order Value (₹ Crore) *</label>
+          <input id="f-value" type="number" step="0.01" min="0" required oninput="updateModalRatio()" />
         </div>
         <div class="field">
           <label>Market Cap (₹ Crore)</label>
-          <input id="f-mcap" type="number" step="0.1" min="0" />
+          <input id="f-mcap" type="number" step="0.1" min="0" oninput="updateModalRatio()" />
         </div>
+        <div class="field">
+          <label>Order / MCap Ratio (%)</label>
+          <input id="f-ratio" type="number" step="0.01" min="0" placeholder="Auto-calculated" />
+        </div>
+
         <div class="field">
           <label>Current Price CMP (₹)</label>
           <input id="f-cmp" type="number" step="0.05" min="0" />
@@ -223,54 +380,146 @@
           <input id="f-de" type="number" step="0.01" min="0" placeholder="e.g. 0.05" />
         </div>
         <div class="field">
-          <label>Announcement Date (YYYY-MM-DD)</label>
-          <input id="f-date" type="date" required />
+          <label>Market Cap Category</label>
+          <select id="f-cap">
+            <option value="Large Cap">Large Cap</option>
+            <option value="Mid Cap">Mid Cap</option>
+            <option value="Small Cap">Small Cap</option>
+            <option value="Micro Cap">Micro Cap</option>
+            <option value="Listed">Listed</option>
+          </select>
         </div>
+
+        <div class="field span-2">
+          <label>Client / Awarding Authority</label>
+          <input id="f-client" type="text" placeholder="e.g. Ministry of Defence / ARCI / MSEDCL" />
+        </div>
+        <div class="field">
+          <label>Execution Timeline</label>
+          <input id="f-timeline" type="text" placeholder="e.g. 18 Months / 31-Mar-2027" />
+        </div>
+
+        <div class="field">
+          <label>Order Nature</label>
+          <select id="f-nature">
+            <option value="Domestic">Domestic</option>
+            <option value="International">International</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Exchange Source</label>
+          <select id="f-source">
+            <option value="NSE/BSE">NSE/BSE</option>
+            <option value="BSE">BSE</option>
+            <option value="NSE">NSE</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Short Display Name (Optional)</label>
+          <input id="f-short" type="text" placeholder="e.g. RailTel" />
+        </div>
+
         <div class="field full-col">
           <label>Scope of Work (1-2 line summary)</label>
-          <textarea id="f-scope" rows="2"></textarea>
+          <textarea id="f-scope" rows="2" placeholder="Concise summary of the contract scope..."></textarea>
         </div>
         <div class="field full-col">
-          <label>Market Munafa Article URL</label>
+          <label>Market Munafa Report URL</label>
           <input id="f-url" type="url" placeholder="https://marketmunafa.com/posts/..." />
         </div>
+        <div class="field full-col">
+          <label>Official NSE/BSE Filing PDF URL</label>
+          <input id="f-filing" type="url" placeholder="https://www.bseindia.com/xml-data/..." />
+        </div>
+
         <div class="field">
-          <label style="display:flex; align-items:center; gap:8px; cursor:pointer;">
-            <input id="f-df" type="checkbox" style="width:auto;" /> Mark as Debt-Free Company
+          <label style="display:flex; align-items:center; gap:7px; cursor:pointer; padding-top:4px;">
+            <input id="f-df" type="checkbox" style="width:auto;" /> Debt-Free Company
           </label>
         </div>
-        <div class="field">
-          <label style="display:flex; align-items:center; gap:8px; cursor:pointer;">
+        <div class="field span-2">
+          <label style="display:flex; align-items:center; gap:7px; cursor:pointer; padding-top:4px;">
             <input id="f-verified" type="checkbox" style="width:auto;" checked /> Double-Checked &amp; Verified
           </label>
         </div>
       </div>
-      <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:14px;">
-        <button type="button" class="btn btn-gray" onclick="closeModal()">Cancel</button>
-        <button type="submit" class="btn btn-primary">Save Entry</button>
+
+      <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:16px; padding-top:12px; border-top:1px solid var(--rule);">
+        <button type="button" class="btn" onclick="closeModal()">Cancel</button>
+        <button type="submit" class="btn btn-red">Apply Entry</button>
       </div>
     </form>
   </div>
 
   <script>
-    var ADMIN_PASS = "S@@chin8481";
-    var ORDERS_DATA = [];
+    const ADMIN_PASS = "S@@chin8481";
+    const DATA_PATH = "orders/data.json";
+    let ORDERS_DATA = [];
+    let FILE_SHA = null;
+    let ACTIVE_FILTER = "all";
+    let HAS_UNSAVED = false;
 
     function esc(s) {
-      return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      return String(s == null ? "" : s)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
     }
 
-    function showStatus(msg, type) {
-      var el = document.getElementById("status-banner");
-      el.className = "status-banner " + (type === "err" ? "status-err" : type === "info" ? "status-info" : "status-ok");
+    function utf8ToB64(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = "";
+      bytes.forEach(b => { bin += String.fromCharCode(b); });
+      return btoa(bin);
+    }
+
+    function b64ToUtf8(b64) {
+      const bin = atob(String(b64 || "").replace(/\s/g, ""));
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder().decode(bytes);
+    }
+
+    function toNum(v) {
+      const n = parseFloat(String(v == null ? "" : v).replace(/[^0-9.-]/g, ""));
+      return isFinite(n) ? n : 0;
+    }
+
+    function normComp(name) {
+      return String(name || "").toLowerCase()
+        .replace(/\b(limited|ltd|india|ind|private|pvt|corporation|corp|enterprises|industries)\b/g, " ")
+        .replace(/[^a-z0-9]+/g, " ").trim();
+    }
+
+    function showStatus(msg, type = "ok") {
+      const el = document.getElementById("status-banner");
+      el.className = "status-bar " + (type === "err" ? "st-err" : type === "info" ? "st-info" : "st-ok");
       el.textContent = msg;
       el.style.display = "block";
     }
 
+    function markDirty(dirty = true) {
+      HAS_UNSAVED = dirty;
+      document.getElementById("unsaved-badge").classList.toggle("show", dirty);
+    }
+
+    // Dark Mode Toggle (Synced with mm_dark)
+    const SUN_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
+    const MOON_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+    function syncDarkBtn() {
+      const btn = document.getElementById("dark-mode-btn");
+      if (!btn) return;
+      btn.innerHTML = document.body.classList.contains("dark-mode") ? SUN_SVG : MOON_SVG;
+    }
+    document.getElementById("dark-mode-btn").addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+      localStorage.setItem("mm_dark", document.body.classList.contains("dark-mode") ? "1" : "0");
+      syncDarkBtn();
+    });
+    syncDarkBtn();
+
     function attemptLogin(e) {
       e.preventDefault();
-      var val = document.getElementById("admin-pwd").value;
-      if (val === ADMIN_PASS) {
+      if (document.getElementById("admin-pwd").value === ADMIN_PASS) {
         sessionStorage.setItem("mm_order_admin", "1");
         openAdminShell();
       } else {
@@ -283,11 +532,12 @@
       location.reload();
     }
 
-    function saveGhConfig() {
+    function saveGhConfig(reloadAfter = false) {
       localStorage.setItem("mm_gh_repo", document.getElementById("gh-repo").value.trim());
-      localStorage.setItem("mm_gh_branch", document.getElementById("gh-branch").value.trim());
+      localStorage.setItem("mm_gh_branch", document.getElementById("gh-branch").value.trim() || "main");
       localStorage.setItem("mm_gh_token", document.getElementById("gh-token").value.trim());
-      showStatus("GitHub settings saved locally in this browser.", "ok");
+      if (reloadAfter) loadOrdersData();
+      else showStatus("GitHub settings saved locally in this browser.", "ok");
     }
 
     function openAdminShell() {
@@ -299,255 +549,377 @@
       loadOrdersData();
     }
 
-    function loadOrdersData() {
-      fetch("/orders/data.json?v=" + Date.now())
-        .then(function(r) { return r.ok ? r.json() : []; })
-        .then(function(arr) {
+    async function loadOrdersData() {
+      const token = document.getElementById("gh-token").value.trim();
+      const repo = document.getElementById("gh-repo").value.trim();
+      const branch = document.getElementById("gh-branch").value.trim() || "main";
+
+      try {
+        if (token) {
+          const res = await fetch(`https://api.github.com/repos/${repo}/contents/${DATA_PATH}?ref=${encodeURIComponent(branch)}`, {
+            headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" }
+          });
+          if (!res.ok) throw new Error("GitHub API HTTP " + res.status);
+          const json = await res.json();
+          FILE_SHA = json.sha;
+          const arr = JSON.parse(b64ToUtf8(json.content));
           ORDERS_DATA = Array.isArray(arr) ? arr : [];
-          renderAdminTable();
-          showStatus("Loaded " + ORDERS_DATA.length + " orders from /orders/data.json.", "info");
-        })
-        .catch(function() {
-          ORDERS_DATA = [];
-          renderAdminTable();
-          showStatus("orders/data.json not created yet. Click 'Sync Past Posts' or '+ Add Order' and then Save & Publish.", "info");
-        });
+        } else {
+          const res = await fetch("/" + DATA_PATH + "?v=" + Date.now());
+          if (!res.ok) throw new Error("Could not load /orders/data.json");
+          const arr = await res.json();
+          ORDERS_DATA = Array.isArray(arr) ? arr : [];
+        }
+        markDirty(false);
+        renderAdminTable();
+        showStatus(`Loaded ${ORDERS_DATA.length} orders${token ? " from GitHub." : " (Read-only preview — add GitHub Token to publish)."}`, token ? "ok" : "info");
+      } catch (e) {
+        ORDERS_DATA = [];
+        renderAdminTable();
+        showStatus("Load warning: " + e.message, "err");
+      }
+    }
+
+    function isJunkOrder(o) {
+      const scope = String(o.scope_summary || "").toLowerCase();
+      const bare = (!o.client_name || o.client_name === "-") && toNum(o.cmp) <= 0 && toNum(o.market_cap_cr) <= 0 && !o.verified;
+      return bare && (
+        scope.includes("daily corporate order wins digest") ||
+        scope.includes("daily corporate order wins brief") ||
+        scope.includes("amalgamation scheme") ||
+        scope.includes("gst show-cause")
+      );
+    }
+
+    function needsReviewRow(o) {
+      return isJunkOrder(o) || toNum(o.order_value_cr) <= 0 || !o.client_name || o.client_name === "-" || !o.execution_timeline || o.execution_timeline === "-";
+    }
+
+    function updateKPIs() {
+      let totalVal = 0, ver = 0, rev = 0;
+      ORDERS_DATA.forEach(o => {
+        totalVal += toNum(o.order_value_cr);
+        if (o.verified) ver++;
+        if (needsReviewRow(o)) rev++;
+      });
+      document.getElementById("kpi-total").textContent = ORDERS_DATA.length;
+      document.getElementById("kpi-val").textContent = "₹" + totalVal.toLocaleString("en-IN", { maximumFractionDigits: 1 }) + " Cr";
+      document.getElementById("kpi-verified").textContent = ver;
+      document.getElementById("kpi-review").textContent = rev;
+    }
+
+    function setFilter(f, btn) {
+      ACTIVE_FILTER = f;
+      document.querySelectorAll("#filterPills .f-pill").forEach(b => b.classList.toggle("active", b === btn));
+      renderAdminTable();
     }
 
     function renderAdminTable() {
-      var q = (document.getElementById("admin-search").value || "").trim().toLowerCase();
-      var tbody = document.getElementById("admin-tbody");
-      var rows = ORDERS_DATA.map(function(o, idx) { return { o: o, idx: idx }; }).filter(function(item) {
-        if (!q) return true;
-        return [item.o.company_name, item.o.client_name, item.o.execution_timeline, item.o.scope_summary].join(" ").toLowerCase().indexOf(q) !== -1;
+      updateKPIs();
+      const q = (document.getElementById("admin-search").value || "").trim().toLowerCase();
+      const tbody = document.getElementById("admin-tbody");
+      const rows = ORDERS_DATA.map((o, idx) => ({ o, idx })).filter(({ o }) => {
+        if (ACTIVE_FILTER === "review" && !needsReviewRow(o)) return false;
+        if (ACTIVE_FILTER === "verified" && !o.verified) return false;
+        if (ACTIVE_FILTER === "df" && !o.is_debt_free) return false;
+        if (ACTIVE_FILTER === "undisclosed" && toNum(o.order_value_cr) > 0) return false;
+        if (q) {
+          const blob = [o.company_name, o.client_name, o.execution_timeline, o.scope_summary, o.cap_category, o.date].join(" ").toLowerCase();
+          if (!blob.includes(q)) return false;
+        }
+        return true;
       });
 
       if (!rows.length) {
-        tbody.innerHTML = '<tr><td colspan="8" style="text-align:center; padding:20px; color:#64748b;">No orders found.</td></tr>';
+        tbody.innerHTML = '<tr><td colspan="8" style="text-align:center; padding:24px;">No matching orders found.</td></tr>';
         return;
       }
 
-      tbody.innerHTML = rows.map(function(item) {
-        var o = item.o;
-        var needsReview = !(Number(o.order_value_cr || 0) > 0) || !o.execution_timeline || o.execution_timeline === "-";
-        return '<tr class="' + (needsReview ? 'needs-review' : '') + '">' +
-          '<td style="white-space:nowrap;">' + esc((o.iso_date || o.date || "").slice(0, 10)) + '</td>' +
-          '<td><strong>' + esc(o.company_name) + '</strong></td>' +
-          '<td style="font-weight:700; color:#059669;">₹' + esc(Number(o.order_value_cr || 0).toFixed(2)) + ' Cr</td>' +
-          '<td>' + esc(o.client_name || "-") + '</td>' +
-          '<td>' + esc(o.execution_timeline || "-") + '</td>' +
-          '<td>' + esc(o.cap_category || "-") + (o.is_debt_free ? ' <span class="pill pill-df">Debt-Free</span>' : '') + '</td>' +
-          '<td>' + (needsReview ? '<span class="pill pill-warn">Needs Review</span>' : '<span class="pill pill-ok">Verified</span>') + '</td>' +
-          '<td style="white-space:nowrap;">' +
-            '<button type="button" class="btn btn-gray" style="padding:5px 10px; font-size:12px; margin-right:4px;" onclick="openModal(' + item.idx + ')">Edit</button>' +
-            '<button type="button" class="btn btn-red" style="padding:5px 10px; font-size:12px;" onclick="deleteOrder(' + item.idx + ')">Delete</button>' +
-          '</td>' +
-        '</tr>';
+      tbody.innerHTML = rows.map(({ o, idx }) => {
+        const rev = needsReviewRow(o);
+        const val = toNum(o.order_value_cr);
+        const mcap = toNum(o.market_cap_cr);
+        const cmp = toNum(o.cmp);
+        const ratio = toNum(o.ratio_pct) || (val > 0 && mcap > 0 ? (val / mcap) * 100 : 0);
+
+        return `<tr class="${rev ? 'needs-review' : ''}">
+          <td style="white-space:nowrap;">${esc(o.date || (o.iso_date || "").slice(0, 10))}</td>
+          <td>
+            <strong>${esc(o.company_name)}</strong><br/>
+            <span class="pill">${esc(o.cap_category || "Listed")}</span>
+            <button type="button" class="pill ${o.is_debt_free ? 'pill-df' : ''}" onclick="toggleDF(${idx})" title="Toggle Debt-Free">${o.is_debt_free ? 'Debt-Free ✓' : 'Set DF'}</button>
+          </td>
+          <td style="font-weight:800; color:var(--up); white-space:nowrap;">${val > 0 ? ("₹" + val.toLocaleString("en-IN", { maximumFractionDigits: 2 }) + " Cr") : "Undisclosed"}</td>
+          <td style="white-space:nowrap; font-size:12px;">
+            ${cmp > 0 ? ("₹" + cmp.toLocaleString("en-IN")) : "—"} / ${mcap > 0 ? ("₹" + Math.round(mcap).toLocaleString("en-IN") + " Cr") : "—"}<br/>
+            <span style="color:var(--accent-blue); font-weight:700;">${ratio > 0 ? (ratio.toFixed(2) + "%") : "—"}</span>
+          </td>
+          <td>${esc(o.client_name || "—")}</td>
+          <td style="white-space:nowrap;">${esc(o.execution_timeline || "—")}</td>
+          <td style="white-space:nowrap;">
+            <button type="button" class="pill ${o.verified ? 'pill-ok' : 'pill-warn'}" onclick="toggleVerified(${idx})" title="Click to toggle Verified">${o.verified ? 'Verified ✓' : 'Needs Review'}</button>
+          </td>
+          <td style="white-space:nowrap;">
+            <button type="button" class="btn btn-sm" onclick="openModal(${idx})">Edit</button>
+            <button type="button" class="btn btn-sm btn-red" onclick="deleteOrder(${idx})">Del</button>
+          </td>
+        </tr>`;
       }).join("");
+    }
+
+    function toggleVerified(idx) {
+      ORDERS_DATA[idx].verified = !ORDERS_DATA[idx].verified;
+      markDirty(true);
+      renderAdminTable();
+    }
+
+    function toggleDF(idx) {
+      ORDERS_DATA[idx].is_debt_free = !ORDERS_DATA[idx].is_debt_free;
+      markDirty(true);
+      renderAdminTable();
+    }
+
+    function updateModalRatio() {
+      const val = toNum(document.getElementById("f-value").value);
+      const mcap = toNum(document.getElementById("f-mcap").value);
+      if (val > 0 && mcap > 0) {
+        document.getElementById("f-ratio").value = ((val / mcap) * 100).toFixed(2);
+      }
     }
 
     function openModal(idx) {
       document.getElementById("edit-index").value = idx;
-      var today = new Date().toISOString().slice(0, 10);
+      const today = new Date().toISOString().slice(0, 10);
       if (idx >= 0 && ORDERS_DATA[idx]) {
-        var o = ORDERS_DATA[idx];
+        const o = ORDERS_DATA[idx];
         document.getElementById("modal-title").textContent = "Edit Order — " + o.company_name;
         document.getElementById("f-company").value = o.company_name || "";
-        document.getElementById("f-value").value = Number(o.order_value_cr || 0);
-        document.getElementById("f-client").value = o.client_name || "";
-        document.getElementById("f-timeline").value = o.execution_timeline || "";
-        document.getElementById("f-nature").value = o.order_nature || "Domestic";
-        document.getElementById("f-cap").value = o.cap_category || "Small Cap";
-        document.getElementById("f-mcap").value = Number(o.market_cap_cr || 0);
-        document.getElementById("f-cmp").value = Number(o.cmp || 0);
+        document.getElementById("f-short").value = o.short_company_name || "";
+        document.getElementById("f-value").value = toNum(o.order_value_cr);
+        document.getElementById("f-mcap").value = toNum(o.market_cap_cr) || "";
+        document.getElementById("f-ratio").value = toNum(o.ratio_pct) || "";
+        document.getElementById("f-cmp").value = toNum(o.cmp) || "";
         document.getElementById("f-de").value = o.debt_to_equity != null ? o.debt_to_equity : "";
+        document.getElementById("f-cap").value = o.cap_category || "Small Cap";
+        document.getElementById("f-client").value = (o.client_name && o.client_name !== "-") ? o.client_name : "";
+        document.getElementById("f-timeline").value = (o.execution_timeline && o.execution_timeline !== "-") ? o.execution_timeline : "";
+        document.getElementById("f-nature").value = o.order_nature || "Domestic";
+        document.getElementById("f-source").value = o.source || "NSE/BSE";
         document.getElementById("f-date").value = (o.iso_date || today).slice(0, 10);
         document.getElementById("f-scope").value = o.scope_summary || "";
         document.getElementById("f-url").value = o.article_url || "";
+        document.getElementById("f-filing").value = o.filing_url || "";
         document.getElementById("f-df").checked = Boolean(o.is_debt_free);
         document.getElementById("f-verified").checked = Boolean(o.verified);
       } else {
         document.getElementById("modal-title").textContent = "Add New Corporate Order";
-        document.getElementById("f-company").value = "";
-        document.getElementById("f-value").value = "";
-        document.getElementById("f-client").value = "";
-        document.getElementById("f-timeline").value = "";
+        ["f-company","f-short","f-value","f-mcap","f-ratio","f-cmp","f-de","f-client","f-timeline","f-scope","f-url","f-filing"].forEach(id => { document.getElementById(id).value = ""; });
         document.getElementById("f-nature").value = "Domestic";
         document.getElementById("f-cap").value = "Small Cap";
-        document.getElementById("f-mcap").value = "";
-        document.getElementById("f-cmp").value = "";
-        document.getElementById("f-de").value = "";
+        document.getElementById("f-source").value = "NSE/BSE";
         document.getElementById("f-date").value = today;
-        document.getElementById("f-scope").value = "";
-        document.getElementById("f-url").value = "";
         document.getElementById("f-df").checked = false;
         document.getElementById("f-verified").checked = true;
       }
-      document.getElementById("edit-modal").style.display = "flex";
+      document.getElementById("edit-modal").classList.add("open");
     }
 
     function closeModal() {
-      document.getElementById("edit-modal").style.display = "none";
+      document.getElementById("edit-modal").classList.remove("open");
     }
 
     function saveModalOrder(e) {
       e.preventDefault();
-      var idx = parseInt(document.getElementById("edit-index").value, 10);
-      var dStr = document.getElementById("f-date").value;
-      var valCr = parseFloat(document.getElementById("f-value").value) || 0;
-      var deRaw = document.getElementById("f-de").value.trim();
-      var entry = {
-        id: (idx >= 0 && ORDERS_DATA[idx] && ORDERS_DATA[idx].id) ? ORDERS_DATA[idx].id : ("ord_" + Date.now()),
-        company_name: document.getElementById("f-company").value.trim(),
+      const idx = parseInt(document.getElementById("edit-index").value, 10);
+      const base = (idx >= 0 && ORDERS_DATA[idx]) ? Object.assign({}, ORDERS_DATA[idx]) : {};
+      const dStr = document.getElementById("f-date").value;
+      const valCr = toNum(document.getElementById("f-value").value);
+      const mcapCr = toNum(document.getElementById("f-mcap").value);
+      let ratio = toNum(document.getElementById("f-ratio").value);
+      if (ratio <= 0 && valCr > 0 && mcapCr > 0) ratio = Math.round((valCr / mcapCr) * 10000) / 100;
+      const deRaw = document.getElementById("f-de").value.trim();
+      const compName = document.getElementById("f-company").value.trim();
+
+      const entry = Object.assign(base, {
+        id: base.id || ("ord_" + Date.now()),
+        company_name: compName,
+        short_company_name: document.getElementById("f-short").value.trim() || compName.replace(/\b(Limited|Ltd\.?)\b/gi, "").trim().slice(0, 28),
         order_value_cr: Math.round(valCr * 100) / 100,
-        order_value_display: valCr > 0 ? ("₹" + valCr.toLocaleString("en-IN") + " Cr") : "Undisclosed",
+        order_value_display: valCr > 0 ? ("₹" + valCr.toLocaleString("en-IN", { maximumFractionDigits: 2 }) + " Cr") : "Undisclosed",
         client_name: document.getElementById("f-client").value.trim() || "-",
         execution_timeline: document.getElementById("f-timeline").value.trim() || "-",
         order_nature: document.getElementById("f-nature").value,
         cap_category: document.getElementById("f-cap").value,
-        market_cap_cr: parseFloat(document.getElementById("f-mcap").value) || 0,
-        cmp: parseFloat(document.getElementById("f-cmp").value) || 0,
+        source: document.getElementById("f-source").value,
+        market_cap_cr: mcapCr,
+        cmp: toNum(document.getElementById("f-cmp").value),
+        ratio_pct: ratio,
         debt_to_equity: deRaw !== "" ? parseFloat(deRaw) : null,
         is_debt_free: document.getElementById("f-df").checked,
         scope_summary: document.getElementById("f-scope").value.trim(),
         article_url: document.getElementById("f-url").value.trim(),
+        filing_url: document.getElementById("f-filing").value.trim(),
         date: new Date(dStr + "T09:00:00+05:30").toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" }),
         iso_date: dStr + "T12:00:00+05:30",
         verified: document.getElementById("f-verified").checked
-      };
+      });
 
       if (idx >= 0) ORDERS_DATA[idx] = entry;
       else ORDERS_DATA.unshift(entry);
 
       closeModal();
+      markDirty(true);
       renderAdminTable();
-      showStatus("Entry updated locally. Click 'Save & Publish Live' to push changes to marketmunafa.com.", "info");
+      showStatus(`Updated "${entry.company_name}". Click 'Save & Publish Live' to upload to GitHub.`, "info");
     }
 
     function deleteOrder(idx) {
-      if (!confirm("Delete order for " + ORDERS_DATA[idx].company_name + "?")) return;
+      if (!confirm(`Delete order for "${ORDERS_DATA[idx].company_name}"?`)) return;
       ORDERS_DATA.splice(idx, 1);
+      markDirty(true);
       renderAdminTable();
-      showStatus("Order removed locally. Click 'Save & Publish Live' to apply.", "info");
+      showStatus("Order deleted locally. Click 'Save & Publish Live' to apply.", "info");
     }
 
-    function removeDuplicates() {
-      var seenUrl = {};
-      var seenFp = {};
-      var before = ORDERS_DATA.length;
-      ORDERS_DATA = ORDERS_DATA.filter(function(o) {
-        var u = String(o.article_url || "").trim().toLowerCase();
-        var comp = String(o.company_name || "").toLowerCase().replace(/\b(limited|ltd|india)\b/g, "").replace(/[^a-z0-9]/g, "");
-        var fp = comp + "|" + Math.round(Number(o.order_value_cr || 0)) + "|" + String(o.iso_date || "").slice(0, 10);
-        if ((u && seenUrl[u]) || seenFp[fp]) return false;
-        if (u) seenUrl[u] = true;
-        seenFp[fp] = true;
-        return true;
+    function richness(o) {
+      let s = 0;
+      if (o.verified) s += 5;
+      if (toNum(o.cmp) > 0) s += 3;
+      if (toNum(o.market_cap_cr) > 0) s += 3;
+      if (o.client_name && o.client_name !== "-") s += 3;
+      if (o.execution_timeline && o.execution_timeline !== "-") s += 2;
+      if (o.filing_url) s += 2;
+      return s;
+    }
+
+    function cleanJunkAndDuplicates() {
+      const before = ORDERS_DATA.length;
+      const byKey = {};
+      const keys = [];
+      ORDERS_DATA.forEach(o => {
+        if (!o || !o.company_name || isJunkOrder(o)) return;
+        const cKey = normComp(o.company_name);
+        if (!cKey) return;
+        const dayKey = String(o.iso_date || "").slice(0, 10) || String(o.date || "");
+        const valR = Math.round(toNum(o.order_value_cr));
+        const fp = cKey + "|" + valR + "|" + dayKey;
+        const idK = o.id ? ("id:" + String(o.id).toLowerCase()) : "";
+        const match = (idK && byKey[idK]) ? idK : (byKey[fp] ? fp : null);
+        if (!match) {
+          const sk = idK || fp;
+          byKey[sk] = o;
+          if (idK) byKey[fp] = o;
+          keys.push(sk);
+        } else if (richness(o) > richness(byKey[match])) {
+          byKey[match] = o;
+          if (idK) byKey[idK] = o;
+          byKey[fp] = o;
+        }
       });
+      const seenObj = new Set();
+      ORDERS_DATA = [];
+      keys.forEach(k => {
+        const obj = byKey[k];
+        if (obj && !seenObj.has(obj)) { seenObj.add(obj); ORDERS_DATA.push(obj); }
+      });
+      ORDERS_DATA.sort((a, b) => Date.parse(b.iso_date || 0) - Date.parse(a.iso_date || 0));
+      const removed = before - ORDERS_DATA.length;
+      if (removed > 0) markDirty(true);
       renderAdminTable();
-      showStatus("Removed " + (before - ORDERS_DATA.length) + " duplicate entries. Click 'Save & Publish Live' to save.", "ok");
+      showStatus(`Removed ${removed} duplicate / digest-junk entries (kept richest verified cards). Click 'Save & Publish Live' to apply.`, "ok");
     }
 
-    function syncFromWebsitePosts() {
-      fetch("/posts/index.json?v=" + Date.now())
-        .then(function(r) { return r.ok ? r.json() : []; })
-        .then(function(posts) {
-          var existingUrls = {};
-          ORDERS_DATA.forEach(function(o) { if (o.article_url) existingUrls[o.article_url.toLowerCase()] = true; });
-          var added = 0;
-          var orderRe = /\b(bags?|bagged|wins?|won|secures?|secured|work order|purchase order|epc contract|loa|order worth|contract worth)\b/i;
-          var blockRe = /\b(derivative|offload|stake|pledge|penalty|tax order|gst order|court|nclt|sebi nod|buyback|dividend|results?)\b/i;
+    function autoFixRatios() {
+      let fixed = 0;
+      ORDERS_DATA.forEach(o => {
+        const v = toNum(o.order_value_cr), mc = toNum(o.market_cap_cr);
+        if (v > 0 && mc > 0) {
+          const calc = Math.round((v / mc) * 10000) / 100;
+          if (Math.abs(toNum(o.ratio_pct) - calc) > 0.01) {
+            o.ratio_pct = calc;
+            fixed++;
+          }
+        }
+      });
+      if (fixed > 0) markDirty(true);
+      renderAdminTable();
+      showMsgOrStatus(fixed > 0 ? `Recalculated ${fixed} Order/MCap ratios.` : "All Order/MCap ratios are already accurate.");
+    }
 
-          posts.forEach(function(p) {
-            var t = String(p.title || "");
-            var u = String(p.url || "");
-            if (!u || existingUrls[u.toLowerCase()] || !orderRe.test(t) || blockRe.test(t)) return;
-            var mCr = t.match(/(?:rs\.?|₹)\s*([0-9,]+(?:\.[0-9]+)?)\s*(?:cr|crore)/i);
-            var valCr = mCr ? (parseFloat(mCr[1].replace(/,/g, "")) || 0) : 0;
-            var comp = t.split(/\b(?:bags?|bagged|wins?|won|secures?|secured|receives?)\b/i)[0].trim() || t.slice(0, 32);
-            var labels = p.labels || [];
-            var cap = labels.indexOf("Large Cap") !== -1 ? "Large Cap" : (labels.indexOf("Mid Cap") !== -1 ? "Mid Cap" : "Small Cap");
-            ORDERS_DATA.push({
-              id: "sync_" + (p.slug || Date.now() + added),
-              company_name: comp,
-              order_value_cr: valCr,
-              order_value_display: valCr > 0 ? ("₹" + valCr + " Cr") : "Undisclosed",
-              client_name: "-",
-              execution_timeline: "-",
-              order_nature: /international|export|overseas/i.test(t) ? "International" : "Domestic",
-              cap_category: cap,
-              market_cap_cr: 0,
-              cmp: 0,
-              debt_to_equity: null,
-              is_debt_free: false,
-              scope_summary: p.excerpt || t,
-              article_url: u,
-              date: p.date || "",
-              iso_date: p.iso_date || new Date().toISOString(),
-              verified: false
-            });
-            existingUrls[u.toLowerCase()] = true;
-            added++;
-          });
-          ORDERS_DATA.sort(function(a, b) { return Date.parse(b.iso_date || 0) - Date.parse(a.iso_date || 0); });
+    function showMsgOrStatus(m) { showStatus(m, "ok"); }
+
+    function importJsonFile(ev) {
+      const file = ev.target.files && ev.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          if (!Array.isArray(parsed)) throw new Error("Expected a JSON array of orders");
+          ORDERS_DATA = parsed;
+          markDirty(true);
           renderAdminTable();
-          showStatus("Imported " + added + " order posts from /posts/index.json. Review yellow rows, then click 'Save & Publish Live'.", "ok");
-        });
+          showStatus(`Imported ${ORDERS_DATA.length} orders from "${file.name}". Click 'Save & Publish Live' to upload.`, "ok");
+        } catch (err) {
+          showStatus("JSON Import Error: " + err.message, "err");
+        }
+        ev.target.value = "";
+      };
+      reader.readAsText(file);
     }
 
     function downloadJson() {
-      var blob = new Blob([JSON.stringify(ORDERS_DATA, null, 2)], { type: "application/json" });
-      var a = document.createElement("a");
+      const blob = new Blob([JSON.stringify(ORDERS_DATA, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
       a.href = URL.createObjectURL(blob);
       a.download = "data.json";
       a.click();
     }
 
     async function publishToGithub() {
-      var repo = document.getElementById("gh-repo").value.trim();
-      var branch = document.getElementById("gh-branch").value.trim() || "main";
-      var token = document.getElementById("gh-token").value.trim();
-      if (!token) {
-        showStatus("Please enter your GitHub Personal Access Token first (or use Download JSON).", "err");
-        return;
-      }
-      saveGhConfig();
-      showStatus("Publishing updated orders/data.json to GitHub...", "info");
+      const repo = document.getElementById("gh-repo").value.trim();
+      const branch = document.getElementById("gh-branch").value.trim() || "main";
+      const token = document.getElementById("gh-token").value.trim();
+      if (!token) return showStatus("Please enter your GitHub Personal Access Token first (or use Backup JSON).", "err");
 
-      var apiUrl = "https://api.github.com/repos/" + repo + "/contents/orders/data.json";
-      var headers = {
-        "Accept": "application/vnd.github+json",
-        "Authorization": "Bearer " + token,
-        "Content-Type": "application/json"
-      };
+      localStorage.setItem("mm_gh_repo", repo);
+      localStorage.setItem("mm_gh_branch", branch);
+      localStorage.setItem("mm_gh_token", token);
+
+      const btns = [document.getElementById("top-pub-btn"), document.getElementById("main-pub-btn")];
+      btns.forEach(b => { if (b) b.disabled = true; });
+      showStatus("Syncing latest SHA & publishing orders/data.json to GitHub...", "info");
+
+      const apiUrl = `https://api.github.com/repos/${repo}/contents/${DATA_PATH}`;
+      const headers = { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" };
 
       try {
-        var sha = null;
-        var getRes = await fetch(apiUrl + "?ref=" + encodeURIComponent(branch), { headers: headers });
+        const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}`, { headers });
         if (getRes.ok) {
-          var info = await getRes.json();
-          sha = info.sha;
+          const info = await getRes.json();
+          FILE_SHA = info.sha;
         }
-        var jsonStr = JSON.stringify(ORDERS_DATA, null, 2);
-        var b64 = btoa(unescape(encodeURIComponent(jsonStr)));
-        var payload = {
-          message: "Admin update orders/data.json (" + ORDERS_DATA.length + " orders)",
-          content: b64,
-          branch: branch
+        const payload = {
+          message: `Admin update orders/data.json (${ORDERS_DATA.length} orders)`,
+          content: utf8ToB64(JSON.stringify(ORDERS_DATA, null, 2)),
+          branch
         };
-        if (sha) payload.sha = sha;
+        if (FILE_SHA) payload.sha = FILE_SHA;
 
-        var putRes = await fetch(apiUrl, { method: "PUT", headers: headers, body: JSON.stringify(payload) });
+        const putRes = await fetch(apiUrl, { method: "PUT", headers, body: JSON.stringify(payload) });
         if (!putRes.ok) throw new Error("GitHub API Error " + putRes.status);
-        showStatus("Successfully published " + ORDERS_DATA.length + " orders to marketmunafa.com/orders/data.json!", "ok");
+        const out = await putRes.json();
+        FILE_SHA = out.content && out.content.sha ? out.content.sha : FILE_SHA;
+        markDirty(false);
+        showStatus(`✅ Successfully published ${ORDERS_DATA.length} orders live to marketmunafa.com/orders!`, "ok");
       } catch (err) {
         showStatus("Publish failed: " + err.message, "err");
+      } finally {
+        btns.forEach(b => { if (b) b.disabled = false; });
       }
     }
 
-    if (sessionStorage.getItem("mm_order_admin") === "1") {
-      openAdminShell();
-    }
+    if (sessionStorage.getItem("mm_order_admin") === "1") openAdminShell();
   </script>
 </body>
 </html>
