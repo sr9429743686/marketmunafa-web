@@ -1,8 +1,161 @@
 {
-  "updated_at": "2026-12-24T10:07:20+05:30",
-  "total": 49,
+  "updated_at": "2026-12-25T21:38:10+05:30",
+  "total": 51,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "acko-technology-ipo-drhp-filing",
+      "company": "Acko Technology",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "Fresh Issue aggregating up to ₹1,250.00 Cr and up to 19,000,000 Equity Shares offered via Offer for Sale",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "Check Official RHP",
+      "latest_period": "H1 FY27",
+      "revenue": "₹1,694.48 Cr",
+      "pat": "-₹114.15 Cr",
+      "net_worth": "₹2,044.40 Cr",
+      "borrowings": "₹0 Cr",
+      "scorecard": {
+        "score": 37,
+        "max_score": 75,
+        "score_display": "37 / 75",
+        "normalized_pct": 49,
+        "star_rating": 2.5,
+        "star_rating_display": "2.5 / 5",
+        "verdict_code": "caution",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "annualised_period": null,
+        "annualised_months": null,
+        "annualised_eps": null,
+        "annualised_pe": null,
+        "valuation_eps": -16.35,
+        "valuation_pe": null,
+        "valuation_eps_basis": "Pre-IPO EPS",
+        "blend_mode": "full_fy",
+        "post_ipo_eps": -16.35,
+        "pre_ipo_eps": -16.35,
+        "eps_basis": "Pre-IPO EPS",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": 42.64,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "valuation_band": {
+          "applicable": false
+        },
+        "roe_pct": -12.48,
+        "pat_margin_pct": -8.55,
+        "rev_growth_yoy_pct": 32.4,
+        "pat_growth_yoy_pct": null,
+        "debt_to_equity": 0.0,
+        "fresh_issue_pct": 50.0,
+        "ofs_pct": 50.0,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": "",
+        "cfo_rows": [],
+        "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +7.57 percentage points (-16.12% in FY25 to -8.55% in FY26); track whether this pre-IPO margin jump sustains post-listing.",
+        "listed_peers": [
+          {
+            "name": "ICICI Lombard General Insurance Company Limited",
+            "pe": 30.14,
+            "roe": 16.49,
+            "revenue": "₹25,894.94 Cr"
+          },
+          {
+            "name": "Go Digit General Insurance Limited",
+            "pe": 42.64,
+            "roe": 11.87,
+            "revenue": "₹10,197.23 Cr"
+          },
+          {
+            "name": "The New India Assurance Company Limited",
+            "pe": 16.24,
+            "roe": 5.73,
+            "revenue": "₹46,688.91 Cr"
+          },
+          {
+            "name": "Niva Bupa Health Insurance Company Limited",
+            "pe": 103.3,
+            "roe": 4.06,
+            "revenue": "₹6,473.67 Cr"
+          },
+          {
+            "name": "Star Health and Allied Insurance Company Limited",
+            "pe": 64.88,
+            "roe": 7.34,
+            "revenue": "₹17,370.92 Cr"
+          }
+        ],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +32.4% YoY",
+            "reading": "Moderate / mixed growth",
+            "score": 12,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE -12.48% | PAT Margin -8.55%",
+            "reading": "Negative ROE (loss-making)",
+            "score": 2,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.00 (FY26)",
+            "reading": "Nearly debt-free balance sheet",
+            "score": 15,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 50% | OFS 50%",
+            "reading": "Balanced mix of Fresh Issue and OFS",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "0/3 Profitable FYs",
+            "reading": "Earnings volatility / loss risk",
+            "score": 1,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/acko-technology-ipo-drhp-filing",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/acko-technology-ipo-drhp-filing",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/acko-technology-ipo-drhp-filing",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/acko-technology-ipo-drhp-filing",
+        "te": "https://marketmunafa.com/te/posts/2026/12/acko-technology-ipo-drhp-filing"
+      },
+      "titles": {
+        "en": "Acko Technology IPO Review 2026: Revenue of ₹2,953 Cr, Losses & Peer P/E",
+        "gu": "એકો ટેક્નોલોજી IPO રિવ્યૂ 2026: બેલેન્સ શીટ, નુકસાન અને નાણાકીય આંકડા",
+        "hi": "एको टेक्नोलॉजी आईपीओ और जीएमपी रिव्यू: वित्तीय आंकड़े, बिजनेस मॉडल और जोखिम",
+        "ta": "அக்கோ டெக்னாலஜி ஐபிஓ டிஆர்எச்பி தாக்கல்: நிதி நிலை, வருவாய் மற்றும் peer P/E ஒப்பீடு",
+        "te": "అకో టెక్నాలజీ ఐపిఓ రివ్యూ 2026: బ్యాలెన్స్ షీట్, కమా & పీర్ P/E విశ్లేషణ"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/acko-technology-ipo-drhp-filing.jpg",
+      "updated_at": "2026-12-25T21:38:10+05:30",
+      "ipo_post_stage": "ipo_review"
+    },
     {
       "slug": "oswal-cables-ipo-gmp-review",
       "company": "Oswal Cables",
