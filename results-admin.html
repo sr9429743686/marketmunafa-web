@@ -1,171 +1,1023 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Results Data Editor | Market Munafa Admin</title>
+  <title>Quarterly Results Admin | Market Munafa</title>
+  <link rel="icon" type="image/png" href="https://marketmunafa.com/logo.png?v=2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&display=swap" rel="stylesheet" />
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; background: #f1f5f9; color: #0f172a; padding-bottom: 40px; }
-    #loginOverlay { position: fixed; inset: 0; background: #0f172a; z-index: 9999; display: flex; align-items: center; justify-content: center; padding: 16px; }
-    .login-box { background: #fff; width: 100%; max-width: 380px; border-radius: 12px; padding: 26px; text-align: center; }
-    .login-box h2 { font-size: 20px; margin-bottom: 10px; }
-    .login-box input { width: 100%; padding: 12px; border: 1.5px solid #cbd5e1; border-radius: 8px; margin-bottom: 12px; text-align: center; font-size: 15px; }
-    .login-box button { width: 100%; background: #0f766e; color: #fff; border: none; padding: 12px; border-radius: 8px; font-weight: 800; cursor: pointer; }
-    #loginErr { color: #dc2626; font-size: 13px; margin-top: 8px; display: none; font-weight: 700; }
+    :root {
+      --paper: #ffffff;
+      --paper-alt: #f7f8fa;
+      --ink: #111827;
+      --ink-soft: #374151;
+      --muted: #6b7280;
+      --rule: #e5e7eb;
+      --rule-strong: #111827;
+      --accent: #b91c1c;
+      --accent-soft: #fef2f2;
+      --accent-border: #fecaca;
+      --accent-blue: #1d4ed8;
+      --accent-green: #047857;
+      --green-soft: #ecfdf5;
+      --green-border: #a7f3d0;
+      --amber-soft: #fffbeb;
+      --amber-border: #fde68a;
+      --amber-text: #92400e;
+      --up: #15803d;
+      --dn: #b91c1c;
+      --serif: 'Merriweather', Georgia, serif;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+    body.dark-mode {
+      color-scheme: dark;
+      --paper: #0f141c;
+      --paper-alt: #161d28;
+      --ink: #f3f4f6;
+      --ink-soft: #d1d5db;
+      --muted: #9ca3af;
+      --rule: #253041;
+      --rule-strong: #f3f4f6;
+      --accent: #f87171;
+      --accent-soft: #2a1215;
+      --accent-border: #7f1d1d;
+      --accent-blue: #60a5fa;
+      --accent-green: #34d399;
+      --green-soft: #0f291e;
+      --green-border: #166534;
+      --amber-soft: #292011;
+      --amber-border: #92400e;
+      --amber-text: #fde68a;
+      --up: #4ade80;
+      --dn: #f87171;
+    }
 
-    #appWrap { display: none; }
-    header { background: #0f172a; color: #fff; padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; }
-    header h1 { font-size: 17px; color: #facc15; }
-    .wrap { max-width: 960px; margin: 18px auto; padding: 0 12px; }
-    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; margin-bottom: 14px; }
-    .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-top: 8px; }
-    label { display: block; font-size: 12px; font-weight: 700; color: #475569; margin-bottom: 4px; }
-    input { width: 100%; padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 14px; }
-    .btn { border: none; padding: 9px 14px; border-radius: 6px; font-weight: 700; cursor: pointer; font-size: 13px; }
-    .btn-save { background: #0f766e; color: #fff; }
-    .btn-del { background: #dc2626; color: #fff; }
-    .btn-dark { background: #1e293b; color: #fff; }
-    #status { padding: 10px 14px; border-radius: 8px; font-size: 13.5px; font-weight: 700; margin-bottom: 14px; display: none; }
-    .ok { background: #dcfce7; color: #166534; }
-    .err { background: #fee2e2; color: #991b1b; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 100%; background: var(--paper-alt); color: var(--ink); font-family: var(--sans); font-size: 14px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+
+    /* Login Screen */
+    .login-wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 18px; background: var(--paper-alt); }
+    .login-card {
+      background: var(--paper); width: 100%; max-width: 400px; border-radius: 8px;
+      padding: 28px 24px; border: 1px solid var(--rule); border-top: 4px solid var(--accent);
+      box-shadow: 0 10px 28px rgba(17, 24, 39, 0.08);
+    }
+    .login-brand { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+    .login-brand img { width: 34px; height: 34px; border-radius: 6px; }
+    .login-brand h1 { font-family: var(--serif); font-size: 21px; font-weight: 900; color: var(--ink); }
+    .login-brand h1 span { color: var(--accent); }
+    .login-sub { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+    .err-msg { color: var(--dn); font-size: 12.8px; font-weight: 700; margin-top: 9px; display: none; }
+
+    /* Masthead */
+    .admin-shell { display: none; min-height: 100vh; padding-bottom: 48px; }
+    .masthead { background: var(--paper); border-bottom: 2px solid var(--rule-strong); position: sticky; top: 0; z-index: 80; }
+    .mast-in { max-width: 1240px; margin: 0 auto; padding: 10px 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .mast-left { display: flex; align-items: center; gap: 10px; }
+    .mast-left img { width: 30px; height: 30px; border-radius: 6px; }
+    .mast-title { font-family: var(--serif); font-size: 19px; font-weight: 900; color: var(--ink); line-height: 1.1; }
+    .mast-title span { color: var(--accent); }
+    .mast-badge { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border); padding: 2px 7px; border-radius: 4px; }
+    .mast-right { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+
+    .nav-strip { background: var(--paper); border-bottom: 1px solid var(--rule); }
+    .nav-in { max-width: 1240px; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+    .nav-in::-webkit-scrollbar { display: none; }
+    .nav-in a { padding: 9px 11px; font-size: 12.6px; font-weight: 700; color: var(--ink-soft); white-space: nowrap; border-bottom: 2.5px solid transparent; }
+    .nav-in a:hover { color: var(--accent); }
+    .nav-in a.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+    /* Buttons & Inputs */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+      padding: 8px 13px; border-radius: 5px; border: 1px solid var(--rule);
+      background: var(--paper); color: var(--ink); font-size: 12.8px; font-weight: 700;
+      cursor: pointer; font-family: inherit; white-space: nowrap; transition: all 0.15s ease;
+    }
+    .btn:hover { border-color: var(--rule-strong); }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-red { background: #b91c1c; border-color: #b91c1c; color: #ffffff !important; }
+    .btn-red:hover { background: #991b1b; border-color: #991b1b; }
+    .btn-green { background: #15803d; border-color: #15803d; color: #ffffff !important; }
+    .btn-green:hover { background: #166534; border-color: #166534; }
+    .btn-ink { background: var(--ink); border-color: var(--ink); color: var(--paper) !important; }
+    .btn-blue { background: #1d4ed8; border-color: #1d4ed8; color: #ffffff !important; }
+    .btn-sm { padding: 5px 9px; font-size: 11.8px; }
+    .icon-btn { width: 34px; height: 34px; padding: 0; }
+
+    .field { display: flex; flex-direction: column; gap: 4px; }
+    .field label { font-size: 11.5px; font-weight: 700; color: var(--ink-soft); }
+    .field input, .field select, .field textarea {
+      width: 100%; padding: 8px 10px; border: 1px solid var(--rule); border-radius: 5px;
+      background: var(--paper); color: var(--ink); font-size: 13.5px; font-family: inherit; outline: none;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--accent); }
+
+    /* Main Container */
+    .wrap { max-width: 1240px; margin: 18px auto; padding: 0 14px; }
+    .status-bar {
+      padding: 10px 14px; border-radius: 6px; font-size: 13px; font-weight: 700;
+      margin-bottom: 14px; display: none; border-left: 4px solid var(--accent);
+    }
+    .st-ok { background: var(--green-soft); color: var(--accent-green); border: 1px solid var(--green-border); border-left: 4px solid var(--up); }
+    .st-err { background: var(--accent-soft); color: var(--dn); border: 1px solid var(--accent-border); border-left: 4px solid var(--dn); }
+    .st-info { background: var(--amber-soft); color: var(--amber-text); border: 1px solid var(--amber-border); border-left: 4px solid #d97706; }
+
+    /* KPI Row */
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 14px; }
+    .kpi-card { background: var(--paper); border: 1px solid var(--rule); border-top: 3px solid var(--ink); border-radius: 6px; padding: 11px 14px; }
+    .kpi-card.k-red { border-top-color: var(--accent); }
+    .kpi-card.k-green { border-top-color: var(--accent-green); }
+    .kpi-card.k-blue { border-top-color: var(--accent-blue); }
+    .kpi-lbl { font-size: 10.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); }
+    .kpi-val { font-family: var(--serif); font-size: 20px; font-weight: 900; color: var(--ink); margin-top: 2px; font-variant-numeric: tabular-nums; }
+
+    /* Panels */
+    .panel { background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; padding: 15px 16px; margin-bottom: 14px; }
+    .panel-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; padding-bottom: 9px; border-bottom: 1px solid var(--rule); }
+    .panel-title { font-family: var(--serif); font-size: 15px; font-weight: 900; color: var(--ink); }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; align-items: end; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; align-items: end; }
+
+    /* Toolbar */
+    .toolbar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+    .tool-grp { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .search-box { padding: 8px 11px; border: 1px solid var(--rule); border-radius: 5px; background: var(--paper-alt); color: var(--ink); font-size: 13px; min-width: 210px; outline: none; }
+    .search-box:focus { border-color: var(--accent); background: var(--paper); }
+
+    .filter-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .f-pill { padding: 4px 10px; border-radius: 4px; border: 1px solid var(--rule); background: var(--paper-alt); color: var(--ink-soft); font-size: 11.8px; font-weight: 700; cursor: pointer; font-family: inherit; }
+    .f-pill.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+
+    /* Table */
+    .table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--rule); border-radius: 6px; }
+    table { width: 100%; min-width: 820px; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+    th { background: #111827; color: #ffffff; padding: 9px 10px; text-align: left; font-size: 12px; font-weight: 700; border-bottom: 2.5px solid #b91c1c; white-space: nowrap; }
+    td { padding: 9px 10px; border-bottom: 1px solid var(--rule); vertical-align: middle; color: var(--ink-soft); }
+    tbody tr:nth-child(even) td { background: var(--paper-alt); }
+    tr.row-warn td { background: var(--amber-soft) !important; }
+    td strong { color: var(--ink); }
+    .pos { color: var(--up); font-weight: 800; }
+    .neg { color: var(--dn); font-weight: 800; }
+    .pill { display: inline-block; padding: 2px 6px; border-radius: 3px; font-size: 10.8px; font-weight: 700; border: 1px solid var(--rule); background: var(--paper); color: var(--ink-soft); }
+    .pill-df { background: var(--green-soft); color: var(--accent-green); border-color: var(--green-border); cursor: pointer; }
+    .pill-warn { background: var(--amber-soft); color: var(--amber-text); border-color: var(--amber-border); }
+
+    /* Modal */
+    .modal-bg { display: none; position: fixed; inset: 0; background: rgba(0, 0, 0, 0.58); z-index: 999; align-items: center; justify-content: center; padding: 12px; }
+    .modal-bg.open { display: flex; }
+    .modal-card {
+      background: var(--paper); color: var(--ink); width: 100%; max-width: 820px; max-height: 92vh;
+      overflow-y: auto; border-radius: 8px; border: 1px solid var(--rule); border-top: 4px solid var(--accent);
+      padding: 20px; box-shadow: 0 18px 46px rgba(0, 0, 0, 0.35);
+    }
+    .modal-hdr { display: flex; justify-content: space-between; align-items: center; padding-bottom: 11px; margin-bottom: 14px; border-bottom: 1px solid var(--rule); }
+    .modal-hdr h3 { font-family: var(--serif); font-size: 18px; font-weight: 900; }
+    .sec-lbl { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.6px; color: var(--accent); margin: 14px 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--rule); display: flex; justify-content: space-between; align-items: center; }
+    .m-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .m-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .m-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .full { grid-column: 1 / -1; }
+
+    /* Multi-Quarter History Editor Table inside Modal */
+    .hist-table { width: 100%; min-width: 500px; border-collapse: collapse; margin-top: 6px; }
+    .hist-table th { background: var(--paper-alt); color: var(--ink); border: 1px solid var(--rule); border-bottom: 2px solid var(--rule-strong); padding: 6px 8px; font-size: 11.5px; }
+    .hist-table td { border: 1px solid var(--rule); padding: 5px; background: var(--paper) !important; }
+    .hist-table input { padding: 6px 8px; font-size: 13px; }
+
+    .unsaved-dot { display: none; font-size: 11.5px; font-weight: 800; background: var(--amber-soft); color: var(--amber-text); border: 1px solid var(--amber-border); padding: 3px 8px; border-radius: 4px; }
+    .unsaved-dot.show { display: inline-block; }
+
+    @media (max-width: 900px) {
+      .kpi-grid, .grid-4, .m-grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3, .m-grid-3 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .grid-4, .grid-3, .m-grid-4, .m-grid-3, .m-grid-2 { grid-template-columns: 1fr; }
+      .search-box { min-width: 100%; }
+      .mast-title { font-size: 16.5px; }
+    }
   </style>
 </head>
 <body>
-  <div id="loginOverlay">
-    <div class="login-box">
-      <h2>🔒 Results Admin Editor</h2>
-      <input type="password" id="passIn" placeholder="Enter Password" onkeydown="if(event.key==='Enter') doLogin()" />
-      <button onclick="doLogin()">Unlock</button>
-      <div id="loginErr">Invalid Password</div>
-    </div>
+  <script>
+    if (localStorage.getItem("mm_dark") === "1") { document.body.classList.add("dark-mode"); }
+  </script>
+
+  <!-- Login Overlay -->
+  <div class="login-wrap" id="login-view">
+    <form class="login-card" onsubmit="doLogin(event)">
+      <div class="login-brand">
+        <img src="https://marketmunafa.com/logo.png?v=2" alt="Market Munafa" />
+        <h1>Market <span>Munafa</span></h1>
+      </div>
+      <p class="login-sub">Quarterly Results Admin — Edit, add, fix multi-quarter chart data &amp; publish live to GitHub.</p>
+      <div class="field" style="margin-bottom:14px;">
+        <label for="passIn">Admin Password</label>
+        <input type="password" id="passIn" placeholder="Enter admin password" required autocomplete="current-password" />
+      </div>
+      <button type="submit" class="btn btn-red" style="width:100%; padding:10px;">Unlock Results Admin</button>
+      <div class="err-msg" id="loginErr">Incorrect password. Please try again.</div>
+    </form>
   </div>
 
-  <div id="appWrap">
-    <header>
-      <h1>Quarterly Results — Error Fixer</h1>
-      <div>
-        <a href="/results" target="_blank" style="color:#cbd5e1;margin-right:12px;text-decoration:none;font-size:13px;">View Results ↗</a>
-        <button class="btn btn-del" onclick="sessionStorage.removeItem('mm_res_auth');location.reload();">Logout</button>
+  <!-- Admin Dashboard -->
+  <div class="admin-shell" id="appWrap">
+    <header class="masthead">
+      <div class="mast-in">
+        <div class="mast-left">
+          <img src="https://marketmunafa.com/logo.png?v=2" alt="Market Munafa" />
+          <div>
+            <div class="mast-title">Market <span>Munafa</span></div>
+          </div>
+          <span class="mast-badge">Results Admin</span>
+          <span class="unsaved-dot" id="unsaved-badge">Unsaved Changes</span>
+        </div>
+        <div class="mast-right">
+          <a href="/results" target="_blank" class="btn btn-sm">View Live Results &#8599;</a>
+          <button type="button" class="btn btn-sm icon-btn" id="dark-mode-btn" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">&#9790;</button>
+          <button type="button" class="btn btn-sm btn-red" onclick="logoutAdmin()">Logout</button>
+        </div>
       </div>
     </header>
 
-    <div class="wrap">
-      <div id="status"></div>
-      <div class="card">
-        <div class="row">
-          <div><label>GitHub Token (WEB_GH_TOKEN)</label><input type="password" id="ghToken" /></div>
-          <div><label>Repo</label><input type="text" id="ghRepo" value="sr9429743686/marketmunafa-web" /></div>
-        </div>
-        <div style="margin-top:10px; display:flex; gap:8px;">
-          <button class="btn btn-dark" onclick="saveToken()">Save Token & Load Data</button>
-          <button class="btn btn-save" onclick="pushAllChanges()">💾 Save All Changes to GitHub</button>
-        </div>
+    <nav class="nav-strip">
+      <div class="nav-in">
+        <a href="/results-admin.html" class="active">Results Admin</a>
+        <a href="/orders-admin.html">Orders Admin</a>
+        <a href="/results" target="_blank">Live Results Page &#8599;</a>
+        <a href="/orders" target="_blank">Live Orders Page &#8599;</a>
+        <a href="/" target="_blank">Homepage &#8599;</a>
       </div>
+    </nav>
 
-      <div id="itemsList"></div>
-    </div>
+    <main class="wrap">
+      <div id="status" class="status-bar"></div>
+
+      <!-- KPI Strip -->
+      <section class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-lbl">Total Companies</div>
+          <div class="kpi-val" id="kpi-total">0</div>
+        </div>
+        <div class="kpi-card k-green">
+          <div class="kpi-lbl">Debt-Free Stocks</div>
+          <div class="kpi-val" id="kpi-df">0</div>
+        </div>
+        <div class="kpi-card k-blue">
+          <div class="kpi-lbl">Full 3-Bar Charts</div>
+          <div class="kpi-val" id="kpi-charts">0</div>
+        </div>
+        <div class="kpi-card k-red">
+          <div class="kpi-lbl">Missing YoY / Chart</div>
+          <div class="kpi-val" id="kpi-warn">0</div>
+        </div>
+      </section>
+
+      <!-- GitHub & Season Settings -->
+      <section class="panel">
+        <div class="panel-head">
+          <div class="panel-title">GitHub Live Upload &amp; Active Quarter Settings</div>
+          <div class="tool-grp">
+            <button type="button" class="btn btn-sm" onclick="saveSettingsAndLoad()">Save &amp; Reload GitHub</button>
+            <button type="button" class="btn btn-sm btn-green" id="top-publish-btn" onclick="pushAllChanges()">&#128190; Save &amp; Publish Live</button>
+          </div>
+        </div>
+        <div class="grid-4">
+          <div class="field">
+            <label>GitHub Token (Saved on Your Device)</label>
+            <input type="password" id="ghToken" placeholder="ghp_... (WEB_GH_TOKEN)" />
+          </div>
+          <div class="field">
+            <label>Repository</label>
+            <input type="text" id="ghRepo" value="sr9429743686/marketmunafa-web" />
+          </div>
+          <div class="field">
+            <label>Branch</label>
+            <input type="text" id="ghBranch" value="main" />
+          </div>
+          <div class="field">
+            <label>Active Quarter Season</label>
+            <input type="text" id="activeQuarter" placeholder="e.g. Q2 FY27" oninput="PAYLOAD.active_quarter=this.value.trim(); markDirty();" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Editor Panel -->
+      <section class="panel">
+        <div class="toolbar">
+          <div class="tool-grp">
+            <button type="button" class="btn btn-red" onclick="openModal(-1)">+ Add Result</button>
+            <button type="button" class="btn" onclick="cleanDuplicates()">Clean Duplicates</button>
+            <button type="button" class="btn" onclick="autoCalcAllGrowth()">Auto-Calc All YoY/QoQ</button>
+            <input type="search" id="searchIn" class="search-box" placeholder="Search company or quarter..." oninput="renderTable()" />
+          </div>
+          <div class="tool-grp">
+            <label class="btn" style="cursor:pointer;">
+              &#128228; Upload JSON
+              <input type="file" id="jsonFileIn" accept=".json,application/json" style="display:none;" onchange="importJsonFile(event)" />
+            </label>
+            <button type="button" class="btn" onclick="downloadJson()">&#128229; Backup JSON</button>
+            <button type="button" class="btn btn-green" id="main-publish-btn" onclick="pushAllChanges()">Save &amp; Publish Live</button>
+          </div>
+        </div>
+
+        <div class="filter-pills" id="filterPills">
+          <button type="button" class="f-pill active" data-f="all" onclick="setFilter('all', this)">All</button>
+          <button type="button" class="f-pill" data-f="warn" onclick="setFilter('warn', this)">Needs Fix (Missing YoY/Chart)</button>
+          <button type="button" class="f-pill" data-f="df" onclick="setFilter('df', this)">Debt-Free</button>
+          <button type="button" class="f-pill" data-f="standalone" onclick="setFilter('standalone', this)">Standalone</button>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Company &amp; Basis</th>
+                <th>Quarter</th>
+                <th>CMP (₹)</th>
+                <th>Revenue (Cr)</th>
+                <th>Gross Profit</th>
+                <th>Net Profit</th>
+                <th>YoY / QoQ</th>
+                <th>Chart Qtrs</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="itemsTbody">
+              <tr><td colspan="10" style="text-align:center; padding:26px;">Loading quarterly_results.json...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
   </div>
 
-<script>
-const ADMIN_PASS = "S@@chin8481";
-const DATA_PATH = "data/quarterly_results.json";
-let PAYLOAD = { active_quarter: "", updated_at: "", results: [] };
-let FILE_SHA = null;
-
-function showMsg(txt, isErr=false) {
-  const s = document.getElementById("status");
-  s.textContent = txt;
-  s.className = isErr ? "err" : "ok";
-  s.style.display = "block";
-}
-
-function doLogin() {
-  if (document.getElementById("passIn").value === ADMIN_PASS) {
-    sessionStorage.setItem("mm_res_auth", "1");
-    document.getElementById("loginOverlay").style.display = "none";
-    document.getElementById("appWrap").style.display = "block";
-    document.getElementById("ghToken").value = localStorage.getItem("mm_gh_token") || "";
-    loadData();
-  } else {
-    document.getElementById("loginErr").style.display = "block";
-  }
-}
-
-window.onload = () => {
-  if (sessionStorage.getItem("mm_res_auth") === "1") {
-    document.getElementById("loginOverlay").style.display = "none";
-    document.getElementById("appWrap").style.display = "block";
-    document.getElementById("ghToken").value = localStorage.getItem("mm_gh_token") || "";
-    loadData();
-  }
-};
-
-function saveToken() {
-  localStorage.setItem("mm_gh_token", document.getElementById("ghToken").value.trim());
-  loadData();
-}
-
-async function loadData() {
-  const token = document.getElementById("ghToken").value.trim();
-  const repo = document.getElementById("ghRepo").value.trim();
-  if (!token) return showMsg("Please enter GitHub Token first.", true);
-  try {
-    const res = await fetch(`https://api.github.com/repos/${repo}/contents/${DATA_PATH}?ref=main`, {
-      headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" }
-    });
-    if (!res.ok) throw new Error("Could not load quarterly_results.json");
-    const json = await res.json();
-    FILE_SHA = json.sha;
-    PAYLOAD = JSON.parse(decodeURIComponent(escape(atob(json.content.replace(/\n/g, "")))));
-    renderEditor();
-    showMsg(`Loaded ${PAYLOAD.results.length} companies for ${PAYLOAD.active_quarter}.`);
-  } catch (e) { showMsg(e.message, true); }
-}
-
-function renderEditor() {
-  const box = document.getElementById("itemsList");
-  box.innerHTML = PAYLOAD.results.map((r, i) => `
-    <div class="card">
-      <div style="display:flex; justify-content:space-between; align-items:center;">
-        <strong>#${i+1} ${r.company} (${r.quarter_tag || ""})</strong>
-        <button class="btn btn-del" onclick="deleteRow(${i})">Delete</button>
+  <!-- Full Add / Edit Result Modal -->
+  <div class="modal-bg" id="editModal">
+    <form class="modal-card" onsubmit="saveModalRow(event)">
+      <div class="modal-hdr">
+        <h3 id="modalTitle">Edit Company Result</h3>
+        <button type="button" class="btn btn-sm" onclick="closeModal()">&times; Close</button>
       </div>
-      <div class="row">
-        <div><label>CMP (₹)</label><input type="number" step="0.01" value="${r.cmp ?? ''}" onchange="PAYLOAD.results[${i}].cmp=parseFloat(this.value)" /></div>
-        <div><label>Rev Curr (Cr)</label><input type="number" step="0.01" value="${r.rev_curr ?? ''}" onchange="PAYLOAD.results[${i}].rev_curr=parseFloat(this.value)" /></div>
-        <div><label>Net Profit Curr (Cr)</label><input type="number" step="0.01" value="${r.np_curr ?? ''}" onchange="PAYLOAD.results[${i}].np_curr=parseFloat(this.value)" /></div>
-        <div><label>NP YoY %</label><input type="number" step="0.1" value="${r.net_profit_yoy ?? ''}" onchange="PAYLOAD.results[${i}].net_profit_yoy=parseFloat(this.value)" /></div>
-        <div><label>NP QoQ %</label><input type="number" step="0.1" value="${r.net_profit_qoq ?? ''}" onchange="PAYLOAD.results[${i}].net_profit_qoq=parseFloat(this.value)" /></div>
-        <div><label>Debt Free (true/false)</label><input type="text" value="${r.is_debt_free}" onchange="PAYLOAD.results[${i}].is_debt_free=(this.value.trim()==='true')" /></div>
+      <input type="hidden" id="editIdx" value="-1" />
+
+      <div class="sec-lbl"><span>1. Company &amp; Filing Details</span></div>
+      <div class="m-grid-3">
+        <div class="field full">
+          <label>Company Name *</label>
+          <input type="text" id="m-company" required placeholder="e.g. ESDS Software Solution Ltd" />
+        </div>
+        <div class="field">
+          <label>Quarter Tag (e.g. Q2 FY27)</label>
+          <input type="text" id="m-qtag" placeholder="Q2 FY27" />
+        </div>
+        <div class="field">
+          <label>Result Date (YYYY-MM-DD)</label>
+          <input type="date" id="m-date" />
+        </div>
+        <div class="field">
+          <label>Basis</label>
+          <select id="m-basis">
+            <option value="Consolidated">Consolidated</option>
+            <option value="Standalone">Standalone</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Current Quarter Label</label>
+          <input type="text" id="m-curr-lbl" placeholder="e.g. Sep 2026" />
+        </div>
+        <div class="field">
+          <label>Prev Year Label (YoY)</label>
+          <input type="text" id="m-yoy-lbl" placeholder="e.g. Sep 2025" />
+        </div>
+        <div class="field">
+          <label>Prev Quarter Label (QoQ)</label>
+          <input type="text" id="m-qoq-lbl" placeholder="e.g. Jun 2026" />
+        </div>
+        <div class="field">
+          <label>CMP (₹)</label>
+          <input type="number" step="0.01" id="m-cmp" placeholder="e.g. 1079" />
+        </div>
+        <div class="field">
+          <label>Fundamental Score (0-100)</label>
+          <input type="number" step="0.1" id="m-score" placeholder="e.g. 78" />
+        </div>
+        <div class="field" style="justify-content:flex-end;">
+          <label style="display:flex; align-items:center; gap:7px; cursor:pointer; padding:8px 0;">
+            <input type="checkbox" id="m-df" style="width:auto;" /> Mark as Debt-Free Company
+          </label>
+        </div>
+        <div class="field full">
+          <label>Market Munafa Report Article URL</label>
+          <input type="url" id="m-url" placeholder="https://marketmunafa.com/posts/..." />
+        </div>
       </div>
-    </div>
-  `).join("");
-}
 
-function deleteRow(idx) {
-  if (!confirm("Delete this company result?")) return;
-  PAYLOAD.results.splice(idx, 1);
-  renderEditor();
-}
+      <div class="sec-lbl">
+        <span>2. Financial Numbers (₹ Crore) &amp; Auto Growth %</span>
+        <button type="button" class="btn btn-sm btn-blue" onclick="autoCalcModalGrowth()">&#9889; Auto-Calculate YoY &amp; QoQ %</button>
+      </div>
+      <div class="m-grid-4">
+        <div class="field"><label>Revenue Curr</label><input type="number" step="0.01" id="m-rev-curr" /></div>
+        <div class="field"><label>Revenue Prev Yr</label><input type="number" step="0.01" id="m-rev-yoy-prev" /></div>
+        <div class="field"><label>Revenue Prev Qtr</label><input type="number" step="0.01" id="m-rev-qoq-prev" /></div>
+        <div class="field"><label>Rev YoY % / QoQ %</label><div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;"><input type="number" step="0.1" id="m-rev-yoy" placeholder="YoY" /><input type="number" step="0.1" id="m-rev-qoq" placeholder="QoQ" /></div></div>
 
-async function pushAllChanges() {
-  const token = document.getElementById("ghToken").value.trim();
-  const repo = document.getElementById("ghRepo").value.trim();
-  try {
-    const content = btoa(unescape(encodeURIComponent(JSON.stringify(PAYLOAD, null, 2))));
-    const res = await fetch(`https://api.github.com/repos/${repo}/contents/${DATA_PATH}`, {
-      method: "PUT",
-      headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
-      body: JSON.stringify({ message: "Admin manual fix to quarterly_results.json", content, sha: FILE_SHA, branch: "main" })
+        <div class="field"><label>Gross Profit / EBITDA Curr</label><input type="number" step="0.01" id="m-gp-curr" /></div>
+        <div class="field"><label>GP Prev Yr</label><input type="number" step="0.01" id="m-gp-yoy-prev" /></div>
+        <div class="field"><label>GP Prev Qtr</label><input type="number" step="0.01" id="m-gp-qoq-prev" /></div>
+        <div class="field"><label>GP YoY % / QoQ %</label><div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;"><input type="number" step="0.1" id="m-gp-yoy" placeholder="YoY" /><input type="number" step="0.1" id="m-gp-qoq" placeholder="QoQ" /></div></div>
+
+        <div class="field"><label>Net Profit (PAT) Curr</label><input type="number" step="0.01" id="m-np-curr" /></div>
+        <div class="field"><label>PAT Prev Yr</label><input type="number" step="0.01" id="m-np-yoy-prev" /></div>
+        <div class="field"><label>PAT Prev Qtr</label><input type="number" step="0.01" id="m-np-qoq-prev" /></div>
+        <div class="field"><label>PAT YoY % / QoQ %</label><div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;"><input type="number" step="0.1" id="m-np-yoy" placeholder="YoY" /><input type="number" step="0.1" id="m-np-qoq" placeholder="QoQ" /></div></div>
+      </div>
+
+      <div class="sec-lbl">
+        <span>3. Multi-Quarter Bar Chart Data (Revenue &bull; Gross Profit &bull; Net Profit)</span>
+        <div style="display:flex; gap:6px;">
+          <button type="button" class="btn btn-sm" onclick="syncCurrentToHistory()">Sync Table &rarr; Chart</button>
+          <button type="button" class="btn btn-sm btn-ink" onclick="addHistRow()">+ Add Quarter</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="hist-table">
+          <thead>
+            <tr>
+              <th>Quarter (e.g. Jun 2025)</th>
+              <th>Revenue (Cr)</th>
+              <th>Gross Profit (Cr)</th>
+              <th>Net Profit (Cr)</th>
+              <th style="width:62px;">Remove</th>
+            </tr>
+          </thead>
+          <tbody id="histTbody"></tbody>
+        </table>
+      </div>
+
+      <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:16px; padding-top:12px; border-top:1px solid var(--rule);">
+        <button type="button" class="btn" onclick="closeModal()">Cancel</button>
+        <button type="submit" class="btn btn-red">Apply Changes</button>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    const ADMIN_PASS = "S@@chin8481";
+    const DATA_PATH = "data/quarterly_results.json";
+    let PAYLOAD = { active_quarter: "", updated_at: "", results: [] };
+    let FILE_SHA = null;
+    let ACTIVE_FILTER = "all";
+    let HAS_UNSAVED = false;
+
+    function esc(s) {
+      return String(s == null ? "" : s)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+
+    function utf8ToB64(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = "";
+      bytes.forEach(b => { bin += String.fromCharCode(b); });
+      return btoa(bin);
+    }
+
+    function b64ToUtf8(b64) {
+      const bin = atob(String(b64 || "").replace(/\s/g, ""));
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder().decode(bytes);
+    }
+
+    function numOrNull(v) {
+      if (v === null || v === undefined || v === "") return null;
+      const n = parseFloat(String(v).replace(/,/g, ""));
+      return isFinite(n) ? n : null;
+    }
+
+    function calcPct(curr, prev) {
+      const c = numOrNull(curr), p = numOrNull(prev);
+      if (c === null || p === null || p === 0) return null;
+      return Math.round(((c - p) / Math.abs(p)) * 1000) / 10;
+    }
+
+    function fmtN(v) {
+      const n = numOrNull(v);
+      return n === null ? "—" : n.toLocaleString("en-IN", { maximumFractionDigits: 2 });
+    }
+
+    function showMsg(txt, type = "ok") {
+      const s = document.getElementById("status");
+      s.textContent = txt;
+      s.className = "status-bar " + (type === "err" ? "st-err" : type === "info" ? "st-info" : "st-ok");
+      s.style.display = "block";
+    }
+
+    function markDirty(dirty = true) {
+      HAS_UNSAVED = dirty;
+      document.getElementById("unsaved-badge").classList.toggle("show", dirty);
+    }
+
+    // Dark Mode Toggle (Synced with mm_dark)
+    const SUN_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
+    const MOON_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+    function syncDarkBtn() {
+      const btn = document.getElementById("dark-mode-btn");
+      if (!btn) return;
+      const isDark = document.body.classList.contains("dark-mode");
+      btn.innerHTML = isDark ? SUN_SVG : MOON_SVG;
+    }
+    document.getElementById("dark-mode-btn").addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+      localStorage.setItem("mm_dark", document.body.classList.contains("dark-mode") ? "1" : "0");
+      syncDarkBtn();
     });
-    if (!res.ok) throw new Error("Failed to save to GitHub");
-    const out = await res.json();
-    FILE_SHA = out.content.sha;
-    showMsg("✅ Saved successfully to GitHub! Results page updated.");
-  } catch (e) { showMsg(e.message, true); }
-}
-</script>
+    syncDarkBtn();
+
+    function doLogin(e) {
+      e.preventDefault();
+      if (document.getElementById("passIn").value === ADMIN_PASS) {
+        sessionStorage.setItem("mm_res_auth", "1");
+        openShell();
+      } else {
+        document.getElementById("loginErr").style.display = "block";
+      }
+    }
+
+    function logoutAdmin() {
+      sessionStorage.removeItem("mm_res_auth");
+      location.reload();
+    }
+
+    function openShell() {
+      document.getElementById("login-view").style.display = "none";
+      document.getElementById("appWrap").style.display = "block";
+      document.getElementById("ghToken").value = localStorage.getItem("mm_gh_token") || "";
+      if (localStorage.getItem("mm_gh_repo")) document.getElementById("ghRepo").value = localStorage.getItem("mm_gh_repo");
+      if (localStorage.getItem("mm_gh_branch")) document.getElementById("ghBranch").value = localStorage.getItem("mm_gh_branch");
+      loadData();
+    }
+
+    function saveSettingsAndLoad() {
+      localStorage.setItem("mm_gh_token", document.getElementById("ghToken").value.trim());
+      localStorage.setItem("mm_gh_repo", document.getElementById("ghRepo").value.trim());
+      localStorage.setItem("mm_gh_branch", document.getElementById("ghBranch").value.trim() || "main");
+      loadData();
+    }
+
+    async function loadData() {
+      const token = document.getElementById("ghToken").value.trim();
+      const repo = document.getElementById("ghRepo").value.trim();
+      const branch = document.getElementById("ghBranch").value.trim() || "main";
+
+      try {
+        if (token) {
+          const res = await fetch(`https://api.github.com/repos/${repo}/contents/${DATA_PATH}?ref=${encodeURIComponent(branch)}`, {
+            headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" }
+          });
+          if (!res.ok) throw new Error("GitHub API HTTP " + res.status);
+          const json = await res.json();
+          FILE_SHA = json.sha;
+          PAYLOAD = JSON.parse(b64ToUtf8(json.content));
+        } else {
+          const res = await fetch("/" + DATA_PATH + "?v=" + Date.now());
+          if (!res.ok) throw new Error("Could not load public /data/quarterly_results.json");
+          PAYLOAD = await res.json();
+        }
+        if (!Array.isArray(PAYLOAD.results)) PAYLOAD.results = [];
+        document.getElementById("activeQuarter").value = PAYLOAD.active_quarter || "";
+        markDirty(false);
+        renderTable();
+        showMsg(`Loaded ${PAYLOAD.results.length} verified results (${PAYLOAD.active_quarter || "Latest"})${token ? " from GitHub." : " (Read-only preview — add GitHub Token to publish)."}`, token ? "ok" : "info");
+      } catch (e) {
+        showMsg("Load error: " + e.message, "err");
+      }
+    }
+
+    function hasFullChart(r) {
+      const h = Array.isArray(r.quarterly_history) ? r.quarterly_history : [];
+      return h.length >= 2 && h.some(x => numOrNull(x.revenue ?? x.sales) !== null && numOrNull(x.gross_profit ?? x.operating_profit ?? x.gp) !== null);
+    }
+
+    function needsFix(r) {
+      return numOrNull(r.net_profit_yoy) === null || numOrNull(r.rev_curr) === null || !hasFullChart(r);
+    }
+
+    function updateKPIs() {
+      const list = PAYLOAD.results || [];
+      const df = list.filter(r => r.is_debt_free).length;
+      const fullCh = list.filter(hasFullChart).length;
+      const warn = list.filter(needsFix).length;
+      document.getElementById("kpi-total").textContent = list.length;
+      document.getElementById("kpi-df").textContent = df;
+      document.getElementById("kpi-charts").textContent = fullCh;
+      document.getElementById("kpi-warn").textContent = warn;
+    }
+
+    function setFilter(f, btn) {
+      ACTIVE_FILTER = f;
+      document.querySelectorAll("#filterPills .f-pill").forEach(b => b.classList.toggle("active", b === btn));
+      renderTable();
+    }
+
+    function renderTable() {
+      updateKPIs();
+      const q = (document.getElementById("searchIn").value || "").trim().toLowerCase();
+      const rows = (PAYLOAD.results || []).map((r, i) => ({ r, i })).filter(({ r }) => {
+        if (ACTIVE_FILTER === "warn" && !needsFix(r)) return false;
+        if (ACTIVE_FILTER === "df" && !r.is_debt_free) return false;
+        if (ACTIVE_FILTER === "standalone" && !/standalone/i.test(String(r.basis || "")) && !/\(s\)/i.test(String(r.curr_q_label || ""))) return false;
+        if (q) {
+          const blob = [r.company, r.quarter_tag, r.curr_q_label, r.date_display, r.basis].join(" ").toLowerCase();
+          if (!blob.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const tbody = document.getElementById("itemsTbody");
+      if (!rows.length) {
+        tbody.innerHTML = '<tr><td colspan="10" style="text-align:center; padding:24px;">No matching results found.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = rows.map(({ r, i }) => {
+        const gp = numOrNull(r.gp_curr) !== null ? r.gp_curr : r.op_curr;
+        const yoy = numOrNull(r.net_profit_yoy);
+        const qoq = numOrNull(r.net_profit_qoq);
+        const yoyHtml = yoy === null ? "—" : `<span class="${yoy >= 0 ? 'pos' : 'neg'}">${yoy > 0 ? '+' : ''}${yoy.toFixed(1)}%</span>`;
+        const qoqHtml = qoq === null ? "—" : `<span class="${qoq >= 0 ? 'pos' : 'neg'}">${qoq > 0 ? '+' : ''}${qoq.toFixed(1)}%</span>`;
+        const histLen = Array.isArray(r.quarterly_history) ? r.quarterly_history.length : 0;
+        const warn = needsFix(r);
+        const basisDisp = (/\(S\)/i.test(String(r.curr_q_label || "")) && (!r.basis || /^consolidated$/i.test(r.basis))) ? "Standalone" : (r.basis || "Consolidated");
+
+        return `<tr class="${warn ? 'row-warn' : ''}">
+          <td style="white-space:nowrap;">${esc(r.date_display || r.date || "—")}</td>
+          <td>
+            <strong>${esc(r.company)}</strong><br/>
+            <span class="pill">${esc(basisDisp)}</span>
+            <button type="button" class="pill ${r.is_debt_free ? 'pill-df' : ''}" onclick="toggleDebtFree(${i})" title="Click to toggle Debt-Free">${r.is_debt_free ? 'Debt-Free ✓' : 'Set Debt-Free'}</button>
+          </td>
+          <td style="white-space:nowrap;">${esc(r.quarter_tag || "")}<br/><span style="font-size:11px;color:var(--muted);">${esc(r.curr_q_label || "")}</span></td>
+          <td style="white-space:nowrap;">${numOrNull(r.cmp) !== null ? "₹" + esc(fmtN(r.cmp)) : "—"}</td>
+          <td><strong>${esc(fmtN(r.rev_curr))}</strong></td>
+          <td>${esc(fmtN(gp))}</td>
+          <td><strong>${esc(fmtN(r.np_curr))}</strong></td>
+          <td style="white-space:nowrap;">Y: ${yoyHtml}<br/>Q: ${qoqHtml}</td>
+          <td style="white-space:nowrap;">
+            <span class="pill ${hasFullChart(r) ? 'pill-df' : 'pill-warn'}">${histLen} Qtrs ${hasFullChart(r) ? '(3-Bar)' : '(PAT Only)'}</span>
+          </td>
+          <td style="white-space:nowrap;">
+            <button type="button" class="btn btn-sm" onclick="openModal(${i})">Edit</button>
+            <button type="button" class="btn btn-sm btn-red" onclick="deleteRow(${i})">Del</button>
+          </td>
+        </tr>`;
+      }).join("");
+    }
+
+    function toggleDebtFree(idx) {
+      PAYLOAD.results[idx].is_debt_free = !PAYLOAD.results[idx].is_debt_free;
+      markDirty(true);
+      renderTable();
+    }
+
+    function deleteRow(idx) {
+      if (!confirm(`Delete result for "${PAYLOAD.results[idx].company}"?`)) return;
+      PAYLOAD.results.splice(idx, 1);
+      markDirty(true);
+      renderTable();
+      showMsg("Deleted locally. Click 'Save & Publish Live' to update GitHub.", "info");
+    }
+
+    function toIsoDateInput(r) {
+      const raw = r.iso_date || r.date || r.date_display || "";
+      const d = new Date(raw);
+      if (!isNaN(d.getTime())) return d.toISOString().slice(0, 10);
+      return new Date().toISOString().slice(0, 10);
+    }
+
+    function addHistRow(h = {}) {
+      const tr = document.createElement("tr");
+      const rev = numOrNull(h.revenue ?? h.sales ?? h.rev);
+      const gp = numOrNull(h.gross_profit ?? h.operating_profit ?? h.ebitda ?? h.gp ?? h.op);
+      const np = numOrNull(h.net_profit ?? h.pat);
+      tr.innerHTML = `
+        <td><input type="text" class="hq-lbl" value="${esc(h.q || "")}" placeholder="e.g. Sep 2026" /></td>
+        <td><input type="number" step="0.01" class="hq-rev" value="${rev !== null ? rev : ""}" placeholder="Revenue" /></td>
+        <td><input type="number" step="0.01" class="hq-gp" value="${gp !== null ? gp : ""}" placeholder="Gross Profit" /></td>
+        <td><input type="number" step="0.01" class="hq-np" value="${np !== null ? np : ""}" placeholder="Net Profit" /></td>
+        <td style="text-align:center;"><button type="button" class="btn btn-sm btn-red" onclick="this.closest('tr').remove()">&times;</button></td>
+      `;
+      document.getElementById("histTbody").appendChild(tr);
+    }
+
+    function openModal(idx) {
+      document.getElementById("editIdx").value = idx;
+      const tbody = document.getElementById("histTbody");
+      tbody.innerHTML = "";
+
+      if (idx >= 0 && PAYLOAD.results[idx]) {
+        const r = PAYLOAD.results[idx];
+        document.getElementById("modalTitle").textContent = "Edit Result — " + r.company;
+        document.getElementById("m-company").value = r.company || "";
+        document.getElementById("m-qtag").value = r.quarter_tag || PAYLOAD.active_quarter || "";
+        document.getElementById("m-date").value = toIsoDateInput(r);
+        document.getElementById("m-basis").value = /standalone/i.test(String(r.basis || "")) || /\(s\)/i.test(String(r.curr_q_label || "")) ? "Standalone" : "Consolidated";
+        document.getElementById("m-curr-lbl").value = r.curr_q_label || "";
+        document.getElementById("m-yoy-lbl").value = r.prev_yoy_label || "";
+        document.getElementById("m-qoq-lbl").value = r.prev_qoq_label || "";
+        document.getElementById("m-cmp").value = numOrNull(r.cmp) ?? "";
+        document.getElementById("m-score").value = numOrNull(r.fundamental_score) ?? "";
+        document.getElementById("m-df").checked = Boolean(r.is_debt_free);
+        document.getElementById("m-url").value = r.post_url || "";
+
+        document.getElementById("m-rev-curr").value = numOrNull(r.rev_curr) ?? "";
+        document.getElementById("m-rev-yoy-prev").value = numOrNull(r.rev_yoy_prev) ?? "";
+        document.getElementById("m-rev-qoq-prev").value = numOrNull(r.rev_qoq_prev) ?? "";
+        document.getElementById("m-rev-yoy").value = numOrNull(r.rev_yoy) ?? "";
+        document.getElementById("m-rev-qoq").value = numOrNull(r.rev_qoq) ?? "";
+
+        document.getElementById("m-gp-curr").value = numOrNull(r.gp_curr ?? r.op_curr) ?? "";
+        document.getElementById("m-gp-yoy-prev").value = numOrNull(r.gp_yoy_prev ?? r.op_yoy_prev) ?? "";
+        document.getElementById("m-gp-qoq-prev").value = numOrNull(r.gp_qoq_prev ?? r.op_qoq_prev) ?? "";
+        document.getElementById("m-gp-yoy").value = numOrNull(r.gp_yoy ?? r.op_yoy) ?? "";
+        document.getElementById("m-gp-qoq").value = numOrNull(r.gp_qoq ?? r.op_qoq) ?? "";
+
+        document.getElementById("m-np-curr").value = numOrNull(r.np_curr) ?? "";
+        document.getElementById("m-np-yoy-prev").value = numOrNull(r.np_yoy_prev) ?? "";
+        document.getElementById("m-np-qoq-prev").value = numOrNull(r.np_qoq_prev) ?? "";
+        document.getElementById("m-np-yoy").value = numOrNull(r.net_profit_yoy) ?? "";
+        document.getElementById("m-np-qoq").value = numOrNull(r.net_profit_qoq) ?? "";
+
+        const hist = Array.isArray(r.quarterly_history) ? r.quarterly_history : [];
+        if (hist.length) hist.forEach(addHistRow);
+        else addHistRow({ q: r.curr_q_label || "", revenue: r.rev_curr, gross_profit: r.gp_curr ?? r.op_curr, net_profit: r.np_curr });
+      } else {
+        document.getElementById("modalTitle").textContent = "Add New Company Quarterly Result";
+        ["m-company","m-curr-lbl","m-yoy-lbl","m-qoq-lbl","m-cmp","m-score","m-url",
+         "m-rev-curr","m-rev-yoy-prev","m-rev-qoq-prev","m-rev-yoy","m-rev-qoq",
+         "m-gp-curr","m-gp-yoy-prev","m-gp-qoq-prev","m-gp-yoy","m-gp-qoq",
+         "m-np-curr","m-np-yoy-prev","m-np-qoq-prev","m-np-yoy","m-np-qoq"].forEach(id => { document.getElementById(id).value = ""; });
+        document.getElementById("m-qtag").value = PAYLOAD.active_quarter || "Q2 FY27";
+        document.getElementById("m-date").value = new Date().toISOString().slice(0, 10);
+        document.getElementById("m-basis").value = "Consolidated";
+        document.getElementById("m-df").checked = false;
+        addHistRow();
+      }
+      document.getElementById("editModal").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("editModal").classList.remove("open");
+    }
+
+    function autoCalcModalGrowth() {
+      const pairs = [
+        ["m-rev-curr", "m-rev-yoy-prev", "m-rev-yoy"],
+        ["m-rev-curr", "m-rev-qoq-prev", "m-rev-qoq"],
+        ["m-gp-curr", "m-gp-yoy-prev", "m-gp-yoy"],
+        ["m-gp-curr", "m-gp-qoq-prev", "m-gp-qoq"],
+        ["m-np-curr", "m-np-yoy-prev", "m-np-yoy"],
+        ["m-np-curr", "m-np-qoq-prev", "m-np-qoq"]
+      ];
+      pairs.forEach(([cId, pId, outId]) => {
+        const pct = calcPct(document.getElementById(cId).value, document.getElementById(pId).value);
+        if (pct !== null) document.getElementById(outId).value = pct;
+      });
+    }
+
+    function syncCurrentToHistory() {
+      const rows = [
+        { q: document.getElementById("m-yoy-lbl").value.trim(), revenue: document.getElementById("m-rev-yoy-prev").value, gross_profit: document.getElementById("m-gp-yoy-prev").value, net_profit: document.getElementById("m-np-yoy-prev").value },
+        { q: document.getElementById("m-qoq-lbl").value.trim(), revenue: document.getElementById("m-rev-qoq-prev").value, gross_profit: document.getElementById("m-gp-qoq-prev").value, net_profit: document.getElementById("m-np-qoq-prev").value },
+        { q: document.getElementById("m-curr-lbl").value.trim(), revenue: document.getElementById("m-rev-curr").value, gross_profit: document.getElementById("m-gp-curr").value, net_profit: document.getElementById("m-np-curr").value }
+      ].filter(x => x.q && (numOrNull(x.revenue) !== null || numOrNull(x.gross_profit) !== null || numOrNull(x.net_profit) !== null));
+
+      rows.forEach(item => {
+        const existingTr = Array.from(document.querySelectorAll("#histTbody tr")).find(tr =>
+          tr.querySelector(".hq-lbl").value.trim().toLowerCase() === item.q.toLowerCase()
+        );
+        if (existingTr) {
+          if (numOrNull(item.revenue) !== null) existingTr.querySelector(".hq-rev").value = numOrNull(item.revenue);
+          if (numOrNull(item.gross_profit) !== null) existingTr.querySelector(".hq-gp").value = numOrNull(item.gross_profit);
+          if (numOrNull(item.net_profit) !== null) existingTr.querySelector(".hq-np").value = numOrNull(item.net_profit);
+        } else {
+          addHistRow(item);
+        }
+      });
+    }
+
+    function saveModalRow(e) {
+      e.preventDefault();
+      const idx = parseInt(document.getElementById("editIdx").value, 10);
+      const base = (idx >= 0 && PAYLOAD.results[idx]) ? Object.assign({}, PAYLOAD.results[idx]) : {};
+      const dateStr = document.getElementById("m-date").value || new Date().toISOString().slice(0, 10);
+      const dispDate = new Date(dateStr + "T09:00:00+05:30").toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" });
+
+      const histArr = [];
+      document.querySelectorAll("#histTbody tr").forEach(tr => {
+        const q = tr.querySelector(".hq-lbl").value.trim();
+        const rev = numOrNull(tr.querySelector(".hq-rev").value);
+        const gp = numOrNull(tr.querySelector(".hq-gp").value);
+        const np = numOrNull(tr.querySelector(".hq-np").value);
+        if (q && (rev !== null || gp !== null || np !== null)) {
+          const obj = { q };
+          if (rev !== null) obj.revenue = rev;
+          if (gp !== null) obj.gross_profit = gp;
+          if (np !== null) obj.net_profit = np;
+          histArr.push(obj);
+        }
+      });
+
+      const revCurr = numOrNull(document.getElementById("m-rev-curr").value);
+      const revYoyPrev = numOrNull(document.getElementById("m-rev-yoy-prev").value);
+      const revQoqPrev = numOrNull(document.getElementById("m-rev-qoq-prev").value);
+      const gpCurr = numOrNull(document.getElementById("m-gp-curr").value);
+      const gpYoyPrev = numOrNull(document.getElementById("m-gp-yoy-prev").value);
+      const gpQoqPrev = numOrNull(document.getElementById("m-gp-qoq-prev").value);
+      const npCurr = numOrNull(document.getElementById("m-np-curr").value);
+      const npYoyPrev = numOrNull(document.getElementById("m-np-yoy-prev").value);
+      const npQoqPrev = numOrNull(document.getElementById("m-np-qoq-prev").value);
+
+      const updated = Object.assign(base, {
+        company: document.getElementById("m-company").value.trim(),
+        quarter_tag: document.getElementById("m-qtag").value.trim(),
+        date: dateStr,
+        date_display: dispDate,
+        iso_date: dateStr + "T12:00:00+05:30",
+        basis: document.getElementById("m-basis").value,
+        curr_q_label: document.getElementById("m-curr-lbl").value.trim(),
+        prev_yoy_label: document.getElementById("m-yoy-lbl").value.trim(),
+        prev_qoq_label: document.getElementById("m-qoq-lbl").value.trim(),
+        cmp: numOrNull(document.getElementById("m-cmp").value),
+        fundamental_score: numOrNull(document.getElementById("m-score").value),
+        is_debt_free: document.getElementById("m-df").checked,
+        post_url: document.getElementById("m-url").value.trim(),
+        rev_curr: revCurr,
+        rev_yoy_prev: revYoyPrev,
+        rev_qoq_prev: revQoqPrev,
+        rev_yoy: numOrNull(document.getElementById("m-rev-yoy").value) ?? calcPct(revCurr, revYoyPrev),
+        rev_qoq: numOrNull(document.getElementById("m-rev-qoq").value) ?? calcPct(revCurr, revQoqPrev),
+        gp_curr: gpCurr,
+        gp_yoy_prev: gpYoyPrev,
+        gp_qoq_prev: gpQoqPrev,
+        gp_yoy: numOrNull(document.getElementById("m-gp-yoy").value) ?? calcPct(gpCurr, gpYoyPrev),
+        gp_qoq: numOrNull(document.getElementById("m-gp-qoq").value) ?? calcPct(gpCurr, gpQoqPrev),
+        np_curr: npCurr,
+        np_yoy_prev: npYoyPrev,
+        np_qoq_prev: npQoqPrev,
+        net_profit_yoy: numOrNull(document.getElementById("m-np-yoy").value) ?? calcPct(npCurr, npYoyPrev),
+        net_profit_qoq: numOrNull(document.getElementById("m-np-qoq").value) ?? calcPct(npCurr, npQoqPrev),
+        quarterly_history: histArr
+      });
+
+      if (idx >= 0) PAYLOAD.results[idx] = updated;
+      else PAYLOAD.results.unshift(updated);
+
+      closeModal();
+      markDirty(true);
+      renderTable();
+      showMsg(`Updated "${updated.company}". Click 'Save & Publish Live' when ready.`, "info");
+    }
+
+    function autoCalcAllGrowth() {
+      let fixed = 0;
+      (PAYLOAD.results || []).forEach(r => {
+        const gpC = numOrNull(r.gp_curr ?? r.op_curr);
+        const gpYp = numOrNull(r.gp_yoy_prev ?? r.op_yoy_prev);
+        const gpQp = numOrNull(r.gp_qoq_prev ?? r.op_qoq_prev);
+        const checks = [
+          ["rev_yoy", calcPct(r.rev_curr, r.rev_yoy_prev)],
+          ["rev_qoq", calcPct(r.rev_curr, r.rev_qoq_prev)],
+          ["gp_yoy", calcPct(gpC, gpYp)],
+          ["gp_qoq", calcPct(gpC, gpQp)],
+          ["net_profit_yoy", calcPct(r.np_curr, r.np_yoy_prev)],
+          ["net_profit_qoq", calcPct(r.np_curr, r.np_qoq_prev)]
+        ];
+        checks.forEach(([k, val]) => {
+          if (val !== null && numOrNull(r[k]) === null) {
+            r[k] = val;
+            fixed++;
+          }
+        });
+      });
+      if (fixed > 0) markDirty(true);
+      renderTable();
+      showMsg(fixed > 0 ? `Auto-calculated ${fixed} missing YoY/QoQ growth values.` : "All calculable YoY/QoQ growth values are already filled.", "ok");
+    }
+
+    function cleanDuplicates() {
+      const before = PAYLOAD.results.length;
+      const seen = new Set();
+      PAYLOAD.results = (PAYLOAD.results || []).filter(r => {
+        if (!r || !r.company) return false;
+        if (/^(?:daily|today'?s)\s+(?:quarterly\s+|corporate\s+)?(?:financial\s+)?results?/i.test(r.company.trim())) return false;
+        const k = r.company.toLowerCase().replace(/\b(limited|ltd|india|private|pvt)\b/g, "").replace(/[^a-z0-9]/g, "") + "|" + String(r.quarter_tag || r.curr_q_label || "").toLowerCase();
+        if (seen.has(k)) return false;
+        seen.add(k);
+        return true;
+      });
+      const removed = before - PAYLOAD.results.length;
+      if (removed > 0) markDirty(true);
+      renderTable();
+      showMsg(`Cleaned ${removed} duplicate / placeholder entries.`, "ok");
+    }
+
+    function importJsonFile(ev) {
+      const file = ev.target.files && ev.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          if (Array.isArray(parsed)) {
+            PAYLOAD.results = parsed;
+          } else if (parsed && Array.isArray(parsed.results)) {
+            PAYLOAD = parsed;
+            document.getElementById("activeQuarter").value = PAYLOAD.active_quarter || "";
+          } else {
+            throw new Error("Invalid quarterly_results.json structure");
+          }
+          markDirty(true);
+          renderTable();
+          showMsg(`Imported ${PAYLOAD.results.length} results from "${file.name}". Click 'Save & Publish Live' to upload.`, "ok");
+        } catch (err) {
+          showMsg("JSON Import Error: " + err.message, "err");
+        }
+        ev.target.value = "";
+      };
+      reader.readAsText(file);
+    }
+
+    function downloadJson() {
+      const blob = new Blob([JSON.stringify(PAYLOAD, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "quarterly_results.json";
+      a.click();
+    }
+
+    async function pushAllChanges() {
+      const token = document.getElementById("ghToken").value.trim();
+      const repo = document.getElementById("ghRepo").value.trim();
+      const branch = document.getElementById("ghBranch").value.trim() || "main";
+      if (!token) return showMsg("Please enter GitHub Token (WEB_GH_TOKEN) first, or use Backup JSON.", "err");
+
+      localStorage.setItem("mm_gh_token", token);
+      localStorage.setItem("mm_gh_repo", repo);
+      localStorage.setItem("mm_gh_branch", branch);
+
+      const btns = [document.getElementById("top-publish-btn"), document.getElementById("main-publish-btn")];
+      btns.forEach(b => { if (b) b.disabled = true; });
+      showMsg("Syncing latest SHA & uploading quarterly_results.json to GitHub...", "info");
+
+      const apiUrl = `https://api.github.com/repos/${repo}/contents/${DATA_PATH}`;
+      const headers = { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" };
+
+      try {
+        // Always fetch fresh SHA first so bot updates never cause HTTP 409 conflicts
+        const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}`, { headers });
+        if (getRes.ok) {
+          const info = await getRes.json();
+          FILE_SHA = info.sha;
+        }
+
+        const nowIst = new Date().toLocaleString("en-IN", {
+          timeZone: "Asia/Kolkata", day: "2-digit", month: "short", year: "numeric",
+          hour: "2-digit", minute: "2-digit", hour12: true
+        }) + " IST";
+        PAYLOAD.active_quarter = document.getElementById("activeQuarter").value.trim() || PAYLOAD.active_quarter;
+        PAYLOAD.updated_at = nowIst;
+
+        const body = {
+          message: `Admin update quarterly_results.json (${PAYLOAD.results.length} companies)`,
+          content: utf8ToB64(JSON.stringify(PAYLOAD, null, 2)),
+          branch
+        };
+        if (FILE_SHA) body.sha = FILE_SHA;
+
+        const putRes = await fetch(apiUrl, { method: "PUT", headers, body: JSON.stringify(body) });
+        if (!putRes.ok) throw new Error("GitHub PUT failed (HTTP " + putRes.status + ")");
+        const out = await putRes.json();
+        FILE_SHA = out.content && out.content.sha ? out.content.sha : FILE_SHA;
+        markDirty(false);
+        showMsg(`✅ Published ${PAYLOAD.results.length} results live to marketmunafa.com/results!`, "ok");
+      } catch (e) {
+        showMsg("Upload failed: " + e.message, "err");
+      } finally {
+        btns.forEach(b => { if (b) b.disabled = false; });
+      }
+    }
+
+    if (sessionStorage.getItem("mm_res_auth") === "1") openShell();
+  </script>
 </body>
 </html>
