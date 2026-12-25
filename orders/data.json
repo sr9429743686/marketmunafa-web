@@ -27,7 +27,7 @@
   {
     "id": "ord_da9c192194",
     "company_name": "RailTel Corporation of India Limited",
-    "short_company_name": "RailTel",
+    "short_company_name": "RailTel Corporation of India",
     "order_value_cr": 14.25,
     "order_value_display": "₹14.25 Cr",
     "client_name": "International Advanced Research Centre for Powder Metallurgy and New Materials (ARCI)",
@@ -40,14 +40,11 @@
     "debt_to_equity": null,
     "is_debt_free": false,
     "ratio_pct": 0.19,
-    "source": "NSE Announcement",
-    "date": "25 Dec 2026",
-    "iso_date": "2026-12-25T14:36:26+05:30",
-    "event_ts": 1798176077.0,
-    "added_ts": 1798189586.319261,
-    "article_url": "https://marketmunafa.com/posts/2026/12/railtel-corporation-14-cr-order-wins-25-dec-2026#ord_da9c192194",
+    "source": "NSE/BSE Filing",
     "filing_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_18826_WebXMLFile_20261225_105116306.xml",
-    "verified": true
+    "iso_date": "2026-12-25T14:36:26+05:30",
+    "verified": true,
+    "article_url": "https://marketmunafa.com/posts/2026/12/railtel-corporation-14-cr-order-wins-25-dec-2026#ord_da9c192194"
   },
   {
     "id": "ord_88852931d4",
