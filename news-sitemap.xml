@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/sbi-nifty-benchmark-sec-etf-nav-2026-12-25</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:49:51+05:30</news:publication_date>
+      <news:title>SBI Nifty 10 yr Benchmark G-Sec ETF Declares ₹263.8988 NAV as Bank Nifty Drops 1.46%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/sbi-nifty-benchmark-sec-etf-nav-2026-12-25</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:49:51+05:30</news:publication_date>
+      <news:title>SBI Nifty 10 yr Benchmark G-Sec ETF Declares ₹263.8988 NAV as Bank Nifty Drops 1.46%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/sbi-nifty-benchmark-sec-etf-nav-2026-12-25</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:49:51+05:30</news:publication_date>
+      <news:title>एसबीआई म्यूचुअल फंड: 10 साल के बेंचमार्क जी-सेक ईटीएफ का एनएवी ₹263.89 पर पहुंचा</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/sbi-nifty-benchmark-sec-etf-nav-2026-12-25</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:49:51+05:30</news:publication_date>
+      <news:title>SBI Nifty 10 yr Benchmark G-Sec ETF: டிசம்பர் 24 நிலவரப்படி NAV மதிப்பு ₹263.89</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/sbi-nifty-benchmark-sec-etf-nav-2026-12-25</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:49:51+05:30</news:publication_date>
+      <news:title>SBI నిఫ్టీ 10 సంవత్సరాల G-Sec ETF నెట్ అసెట్ వాల్యూ ₹263.8988కి చేరిక</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/sterlite-technologies-bondada-engineering-order-wins-24-dec-2026</loc>
     <news:news>
       <news:publication>
@@ -824,226 +879,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T09:23:42+05:30</news:publication_date>
       <news:title>Oravel Stays షేర్లలో ప్రమోటర్ వాటా మార్పులు, BSE ఫైలింగ్ విడుదల</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/sebi-key-decisions-taken-board-meeting-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:54:24+05:30</news:publication_date>
-      <news:title>SEBI Cuts SME IPO Min Bid to ₹1 Lakh and Removes FPI Disclosure Rules</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/sebi-key-decisions-taken-board-meeting-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:54:24+05:30</news:publication_date>
-      <news:title>SEBI એ SME IPO માં લઘુત્તમ રોકાણ ઘટાડીને ₹1 લાખ કર્યું, FPI નિયમો સરળ બનાવ્યા</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/sebi-key-decisions-taken-board-meeting-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:54:24+05:30</news:publication_date>
-      <news:title>SEBI के बड़े फैसले: SME IPO की सीमा ₹1 लाख और FPI नियमों में राहत</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/sebi-key-decisions-taken-board-meeting-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:54:24+05:30</news:publication_date>
-      <news:title>SEBI Board Meeting 2026: SME IPO நிபந்தனைகள் தளர்வு மற்றும் புதிய விதிகள்</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/sebi-key-decisions-taken-board-meeting-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:54:24+05:30</news:publication_date>
-      <news:title>SEBI Board Meeting: SME IPO మార్జిన్ ₹1 లక్షకు తగ్గింపు మరియు FPI నిబంధనలలో కీలక మార్పులు</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/sebi-adjudication-order-matter-inspection-smc-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:53:23+05:30</news:publication_date>
-      <news:title>SEBI Penalizes SMC Global Securities Over Client Fund Mismatch</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/sebi-adjudication-order-matter-inspection-smc-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:53:23+05:30</news:publication_date>
-      <news:title>SEBI Inspection Order: SMC Global Securities સામે બેંક ખાતા અને ડેટા ગેરરીતિ બદલ તપાસ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/sebi-adjudication-order-matter-inspection-smc-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:53:23+05:30</news:publication_date>
-      <news:title>SMC Global Securities पर SEBI का कड़ा एक्शन, बैंक खातों में गड़बड़ी पर जांच</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/sebi-adjudication-order-matter-inspection-smc-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:53:23+05:30</news:publication_date>
-      <news:title>SEBI Action on SMC Global Securities: ₹46 Crore Mismatch Found</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/sebi-adjudication-order-matter-inspection-smc-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:53:23+05:30</news:publication_date>
-      <news:title>SEBI Inspection: ఎస్ఎంసీ గ్లోబల్ సెక్యూరిటీస్ పై సెబీ తీవ్ర అబ్జర్వేషన్లు</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/today-stock-market-news-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:52:27+05:30</news:publication_date>
-      <news:title>Paytm Sets Up ₹11 Cr Subsidiary, Key SEBI SME Rules &amp; Top Stock News (22 Dec 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/today-stock-market-news-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:52:27+05:30</news:publication_date>
-      <news:title>Paytm ની ₹11 કરોડની નવી કંપની, SEBI ના મોટા નિર્ણયો અને આજના મુખ્ય અપડેટ્સ (22 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/today-stock-market-news-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:52:27+05:30</news:publication_date>
-      <news:title>Paytm और SEBI के SME IPO नियमों में बड़े बदलाव, जानिए 22 दिसंबर 2026 के शेयर बाजार अपडेट</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/today-stock-market-news-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:52:27+05:30</news:publication_date>
-      <news:title>Market Munafa 22 Dec 2026 Tamil Market Updates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/today-stock-market-news-22-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:52:27+05:30</news:publication_date>
-      <news:title>Paytm ₹11 కోట్ల సబ్సిడరీ, SEBI SME IPO నిబంధనలు మరియు మార్కెట్ అప్‌డేట్స్ (22 Dec 2026)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/oswal-cables-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:27:01+05:30</news:publication_date>
-      <news:title>Oswal Cables IPO Review: Price Band ₹106, 3-Year Financials &amp; Key Risks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/oswal-cables-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:27:01+05:30</news:publication_date>
-      <news:title>ઓસ્વાલ કેબલ્સ IPO રિવ્યૂ: પ્રાઈસ બેન્ડ ₹106, ધંધો અને ફાયનાન્શિયલ આંકડા</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/oswal-cables-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:27:01+05:30</news:publication_date>
-      <news:title>ओसवाल केबल्स आईपीओ रिव्यू: बिजनेस, वित्तीय नतीजे और जोखिम विश्लेषण</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/oswal-cables-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:27:01+05:30</news:publication_date>
-      <news:title>ஓஸ்வால் கேபிள்ஸ் ஐபிஓ விமர்சனம் 2026: தேதிகள், விலை வரம்பு ₹106, நிதி நிலை மற்றும் ஆபத்துகள்</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/oswal-cables-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T23:27:01+05:30</news:publication_date>
-      <news:title>ఓస్వాల్ కేబుల్స్ IPO రివ్యూ 2026: వ్యాపారం, ఆర్థిక ఫలితాలు &amp; ముఖ్యమైన రిస్కులు</news:title>
     </news:news>
   </url>
 </urlset>
