@@ -77,7 +77,7 @@
   <!-- Editorial Fonts: Newsreader (Mint/FT-style Serif) + Inter + Gujarati + Hindi -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans+Gujarati:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans+Gujarati:wght@400;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet" />
 
   <style>
     :root {
@@ -93,10 +93,11 @@
       --accent-green: #047857;
       --up: #15803d;
       --dn: #b91c1c;
-      --serif: 'Merriweather', 'Noto Sans Gujarati', 'Noto Sans Devanagari', Georgia, serif;
-      --sans: 'Inter', 'Noto Sans Gujarati', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
+      --serif: 'Merriweather', 'Noto Sans Gujarati', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', Georgia, serif;
+      --sans: 'Inter', 'Noto Sans Gujarati', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', -apple-system, BlinkMacSystemFont, sans-serif;
     }
     body.dark-mode {
+      color-scheme: dark;
       --paper: #0f141c;
       --paper-alt: #161d28;
       --ink: #f3f4f6;
@@ -104,12 +105,18 @@
       --muted: #9ca3af;
       --rule: #253041;
       --rule-strong: #f3f4f6;
-      --accent: #ef4444;
+      --accent: #f87171;
       --accent-blue: #60a5fa;
       --accent-green: #34d399;
       --up: #4ade80;
       --dn: #f87171;
     }
+    body.dark-mode .bn-head { background: #991b1b; }
+    body.dark-mode .bn-pause-btn.paused { background: #1e293b; color: #f8fafc; border-color: #475569; }
+    body.dark-mode .bn-new-tag { background: #dc2626; color: #ffffff; }
+    body.dark-mode .wa-inline-btn { background: #16a34a; color: #ffffff !important; }
+    body.dark-mode .search-drawer input::placeholder { color: #94a3b8; }
+    body.dark-mode .icon-btn { border-color: #334155; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { width: 100%; background: var(--paper); color: var(--ink); }
     body {
@@ -933,6 +940,9 @@
   </style>
 </head>
 <body>
+  <script>
+    if (localStorage.getItem("mm_dark") === "1") { document.body.classList.add("dark-mode"); }
+  </script>
 
   <!-- Slide-out Navigation Drawer -->
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
@@ -944,14 +954,15 @@
     <div class="drawer-grp-title">Live Dashboards &amp; Tools</div>
     <ul class="drawer-links">
       <li><a href="/orders">Corporate Order Wins Tracker</a></li>
-<li><a href="/live-buying">Live Buying</a></li>
-<li><a href="/ipo-fundamental">IPO Fundamental</a></li>
+      <li><a href="/live-buying">Live Buying Tracker</a></li>
+      <li><a href="/ipo-fundamental">IPO Fundamental Hub</a></li>
       <li><a href="/results">Quarterly Results Dashboard</a></li>
       <li><a href="/tools">Free Stock Market Calculators</a></li>
     </ul>
     <div class="drawer-grp-title">News Sections</div>
     <ul class="drawer-links">
       <li><a onclick="selectCategory('ALL')">Top Headlines</a></li>
+      <li><a onclick="selectCategory('MARKET NEWS')">Market News (NSE/BSE/SEBI)</a></li>
       <li><a onclick="selectCategory('ORDER WINS')">Order Wins</a></li>
       <li><a onclick="selectCategory('STOCKS RESULT')">Stocks Result (Q1/Q2/Q3/Q4)</a></li>
       <li><a onclick="selectCategory('INTRADAY')">Intraday &amp; Nifty Pivots</a></li>
@@ -999,7 +1010,7 @@
         <span class="mast-name">Market <span>Munafa</span></span>
       </a>
       <div class="mast-right">
-        <button class="icon-btn" id="search-toggle-btn" type="button" aria-label="Search">&#128269;</button>
+        <button class="icon-btn" id="search-toggle-btn" type="button" aria-label="Search"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
         <button class="icon-btn" id="dark-mode-btn" type="button" aria-label="Toggle Dark Mode">&#9790;</button>
       </div>
     </div>
@@ -1017,6 +1028,7 @@
   <nav class="section-strip" aria-label="News Sections">
     <div class="sec-nav-in" id="nav-list">
       <a class="active-cat" data-cat="ALL" onclick="selectCategory('ALL')">Top News</a>
+      <a data-cat="MARKET NEWS" onclick="selectCategory('MARKET NEWS')">Market News</a>
       <a data-cat="ORDER WINS" onclick="selectCategory('ORDER WINS')">Order Wins</a>
       <a data-cat="STOCKS RESULT" onclick="selectCategory('STOCKS RESULT')">Results</a>
       <a data-cat="INTRADAY" onclick="selectCategory('INTRADAY')">Nifty &amp; Intraday</a>
@@ -1027,8 +1039,8 @@
       <a data-cat="GOLD" onclick="selectCategory('GOLD')">Gold</a>
       <a data-cat="SILVER" onclick="selectCategory('SILVER')">Silver</a>
       <a class="sec-tool-link" href="/orders">Order Tracker &#8599;</a>
-<a class="sec-tool-link" href="/live-buying">Live Buying</a>
-<a class="sec-tool-link" href="/ipo-fundamental">IPO Fundamental</a>
+      <a class="sec-tool-link" href="/live-buying">Live Buying &#8599;</a>
+      <a class="sec-tool-link" href="/ipo-fundamental">IPO Fundamental &#8599;</a>
       <a class="sec-tool-link" href="/results">Results Hub &#8599;</a>
       <a class="sec-tool-link" href="/tools">Calculators &#8599;</a>
     </div>
@@ -1095,8 +1107,8 @@
         <div class="desk-links-box">
           <h3>Investor Desk</h3>
           <a class="dl-row" href="/orders"><span>Corporate Order Wins Tracker</span><span>&rsaquo;</span></a>
-<a class="dl-row" href="/live-buying"><span>Corporate Order Wins Tracker</span><span>&rsaquo;</span>Live Buying</a>
-<a class="dl-row" href="/ipo-fundamental"><span>Corporate Order Wins Tracker</span><span>&rsaquo;</span>IPO Fundamental</a>
+          <a class="dl-row" href="/live-buying"><span>Live Buying Tracker</span><span>&rsaquo;</span></a>
+          <a class="dl-row" href="/ipo-fundamental"><span>IPO Fundamental Hub</span><span>&rsaquo;</span></a>
           <a class="dl-row" href="/results"><span>Quarterly Results Dashboard</span><span>&rsaquo;</span></a>
           <a class="dl-row" href="/tools"><span>Pivot, Average &amp; SIP Tools</span><span>&rsaquo;</span></a>
           <a class="wa-inline-btn" href="https://whatsapp.com/channel/0029VbDO2ieL2ATpYUYuPN2T" target="_blank" rel="noopener">Follow on WhatsApp</a>
@@ -1130,6 +1142,7 @@
       <div>
         <div class="ftr-h">Sections</div>
         <ul class="ftr-ul">
+          <li><a onclick="selectCategory('MARKET NEWS')">Market News</a></li>
           <li><a onclick="selectCategory('ORDER WINS')">Order Wins</a></li>
           <li><a onclick="selectCategory('STOCKS RESULT')">Quarterly Results</a></li>
           <li><a onclick="selectCategory('INTRADAY')">Intraday &amp; Nifty Pivots</a></li>
@@ -1144,6 +1157,8 @@
         <div class="ftr-h">Desk &amp; Policies</div>
         <ul class="ftr-ul">
           <li><a href="/orders">Order Wins Tracker</a></li>
+          <li><a href="/live-buying">Live Buying Tracker</a></li>
+          <li><a href="/ipo-fundamental">IPO Fundamental Hub</a></li>
           <li><a href="/results">Results Dashboard</a></li>
           <li><a href="/tools">Free Calculators</a></li>
           <li><a href="/about">About Us</a></li>
@@ -1160,8 +1175,9 @@
   </footer>
 
   <script>
-    var SMART_ORDER = ["ORDER WINS", "STOCKS RESULT", "BANK CREDIT CARDS", "INTRADAY", "DEBT FREE 10 STOCKS", "IPO", "TOP 10 STOCKS", "GOLD", "SILVER"];
+    var SMART_ORDER = ["MARKET NEWS", "ORDER WINS", "STOCKS RESULT", "BANK CREDIT CARDS", "INTRADAY", "DEBT FREE 10 STOCKS", "IPO", "TOP 10 STOCKS", "GOLD", "SILVER"];
     var CAT_DISPLAY_NAMES = {
+      "MARKET NEWS": "Market News",
       "BANK CREDIT CARDS": "Bank / Credit Cards",
       "ORDER WINS": "Order Wins",
       "STOCKS RESULT": "Quarterly Results",
@@ -1195,12 +1211,15 @@
         return lbls.some(function(l) { return bankSet.indexOf(l) !== -1; });
       }
       if (target === "ORDER WINS") {
-        if (lbls.indexOf("ORDER WINS") !== -1) return true;
+        if (lbls.indexOf("ORDER WINS") !== -1 || lbls.indexOf("ORDER WIN") !== -1) return true;
         if (lbls.indexOf("MARKET NEWS") !== -1) {
           var blob = (String(p.title || "") + " " + String(p.slug || "")).toLowerCase();
-          return !/(gold|silver|crude|bullion|pre-market|gift nifty|closing bell|fii|dii|bulk deal|dividend|bonus|stock split|buyback|\bipo\b|allotment|rbi|repo rate|credit card|home loan|bank merger|q[1-4]\s*fy\d{2}|quarterly result)/.test(blob);
+          return /\b(order\s+wins?|work\s+order|epc\s+order|bags?\s+order|bagged|letter\s+of\s+award|\bloa\b|l1\s+bidder|order\s+worth)\b/.test(blob);
         }
         return false;
+      }
+      if (target === "MARKET NEWS") {
+        return lbls.indexOf("MARKET NEWS") !== -1 || lbls.indexOf("SEBI NEWS") !== -1 || lbls.indexOf("STOCK NEWS") !== -1;
       }
       return lbls.indexOf(target) !== -1;
     }
@@ -1669,17 +1688,23 @@
         }, { passive: true });
       }
 
-      // Dark Mode Toggle
+      // Dark Mode Toggle (Crisp SVG Sun/Moon)
+      var SUN_SVG = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
+      var MOON_SVG = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
       var darkBtn = document.getElementById("dark-mode-btn");
+      function syncDarkIcon() {
+        var isDark = document.body.classList.contains("dark-mode");
+        darkBtn.innerHTML = isDark ? SUN_SVG : MOON_SVG;
+        darkBtn.setAttribute("aria-pressed", isDark ? "true" : "false");
+      }
       if (localStorage.getItem("mm_dark") === "1") {
         document.body.classList.add("dark-mode");
-        darkBtn.innerHTML = "&#9728;";
       }
+      syncDarkIcon();
       darkBtn.addEventListener("click", function() {
         document.body.classList.toggle("dark-mode");
-        var isDark = document.body.classList.contains("dark-mode");
-        localStorage.setItem("mm_dark", isDark ? "1" : "0");
-        darkBtn.innerHTML = isDark ? "&#9728;" : "&#9790;";
+        localStorage.setItem("mm_dark", document.body.classList.contains("dark-mode") ? "1" : "0");
+        syncDarkIcon();
       });
 
       // 5-Language Switcher
