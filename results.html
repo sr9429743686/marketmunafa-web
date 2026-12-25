@@ -1,653 +1,1507 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 <head>
   <meta charset="UTF-8" />
+  <meta name="msvalidate.01" content="9E0367A9E8F545B0AEAA8787FD0C5DAC" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N1L369CWM4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-N1L369CWM4');
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
-  <title>Quarterly Results Dashboard | Market Munafa</title>
-  <meta name="description" content="Track latest Indian stock market quarterly results, Revenue, Gross Profit, Net Profit, YoY &amp; QoQ growth, debt-free performers, and fundamental ratings on Market Munafa." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <title>Quarterly Financial Results Dashboard (NSE/BSE) | Market Munafa</title>
+  <meta name="description" content="Track verified Indian stock market quarterly financial results: Revenue, Gross Profit, Net Profit (PAT), YoY &amp; QoQ growth, quarterly profit trends, and debt-free performers on Market Munafa." />
   <link rel="canonical" href="https://marketmunafa.com/results" />
 
-  <!-- Favicon -->
   <link rel="icon" type="image/png" sizes="48x48" href="https://marketmunafa.com/logo.png?v=2" />
+  <link rel="icon" type="image/png" sizes="192x192" href="https://marketmunafa.com/logo.png?v=2" />
+  <link rel="shortcut icon" type="image/png" href="https://marketmunafa.com/logo.png?v=2" />
   <link rel="apple-touch-icon" sizes="180x180" href="https://marketmunafa.com/logo.png?v=2" />
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Market Munafa" />
-  <meta property="og:title" content="Quarterly Results Dashboard | Market Munafa" />
+  <meta property="og:title" content="Quarterly Financial Results Dashboard (NSE/BSE) | Market Munafa" />
   <meta property="og:description" content="Track verified NSE &amp; BSE quarterly financial results, YoY &amp; QoQ revenue and net profit growth, and debt-free companies on Market Munafa." />
   <meta property="og:url" content="https://marketmunafa.com/results" />
   <meta property="og:image" content="https://marketmunafa.com/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Quarterly Financial Results Dashboard",
+    "url": "https://marketmunafa.com/results",
+    "description": "Verified NSE & BSE quarterly financial results with Revenue, Gross Profit, Net Profit, YoY & QoQ growth, and debt-free filters.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Market Munafa",
+      "url": "https://marketmunafa.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://marketmunafa.com/logo.png"
+      }
+    }
+  }
+  </script>
+
+  <!-- Google Reader Revenue Manager -->
+  <script async type="application/javascript" src="https://news.google.com/swg/js/v1/swg-basic.js"></script>
+  <script>
+    (self.SWG_BASIC = self.SWG_BASIC || []).push(basicSubscriptions => {
+      basicSubscriptions.init({
+        type: "NewsArticle",
+        isPartOfType: ["Product"],
+        isPartOfProductId: "CAowvrvIDA:openaccess",
+        clientOptions: { theme: "light", lang: "en-GB" }
+      });
+    });
+  </script>
 
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2926661046211880" crossorigin="anonymous"></script>
 
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
-    body { font-family: 'Inter', 'Segoe UI', Roboto, Arial, sans-serif; background: #f4f6f9; color: #0f172a; line-height: 1.5; padding-bottom: 40px; -webkit-font-smoothing: antialiased; }
-
-    .wrap { max-width: 1180px; margin: 20px auto; padding: 0 14px; }
-    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
-    .page-title h1 { font-size: 22px; font-weight: 800; color: #0f172a; }
-    .page-title span { font-size: 12.5px; color: #64748b; font-weight: 600; }
-
-    /* Filter Tabs */
-    .tabs-bar {
-      display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px;
-      border-bottom: 2px solid #e2e8f0; margin-bottom: 14px; scrollbar-width: none;
-    }
-    .tabs-bar::-webkit-scrollbar { display: none; }
-    .tab-btn {
-      background: #fff; border: 1px solid #cbd5e1; color: #334155;
-      padding: 8px 14px; border-radius: 8px; font-size: 13px; font-weight: 700;
-      cursor: pointer; white-space: nowrap; transition: all 0.15s;
-    }
-    .tab-btn.active { background: #0f172a; color: #fff; border-color: #0f172a; }
-
-    /* Controls Row */
-    .controls-row {
-      display: flex; justify-content: space-between; align-items: center;
-      flex-wrap: wrap; gap: 10px; margin-bottom: 16px;
-    }
-    .search-input {
-      padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 8px;
-      font-size: 13.5px; width: 240px; max-width: 100%; background: #fff; color: #0f172a;
-    }
-    .toggle-group { display: flex; align-items: center; gap: 14px; font-size: 13.5px; font-weight: 700; color: #1e293b; }
-    .toggle-group label { display: flex; align-items: center; gap: 5px; cursor: pointer; }
-
-    /* Cards Grid */
-    .cards-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-    @media (max-width: 980px) { .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (max-width: 640px) { .cards-grid { grid-template-columns: minmax(0, 1fr); } }
-
-    .res-card {
-      background: #fff; border: 1px solid #e2e8f0; border-radius: 10px;
-      padding: 16px; box-shadow: 0 2px 8px rgba(15,23,42,0.04);
-      display: flex; flex-direction: column; justify-content: space-between;
-      min-width: 0; overflow: hidden;
-    }
-    .card-meta { display: flex; justify-content: space-between; font-size: 11.5px; color: #64748b; margin-bottom: 4px; }
-    .card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 12px; }
-    .comp-name { font-size: 16px; font-weight: 800; color: #0f172a; text-decoration: none; word-break: break-word; }
-    .comp-name:hover { color: #1d4ed8; }
-    .cmp-val { font-size: 14px; font-weight: 700; color: #0f172a; white-space: nowrap; flex-shrink: 0; }
-
-    /* Metrics Table */
-    .m-table { width: 100%; border-collapse: collapse; font-size: 13px; margin-bottom: 12px; }
-    .m-table th {
-      font-size: 11.5px; color: #64748b; font-weight: 600; text-align: right;
-      padding: 4px 2px 6px; border-bottom: 1px solid #e2e8f0;
-    }
-    .m-table th:first-child { text-align: left; }
-    .m-table td { padding: 6px 2px; text-align: right; font-weight: 600; color: #1e293b; border-bottom: 1px solid #f1f5f9; }
-    .m-table td:first-child { text-align: left; color: #475569; font-weight: 600; }
-    .pos { color: #16a34a !important; font-weight: 700; }
-    .neg { color: #dc2626 !important; font-weight: 700; }
-    .neu { color: #64748b !important; }
-
-    /* Mini Bar Chart inside Card */
-    .chart-box {
-      background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;
-      padding: 10px 8px 6px; margin-bottom: 12px;
-    }
-    .chart-title { font-size: 11px; font-weight: 700; color: #475569; margin-bottom: 8px; display: flex; justify-content: space-between; }
-    .bars-wrap {
-      display: flex; align-items: flex-end; justify-content: space-around;
-      height: 82px; gap: 4px; padding-top: 16px;
-    }
-    .bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; min-width: 0; }
-    .bar-num { font-size: 10px; font-weight: 700; color: #0f172a; margin-bottom: 2px; white-space: nowrap; }
-    .bar-fill { width: 70%; max-width: 28px; border-radius: 3px 3px 0 0; min-height: 4px; transition: height 0.2s; }
-    .bar-pos { background: #0f766e; }
-    .bar-neg { background: #dc2626; }
-    .bar-lbl { font-size: 9.5px; color: #64748b; margin-top: 4px; white-space: nowrap; }
-
-    /* Card Footer */
-    .card-foot { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; padding-top: 8px; border-top: 1px solid #f1f5f9; }
-    .badge-row { display: flex; gap: 5px; flex-wrap: wrap; }
-    .pill { font-size: 10.5px; font-weight: 700; padding: 3px 7px; border-radius: 4px; border: 1px solid #cbd5e1; color: #475569; background: #f8fafc; }
-    .pill-df { background: #dcfce7; color: #166534; border-color: #86efac; }
-    .foot-actions { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
-    .fund-link {
-      font-size: 11.5px; font-weight: 700; color: #1d4ed8; text-decoration: none;
-      padding: 4px 8px; border-radius: 5px; background: #eff6ff; border: 1px solid #bfdbfe;
-      white-space: nowrap;
-    }
-    .fund-link:hover { background: #1d4ed8; color: #fff; }
-    .fund-link.teal { color: #0f766e; background: #f0fdfa; border-color: #99f6e4; }
-    .fund-link.teal:hover { background: #0f766e; color: #fff; }
-
-    .see-more-wrap { text-align: center; margin-top: 22px; }
-    .see-more-btn {
-      background: #fff; border: 1.5px solid #0f172a; color: #0f172a;
-      padding: 10px 26px; border-radius: 8px; font-size: 14px; font-weight: 800; cursor: pointer;
-    }
-    .see-more-btn:hover { background: #0f172a; color: #fff; }
-    .empty-msg { grid-column: 1 / -1; text-align: center; padding: 40px; color: #64748b; font-weight: 600; background: #fff; border-radius: 10px; border: 1px solid #e2e8f0; }
-
-    /* Dark Mode Fixes for Results Cards & Controls */
-    body.dark-mode .page-title h1, body.dark-mode .comp-name, body.dark-mode .cmp-val,
-    body.dark-mode .bar-num, body.dark-mode .toggle-group { color: #f3f4f6 !important; }
-    body.dark-mode .page-title span, body.dark-mode .card-meta, body.dark-mode .bar-lbl,
-    body.dark-mode .m-table th, body.dark-mode .chart-title { color: #9ca3af !important; }
-    body.dark-mode .res-card, body.dark-mode .empty-msg { background: #161d28 !important; border-color: #253041 !important; color: #f3f4f6 !important; }
-    body.dark-mode .chart-box { background: #0f141c !important; border-color: #253041 !important; }
-    body.dark-mode .m-table td { color: #e5e7eb !important; border-bottom-color: #253041 !important; }
-    body.dark-mode .m-table td:first-child { color: #cbd5e1 !important; }
-    body.dark-mode .m-table th { border-bottom-color: #334155 !important; }
-    body.dark-mode .card-foot { border-top-color: #253041 !important; }
-    body.dark-mode .tabs-bar { border-bottom-color: #253041 !important; }
-    body.dark-mode .tab-btn { background: #161d28 !important; border-color: #334155 !important; color: #d1d5db !important; }
-    body.dark-mode .tab-btn.active { background: #f3f4f6 !important; color: #0f141c !important; border-color: #f3f4f6 !important; }
-    body.dark-mode .pill { background: #0f141c !important; border-color: #334155 !important; color: #cbd5e1 !important; }
-    body.dark-mode .pill-df { background: #064e3b !important; color: #a7f3d0 !important; border-color: #059669 !important; }
-    body.dark-mode .see-more-btn { background: #161d28 !important; color: #f3f4f6 !important; border-color: #475569 !important; }
-    body.dark-mode .see-more-btn:hover { background: #f3f4f6 !important; color: #0f141c !important; }
-  </style>
-<!-- MM_UNIFIED_CHROME_CSS_START -->
+  <!-- Editorial Fonts (Matches index.html & orders.html) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&display=swap" rel="stylesheet" />
-  <style id="mm-unified-chrome-style">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
     :root {
-      --mm-paper: #ffffff; --mm-paper-alt: #f7f8fa; --mm-ink: #111827; --mm-ink-soft: #374151;
-      --mm-muted: #6b7280; --mm-rule: #e5e7eb; --mm-rule-strong: #111827;
-      --mm-accent: #b91c1c; --mm-accent-blue: #1d4ed8; --mm-accent-green: #047857;
-      --mm-up: #15803d; --mm-dn: #b91c1c;
-      --mm-serif: 'Merriweather', Georgia, serif;
-      --mm-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      --paper: #ffffff;
+      --paper-alt: #f7f8fa;
+      --ink: #111827;
+      --ink-soft: #374151;
+      --muted: #6b7280;
+      --rule: #e5e7eb;
+      --rule-strong: #111827;
+      --accent: #b91c1c;
+      --accent-soft: #fef2f2;
+      --accent-border: #fecaca;
+      --accent-blue: #1d4ed8;
+      --accent-green: #047857;
+      --green-soft: #ecfdf5;
+      --green-border: #a7f3d0;
+      --up: #15803d;
+      --dn: #b91c1c;
+      --serif: 'Merriweather', 'Noto Sans Gujarati', 'Noto Sans Devanagari', Georgia, serif;
+      --sans: 'Inter', 'Noto Sans Gujarati', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
     }
     body.dark-mode {
-      --mm-paper: #0f141c; --mm-paper-alt: #161d28; --mm-ink: #f3f4f6; --mm-ink-soft: #d1d5db;
-      --mm-muted: #9ca3af; --mm-rule: #253041; --mm-rule-strong: #f3f4f6;
-      --mm-accent: #ef4444; --mm-accent-blue: #60a5fa; --mm-accent-green: #34d399;
-      --mm-up: #4ade80; --mm-dn: #f87171;
-      background: #0f141c !important; color: #f3f4f6 !important;
+      color-scheme: dark;
+      --paper: #0f141c;
+      --paper-alt: #161d28;
+      --ink: #f3f4f6;
+      --ink-soft: #d1d5db;
+      --muted: #9ca3af;
+      --rule: #253041;
+      --rule-strong: #f3f4f6;
+      --accent: #f87171;
+      --accent-soft: #2a1215;
+      --accent-border: #7f1d1d;
+      --accent-blue: #60a5fa;
+      --accent-green: #34d399;
+      --green-soft: #0f291e;
+      --green-border: #166534;
+      --up: #4ade80;
+      --dn: #f87171;
     }
-    body.dark-mode .card, body.dark-mode .stat-card, body.dark-mode .box, body.dark-mode .panel,
-    body.dark-mode .order-card, body.dark-mode .result-card, body.dark-mode .res-card, body.dark-mode .tool-card,
-    body.dark-mode .contact-card, body.dark-mode .info-card {
-      background: #161d28 !important; border-color: #253041 !important; color: #f3f4f6 !important;
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 100%; background: var(--paper); color: var(--ink); }
+    body {
+      font-family: var(--sans);
+      font-size: 14.5px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
     }
-    body.dark-mode input, body.dark-mode select, body.dark-mode textarea {
-      background: #0f141c !important; color: #f3f4f6 !important; border-color: #334155 !important;
+    a { color: inherit; text-decoration: none; }
+    a:hover { color: var(--accent); }
+    img { max-width: 100%; display: block; }
+
+    /* 1. Ultra-Slim Edition Utility Bar */
+    .edition-bar { background: var(--paper-alt); border-bottom: 1px solid var(--rule); font-size: 12px; color: var(--muted); }
+    .edition-in { max-width: 1240px; margin: 0 auto; padding: 6px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .ed-left { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .dot-live { width: 7px; height: 7px; border-radius: 50%; background: #9ca3af; display: inline-block; }
+    .dot-live.open { background: #16a34a; box-shadow: 0 0 6px #16a34a; }
+    .ed-right { font-weight: 600; color: var(--muted); font-size: 11.8px; }
+
+    /* 2. Crisp Newspaper Masthead */
+    .masthead { background: var(--paper); border-bottom: 2px solid var(--rule-strong); position: sticky; top: 0; z-index: 90; }
+    .mast-in { max-width: 1240px; margin: 0 auto; padding: 10px 16px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; }
+    .icon-btn {
+      background: transparent;
+      border: 1px solid var(--rule);
+      color: var(--ink);
+      width: 36px;
+      height: 36px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 17px;
+      font-weight: 700;
     }
-    .mm-ed-wrap, .mm-ed-wrap * { box-sizing: border-box; }
-    .mm-ed-wrap { font-family: var(--mm-sans); color: var(--mm-ink); }
-    .mm-ed-wrap a { color: inherit; text-decoration: none; }
-    .mm-ed-bar { background: var(--mm-paper-alt); border-bottom: 1px solid var(--mm-rule); font-size: 12px; color: var(--mm-muted); }
-    .mm-ed-bar-in { max-width: 1240px; margin: 0 auto; padding: 6px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-    .mm-ed-left { display: flex; align-items: center; gap: 8px; font-weight: 600; }
-    .mm-dot-live { width: 7px; height: 7px; border-radius: 50%; background: #9ca3af; display: inline-block; }
-    .mm-dot-live.open { background: #16a34a; box-shadow: 0 0 6px #16a34a; }
-    .mm-ed-mast { background: var(--mm-paper); border-bottom: 2px solid var(--mm-rule-strong); position: sticky; top: 0; z-index: 95; }
-    .mm-ed-mast-in { max-width: 1240px; margin: 0 auto; padding: 10px 16px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; }
-    .mm-icon-btn { background: transparent; border: 1px solid var(--mm-rule); color: var(--mm-ink); width: 36px; height: 36px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; font-size: 17px; font-weight: 700; padding: 0; line-height: 1; }
-    .mm-mast-brand { display: inline-flex; align-items: center; justify-content: center; gap: 9px; }
-    .mm-mast-brand img { width: 30px; height: 30px; border-radius: 6px; object-fit: cover; display: block; }
-    .mm-mast-name { font-family: var(--mm-serif); font-size: 24px; font-weight: 900; letter-spacing: -0.5px; color: var(--mm-ink); line-height: 1; }
-    .mm-mast-name span { color: var(--mm-accent); }
-    .mm-mast-right { display: flex; align-items: center; gap: 6px; }
-    .mm-sec-strip { background: var(--mm-paper); border-bottom: 1px solid var(--mm-rule); }
-    .mm-sec-in { max-width: 1240px; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; gap: 2px; overflow-x: auto; scrollbar-width: none; }
-    .mm-sec-in::-webkit-scrollbar { display: none; }
-    .mm-sec-in a { padding: 10px 11px; font-size: 13px; font-weight: 700; color: var(--mm-ink-soft); white-space: nowrap; border-bottom: 2.5px solid transparent; }
-    .mm-sec-in a:hover { color: var(--mm-accent); }
-    .mm-sec-in a.mm-active { color: var(--mm-accent); border-bottom-color: var(--mm-accent); }
-    .mm-sec-in a.mm-tool-link { color: var(--mm-accent-green); }
-    .mm-sec-in a.mm-tool-link.mm-active { color: var(--mm-accent-green); border-bottom-color: var(--mm-accent-green); }
-    .mm-ticker-bar { background: var(--mm-paper-alt); border-bottom: 1px solid var(--mm-rule); font-variant-numeric: tabular-nums; }
-    .mm-ticker-in { max-width: 1240px; margin: 0 auto; padding: 7px 16px; display: flex; align-items: center; gap: 16px; overflow-x: auto; scrollbar-width: none; font-size: 12.5px; }
-    .mm-ticker-in::-webkit-scrollbar { display: none; }
-    .mm-idx-item { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; padding-right: 16px; border-right: 1px solid var(--mm-rule); }
-    .mm-idx-item:last-child { border-right: none; }
-    .mm-idx-name { font-weight: 800; color: var(--mm-ink); }
-    .mm-idx-val { font-weight: 600; color: var(--mm-ink-soft); }
-    .mm-idx-up { color: var(--mm-up); font-weight: 700; }
-    .mm-idx-dn { color: var(--mm-dn); font-weight: 700; }
-    .mm-drawer-bd { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.45); z-index: 900; }
-    .mm-drawer-bd.open { display: block; }
-    .mm-side-drawer { position: fixed; top: 0; left: -305px; width: 285px; height: 100%; background: var(--mm-paper); color: var(--mm-ink); z-index: 910; padding: 18px; overflow-y: auto; transition: left 0.22s ease; border-right: 1px solid var(--mm-rule); font-family: var(--mm-sans); }
-    .mm-side-drawer.open { left: 0; }
-    .mm-drawer-hdr { display: flex; justify-content: space-between; align-items: center; padding-bottom: 12px; margin-bottom: 14px; border-bottom: 2px solid var(--mm-rule-strong); }
-    .mm-drawer-grp { font-size: 11px; font-weight: 800; color: var(--mm-muted); text-transform: uppercase; letter-spacing: 0.7px; margin: 14px 0 6px 0; }
-    .mm-drawer-links { list-style: none; margin: 0; padding: 0; }
-    .mm-drawer-links li { border-bottom: 1px solid var(--mm-rule); }
-    .mm-drawer-links a { display: block; padding: 9px 2px; font-size: 14px; font-weight: 600; color: var(--mm-ink); text-decoration: none; }
-    .mm-drawer-links a:hover { color: var(--mm-accent); }
-    footer.mm-ed-footer { background: var(--mm-paper-alt) !important; color: var(--mm-muted) !important; border-top: 3px solid var(--mm-rule-strong) !important; margin-top: 36px; padding: 26px 16px 24px !important; font-family: var(--mm-sans); font-size: 13px; text-align: center; }
-    footer.mm-ed-footer .mm-ftr-title { font-family: var(--mm-serif); font-size: 19px; font-weight: 900; color: var(--mm-ink); margin-bottom: 6px; }
-    footer.mm-ed-footer .mm-ftr-title span { color: var(--mm-accent); }
-    footer.mm-ed-footer .mm-ftr-links { margin-top: 10px; display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
-    footer.mm-ed-footer .mm-ftr-links a { color: var(--mm-ink-soft) !important; font-weight: 600; text-decoration: none; }
-    footer.mm-ed-footer .mm-ftr-links a:hover { color: var(--mm-accent) !important; }
-    @media (max-width: 720px) { .mm-mast-name { font-size: 20px; } }
+    .icon-btn:hover { background: var(--paper-alt); }
+    body.dark-mode .icon-btn { border-color: #334155; }
+    .mast-brand { display: inline-flex; align-items: center; justify-content: center; gap: 9px; text-align: center; }
+    .mast-brand img { width: 30px; height: 30px; border-radius: 6px; object-fit: cover; }
+    .mast-name { font-family: var(--serif); font-size: 24px; font-weight: 900; letter-spacing: -0.5px; color: var(--ink); line-height: 1; }
+    .mast-name span { color: var(--accent); }
+    .mast-right { display: flex; align-items: center; gap: 6px; }
+
+    /* 3. Horizontal Section Strip */
+    .section-strip { background: var(--paper); border-bottom: 1px solid var(--rule); }
+    .sec-nav-in { max-width: 1240px; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+    .sec-nav-in::-webkit-scrollbar { display: none; }
+    .sec-nav-in a { padding: 10px 11px; font-size: 12.8px; font-weight: 700; color: var(--ink-soft); white-space: nowrap; border-bottom: 2px solid transparent; }
+    .sec-nav-in a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+    .sec-nav-in a.sec-tool-link { color: var(--accent-green); }
+    .sec-nav-in a.active-tab { color: var(--accent); border-bottom-color: var(--accent); }
+
+    /* 4. Live Indices Ticker Strip */
+    .ticker-bar { background: var(--paper-alt); border-bottom: 1px solid var(--rule); font-variant-numeric: tabular-nums; }
+    .ticker-in { max-width: 1240px; margin: 0 auto; padding: 7px 16px; display: flex; align-items: center; gap: 16px; overflow-x: auto; scrollbar-width: none; font-size: 12.5px; }
+    .ticker-in::-webkit-scrollbar { display: none; }
+    .idx-item { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; padding-right: 16px; border-right: 1px solid var(--rule); }
+    .idx-item:last-child { border-right: none; }
+    .idx-name { font-weight: 800; color: var(--ink); }
+    .idx-val { font-weight: 600; color: var(--ink-soft); }
+    .idx-up { color: var(--up); font-weight: 700; }
+    .idx-dn { color: var(--dn); font-weight: 700; }
+
+    /* Slide-out Drawer */
+    .drawer-backdrop { display: none; position: fixed; inset: 0; background: rgba(0, 0, 0, 0.48); z-index: 200; }
+    .drawer-backdrop.open { display: block; }
+    .side-drawer { position: fixed; top: 0; left: -300px; width: 285px; height: 100%; background: var(--paper); color: var(--ink); z-index: 210; padding: 18px; overflow-y: auto; transition: left 0.22s ease; border-right: 1px solid var(--rule); }
+    .side-drawer.open { left: 0; }
+    .drawer-hdr { display: flex; justify-content: space-between; align-items: center; padding-bottom: 12px; margin-bottom: 14px; border-bottom: 2px solid var(--rule-strong); }
+    .drawer-grp-title { font-size: 11px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: 0.7px; margin: 14px 0 6px 0; }
+    .drawer-links { list-style: none; }
+    .drawer-links li { border-bottom: 1px solid var(--rule); }
+    .drawer-links a { display: block; padding: 9px 2px; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .drawer-links a:hover { color: var(--accent); }
+
+    /* 5. Main Results Dashboard Canvas */
+    .page-wrap { max-width: 1240px; margin: 0 auto; padding: 20px 16px 36px; }
+
+    /* Editorial Page Header */
+    .dash-hero {
+      padding: 0 0 16px 0;
+      border-bottom: 2px solid var(--rule-strong);
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .dash-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--accent);
+      margin-bottom: 5px;
+    }
+    .dash-h1 {
+      font-family: var(--serif);
+      font-size: 27px;
+      font-weight: 900;
+      line-height: 1.24;
+      color: var(--ink);
+      letter-spacing: -0.3px;
+    }
+    .dash-sub {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 5px;
+      font-weight: 500;
+    }
+    .dash-sub strong { color: var(--ink); }
+
+    .hero-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .seg-toggle {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--paper-alt);
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-soft);
+      padding: 7px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .seg-btn.active {
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    /* 4 Newspaper KPI Cards */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .kpi-card {
+      background: var(--paper-alt);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--ink);
+      border-radius: 6px;
+      padding: 13px 15px;
+    }
+    .kpi-card.kpi-red { border-top-color: var(--accent); }
+    .kpi-card.kpi-green { border-top-color: var(--accent-green); }
+    .kpi-card.kpi-blue { border-top-color: var(--accent-blue); }
+    .kpi-lbl {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .kpi-val {
+      font-family: var(--serif);
+      font-size: 21px;
+      font-weight: 900;
+      color: var(--ink);
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi-card.kpi-green .kpi-val { color: var(--up); }
+    .kpi-card.kpi-red .kpi-val { color: var(--accent); }
+
+    /* Filter & Search Controls */
+    .controls-box {
+      background: var(--paper-alt);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin-bottom: 18px;
+    }
+    .tabs-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      padding-bottom: 11px;
+      margin-bottom: 11px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .tab-btn {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      color: var(--ink-soft);
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-size: 12.2px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      font-family: inherit;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+    .tab-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .tab-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    body.dark-mode .tab-btn.active {
+      background: #dc2626;
+      border-color: #dc2626;
+      color: #ffffff;
+    }
+
+    .controls-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .search-wrap {
+      display: flex;
+      gap: 8px;
+      flex: 1;
+      min-width: 220px;
+    }
+    .search-input {
+      flex: 1;
+      padding: 8px 13px;
+      border: 1px solid var(--rule);
+      border-radius: 5px;
+      font-size: 13.5px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: inherit;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    .search-input::placeholder { color: var(--muted); }
+    .reset-btn {
+      padding: 8px 13px;
+      border-radius: 5px;
+      border: 1px solid var(--rule);
+      background: var(--paper);
+      color: var(--ink-soft);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .reset-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+    .compare-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 5px;
+      padding: 3px;
+    }
+    .cmp-pill {
+      border: none;
+      background: transparent;
+      color: var(--ink-soft);
+      padding: 5px 12px;
+      border-radius: 4px;
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .cmp-pill.active {
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    /* Results Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    @media (max-width: 1020px) { .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 680px) { .cards-grid { grid-template-columns: minmax(0, 1fr); } }
+
+    .res-card {
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--accent);
+      border-radius: 6px;
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 11px;
+      min-width: 0;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .res-card:hover {
+      border-color: var(--rule-strong);
+      border-left-color: var(--accent);
+      box-shadow: 0 4px 14px rgba(17, 24, 39, 0.06);
+    }
+    body.dark-mode .res-card:hover { box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35); }
+
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11.2px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .card-date {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 10px;
+    }
+    .comp-name {
+      font-family: var(--serif);
+      font-size: 16px;
+      font-weight: 900;
+      line-height: 1.3;
+      color: var(--ink);
+      word-break: break-word;
+    }
+    .comp-name:hover { color: var(--accent); }
+    .cmp-val {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink);
+      white-space: nowrap;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+      background: var(--paper-alt);
+      border: 1px solid var(--rule);
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    /* Financial Metrics Table */
+    .m-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      margin-bottom: 12px;
+      font-variant-numeric: tabular-nums;
+    }
+    .m-table th {
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 700;
+      text-align: right;
+      padding: 4px 2px 6px;
+      border-bottom: 1.5px solid var(--rule);
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+    .m-table th:first-child { text-align: left; color: var(--ink); font-weight: 800; }
+    .m-table td {
+      padding: 7px 2px;
+      text-align: right;
+      font-weight: 700;
+      color: var(--ink);
+      border-bottom: 1px solid var(--rule);
+    }
+    .m-table tr:last-child td { border-bottom: none; }
+    .m-table td:first-child { text-align: left; color: var(--ink-soft); font-weight: 600; }
+    .pos { color: var(--up) !important; font-weight: 800; }
+    .neg { color: var(--dn) !important; font-weight: 800; }
+    .neu { color: var(--muted) !important; font-weight: 600; }
+
+    /* Fixed-Proportion Mini Bar Chart */
+    .chart-box {
+      background: var(--paper-alt);
+      border: 1px solid var(--rule);
+      border-radius: 5px;
+      padding: 9px 10px 8px;
+    }
+    .chart-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .bars-wrap {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-around;
+      gap: 6px;
+    }
+    .bar-col {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 0;
+    }
+    .bar-num {
+      font-size: 10.2px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 3px;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    .bar-track {
+      width: 100%;
+      height: 54px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      border-bottom: 1px solid var(--rule);
+    }
+    .bar-fill {
+      width: 68%;
+      max-width: 26px;
+      border-radius: 3px 3px 0 0;
+      min-height: 5px;
+    }
+    .bar-pos { background: var(--up); }
+    .bar-neg { background: var(--dn); }
+    .bar-lbl {
+      font-size: 9.8px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 4px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+    }
+
+    /* Card Footer */
+    .card-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 7px;
+      padding-top: 9px;
+      border-top: 1px dashed var(--rule);
+    }
+    .badge-row { display: flex; gap: 5px; flex-wrap: wrap; }
+    .pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 3px;
+      border: 1px solid var(--rule);
+      color: var(--ink-soft);
+      background: var(--paper-alt);
+    }
+    .pill-df {
+      background: var(--green-soft);
+      color: var(--accent-green);
+      border-color: var(--green-border);
+    }
+    .foot-actions { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+    .act-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 10px;
+      border-radius: 4px;
+      font-size: 11.8px;
+      font-weight: 700;
+      border: 1px solid var(--rule);
+      background: var(--paper-alt);
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .act-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .act-btn.act-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff !important;
+    }
+    .act-btn.act-primary:hover { opacity: 0.92; }
+    body.dark-mode .act-btn.act-primary { background: #dc2626; border-color: #dc2626; }
+
+    /* Compact Table View */
+    .table-wrap {
+      display: none;
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      background: var(--paper);
+    }
+    .table-wrap.open { display: block; }
+    .res-table {
+      width: 100%;
+      min-width: 840px;
+      border-collapse: collapse;
+      font-size: 13.2px;
+      font-variant-numeric: tabular-nums;
+    }
+    .res-table th {
+      background: #111827;
+      color: #ffffff;
+      padding: 10px 12px;
+      text-align: left;
+      font-weight: 700;
+      border-bottom: 2.5px solid #b91c1c;
+      white-space: nowrap;
+    }
+    .res-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--rule);
+      vertical-align: middle;
+      color: var(--ink-soft);
+    }
+    .res-table tbody tr:nth-child(even) td { background: var(--paper-alt); }
+    .res-table td strong { color: var(--ink); }
+    .res-table a.tbl-link { color: var(--accent); font-weight: 700; }
+    .res-table a.tbl-link:hover { text-decoration: underline; }
+
+    /* See More / Empty / Disclaimer */
+    .see-more-wrap { text-align: center; margin-top: 22px; }
+    .see-more-btn {
+      background: transparent;
+      border: 1.5px solid var(--rule-strong);
+      color: var(--ink);
+      padding: 10px 26px;
+      border-radius: 4px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .see-more-btn:hover { background: var(--ink); color: var(--paper); }
+    .empty-msg {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 36px 16px;
+      color: var(--muted);
+      font-weight: 600;
+      background: var(--paper-alt);
+      border-radius: 6px;
+      border: 1px solid var(--rule);
+    }
+    .disc-note {
+      margin-top: 24px;
+      padding: 12px 15px;
+      background: var(--paper-alt);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--accent);
+      border-radius: 4px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .disc-note strong { color: var(--ink); }
+
+    /* Clean Newspaper Footer (Matches index.html & orders.html) */
+    .news-footer {
+      background: var(--paper-alt);
+      border-top: 3px solid var(--rule-strong);
+      margin-top: 34px;
+      padding: 30px 16px 22px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .ftr-grid {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr;
+      gap: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .ftr-title { font-family: var(--serif); font-size: 20px; font-weight: 900; color: var(--ink); margin-bottom: 8px; }
+    .ftr-title span { color: var(--accent); }
+    .ftr-h { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.6px; color: var(--ink); margin-bottom: 10px; }
+    .ftr-ul { list-style: none; }
+    .ftr-ul li { margin-bottom: 6px; }
+    .ftr-ul a { color: var(--ink-soft); font-weight: 500; }
+    .ftr-ul a:hover { color: var(--accent); }
+    .wa-inline-btn {
+      display: inline-block;
+      margin-top: 10px;
+      background: #15803d;
+      color: #ffffff !important;
+      font-weight: 700;
+      font-size: 12.5px;
+      padding: 7px 14px;
+      border-radius: 4px;
+    }
+    .ftr-bottom {
+      max-width: 1240px;
+      margin: 15px auto 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12px;
+    }
+
+    @media (max-width: 960px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 760px) {
+      .edition-in { padding: 5px 12px; }
+      .ed-right { display: none; }
+      .mast-in { padding: 8px 12px; }
+      .mast-name { font-size: 20px; }
+      .page-wrap { padding: 16px 12px 28px; }
+      .dash-h1 { font-size: 21px; }
+      .kpi-val { font-size: 18px; }
+      .ftr-grid { grid-template-columns: 1fr; gap: 20px; }
+    }
   </style>
-<!-- MM_UNIFIED_CHROME_CSS_END -->
 </head>
 <body>
-  <!-- MM_UNIFIED_CHROME_HDR_START -->
-<div class="mm-ed-wrap">
-  <div class="mm-drawer-bd" id="mm-drawer-bd"></div>
-  <aside class="mm-side-drawer" id="mm-side-drawer" aria-label="All Sections">
-    <div class="mm-drawer-hdr">
-      <strong style="font-family:var(--mm-serif);font-size:18px;">Market Munafa</strong>
-      <button class="mm-icon-btn" id="mm-drawer-close" type="button" aria-label="Close Menu">&times;</button>
+  <script>
+    if (localStorage.getItem("mm_dark") === "1") { document.body.classList.add("dark-mode"); }
+  </script>
+
+  <!-- Slide-out Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="side-drawer" id="side-drawer" aria-label="All Sections">
+    <div class="drawer-hdr">
+      <strong style="font-family:var(--serif);font-size:18px;">Market Munafa</strong>
+      <button class="icon-btn" id="drawer-close" type="button" aria-label="Close Menu">&times;</button>
     </div>
-    <div class="mm-drawer-grp">Live Dashboards &amp; Tools</div>
-    <ul class="mm-drawer-links">
-      <li><a href="https://marketmunafa.com/orders">Corporate Order Wins Tracker</a></li>
-      <li><a href="/live-buying">Live Buying</a></li>
-      <li><a href="/ipo-fundamental">IPO Fundamental</a></li>
-      <li><a href="https://marketmunafa.com/results">Quarterly Results Dashboard</a></li>
-      <li><a href="https://marketmunafa.com/tools">Free Stock Market Calculators</a></li>
+    <div class="drawer-grp-title">Live Dashboards &amp; Tools</div>
+    <ul class="drawer-links">
+      <li><a href="/orders">Corporate Order Wins Tracker</a></li>
+      <li><a href="/live-buying">Live Buying Tracker</a></li>
+      <li><a href="/ipo-fundamental">IPO Fundamental Hub</a></li>
+      <li><a href="/results">Quarterly Results Dashboard</a></li>
+      <li><a href="/tools">Free Stock Market Calculators</a></li>
     </ul>
-    <div class="mm-drawer-grp">News Sections</div>
-    <ul class="mm-drawer-links">
-      <li><a href="https://marketmunafa.com/">Top Headlines</a></li>
-      <li><a href="https://marketmunafa.com/?cat=ORDER%20WINS">Order Wins</a></li>
-      <li><a href="https://marketmunafa.com/?cat=STOCKS%20RESULT">Quarterly Results</a></li>
-      <li><a href="https://marketmunafa.com/?cat=INTRADAY">Intraday &amp; Nifty Pivots</a></li>
-      <li><a href="https://marketmunafa.com/?cat=IPO">IPO &amp; Listings</a></li>
-      <li><a href="https://marketmunafa.com/?cat=GOLD">Gold &amp; Silver</a></li>
-      <li><a href="https://marketmunafa.com/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a></li>
+    <div class="drawer-grp-title">News Sections</div>
+    <ul class="drawer-links">
+      <li><a href="/">Top Headlines</a></li>
+      <li><a href="/?cat=MARKET%20NEWS">Market News (NSE/BSE/SEBI)</a></li>
+      <li><a href="/?cat=ORDER%20WINS">Order Wins</a></li>
+      <li><a href="/?cat=STOCKS%20RESULT">Quarterly Results</a></li>
+      <li><a href="/?cat=INTRADAY">Intraday &amp; Nifty Pivots</a></li>
+      <li><a href="/?cat=IPO">IPO &amp; Listings</a></li>
+      <li><a href="/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a></li>
+      <li><a href="/?cat=TOP%2010%20STOCKS">Top 10 Stocks</a></li>
+      <li><a href="/?cat=DEBT%20FREE%2010%20STOCKS">Debt-Free 10 Stocks</a></li>
+      <li><a href="/?cat=GOLD">Gold Rates &amp; News</a></li>
+      <li><a href="/?cat=SILVER">Silver Rates &amp; News</a></li>
     </ul>
-    <div class="mm-drawer-grp">Policies &amp; Info</div>
-    <ul class="mm-drawer-links">
-      <li><a href="https://marketmunafa.com/about">About Us</a></li>
-      <li><a href="https://marketmunafa.com/contact">Contact Us</a></li>
-      <li><a href="https://marketmunafa.com/privacy">Privacy Policy</a></li>
-      <li><a href="https://marketmunafa.com/disclaimer">Disclaimer</a></li>
+    <div class="drawer-grp-title">Policies</div>
+    <ul class="drawer-links">
+      <li><a href="/about">About Us</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/privacy">Privacy Policy</a></li>
+      <li><a href="/disclaimer">Disclaimer</a></li>
     </ul>
   </aside>
 
-  <div class="mm-ed-bar">
-    <div class="mm-ed-bar-in">
-      <div class="mm-ed-left"><span id="mm-mkt-dot" class="mm-dot-live"></span><span id="mm-mkt-status">Markets Desk</span></div>
-      <div style="font-size:12px;font-weight:600;">Independent Indian Equity Desk</div>
+  <!-- 1. Edition Utility Bar -->
+  <div class="edition-bar">
+    <div class="edition-in">
+      <div class="ed-left">
+        <span id="mkt-dot" class="dot-live"></span>
+        <span id="mkt-status">Markets Desk</span>
+        <span>&bull; <span id="live-date"></span></span>
+      </div>
+      <div class="ed-right">Independent Indian Equity Desk</div>
     </div>
   </div>
 
-  <div class="mm-ed-mast" role="banner">
-    <div class="mm-ed-mast-in">
-      <button class="mm-icon-btn" id="mm-menu-open" type="button" aria-label="Open Menu">&#9776;</button>
-      <a class="mm-mast-brand" href="https://marketmunafa.com/">
+  <!-- 2. Crisp Newspaper Masthead -->
+  <header class="masthead">
+    <div class="mast-in">
+      <button class="icon-btn" id="menu-open-btn" type="button" aria-label="Open Menu">&#9776;</button>
+      <a class="mast-brand" href="/">
         <img src="https://marketmunafa.com/logo.png?v=2" alt="Market Munafa" />
-        <span class="mm-mast-name">Market <span>Munafa</span></span>
+        <span class="mast-name">Market <span>Munafa</span></span>
       </a>
-      <div class="mm-mast-right">
-        <a class="mm-icon-btn" href="https://marketmunafa.com/" aria-label="Search">&#128269;</a>
-        <button class="mm-icon-btn" id="mm-dark-btn" type="button" aria-label="Toggle Dark Mode">&#9790;</button>
+      <div class="mast-right">
+        <button class="icon-btn" id="focus-search-btn" type="button" aria-label="Search Results"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+        <button class="icon-btn" id="dark-mode-btn" type="button" aria-label="Toggle Dark Mode">&#9790;</button>
       </div>
     </div>
-  </div>
+  </header>
 
-  <nav class="mm-sec-strip" aria-label="Main Navigation">
-    <div class="mm-sec-in">
-      <a href="https://marketmunafa.com/">Top News</a>
-      <a href="https://marketmunafa.com/?cat=ORDER%20WINS">Order Wins</a>
-      <a href="https://marketmunafa.com/?cat=STOCKS%20RESULT">Results</a>
-      <a href="https://marketmunafa.com/?cat=INTRADAY">Nifty &amp; Intraday</a>
-      <a href="https://marketmunafa.com/?cat=IPO">IPO</a>
-      <a href="https://marketmunafa.com/?cat=GOLD">Gold &amp; Silver</a>
-      <a href="https://marketmunafa.com/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a>
-      <a class="mm-tool-link" href="https://marketmunafa.com/orders">Order Tracker &#8599;</a>
-      <a class="mm-tool-link" href="/live-buying">Live Buying</a>
-      <a class="mm-tool-link" href="/ipo-fundamental">IPO Fundamental</a>
-      <a class="mm-tool-link mm-active" href="https://marketmunafa.com/results">Results Hub &#8599;</a>
-      <a class="mm-tool-link" href="https://marketmunafa.com/tools">Calculators &#8599;</a>
+  <!-- 3. Clean Horizontal Section Tabs -->
+  <nav class="section-strip" aria-label="News Sections">
+    <div class="sec-nav-in">
+      <a href="/">Top News</a>
+      <a href="/?cat=MARKET%20NEWS">Market News</a>
+      <a href="/?cat=ORDER%20WINS">Order Wins</a>
+      <a href="/?cat=STOCKS%20RESULT">Results</a>
+      <a href="/?cat=INTRADAY">Nifty &amp; Intraday</a>
+      <a href="/?cat=IPO">IPO</a>
+      <a href="/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a>
+      <a href="/?cat=DEBT%20FREE%2010%20STOCKS">Debt-Free</a>
+      <a href="/?cat=GOLD">Gold &amp; Silver</a>
+      <a class="sec-tool-link" href="/orders">Order Tracker &#8599;</a>
+      <a class="sec-tool-link" href="/live-buying">Live Buying &#8599;</a>
+      <a class="sec-tool-link" href="/ipo-fundamental">IPO Hub &#8599;</a>
+      <a class="sec-tool-link active-tab" href="/results">Results Hub &#8599;</a>
+      <a class="sec-tool-link" href="/tools">Calculators &#8599;</a>
     </div>
   </nav>
 
-  <div class="mm-ticker-bar" id="mm-live-strip" style="display:none;"><div class="mm-ticker-in" id="mm-live-indices"></div></div>
-</div>
-<!-- MM_UNIFIED_CHROME_HDR_END -->
+  <!-- 4. Live NSE/BSE Indices Ticker Bar -->
+  <div class="ticker-bar" id="mm-live-strip" style="display:none;">
+    <div class="ticker-in" id="mm-live-indices"></div>
+  </div>
 
-  <main class="wrap">
-    <div class="top-bar">
-      <div class="page-title">
-        <h1>Quarterly Financial Results</h1>
-        <span id="quarterBanner">Loading active quarter data...</span>
+  <!-- 5. Main Results Dashboard Canvas -->
+  <main class="page-wrap">
+    <section class="dash-hero">
+      <div>
+        <div class="dash-kicker">&#10003; Verified NSE &amp; BSE Earnings Filings</div>
+        <h1 class="dash-h1">Quarterly Financial Results Dashboard</h1>
+        <p class="dash-sub" id="quarterBanner">Loading active quarter data...</p>
       </div>
-    </div>
-
-    <!-- 6 Filter Tabs -->
-    <div class="tabs-bar" id="filterTabs">
-      <button class="tab-btn active" data-filter="latest">Latest Results</button>
-      <button class="tab-btn" data-filter="best_qoq">Best of Quarter</button>
-      <button class="tab-btn" data-filter="best_yoy">Best of Yearly</button>
-      <button class="tab-btn" data-filter="best_fund">Best of Fundamental</button>
-      <button class="tab-btn" data-filter="df_qoq">Best of Debt Free Quarter</button>
-      <button class="tab-btn" data-filter="df_yoy">Best of Debt Free Yearly</button>
-    </div>
-
-    <!-- Search + QoQ/YoY Toggle -->
-    <div class="controls-row">
-      <input type="text" id="searchBox" class="search-input" placeholder="Search company name..." oninput="resetAndRender()" />
-      <div class="toggle-group">
-        <label><input type="radio" name="compareMode" value="qoq" onchange="renderCards()" /> QoQ</label>
-        <label><input type="radio" name="compareMode" value="yoy" checked onchange="renderCards()" /> YoY</label>
+      <div class="hero-right">
+        <div class="seg-toggle" role="group" aria-label="Switch View">
+          <button type="button" class="seg-btn active" id="view-cards-btn">Cards</button>
+          <button type="button" class="seg-btn" id="view-table-btn">Table</button>
+        </div>
       </div>
-    </div>
+    </section>
+
+    <!-- 4 Editorial KPI Cards -->
+    <section class="kpi-grid" aria-label="Quarterly Summary Metrics">
+      <div class="kpi-card">
+        <div class="kpi-lbl">Results Displayed</div>
+        <div class="kpi-val" id="kpi-count">—</div>
+      </div>
+      <div class="kpi-card kpi-green">
+        <div class="kpi-lbl">Positive PAT Growth</div>
+        <div class="kpi-val" id="kpi-pos">—</div>
+      </div>
+      <div class="kpi-card kpi-blue">
+        <div class="kpi-lbl">Debt-Free Companies</div>
+        <div class="kpi-val" id="kpi-df">—</div>
+      </div>
+      <div class="kpi-card kpi-red">
+        <div class="kpi-lbl">Top PAT Growth</div>
+        <div class="kpi-val" id="kpi-top">—</div>
+      </div>
+    </section>
+
+    <!-- Filter Tabs + Search + YoY/QoQ Switch -->
+    <section class="controls-box" aria-label="Filter Quarterly Results">
+      <div class="tabs-bar" id="filterTabs">
+        <button type="button" class="tab-btn active" data-filter="latest">Latest Results</button>
+        <button type="button" class="tab-btn" data-filter="best_yoy">Best of Yearly (YoY)</button>
+        <button type="button" class="tab-btn" data-filter="best_qoq">Best of Quarter (QoQ)</button>
+        <button type="button" class="tab-btn" data-filter="best_fund">Best Fundamental</button>
+        <button type="button" class="tab-btn" data-filter="df_yoy">Debt-Free Yearly</button>
+        <button type="button" class="tab-btn" data-filter="df_qoq">Debt-Free Quarter</button>
+      </div>
+      <div class="controls-row">
+        <div class="search-wrap">
+          <input type="search" id="searchBox" class="search-input" placeholder="Search company name or quarter (e.g. Q2 FY27)..." autocomplete="off" />
+          <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+        </div>
+        <div class="compare-toggle" role="group" aria-label="Comparison Period">
+          <button type="button" class="cmp-pill active" id="cmp-yoy-btn" data-mode="yoy">YoY</button>
+          <button type="button" class="cmp-pill" id="cmp-qoq-btn" data-mode="qoq">QoQ</button>
+        </div>
+      </div>
+    </section>
 
     <!-- Cards Container -->
-    <div class="cards-grid" id="cardsGrid">
+    <section class="cards-grid" id="cardsGrid" aria-live="polite">
       <div class="empty-msg">Loading verified quarterly results...</div>
+    </section>
+
+    <!-- Table Container -->
+    <section class="table-wrap" id="resultsTableWrap" aria-label="Quarterly Results Table">
+      <table class="res-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Company</th>
+            <th>Quarter</th>
+            <th>Revenue (Cr)</th>
+            <th>Gross Profit (Cr)</th>
+            <th>Net Profit (Cr)</th>
+            <th id="tbl-growth-th">PAT YoY</th>
+            <th>Links</th>
+          </tr>
+        </thead>
+        <tbody id="resultsTbody"></tbody>
+      </table>
+    </section>
+
+    <!-- See More Button (12 cards per batch = clean 2 & 3 column rows) -->
+    <div class="see-more-wrap" id="seeMoreWrap" style="display:none;">
+      <button class="see-more-btn" id="seeMoreBtn" type="button">Load More Results</button>
     </div>
 
-    <!-- See More Button (5 cards per batch) -->
-    <div class="see-more-wrap" id="seeMoreWrap" style="display:none;">
-      <button class="see-more-btn" type="button" onclick="loadMore()">See More Results</button>
+    <div class="disc-note">
+      <strong>Disclaimer:</strong> All quarterly figures (in ₹ Crore) are compiled from verified NSE &amp; BSE financial result filings for informational and educational purposes only. This is not SEBI-registered investment advice.
     </div>
   </main>
 
-<script>
-const PAGE_SIZE = 5;
-let ALL_RESULTS = [];
-let ACTIVE_FILTER = "latest";
-let VISIBLE_COUNT = PAGE_SIZE;
+  <!-- Clean Newspaper Footer -->
+  <footer class="news-footer">
+    <div class="ftr-grid">
+      <div>
+        <div class="ftr-title">Market <span>Munafa</span></div>
+        <p>Independent Indian financial news desk covering official NSE/BSE corporate order wins, quarterly financial results, Nifty &amp; Bank Nifty pivot levels, IPO filings, and investor calculators across 5 Indian languages.</p>
+        <a class="wa-inline-btn" href="https://whatsapp.com/channel/0029VbDO2ieL2ATpYUYuPN2T" target="_blank" rel="noopener">Join WhatsApp Channel</a>
+      </div>
+      <div>
+        <div class="ftr-h">Sections</div>
+        <ul class="ftr-ul">
+          <li><a href="/?cat=MARKET%20NEWS">Market News</a></li>
+          <li><a href="/?cat=ORDER%20WINS">Order Wins</a></li>
+          <li><a href="/?cat=STOCKS%20RESULT">Quarterly Results</a></li>
+          <li><a href="/?cat=INTRADAY">Intraday &amp; Nifty Pivots</a></li>
+          <li><a href="/?cat=IPO">IPO Desk</a></li>
+          <li><a href="/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a></li>
+          <li><a href="/?cat=DEBT%20FREE%2010%20STOCKS">Debt-Free 10 Stocks</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ftr-h">Desk &amp; Policies</div>
+        <ul class="ftr-ul">
+          <li><a href="/orders">Order Wins Tracker</a></li>
+          <li><a href="/live-buying">Live Buying Tracker</a></li>
+          <li><a href="/ipo-fundamental">IPO Fundamental Hub</a></li>
+          <li><a href="/results">Results Dashboard</a></li>
+          <li><a href="/tools">Free Calculators</a></li>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/disclaimer">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr-bottom">
+      <span>&copy; <span id="ftr-year">2026</span> Market Munafa. All Rights Reserved.</span>
+      <span>Informational &amp; Educational Purpose Only &bull; Not SEBI Registered</span>
+    </div>
+  </footer>
 
-function esc(s) {
-  return String(s == null ? "" : s)
-    .replace(/&/g, "&amp;").replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-}
+  <script>
+    (function () {
+      var PAGE_SIZE = 12;
+      var ALL_RESULTS = [];
+      var ACTIVE_FILTER = "latest";
+      var COMPARE_MODE = "yoy";
+      var CURRENT_VIEW = "cards";
+      var VISIBLE_COUNT = PAGE_SIZE;
 
-function isDigestPlaceholderName(name) {
-  const s = String(name || "").trim();
-  return /^(?:daily|today'?s)\s+(?:quarterly\s+|corporate\s+)?(?:financial\s+)?results?(?:\s+digest)?$/i.test(s);
-}
+      function esc(s) {
+        return String(s == null ? "" : s)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
 
-function normCompanyKey(name) {
-  return String(name || "")
-    .toLowerCase()
-    .replace(/\b(limited|ltd|india|ind|private|pvt|corporation|corp|company|co)\b/g, "")
-    .replace(/[^a-z0-9]+/g, " ")
-    .trim();
-}
+      function toNumOrNull(v) {
+        if (v === null || v === undefined || v === "") return null;
+        if (typeof v === "number") return isFinite(v) ? v : null;
+        var cleaned = String(v).replace(/,/g, "").replace(/[^0-9.-]/g, "");
+        if (!cleaned || cleaned === "-" || cleaned === ".") return null;
+        var n = parseFloat(cleaned);
+        return isFinite(n) ? n : null;
+      }
 
-function parseDateMs(item) {
-  const raw = item.iso_date || item.date || item.date_display || "";
-  const t = Date.parse(raw);
-  return isNaN(t) ? 0 : t;
-}
+      function fmtNum(v) {
+        var n = toNumOrNull(v);
+        if (n === null) return "—";
+        return n.toLocaleString("en-IN", { maximumFractionDigits: 2 });
+      }
 
-function cleanAndDeduplicateResults(rawList) {
-  const seen = {};
-  const clean = [];
-  (rawList || []).forEach(item => {
-    if (!item || !item.company) return;
-    if (isDigestPlaceholderName(item.company)) return;
-    const key = normCompanyKey(item.company) + "|" + String(item.quarter_tag || item.curr_q_label || "").toLowerCase();
-    if (seen[key]) return;
-    seen[key] = true;
-    clean.push(item);
-  });
-  clean.sort((a, b) => parseDateMs(b) - parseDateMs(a));
-  return clean;
-}
+      function isDigestPlaceholderName(name) {
+        var s = String(name || "").trim();
+        return /^(?:daily|today'?s)\s+(?:quarterly\s+|corporate\s+)?(?:financial\s+)?results?(?:\s+digest)?$/i.test(s);
+      }
 
-function fmtNum(v) {
-  if (v === null || v === undefined || isNaN(v)) return "--";
-  return Number(v).toLocaleString("en-IN", { maximumFractionDigits: 2 });
-}
+      function normCompanyKey(name) {
+        return String(name || "")
+          .toLowerCase()
+          .replace(/\b(limited|ltd|india|ind|private|pvt|corporation|corp|company|co)\b/g, "")
+          .replace(/[^a-z0-9]+/g, " ")
+          .trim();
+      }
 
-function fmtGrowth(v) {
-  if (v === null || v === undefined || isNaN(v)) return { text: "--", cls: "neu" };
-  const n = Number(v);
-  return {
-    text: `${n > 0 ? "+" : ""}${n.toFixed(1)}%`,
-    cls: n > 0 ? "pos" : (n < 0 ? "neg" : "neu")
-  };
-}
+      function parseDateMs(item) {
+        var raw = item.iso_date || item.date || item.date_display || "";
+        var t = Date.parse(raw);
+        return isNaN(t) ? 0 : t;
+      }
 
-function calcFallbackGrowth(curr, prev) {
-  if (curr === null || curr === undefined || prev === null || prev === undefined || isNaN(curr) || isNaN(prev) || Number(prev) === 0) {
-    return null;
-  }
-  return ((Number(curr) - Number(prev)) / Math.abs(Number(prev))) * 100;
-}
+      function parseQuarterLabel(lbl) {
+        var s = String(lbl || "").replace(/\(s\)|\(c\)/gi, "").trim();
+        var m = s.match(/(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*[\s'-]*(\d{2,4})/i);
+        if (!m) return null;
+        var monMap = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+        var mon = monMap[m[1].toLowerCase().slice(0, 3)];
+        var yr = parseInt(m[2], 10);
+        if (yr < 100) yr += 2000;
+        return { mon: mon, yr: yr, idx: yr * 12 + mon };
+      }
 
-function getCompareMode() {
-  const checked = document.querySelector('input[name="compareMode"]:checked');
-  return checked ? checked.value : "yoy";
-}
+      function calcSafeGrowth(curr, prev) {
+        var c = toNumOrNull(curr);
+        var p = toNumOrNull(prev);
+        if (c === null || p === null || p === 0) return null;
+        if (p < 0 && c > 0) return { special: "Turnaround", cls: "pos", sortVal: 999 };
+        if (p > 0 && c < 0) return { special: "Loss", cls: "neg", sortVal: -999 };
+        if (p < 0 && c < 0) {
+          var better = c > p;
+          return { special: better ? "Loss ↓" : "Loss ↑", cls: better ? "pos" : "neg", sortVal: better ? 10 : -10 };
+        }
+        var pct = ((c - p) / Math.abs(p)) * 100;
+        return { pct: pct, sortVal: pct };
+      }
 
-function getFilteredList() {
-  const q = (document.getElementById("searchBox").value || "").trim().toLowerCase();
-  let list = ALL_RESULTS.filter(item => !q || (item.company || "").toLowerCase().includes(q));
+      function fmtGrowth(rawVal, curr, prev) {
+        var n = toNumOrNull(rawVal);
+        if (n !== null) {
+          return {
+            text: (n > 0 ? "+" : "") + n.toFixed(1) + "%",
+            cls: n > 0 ? "pos" : (n < 0 ? "neg" : "neu"),
+            num: n
+          };
+        }
+        var calc = calcSafeGrowth(curr, prev);
+        if (!calc) return { text: "—", cls: "neu", num: null };
+        if (calc.special) return { text: calc.special, cls: calc.cls, num: calc.sortVal };
+        return {
+          text: (calc.pct > 0 ? "+" : "") + calc.pct.toFixed(1) + "%",
+          cls: calc.pct > 0 ? "pos" : (calc.pct < 0 ? "neg" : "neu"),
+          num: calc.pct
+        };
+      }
 
-  if (ACTIVE_FILTER === "latest") {
-    list.sort((a, b) => parseDateMs(b) - parseDateMs(a));
-  } else if (ACTIVE_FILTER === "best_qoq") {
-    list = list.filter(x => x.net_profit_qoq !== null && x.net_profit_qoq !== undefined).sort((a, b) => (b.net_profit_qoq || -9999) - (a.net_profit_qoq || -9999));
-  } else if (ACTIVE_FILTER === "best_yoy") {
-    list = list.filter(x => x.net_profit_yoy !== null && x.net_profit_yoy !== undefined).sort((a, b) => (b.net_profit_yoy || -9999) - (a.net_profit_yoy || -9999));
-  } else if (ACTIVE_FILTER === "best_fund") {
-    list.sort((a, b) => (b.fundamental_score || 0) - (a.fundamental_score || 0));
-  } else if (ACTIVE_FILTER === "df_qoq") {
-    list = list.filter(x => x.is_debt_free).sort((a, b) => (b.net_profit_qoq || -9999) - (a.net_profit_qoq || -9999));
-  } else if (ACTIVE_FILTER === "df_yoy") {
-    list = list.filter(x => x.is_debt_free).sort((a, b) => (b.net_profit_yoy || -9999) - (a.net_profit_yoy || -9999));
-  }
-  return list;
-}
+      // Enrich missing YoY / QoQ Net Profit & Prev labels from quarterly_history + fix Standalone (S) badge
+      function enrichResultRecord(raw) {
+        var item = Object.assign({}, raw);
+        var hist = Array.isArray(item.quarterly_history) ? item.quarterly_history : [];
+        var currQ = parseQuarterLabel(item.curr_q_label || (hist.length ? hist[hist.length - 1].q : ""));
 
-function buildBarChartHtml(history) {
-  if (!history || !history.length) return "";
-  const recent = history.slice(-6);
-  const maxAbs = Math.max(...recent.map(h => Math.abs(Number(h.net_profit || 0))), 1);
+        // Detect Standalone "(S)" label accurately when basis defaulted to Consolidated
+        var currLblStr = String(item.curr_q_label || "");
+        if (/\(S\)/i.test(currLblStr) && (!item.basis || /^consolidated$/i.test(String(item.basis).trim()))) {
+          item._basis_display = "Standalone";
+        } else {
+          item._basis_display = item.basis || "Consolidated";
+        }
 
-  const cols = recent.map(h => {
-    const val = Number(h.net_profit || 0);
-    const pct = Math.max(8, Math.round((Math.abs(val) / maxAbs) * 100));
-    const cls = val >= 0 ? "bar-pos" : "bar-neg";
-    return `
-      <div class="bar-col">
-        <div class="bar-num">${esc(fmtNum(val))}</div>
-        <div class="bar-fill ${cls}" style="height:${pct}%;"></div>
-        <div class="bar-lbl">${esc(h.q)}</div>
-      </div>`;
-  }).join("");
+        if (currQ && hist.length >= 2) {
+          var yoyMatch = null;
+          var qoqMatch = null;
+          hist.forEach(function (h) {
+            var hq = parseQuarterLabel(h.q);
+            if (!hq) return;
+            var diff = currQ.idx - hq.idx;
+            if (diff === 12) yoyMatch = h;
+            if (diff === 3) qoqMatch = h;
+          });
 
-  return `
-    <div class="chart-box">
-      <div class="chart-title"><span>Quarterly Net Profit Trend (Rs. Cr)</span><span>Last ${recent.length} Qtrs</span></div>
-      <div class="bars-wrap">${cols}</div>
-    </div>`;
-}
+          // Fill missing YoY Net Profit & label from history (e.g. Swara Baby, Crystal Crop!)
+          if (toNumOrNull(item.np_yoy_prev) === null && yoyMatch && toNumOrNull(yoyMatch.net_profit) !== null) {
+            item.np_yoy_prev = toNumOrNull(yoyMatch.net_profit);
+            if (!item.prev_yoy_label || /^prev\s*yr$/i.test(String(item.prev_yoy_label).trim())) {
+              item.prev_yoy_label = yoyMatch.q;
+            }
+          }
+          if (toNumOrNull(item.rev_yoy_prev) === null && yoyMatch && toNumOrNull(yoyMatch.revenue || yoyMatch.sales) !== null) {
+            item.rev_yoy_prev = toNumOrNull(yoyMatch.revenue || yoyMatch.sales);
+          }
+          if (toNumOrNull(item.net_profit_yoy) === null && toNumOrNull(item.np_yoy_prev) !== null) {
+            var gY = calcSafeGrowth(item.np_curr, item.np_yoy_prev);
+            if (gY) item.net_profit_yoy = gY.pct !== undefined ? gY.pct : gY.sortVal;
+          }
 
-function renderCards() {
-  const grid = document.getElementById("cardsGrid");
-  const seeMoreWrap = document.getElementById("seeMoreWrap");
-  const mode = getCompareMode();
-  const list = getFilteredList();
+          // Fill missing QoQ Net Profit & label from history (e.g. Veritas Finance!)
+          if (toNumOrNull(item.np_qoq_prev) === null && qoqMatch && toNumOrNull(qoqMatch.net_profit) !== null) {
+            item.np_qoq_prev = toNumOrNull(qoqMatch.net_profit);
+            if (!item.prev_qoq_label || /^prev\s*qtr$/i.test(String(item.prev_qoq_label).trim())) {
+              item.prev_qoq_label = qoqMatch.q;
+            }
+          }
+          if (toNumOrNull(item.rev_qoq_prev) === null && qoqMatch && toNumOrNull(qoqMatch.revenue || qoqMatch.sales) !== null) {
+            item.rev_qoq_prev = toNumOrNull(qoqMatch.revenue || qoqMatch.sales);
+          }
+          if (toNumOrNull(item.net_profit_qoq) === null && toNumOrNull(item.np_qoq_prev) !== null) {
+            var gQ = calcSafeGrowth(item.np_curr, item.np_qoq_prev);
+            if (gQ) item.net_profit_qoq = gQ.pct !== undefined ? gQ.pct : gQ.sortVal;
+          }
+        }
+        return item;
+      }
 
-  if (!list.length) {
-    grid.innerHTML = `<div class="empty-msg">No matching results found for this filter yet.</div>`;
-    seeMoreWrap.style.display = "none";
-    return;
-  }
+      function richnessScore(item) {
+        var sc = 0;
+        if (toNumOrNull(item.np_yoy_prev) !== null) sc += 3;
+        if (toNumOrNull(item.rev_yoy_prev) !== null) sc += 3;
+        if (toNumOrNull(item.cmp) !== null) sc += 2;
+        if (item.post_url && !/\/tools(?:#|$)/i.test(item.post_url)) sc += 2;
+        if (Array.isArray(item.quarterly_history)) sc += Math.min(4, item.quarterly_history.length);
+        return sc;
+      }
 
-  const slice = list.slice(0, VISIBLE_COUNT);
-  grid.innerHTML = slice.map(item => {
-    const prevLbl = mode === "yoy" ? (item.prev_yoy_label || "Prev Yr") : (item.prev_qoq_label || "Prev Qtr");
-    const revPrev = mode === "yoy" ? item.rev_yoy_prev : item.rev_qoq_prev;
-    const revG = fmtGrowth(mode === "yoy" ? item.rev_yoy : item.rev_qoq);
+      function cleanAndDeduplicateResults(rawList) {
+        var byKey = {};
+        var ordered = [];
+        (rawList || []).forEach(function (raw) {
+          if (!raw || !raw.company) return;
+          if (isDigestPlaceholderName(raw.company)) return;
+          var enriched = enrichResultRecord(raw);
+          var key = normCompanyKey(enriched.company) + "|" + String(enriched.quarter_tag || enriched.curr_q_label || "").toLowerCase();
+          if (!byKey[key]) {
+            byKey[key] = enriched;
+            ordered.push(key);
+          } else if (richnessScore(enriched) > richnessScore(byKey[key])) {
+            byKey[key] = enriched;
+          }
+        });
+        var clean = ordered.map(function (k) { return byKey[k]; });
+        clean.sort(function (a, b) { return parseDateMs(b) - parseDateMs(a); });
+        return clean;
+      }
 
-    const gpCurr = (item.gp_curr !== undefined && item.gp_curr !== null) ? item.gp_curr : item.op_curr;
-    const gpPrev = mode === "yoy"
-      ? ((item.gp_yoy_prev !== undefined && item.gp_yoy_prev !== null) ? item.gp_yoy_prev : item.op_yoy_prev)
-      : ((item.gp_qoq_prev !== undefined && item.gp_qoq_prev !== null) ? item.gp_qoq_prev : item.op_qoq_prev);
-    const rawGpGrowth = mode === "yoy"
-      ? ((item.gp_yoy !== undefined && item.gp_yoy !== null) ? item.gp_yoy : item.op_yoy)
-      : ((item.gp_qoq !== undefined && item.gp_qoq !== null) ? item.gp_qoq : item.op_qoq);
-    const gpG = fmtGrowth(rawGpGrowth !== null && rawGpGrowth !== undefined ? rawGpGrowth : calcFallbackGrowth(gpCurr, gpPrev));
+      function screenerUrl(companyName) {
+        var q = encodeURIComponent(String(companyName || "").replace(/\b(limited|ltd\.?)\b/gi, "").trim());
+        return "https://www.screener.in/search/?q=" + q;
+      }
 
-    const npPrev = mode === "yoy" ? item.np_yoy_prev : item.np_qoq_prev;
-    const npG = fmtGrowth(mode === "yoy" ? item.net_profit_yoy : item.net_profit_qoq);
+      function getFilteredList() {
+        var q = (document.getElementById("searchBox").value || "").trim().toLowerCase();
+        var list = ALL_RESULTS.filter(function (item) {
+          if (!q) return true;
+          var blob = [item.company, item.quarter_tag, item.curr_q_label, item._basis_display, item.date_display].join(" ").toLowerCase();
+          return blob.indexOf(q) !== -1;
+        });
 
-    const hasReport = Boolean(item.post_url && !/\/tools(?:#|$)/i.test(item.post_url));
-    const postHref = hasReport ? item.post_url : "/tools#research";
-    const reportBtn = hasReport ? `<a class="fund-link" href="${esc(item.post_url)}">Read Report &#8599;</a>` : "";
-    const dfBadge = item.is_debt_free ? `<span class="pill pill-df">Debt Free</span>` : "";
+        if (ACTIVE_FILTER === "latest") {
+          list.sort(function (a, b) { return parseDateMs(b) - parseDateMs(a); });
+        } else if (ACTIVE_FILTER === "best_qoq") {
+          list = list.filter(function (x) { return toNumOrNull(x.net_profit_qoq) !== null; })
+            .sort(function (a, b) { return (toNumOrNull(b.net_profit_qoq) || -9999) - (toNumOrNull(a.net_profit_qoq) || -9999); });
+        } else if (ACTIVE_FILTER === "best_yoy") {
+          list = list.filter(function (x) { return toNumOrNull(x.net_profit_yoy) !== null; })
+            .sort(function (a, b) { return (toNumOrNull(b.net_profit_yoy) || -9999) - (toNumOrNull(a.net_profit_yoy) || -9999); });
+        } else if (ACTIVE_FILTER === "best_fund") {
+          list.sort(function (a, b) { return (toNumOrNull(b.fundamental_score) || 0) - (toNumOrNull(a.fundamental_score) || 0); });
+        } else if (ACTIVE_FILTER === "df_qoq") {
+          list = list.filter(function (x) { return Boolean(x.is_debt_free); })
+            .sort(function (a, b) { return (toNumOrNull(b.net_profit_qoq) || -9999) - (toNumOrNull(a.net_profit_qoq) || -9999); });
+        } else if (ACTIVE_FILTER === "df_yoy") {
+          list = list.filter(function (x) { return Boolean(x.is_debt_free); })
+            .sort(function (a, b) { return (toNumOrNull(b.net_profit_yoy) || -9999) - (toNumOrNull(a.net_profit_yoy) || -9999); });
+        }
+        return list;
+      }
 
-    return `
-      <article class="res-card">
-        <div>
-          <div class="card-meta">
-            <span>${esc(item.date_display || item.date)}</span>
-            <span>Rs. Cr</span>
-          </div>
-          <div class="card-head">
-            <a class="comp-name" href="${esc(postHref)}">${esc(item.company)}</a>
-            <span class="cmp-val">${item.cmp ? "₹" + esc(fmtNum(item.cmp)) : ""}</span>
-          </div>
+      function updateKPIs(list) {
+        var posCount = 0;
+        var dfCount = 0;
+        var topGrowth = null;
+        list.forEach(function (item) {
+          var gVal = toNumOrNull(COMPARE_MODE === "yoy" ? item.net_profit_yoy : item.net_profit_qoq);
+          if (gVal !== null && gVal > 0) posCount++;
+          if (gVal !== null && gVal < 990 && (topGrowth === null || gVal > topGrowth)) topGrowth = gVal;
+          if (item.is_debt_free) dfCount++;
+        });
+        document.getElementById("kpi-count").textContent = list.length.toLocaleString("en-IN") + " Results";
+        document.getElementById("kpi-pos").textContent = posCount.toLocaleString("en-IN") + " Companies";
+        document.getElementById("kpi-df").textContent = dfCount.toLocaleString("en-IN") + " Companies";
+        document.getElementById("kpi-top").textContent = topGrowth !== null ? ((topGrowth > 0 ? "+" : "") + topGrowth.toFixed(1) + "%") : "—";
+      }
 
-          <table class="m-table">
-            <thead>
-              <tr>
-                <th>${esc(item.quarter_tag || "")}</th>
-                <th>${esc(item.curr_q_label || "Curr")}</th>
-                <th>${esc(prevLbl)}</th>
-                <th>Growth</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Revenue</td>
-                <td>${esc(fmtNum(item.rev_curr))}</td>
-                <td>${esc(fmtNum(revPrev))}</td>
-                <td class="${revG.cls}">${esc(revG.text)}</td>
-              </tr>
-              <tr>
-                <td>Gross Profit</td>
-                <td>${esc(fmtNum(gpCurr))}</td>
-                <td>${esc(fmtNum(gpPrev))}</td>
-                <td class="${gpG.cls}">${esc(gpG.text)}</td>
-              </tr>
-              <tr>
-                <td>Net Profit</td>
-                <td>${esc(fmtNum(item.np_curr))}</td>
-                <td>${esc(fmtNum(npPrev))}</td>
-                <td class="${npG.cls}">${esc(npG.text)}</td>
-              </tr>
-            </tbody>
-          </table>
+      function buildBarChartHtml(history) {
+        if (!Array.isArray(history) || !history.length) return "";
+        var recent = history.slice(-6);
+        var maxAbs = Math.max.apply(null, recent.map(function (h) { return Math.abs(toNumOrNull(h.net_profit) || 0); }).concat([1]));
 
-          ${buildBarChartHtml(item.quarterly_history)}
-        </div>
+        var cols = recent.map(function (h) {
+          var val = toNumOrNull(h.net_profit) || 0;
+          var pct = Math.max(12, Math.round((Math.abs(val) / maxAbs) * 100));
+          var cls = val >= 0 ? "bar-pos" : "bar-neg";
+          return '<div class="bar-col">' +
+            '<div class="bar-num">' + esc(fmtNum(val)) + '</div>' +
+            '<div class="bar-track"><div class="bar-fill ' + cls + '" style="height:' + pct + '%;"></div></div>' +
+            '<div class="bar-lbl">' + esc(h.q) + '</div>' +
+          '</div>';
+        }).join("");
 
-        <div class="card-foot">
-          <div class="badge-row">
-            <span class="pill">${esc(item.basis || "Consolidated")}</span>
-            ${dfBadge}
-          </div>
-          <div class="foot-actions">
-            ${reportBtn}
-            <a class="fund-link teal" href="/tools#research">Fundamentals &#8599;</a>
-          </div>
-        </div>
-      </article>`;
-  }).join("");
+        return '<div class="chart-box">' +
+          '<div class="chart-title"><span>Quarterly Net Profit Trend (₹ Cr)</span><span>Last ' + recent.length + ' Qtrs</span></div>' +
+          '<div class="bars-wrap">' + cols + '</div>' +
+        '</div>';
+      }
 
-  seeMoreWrap.style.display = (list.length > VISIBLE_COUNT) ? "block" : "none";
-}
+      function getRowMetrics(item) {
+        var mode = COMPARE_MODE;
+        var prevLbl = mode === "yoy" ? (item.prev_yoy_label || "Prev Yr") : (item.prev_qoq_label || "Prev Qtr");
+        var revPrev = mode === "yoy" ? item.rev_yoy_prev : item.rev_qoq_prev;
+        var revG = fmtGrowth(mode === "yoy" ? item.rev_yoy : item.rev_qoq, item.rev_curr, revPrev);
 
-function loadMore() {
-  VISIBLE_COUNT += PAGE_SIZE;
-  renderCards();
-}
+        var gpCurr = (toNumOrNull(item.gp_curr) !== null) ? item.gp_curr : item.op_curr;
+        var gpPrev = mode === "yoy"
+          ? ((toNumOrNull(item.gp_yoy_prev) !== null) ? item.gp_yoy_prev : item.op_yoy_prev)
+          : ((toNumOrNull(item.gp_qoq_prev) !== null) ? item.gp_qoq_prev : item.op_qoq_prev);
+        var rawGpGrowth = mode === "yoy"
+          ? ((toNumOrNull(item.gp_yoy) !== null) ? item.gp_yoy : item.op_yoy)
+          : ((toNumOrNull(item.gp_qoq) !== null) ? item.gp_qoq : item.op_qoq);
+        var gpG = fmtGrowth(rawGpGrowth, gpCurr, gpPrev);
 
-function resetAndRender() {
-  VISIBLE_COUNT = PAGE_SIZE;
-  renderCards();
-}
+        var npPrev = mode === "yoy" ? item.np_yoy_prev : item.np_qoq_prev;
+        var npG = fmtGrowth(mode === "yoy" ? item.net_profit_yoy : item.net_profit_qoq, item.np_curr, npPrev);
 
-document.querySelectorAll("#filterTabs .tab-btn").forEach(btn => {
-  btn.addEventListener("click", () => {
-    document.querySelectorAll("#filterTabs .tab-btn").forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-    ACTIVE_FILTER = btn.dataset.filter;
-    if (ACTIVE_FILTER.includes("qoq")) {
-      document.querySelector('input[value="qoq"]').checked = true;
-    } else if (ACTIVE_FILTER.includes("yoy")) {
-      document.querySelector('input[value="yoy"]').checked = true;
-    }
-    resetAndRender();
-  });
-});
+        return { prevLbl: prevLbl, revPrev: revPrev, revG: revG, gpCurr: gpCurr, gpPrev: gpPrev, gpG: gpG, npPrev: npPrev, npG: npG };
+      }
 
-async function init() {
-  try {
-    const res = await fetch("/data/quarterly_results.json?v=" + Date.now());
-    if (!res.ok) throw new Error("Data file not found yet");
-    const payload = await res.json();
-    ALL_RESULTS = cleanAndDeduplicateResults(Array.isArray(payload.results) ? payload.results : []);
-    document.getElementById("quarterBanner").textContent =
-      `Active Season: ${payload.active_quarter || "Latest"}  •  ${ALL_RESULTS.length} Verified Companies  •  Updated: ${payload.updated_at || ""}`;
-    renderCards();
-  } catch (e) {
-    document.getElementById("cardsGrid").innerHTML =
-      `<div class="empty-msg">Results database is initializing. Please run the Results Tracker Bot once.</div>`;
-  }
-}
-init();
-</script>
-<!-- MM_UNIFIED_CHROME_FTR_START -->
-<footer class="mm-ed-footer">
-  <div class="mm-ftr-title">Market <span>Munafa</span></div>
-  <p>&copy; 2026 Market Munafa &bull; Independent Indian Equity News &amp; Financial Data</p>
-  <div class="mm-ftr-links">
-    <a href="https://marketmunafa.com/orders">Order Tracker</a>
-    <a href="https://marketmunafa.com/results">Results Hub</a>
-    <a href="https://marketmunafa.com/tools">Calculators</a>
-    <a href="https://marketmunafa.com/about">About Us</a>
-    <a href="https://marketmunafa.com/contact">Contact</a>
-    <a href="https://marketmunafa.com/privacy">Privacy Policy</a>
-    <a href="https://marketmunafa.com/disclaimer">Disclaimer</a>
-  </div>
-</footer>
-<script id="mm-unified-chrome-js">
-  (function () {
-    var dr = document.getElementById("mm-side-drawer"), bd = document.getElementById("mm-drawer-bd");
-    var openBtn = document.getElementById("mm-menu-open"), closeBtn = document.getElementById("mm-drawer-close");
-    function closeDr() { if (dr) dr.classList.remove("open"); if (bd) bd.classList.remove("open"); }
-    if (openBtn) openBtn.addEventListener("click", function () { if (dr) dr.classList.add("open"); if (bd) bd.classList.add("open"); });
-    if (closeBtn) closeBtn.addEventListener("click", closeDr);
-    if (bd) bd.addEventListener("click", closeDr);
-    var darkBtn = document.getElementById("mm-dark-btn");
-    if (localStorage.getItem("mm_dark") === "1") { document.body.classList.add("dark-mode"); if (darkBtn) darkBtn.innerHTML = "&#9728;"; }
-    if (darkBtn) darkBtn.addEventListener("click", function () {
-      document.body.classList.toggle("dark-mode");
-      var isDark = document.body.classList.contains("dark-mode");
-      localStorage.setItem("mm_dark", isDark ? "1" : "0");
-      darkBtn.innerHTML = isDark ? "&#9728;" : "&#9790;";
-    });
-    try {
+      function renderCard(item) {
+        var m = getRowMetrics(item);
+        var hasReport = Boolean(item.post_url && !/\/tools(?:#|$)/i.test(item.post_url));
+        var postHref = hasReport ? item.post_url : screenerUrl(item.company);
+        var cmpNum = toNumOrNull(item.cmp);
+        var cmpHtml = cmpNum !== null ? ('<span class="cmp-val">₹' + esc(fmtNum(cmpNum)) + '</span>') : "";
+        var dfBadge = item.is_debt_free ? '<span class="pill pill-df">Debt-Free</span>' : "";
+        var reportBtn = hasReport ? ('<a class="act-btn act-primary" href="' + esc(item.post_url) + '">Read Report &#8599;</a>') : "";
+
+        return '<article class="res-card">' +
+          '<div>' +
+            '<div class="card-meta">' +
+              '<span class="card-date">' + esc(item.date_display || item.date || "—") + '</span>' +
+              '<span>₹ Crore</span>' +
+            '</div>' +
+            '<div class="card-head">' +
+              '<a class="comp-name" href="' + esc(postHref) + '"' + (hasReport ? '' : ' target="_blank" rel="nofollow noopener"') + '>' + esc(item.company) + '</a>' +
+              cmpHtml +
+            '</div>' +
+            '<table class="m-table">' +
+              '<thead><tr>' +
+                '<th>' + esc(item.quarter_tag || "Metric") + '</th>' +
+                '<th>' + esc(item.curr_q_label || "Curr") + '</th>' +
+                '<th>' + esc(m.prevLbl) + '</th>' +
+                '<th>' + (COMPARE_MODE === "yoy" ? "YoY" : "QoQ") + '</th>' +
+              '</tr></thead>' +
+              '<tbody>' +
+                '<tr><td>Revenue</td><td>' + esc(fmtNum(item.rev_curr)) + '</td><td>' + esc(fmtNum(m.revPrev)) + '</td><td class="' + m.revG.cls + '">' + esc(m.revG.text) + '</td></tr>' +
+                '<tr><td>Gross Profit</td><td>' + esc(fmtNum(m.gpCurr)) + '</td><td>' + esc(fmtNum(m.gpPrev)) + '</td><td class="' + m.gpG.cls + '">' + esc(m.gpG.text) + '</td></tr>' +
+                '<tr><td>Net Profit</td><td>' + esc(fmtNum(item.np_curr)) + '</td><td>' + esc(fmtNum(m.npPrev)) + '</td><td class="' + m.npG.cls + '">' + esc(m.npG.text) + '</td></tr>' +
+              '</tbody>' +
+            '</table>' +
+            buildBarChartHtml(item.quarterly_history) +
+          '</div>' +
+          '<div class="card-foot">' +
+            '<div class="badge-row">' +
+              '<span class="pill">' + esc(item._basis_display) + '</span>' +
+              dfBadge +
+            '</div>' +
+            '<div class="foot-actions">' +
+              reportBtn +
+              '<a class="act-btn" href="' + esc(screenerUrl(item.company)) + '" target="_blank" rel="nofollow noopener">Fundamentals &#8599;</a>' +
+            '</div>' +
+          '</div>' +
+        '</article>';
+      }
+
+      function renderTableRow(item) {
+        var m = getRowMetrics(item);
+        var hasReport = Boolean(item.post_url && !/\/tools(?:#|$)/i.test(item.post_url));
+        var cmpNum = toNumOrNull(item.cmp);
+        var links = [];
+        if (hasReport) links.push('<a class="tbl-link" href="' + esc(item.post_url) + '">Report &#8599;</a>');
+        links.push('<a class="tbl-link" href="' + esc(screenerUrl(item.company)) + '" target="_blank" rel="nofollow noopener">Screener &#8599;</a>');
+
+        return '<tr>' +
+          '<td style="white-space:nowrap;">' + esc(item.date_display || item.date || "—") + '</td>' +
+          '<td><strong>' + esc(item.company) + '</strong><br><span style="font-size:11.5px;color:var(--muted);">' + esc(item._basis_display) + (cmpNum !== null ? (" • CMP ₹" + esc(fmtNum(cmpNum))) : "") + (item.is_debt_free ? " • Debt-Free" : "") + '</span></td>' +
+          '<td style="white-space:nowrap;">' + esc(item.quarter_tag || item.curr_q_label || "—") + '</td>' +
+          '<td><strong>' + esc(fmtNum(item.rev_curr)) + '</strong> <span class="' + m.revG.cls + '" style="font-size:11.8px;">(' + esc(m.revG.text) + ')</span></td>' +
+          '<td><strong>' + esc(fmtNum(m.gpCurr)) + '</strong> <span class="' + m.gpG.cls + '" style="font-size:11.8px;">(' + esc(m.gpG.text) + ')</span></td>' +
+          '<td><strong>' + esc(fmtNum(item.np_curr)) + '</strong></td>' +
+          '<td class="' + m.npG.cls + '" style="white-space:nowrap;">' + esc(m.npG.text) + '</td>' +
+          '<td style="white-space:nowrap;">' + links.join(" &middot; ") + '</td>' +
+        '</tr>';
+      }
+
+      function renderAll() {
+        var grid = document.getElementById("cardsGrid");
+        var tblWrap = document.getElementById("resultsTableWrap");
+        var tbody = document.getElementById("resultsTbody");
+        var seeMoreWrap = document.getElementById("seeMoreWrap");
+        var list = getFilteredList();
+
+        updateKPIs(list);
+        document.getElementById("tbl-growth-th").textContent = COMPARE_MODE === "yoy" ? "PAT YoY" : "PAT QoQ";
+
+        if (!list.length) {
+          grid.style.display = "grid";
+          tblWrap.classList.remove("open");
+          grid.innerHTML = '<div class="empty-msg">No matching quarterly results found for this filter.</div>';
+          seeMoreWrap.style.display = "none";
+          return;
+        }
+
+        var slice = list.slice(0, VISIBLE_COUNT);
+        if (CURRENT_VIEW === "table") {
+          grid.style.display = "none";
+          tblWrap.classList.add("open");
+          tbody.innerHTML = slice.map(renderTableRow).join("");
+        } else {
+          tblWrap.classList.remove("open");
+          grid.style.display = "grid";
+          grid.innerHTML = slice.map(renderCard).join("");
+        }
+
+        if (list.length > VISIBLE_COUNT) {
+          seeMoreWrap.style.display = "block";
+          document.getElementById("seeMoreBtn").textContent =
+            "Load More Results (" + (list.length - VISIBLE_COUNT) + " remaining)";
+        } else {
+          seeMoreWrap.style.display = "none";
+        }
+      }
+
+      function setCompareMode(mode) {
+        COMPARE_MODE = mode === "qoq" ? "qoq" : "yoy";
+        document.getElementById("cmp-yoy-btn").classList.toggle("active", COMPARE_MODE === "yoy");
+        document.getElementById("cmp-qoq-btn").classList.toggle("active", COMPARE_MODE === "qoq");
+        renderAll();
+      }
+
+      // Chrome & Controls Wiring
+      document.getElementById("ftr-year").textContent = new Date().getFullYear();
       var istNow = new Date(new Date().toLocaleString("en-US", { timeZone: "Asia/Kolkata" }));
+      document.getElementById("live-date").textContent = istNow.toLocaleDateString("en-IN", {
+        weekday: "short", day: "2-digit", month: "short", year: "numeric"
+      });
       var day = istNow.getDay(), mins = istNow.getHours() * 60 + istNow.getMinutes();
       var isOpen = (day >= 1 && day <= 5) && (mins >= 555 && mins <= 930);
-      var dot = document.getElementById("mm-mkt-dot"), st = document.getElementById("mm-mkt-status");
-      if (dot) dot.classList.toggle("open", isOpen);
-      if (st) st.textContent = isOpen ? "Markets Live" : "Markets Desk";
-    } catch (_) {}
-    function esc(s) { return String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
-    fetch("https://mm-live-tracker.sr9429743686.workers.dev").then(function (r) { return r.ok ? r.json() : null; }).then(function (data) {
-      if (!data || !Array.isArray(data.indices) || !data.indices.length) return;
-      var box = document.getElementById("mm-live-indices"), strip = document.getElementById("mm-live-strip");
-      if (!box || !strip) return;
-      box.innerHTML = data.indices.map(function (idx) {
-        var cls = idx.isUp ? "mm-idx-up" : "mm-idx-dn", arrow = idx.isUp ? "&#9650;" : "&#9660;";
-        return '<span class="mm-idx-item"><span class="mm-idx-name">' + esc(idx.name) + '</span><span class="mm-idx-val">' + esc(idx.priceStr) + '</span><span class="' + cls + '">' + arrow + ' ' + esc(idx.pctStr) + '</span></span>';
-      }).join("");
-      strip.style.display = "block";
-    }).catch(function () {});
-  })();
-</script>
-<!-- MM_UNIFIED_CHROME_FTR_END -->
+      document.getElementById("mkt-dot").classList.toggle("open", isOpen);
+      document.getElementById("mkt-status").textContent = isOpen ? "Markets Live" : "Markets Desk";
+
+      var dr = document.getElementById("side-drawer");
+      var bd = document.getElementById("drawer-backdrop");
+      function closeDr() { dr.classList.remove("open"); bd.classList.remove("open"); }
+      document.getElementById("menu-open-btn").addEventListener("click", function () { dr.classList.add("open"); bd.classList.add("open"); });
+      document.getElementById("drawer-close").addEventListener("click", closeDr);
+      bd.addEventListener("click", closeDr);
+
+      document.getElementById("focus-search-btn").addEventListener("click", function () {
+        var inp = document.getElementById("searchBox");
+        inp.scrollIntoView({ behavior: "smooth", block: "center" });
+        inp.focus();
+      });
+
+      var SUN_SVG = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
+      var MOON_SVG = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+      var darkBtn = document.getElementById("dark-mode-btn");
+      function syncDarkBtn() {
+        var isDark = document.body.classList.contains("dark-mode");
+        darkBtn.innerHTML = isDark ? SUN_SVG : MOON_SVG;
+        darkBtn.setAttribute("aria-pressed", isDark ? "true" : "false");
+      }
+      syncDarkBtn();
+      darkBtn.addEventListener("click", function () {
+        document.body.classList.toggle("dark-mode");
+        localStorage.setItem("mm_dark", document.body.classList.contains("dark-mode") ? "1" : "0");
+        syncDarkBtn();
+      });
+
+      document.getElementById("view-cards-btn").addEventListener("click", function () {
+        CURRENT_VIEW = "cards";
+        this.classList.add("active");
+        document.getElementById("view-table-btn").classList.remove("active");
+        renderAll();
+      });
+      document.getElementById("view-table-btn").addEventListener("click", function () {
+        CURRENT_VIEW = "table";
+        this.classList.add("active");
+        document.getElementById("view-cards-btn").classList.remove("active");
+        renderAll();
+      });
+
+      document.getElementById("cmp-yoy-btn").addEventListener("click", function () { setCompareMode("yoy"); });
+      document.getElementById("cmp-qoq-btn").addEventListener("click", function () { setCompareMode("qoq"); });
+
+      document.querySelectorAll("#filterTabs .tab-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.querySelectorAll("#filterTabs .tab-btn").forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          ACTIVE_FILTER = btn.getAttribute("data-filter") || "latest";
+          VISIBLE_COUNT = PAGE_SIZE;
+          if (ACTIVE_FILTER.indexOf("qoq") !== -1) {
+            setCompareMode("qoq");
+          } else if (ACTIVE_FILTER.indexOf("yoy") !== -1) {
+            setCompareMode("yoy");
+          } else {
+            renderAll();
+          }
+        });
+      });
+
+      var searchTimer = null;
+      document.getElementById("searchBox").addEventListener("input", function () {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(function () {
+          VISIBLE_COUNT = PAGE_SIZE;
+          renderAll();
+        }, 110);
+      });
+      document.getElementById("resetBtn").addEventListener("click", function () {
+        document.getElementById("searchBox").value = "";
+        ACTIVE_FILTER = "latest";
+        VISIBLE_COUNT = PAGE_SIZE;
+        document.querySelectorAll("#filterTabs .tab-btn").forEach(function (b) {
+          b.classList.toggle("active", b.getAttribute("data-filter") === "latest");
+        });
+        setCompareMode("yoy");
+      });
+      document.getElementById("seeMoreBtn").addEventListener("click", function () {
+        VISIBLE_COUNT += PAGE_SIZE;
+        renderAll();
+      });
+
+      // Live Indices Strip
+      var TICKER_URL = "https://mm-live-tracker.sr9429743686.workers.dev";
+      function fetchTicker() {
+        fetch(TICKER_URL)
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (data) {
+            if (!data || !Array.isArray(data.indices) || !data.indices.length) return;
+            var box = document.getElementById("mm-live-indices");
+            box.innerHTML = data.indices.map(function (idx) {
+              var cls = idx.isUp ? "idx-up" : "idx-dn";
+              var arrow = idx.isUp ? "&#9650;" : "&#9660;";
+              return '<span class="idx-item"><span class="idx-name">' + esc(idx.name) + '</span><span class="idx-val">' + esc(idx.priceStr) + '</span><span class="' + cls + '">' + arrow + ' ' + esc(idx.pctStr) + '</span></span>';
+            }).join("");
+            document.getElementById("mm-live-strip").style.display = "block";
+          })
+          .catch(function () {});
+      }
+      fetchTicker();
+      setInterval(fetchTicker, 60000);
+
+      // Load Verified Results JSON
+      fetch("/data/quarterly_results.json?v=" + Date.now())
+        .then(function (res) {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.json();
+        })
+        .then(function (payload) {
+          var rawArr = Array.isArray(payload) ? payload : (Array.isArray(payload.results) ? payload.results : []);
+          ALL_RESULTS = cleanAndDeduplicateResults(rawArr);
+          var activeQ = (payload && payload.active_quarter) ? payload.active_quarter : "Latest";
+          var updatedAt = (payload && payload.updated_at) ? payload.updated_at : "—";
+          document.getElementById("quarterBanner").innerHTML =
+            "Active Season: <strong>" + esc(activeQ) + "</strong> &bull; " +
+            "<strong>" + ALL_RESULTS.length.toLocaleString("en-IN") + " Verified Companies</strong> &bull; " +
+            "Updated: <strong>" + esc(updatedAt) + "</strong>";
+          renderAll();
+        })
+        .catch(function () {
+          document.getElementById("quarterBanner").textContent = "Unable to load quarterly results feed right now.";
+          document.getElementById("cardsGrid").innerHTML =
+            '<div class="empty-msg">Results database is initializing. Please refresh in a moment.</div>';
+        });
+    })();
+  </script>
 </body>
 </html>
