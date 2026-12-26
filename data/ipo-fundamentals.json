@@ -1,8 +1,43 @@
 {
-  "updated_at": "2026-12-26T16:32:12+05:30",
-  "total": 53,
+  "updated_at": "2026-12-26T17:16:52+05:30",
+  "total": 54,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "zest-lifestyle-ipo-drhp-filing",
+      "company": "ZEST LIFESTYLE LIMITED",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "-",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "Check Official RHP",
+      "latest_period": "",
+      "revenue": "-",
+      "pat": "-",
+      "net_worth": "-",
+      "borrowings": "-",
+      "scorecard": null,
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/zest-lifestyle-ipo-drhp-filing",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/zest-lifestyle-ipo-drhp-filing",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/zest-lifestyle-ipo-drhp-filing",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/zest-lifestyle-ipo-drhp-filing",
+        "te": "https://marketmunafa.com/te/posts/2026/12/zest-lifestyle-ipo-drhp-filing"
+      },
+      "titles": {
+        "en": "Zest Lifestyle Submits DRHP With BSE SME: Where Will the Funds Go?",
+        "gu": "ઝેસ્ટ લાઈફસ્ટાઈલ લિમિટેડે BSE SME પર ફાઈલ કર્યો DRHP: જાણી લો બિઝનેસ અને પ્રમોટરની વિગતો",
+        "hi": "ज़ेस्ट लाइफस्टाइल ने बीएसई एसएमई पर दाखिल किया डीआरएचपी: जानिए क्या है कंपनी का कारोबार और फंड जुटाने की योजना",
+        "ta": "ஜெஸ்ட் லைஃப்ஸ்டைல் பிஎஸ்இ எஸ்எம்இ ஐபிஓ டிஆர்எப்பி தாக்கல்: முக்கிய விவரங்கள்",
+        "te": "సెస్ట్ లైఫ్‌స్టైల్ ఎస్ఎంఈ ఐపీఓ డ్రాఫ్ట్ ఫైలింగ్: వివరాలు మరియు వ్యాపార ప్రొఫైల్"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/zest-lifestyle-ipo-drhp-filing.jpg",
+      "updated_at": "2026-12-26T17:16:52+05:30",
+      "ipo_post_stage": "drhp_filing"
+    },
     {
       "slug": "straive-ipo-drhp-filing",
       "company": "Straive Limited",
