@@ -31,22 +31,63 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "name": "Corporate Order Wins & Contract Tracker",
-    "url": "https://marketmunafa.com/orders",
-    "description": "Verified NSE & BSE corporate order win disclosures with order values, clients, timelines, and debt-free filters.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Market Munafa",
-      "url": "https://marketmunafa.com/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://marketmunafa.com/logo.png"
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Corporate Order Wins & Contract Tracker",
+      "url": "https://marketmunafa.com/orders",
+      "inLanguage": "en-IN",
+      "description": "Verified NSE & BSE corporate order win disclosures with order values, clients, execution timelines, order-to-market-cap ratios, and debt-free filters.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Market Munafa",
+        "url": "https://marketmunafa.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://marketmunafa.com/logo.png"
+        }
       }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://marketmunafa.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Corporate Order Wins Tracker", "item": "https://marketmunafa.com/orders"}
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is the Order-to-Market-Cap ratio important for stock investors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Order-to-Market-Cap ratio measures the size of a newly won contract relative to the company's total market valuation. A ₹100 Crore order has a much larger earnings impact on a ₹500 Crore small-cap company (20% of market cap) than on a ₹50,000 Crore large-cap company (0.2%)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are corporate order wins verified on Market Munafa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every entry in the Market Munafa Order Tracker is compiled from official NSE and BSE Regulation 30 corporate announcements, including contract value in ₹ Crore, awarding client or authority, execution timeline, and direct links to the exchange filing PDF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a large order win immediately increase quarterly net profit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Revenue from EPC, infrastructure, solar, defence, or railway contracts is recognized gradually over the execution timeline (often 6 to 36 months) based on project milestones and billing."
+          }
+        }
+      ]
     }
-  }
+  ]
   </script>
 
   <!-- Google Reader Revenue Manager -->
@@ -652,6 +693,85 @@
       font-size: 12px;
     }
 
+
+    /* Static Editorial Guide & FAQs (SEO + Reader Reference) */
+    .seo-guide {
+      margin-top: 26px;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      padding: 22px 24px;
+    }
+    .seo-guide h2 {
+      font-family: var(--serif);
+      font-size: 19px;
+      font-weight: 900;
+      color: var(--ink);
+      margin: 0 0 10px;
+      padding-left: 11px;
+      border-left: 4px solid var(--accent);
+    }
+    .seo-guide h3 {
+      font-family: var(--serif);
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--ink);
+      margin: 18px 0 8px;
+    }
+    .seo-guide p {
+      font-size: 14px;
+      color: var(--ink-soft);
+      line-height: 1.68;
+      margin-bottom: 11px;
+    }
+    .seo-method-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 12px 0 16px;
+    }
+    .seo-method-box {
+      background: var(--paper-alt);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      padding: 12px 14px;
+    }
+    .seo-method-box strong {
+      display: block;
+      font-size: 13.5px;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .seo-method-box span {
+      display: block;
+      font-size: 12.8px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+    .seo-faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .seo-faq-item {
+      background: var(--paper-alt);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      padding: 12px 14px;
+    }
+    .seo-faq-item strong {
+      display: block;
+      font-size: 13.8px;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .seo-faq-item p {
+      margin: 0;
+      font-size: 13.2px;
+      color: var(--muted);
+    }
+
     @media (max-width: 960px) {
       .kpi-grid { grid-template-columns: repeat(2, 1fr); }
       .controls-top { grid-template-columns: 1fr 1fr; }
@@ -695,16 +815,16 @@
     <div class="drawer-grp-title">News Sections</div>
     <ul class="drawer-links">
       <li><a href="/">Top Headlines</a></li>
-      <li><a href="/?cat=MARKET%20NEWS">Market News (NSE/BSE/SEBI)</a></li>
-      <li><a href="/?cat=ORDER%20WINS">Order Wins</a></li>
-      <li><a href="/?cat=STOCKS%20RESULT">Quarterly Results</a></li>
-      <li><a href="/?cat=INTRADAY">Intraday &amp; Nifty Pivots</a></li>
-      <li><a href="/?cat=IPO">IPO &amp; Listings</a></li>
-      <li><a href="/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a></li>
-      <li><a href="/?cat=TOP%2010%20STOCKS">Top 10 Stocks</a></li>
-      <li><a href="/?cat=DEBT%20FREE%2010%20STOCKS">Debt-Free 10 Stocks</a></li>
-      <li><a href="/?cat=GOLD">Gold Rates &amp; News</a></li>
-      <li><a href="/?cat=SILVER">Silver Rates &amp; News</a></li>
+      <li><a href="/?cat=MARKET%20NEWS" rel="nofollow">Market News (NSE/BSE/SEBI)</a></li>
+      <li><a href="/?cat=ORDER%20WINS" rel="nofollow">Order Wins</a></li>
+      <li><a href="/?cat=STOCKS%20RESULT" rel="nofollow">Quarterly Results</a></li>
+      <li><a href="/?cat=INTRADAY" rel="nofollow">Intraday &amp; Nifty Pivots</a></li>
+      <li><a href="/?cat=IPO" rel="nofollow">IPO &amp; Listings</a></li>
+      <li><a href="/?cat=BANK%20CREDIT%20CARDS" rel="nofollow">Bank / Credit Cards</a></li>
+      <li><a href="/?cat=TOP%2010%20STOCKS" rel="nofollow">Top 10 Stocks</a></li>
+      <li><a href="/?cat=DEBT%20FREE%2010%20STOCKS" rel="nofollow">Debt-Free 10 Stocks</a></li>
+      <li><a href="/?cat=GOLD" rel="nofollow">Gold Rates &amp; News</a></li>
+      <li><a href="/?cat=SILVER" rel="nofollow">Silver Rates &amp; News</a></li>
     </ul>
     <div class="drawer-grp-title">Policies</div>
     <ul class="drawer-links">
@@ -746,14 +866,14 @@
   <nav class="section-strip" aria-label="News Sections">
     <div class="sec-nav-in">
       <a href="/">Top News</a>
-      <a href="/?cat=MARKET%20NEWS">Market News</a>
-      <a href="/?cat=ORDER%20WINS">Order Wins</a>
-      <a href="/?cat=STOCKS%20RESULT">Results</a>
-      <a href="/?cat=INTRADAY">Nifty &amp; Intraday</a>
-      <a href="/?cat=IPO">IPO</a>
-      <a href="/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a>
-      <a href="/?cat=DEBT%20FREE%2010%20STOCKS">Debt-Free</a>
-      <a href="/?cat=GOLD">Gold &amp; Silver</a>
+      <a href="/?cat=MARKET%20NEWS" rel="nofollow">Market News</a>
+      <a href="/?cat=ORDER%20WINS" rel="nofollow">Order Wins</a>
+      <a href="/?cat=STOCKS%20RESULT" rel="nofollow">Results</a>
+      <a href="/?cat=INTRADAY" rel="nofollow">Nifty &amp; Intraday</a>
+      <a href="/?cat=IPO" rel="nofollow">IPO</a>
+      <a href="/?cat=BANK%20CREDIT%20CARDS" rel="nofollow">Bank / Credit Cards</a>
+      <a href="/?cat=DEBT%20FREE%2010%20STOCKS" rel="nofollow">Debt-Free</a>
+      <a href="/?cat=GOLD" rel="nofollow">Gold &amp; Silver</a>
       <a class="sec-tool-link active-tab" href="/orders">Order Tracker &#8599;</a>
       <a class="sec-tool-link" href="/live-buying">Live Buying &#8599;</a>
       <a class="sec-tool-link" href="/ipo-fundamental">IPO Hub &#8599;</a>
@@ -861,6 +981,52 @@
       <button type="button" class="btn-outline" id="load-more-btn">Load More Orders</button>
     </div>
 
+    <section class="seo-guide" aria-label="Corporate Order Wins Tracker Guide">
+      <h2>How to Analyse NSE &amp; BSE Corporate Order Win Disclosures</h2>
+      <p>
+        Under <strong>SEBI (LODR) Regulation 30</strong>, Indian listed companies must disclose material contract awards, Letters of Award (LoA), and work orders to the <strong>NSE and BSE</strong>. The <strong>Market Munafa Corporate Order Wins Tracker</strong> compiles these official exchange filings in one searchable dashboard—highlighting contract value in ₹ Crore, awarding authority, execution timeline, Order-to-Market-Cap percentage, and direct filing PDFs.
+      </p>
+      <div class="seo-method-grid">
+        <div class="seo-method-box">
+          <strong>1. Order Value vs. Market Cap (%)</strong>
+          <span>Sort by High Order/MCap to separate genuinely needle-moving contract wins from routine small-ticket orders that barely alter annual revenue.</span>
+        </div>
+        <div class="seo-method-box">
+          <strong>2. Execution Timeline &amp; Revenue Visibility</strong>
+          <span>Check whether a contract will be executed over 6 months or 4 years, because multi-year orders translate into revenue gradually across several quarters.</span>
+        </div>
+        <div class="seo-method-box">
+          <strong>3. Client Quality &amp; Domestic / Export Mix</strong>
+          <span>Review whether orders come from central PSUs, state utilities, defence agencies, or international clients, and filter specifically for International Orders.</span>
+        </div>
+        <div class="seo-method-box">
+          <strong>4. Debt-Free &amp; Cap-Size Screening</strong>
+          <span>Use 1M, 3M, 6M, 1Y, Large/Mid/Small Cap, and Debt-Free filters to spot companies winning repeat contracts without stretching balance-sheet leverage.</span>
+        </div>
+      </div>
+
+      <h3>What to Check After Spotting a Large Contract Win</h3>
+      <p>
+        A strong order book builds future revenue visibility, but actual shareholder returns depend on execution speed, working-capital discipline, and operating margins. Always cross-check a company's recent quarterly revenue and profit trajectory on our <a href="/results" style="color:var(--accent);font-weight:700;">Quarterly Results Dashboard</a>, compare upcoming listings on the <a href="/ipo-fundamental" style="color:var(--accent);font-weight:700;">IPO Fundamental Hub</a>, and verify key ratios using our <a href="/tools" style="color:var(--accent);font-weight:700;">Free Stock Calculators</a>.
+      </p>
+
+      <h3>Frequently Asked Questions</h3>
+      <div class="seo-faq-list">
+        <div class="seo-faq-item">
+          <strong>Why is the Order-to-Market-Cap ratio important for stock investors?</strong>
+          <p>The Order-to-Market-Cap ratio puts contract size in perspective against a company's total valuation. A ₹100 Crore order equals 20% of a ₹500 Crore small-cap firm's market cap, whereas the same order is only 0.2% for a ₹50,000 Crore large-cap company.</p>
+        </div>
+        <div class="seo-faq-item">
+          <strong>How are corporate order wins verified on Market Munafa?</strong>
+          <p>Every entry is extracted from official NSE and BSE Regulation 30 corporate filings with contract value, client details, execution period, and direct links to the official exchange disclosure PDF whenever available.</p>
+        </div>
+        <div class="seo-faq-item">
+          <strong>Does a large order win immediately boost quarterly net profit?</strong>
+          <p>No. Most EPC, renewable energy, defence, telecom, and infrastructure contracts generate revenue progressively over their 6-to-36 month execution schedule as project milestones are billed.</p>
+        </div>
+      </div>
+    </section>
+
     <div class="disc-note">
       <strong>Disclaimer:</strong> All contract entries above are compiled exclusively from verified NSE &amp; BSE Regulation 30 corporate disclosures (<code>/orders/data.json</code>) for informational and educational purposes only. This is not SEBI-registered investment advice.
     </div>
@@ -877,13 +1043,13 @@
       <div>
         <div class="ftr-h">Sections</div>
         <ul class="ftr-ul">
-          <li><a href="/?cat=MARKET%20NEWS">Market News</a></li>
-          <li><a href="/?cat=ORDER%20WINS">Order Wins</a></li>
-          <li><a href="/?cat=STOCKS%20RESULT">Quarterly Results</a></li>
-          <li><a href="/?cat=INTRADAY">Intraday &amp; Nifty Pivots</a></li>
-          <li><a href="/?cat=IPO">IPO Desk</a></li>
-          <li><a href="/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a></li>
-          <li><a href="/?cat=DEBT%20FREE%2010%20STOCKS">Debt-Free 10 Stocks</a></li>
+          <li><a href="/?cat=MARKET%20NEWS" rel="nofollow">Market News</a></li>
+          <li><a href="/?cat=ORDER%20WINS" rel="nofollow">Order Wins</a></li>
+          <li><a href="/?cat=STOCKS%20RESULT" rel="nofollow">Quarterly Results</a></li>
+          <li><a href="/?cat=INTRADAY" rel="nofollow">Intraday &amp; Nifty Pivots</a></li>
+          <li><a href="/?cat=IPO" rel="nofollow">IPO Desk</a></li>
+          <li><a href="/?cat=BANK%20CREDIT%20CARDS" rel="nofollow">Bank / Credit Cards</a></li>
+          <li><a href="/?cat=DEBT%20FREE%2010%20STOCKS" rel="nofollow">Debt-Free 10 Stocks</a></li>
         </ul>
       </div>
       <div>
@@ -1141,7 +1307,7 @@
         if (o.filing_url) {
           actionsHtml += '<a class="act-btn" href="' + esc(o.filing_url) + '" target="_blank" rel="nofollow noopener">Filing PDF &#8599;</a>';
         }
-        actionsHtml += '<a class="act-btn" href="https://marketmunafa.com/tools.html">Fundamentals &#8599;</a>';
+        actionsHtml += '<a class="act-btn" href="/tools">Fundamentals &#8599;</a>';
 
         var scopeHtml = o.scope_summary
           ? '<div class="oc-scope"><strong>Scope:</strong> ' + esc(o.scope_summary) + '</div>'
