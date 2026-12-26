@@ -502,6 +502,7 @@
         <div>
           <label for="ipoSegment">સેગમેન્ટ (Segment)</label>
           <select id="ipoSegment" onchange="onNewSegmentChange()">
+            <option value="-">- (કન્ફર્મ નથી / TBA)</option>
             <option value="Mainboard">Mainboard (SEBI DRHP)</option>
             <option value="SME">SME (BSE SME / NSE Emerge)</option>
           </select>
@@ -509,6 +510,7 @@
         <div>
           <label for="ipoExchange">ફાઈલિંગ એક્સચેન્જ / ઓથોરિટી</label>
           <select id="ipoExchange" onchange="autoSlug()">
+            <option value="-">- (કન્ફર્મ નથી / Auto)</option>
             <option value="SEBI">SEBI (Mainboard — BSE &amp; NSE)</option>
             <option value="BSE SME">BSE SME (SME Exchange)</option>
             <option value="NSE Emerge">NSE Emerge (SME Exchange)</option>
@@ -699,12 +701,13 @@
             <div style="font-weight:800; color:#155e75; font-size:13.5px;">
               🔄 સેગમેન્ટ બદલો (SME ↔ Mainboard) અને ફાઈલિંગ એક્સચેન્જ
             </div>
-            <button type="button" class="slug-mini-btn" onclick="quickToggleEditSegment()" style="background:#cffafe; border-color:#22d3ee; color:#155e75;">⇄ SME ↔ Mainboard સ્વિચ</button>
+            <button type="button" class="slug-mini-btn" onclick="quickToggleEditSegment()" style="background:#cffafe; border-color:#22d3ee; color:#155e75;">⇄ - / Mainboard / SME</button>
           </div>
           <div class="grid-2">
             <div>
-              <label for="editSegment">સેગમેન્ટ (Mainboard / SME)</label>
+              <label for="editSegment">સેગમેન્ટ (- / Mainboard / SME)</label>
               <select id="editSegment" onchange="onEditSegmentChange()">
+                <option value="-">- (કન્ફર્મ નથી / TBA)</option>
                 <option value="Mainboard">Mainboard (SEBI — Retail Min: 1 Lot)</option>
                 <option value="SME">SME (BSE SME / NSE Emerge — Retail Min: 2 Lots)</option>
               </select>
@@ -712,6 +715,7 @@
             <div>
               <label for="editExchange">ફાઈલિંગ એક્સચેન્જ / ઓથોરિટી</label>
               <select id="editExchange" onchange="refreshEditSegmentNote()">
+                <option value="-">- (કન્ફર્મ નથી / Auto)</option>
                 <option value="SEBI">SEBI (Mainboard — BSE &amp; NSE)</option>
                 <option value="BSE SME">BSE SME (SME Exchange)</option>
                 <option value="NSE Emerge">NSE Emerge (SME Exchange)</option>
@@ -1037,15 +1041,27 @@
       return ALL_STAGE1_SUFFIXES.some(sfx => s.endsWith("-" + sfx));
     }
 
-    function pickVariedSlug(cleanRoot, isStage1, docType, segment = "Mainboard", exchange = "") {
+    function normalizeSegmentVal(rawSeg) {
+      const s = String(rawSeg || "").trim();
+      if (!s || s === "-" || s.toUpperCase() === "TBA" || s.toUpperCase() === "UNKNOWN") return "-";
+      return s.toUpperCase() === "SME" ? "SME" : "Mainboard";
+    }
+
+    function pickVariedSlug(cleanRoot, isStage1, docType, segment = "-", exchange = "") {
       const root = (stripIpoSlugSuffix(cleanRoot) || slugify(cleanRoot)).slice(0, 38).replace(/-+$/g, "");
       if (!root) return "";
       const docU = String(docType || "RHP").toUpperCase();
-      const isSme = String(segment || "").toUpperCase() === "SME";
+      const segNorm = normalizeSegmentVal(segment);
+      const isSme = segNorm === "SME";
+      const isUnconfirmed = segNorm === "-";
       const exU = String(exchange || "").toUpperCase();
       let pool;
       if (isStage1) {
-        if (isSme) {
+        if (isUnconfirmed) {
+          pool = docU === "UDRHP"
+            ? ["udrhp-ipo-details", "files-udrhp-for-ipo", "udrhp-financials-overview", "ipo-udrhp-filing"]
+            : ["drhp-ipo-details", "files-drhp-for-ipo", "drhp-financials-overview", "ipo-drhp-filing"];
+        } else if (isSme) {
           const smeBase = (docU === "UDRHP" ? STAGE1_SME_UDRHP_SUFFIXES : STAGE1_SME_DRHP_SUFFIXES).slice();
           if (exU.includes("EMERGE") || (exU.includes("NSE") && !exU.includes("BSE"))) {
             smeBase[0] = docU === "UDRHP" ? "nse-emerge-udrhp-filing" : "nse-emerge-drhp-filing";
@@ -1084,10 +1100,12 @@
     }
 
     function onNewSegmentChange() {
-      const seg = (document.getElementById("ipoSegment") && document.getElementById("ipoSegment").value) || "Mainboard";
+      const seg = normalizeSegmentVal(document.getElementById("ipoSegment") && document.getElementById("ipoSegment").value);
       const exEl = document.getElementById("ipoExchange");
       if (exEl) {
-        if (seg === "SME" && exEl.value === "SEBI") {
+        if (seg === "-") {
+          exEl.value = "-";
+        } else if (seg === "SME" && (exEl.value === "SEBI" || exEl.value === "-")) {
           exEl.value = "BSE SME";
         } else if (seg === "Mainboard" && exEl.value !== "SEBI") {
           exEl.value = "SEBI";
@@ -1100,7 +1118,8 @@
     function quickToggleEditSegment() {
       const segEl = document.getElementById("editSegment");
       if (!segEl) return;
-      segEl.value = (segEl.value === "SME") ? "Mainboard" : "SME";
+      const cur = normalizeSegmentVal(segEl.value);
+      segEl.value = cur === "-" ? "Mainboard" : (cur === "Mainboard" ? "SME" : "-");
       onEditSegmentChange();
     }
 
@@ -1113,21 +1132,23 @@
         return;
       }
       const it = oldIpoCatalog[parseInt(idxStr, 10)];
-      const oldSeg = (String(it.segment || "").toUpperCase() === "SME") ? "SME" : "Mainboard";
-      const newSeg = (document.getElementById("editSegment") && document.getElementById("editSegment").value) || oldSeg;
-      const newEx = (document.getElementById("editExchange") && document.getElementById("editExchange").value) || (newSeg === "SME" ? "BSE SME" : "SEBI");
+      const oldSeg = normalizeSegmentVal(it.segment);
+      const newSeg = normalizeSegmentVal(document.getElementById("editSegment") && document.getElementById("editSegment").value);
+      const newEx = (document.getElementById("editExchange") && document.getElementById("editExchange").value) || (newSeg === "SME" ? "BSE SME" : (newSeg === "Mainboard" ? "SEBI" : "-"));
       if (oldSeg !== newSeg) {
         noteEl.textContent = `🔄 સેગમેન્ટ બદલાશે: ${oldSeg} ➡️ ${newSeg} (${newEx}) — 5 ભાષાના આર્ટિકલ, કોઠો, સ્કોરકાર્ડ અને થમ્બનેલ ફરી પબ્લિશ થશે!`;
       } else {
-        noteEl.textContent = `હાલનું સેગમેન્ટ: ${newSeg} (${newEx}) — બદલવું હોય તો ઉપરથી SME ↔ Mainboard સ્વિચ કરો.`;
+        noteEl.textContent = `હાલનું સેગમેન્ટ: ${newSeg} (${newEx}) — બદલવું હોય તો ઉપરથી - / Mainboard / SME પસંદ કરો.`;
       }
     }
 
     function onEditSegmentChange() {
-      const seg = (document.getElementById("editSegment") && document.getElementById("editSegment").value) || "Mainboard";
+      const seg = normalizeSegmentVal(document.getElementById("editSegment") && document.getElementById("editSegment").value);
       const exEl = document.getElementById("editExchange");
       if (exEl) {
-        if (seg === "SME" && exEl.value === "SEBI") {
+        if (seg === "-") {
+          exEl.value = "-";
+        } else if (seg === "SME" && (exEl.value === "SEBI" || exEl.value === "-")) {
           exEl.value = "BSE SME";
         } else if (seg === "Mainboard" && exEl.value !== "SEBI") {
           exEl.value = "SEBI";
@@ -1136,16 +1157,19 @@
       const idxStr = document.getElementById("editOldIpoSelect").value;
       if (idxStr !== "" && oldIpoCatalog[parseInt(idxStr, 10)]) {
         const it = oldIpoCatalog[parseInt(idxStr, 10)];
-        const oldSeg = (String(it.segment || "").toUpperCase() === "SME") ? "SME" : "Mainboard";
+        const oldSeg = normalizeSegmentVal(it.segment);
         if (oldSeg !== seg) {
           document.getElementById("editScopeMode").value = "full_republish";
-          // If old slug has 'sme' when moving to Mainboard (or 'sebi' when moving to SME), auto-suggest clean slug!
+          // Auto-suggest clean slug if old slug conflicts with new segment!
           const curSlugInp = document.getElementById("editTargetSlugInput");
           const curSlugVal = cleanCustomSlug(curSlugInp ? curSlugInp.value : "");
-          const needsSlugClean = (seg === "Mainboard" && /\bsme\b/i.test(curSlugVal)) || (seg === "SME" && /\bsebi\b/i.test(curSlugVal));
+          const needsSlugClean =
+            (seg === "Mainboard" && /\bsme\b/i.test(curSlugVal)) ||
+            (seg === "SME" && /\bsebi\b/i.test(curSlugVal)) ||
+            (seg === "-" && /\b(?:sebi|sme)\b/i.test(curSlugVal));
           if (curSlugInp && needsSlugClean) {
             const root = (stripIpoSlugSuffix(it.slug) || slugify(it.company)).slice(0, 38).replace(/-+$/g, "");
-            const newEx = exEl ? exEl.value : (seg === "SME" ? "BSE SME" : "SEBI");
+            const newEx = exEl ? exEl.value : (seg === "SME" ? "BSE SME" : (seg === "Mainboard" ? "SEBI" : "-"));
             curSlugInp.value = pickVariedSlug(root, Boolean(it.is_drhp_stage), it.rhp_doc_type || "RHP", seg, newEx);
             const modeEl = document.getElementById("editTargetSlugMode");
             if (modeEl) modeEl.value = "custom";
@@ -1176,8 +1200,8 @@
       const pill = document.getElementById("newIpoStagePill");
       if (!pill) return;
       const docU = String(docType || "RHP").toUpperCase();
-      const seg = (document.getElementById("ipoSegment") && document.getElementById("ipoSegment").value) || "Mainboard";
-      const exVal = (document.getElementById("ipoExchange") && document.getElementById("ipoExchange").value) || (seg === "SME" ? "BSE SME" : "SEBI");
+      const seg = normalizeSegmentVal(document.getElementById("ipoSegment") && document.getElementById("ipoSegment").value);
+      const exVal = (document.getElementById("ipoExchange") && document.getElementById("ipoExchange").value) || (seg === "SME" ? "BSE SME" : (seg === "Mainboard" ? "SEBI" : "-"));
       const isDrhpStage = (docU === "DRHP" || docU === "UDRHP");
       if (!slugVal) {
         pill.className = "stage-preview-pill";
@@ -1228,8 +1252,8 @@
       const name = document.getElementById("companyName").value;
       const base = slugify(name);
       const docType = (document.getElementById("rhpDocType") && document.getElementById("rhpDocType").value || "RHP").toUpperCase();
-      const seg = (document.getElementById("ipoSegment") && document.getElementById("ipoSegment").value) || "Mainboard";
-      const exVal = (document.getElementById("ipoExchange") && document.getElementById("ipoExchange").value) || (seg === "SME" ? "BSE SME" : "SEBI");
+      const seg = normalizeSegmentVal(document.getElementById("ipoSegment") && document.getElementById("ipoSegment").value);
+      const exVal = (document.getElementById("ipoExchange") && document.getElementById("ipoExchange").value) || (seg === "SME" ? "BSE SME" : (seg === "Mainboard" ? "SEBI" : "-"));
       if (isNewSlugCustom) {
         const curSlug = cleanCustomSlug(document.getElementById("ipoSlug").value);
         updateNewSlugPill(docType, true, curSlug);
@@ -1572,9 +1596,11 @@
       try {
         const company = document.getElementById("companyName").value.trim();
         if (!company) throw new Error("કૃપા કરીને કંપનીનું નામ લખો.");
-        const segment = document.getElementById("ipoSegment").value;
-        const ipoExchange = (document.getElementById("ipoExchange") && document.getElementById("ipoExchange").value) || (segment === "SME" ? "BSE SME" : "SEBI");
-        const filingAuthority = (segment === "SME") ? (ipoExchange === "SEBI" ? "BSE SME" : ipoExchange) : "SEBI";
+        const segment = normalizeSegmentVal(document.getElementById("ipoSegment").value);
+        const ipoExchange = (document.getElementById("ipoExchange") && document.getElementById("ipoExchange").value) || (segment === "SME" ? "BSE SME" : (segment === "Mainboard" ? "SEBI" : "-"));
+        const filingAuthority = (segment === "-")
+          ? (ipoExchange || "-")
+          : (segment === "SME" ? (ipoExchange === "SEBI" || ipoExchange === "-" ? "BSE SME" : ipoExchange) : "SEBI");
         const rhpDocTypePre = (document.getElementById("rhpDocType").value || "RHP").toUpperCase();
         const isDrhpStageUpload = (rhpDocTypePre === "UDRHP" || rhpDocTypePre === "DRHP");
         const autoGeneratedSlug = pickVariedSlug(slugify(company), isDrhpStageUpload, rhpDocTypePre, segment, filingAuthority);
@@ -1915,7 +1941,7 @@
           bySlug.set(sl, {
             company: q.company || sl,
             slug: q.slug,
-            segment: q.segment || "Mainboard",
+            segment: normalizeSegmentVal(q.segment || "Mainboard"),
             exchange: q.exchange || "",
             filing_authority: q.filing_authority || "",
             price_band: q.price_band || "",
@@ -1950,7 +1976,7 @@
             bySlug.set(sl, {
               company: hItem.company || sl,
               slug: hItem.slug,
-              segment: hItem.segment || "Mainboard",
+              segment: normalizeSegmentVal(hItem.segment || "Mainboard"),
               price_band: (hItem.price_band && hItem.price_band !== "To Be Announced") ? hItem.price_band : "",
               lot_size: hItem.lot_size || 0,
               issue_size: hItem.issue_size || "",
@@ -2010,14 +2036,14 @@
       document.getElementById("editRhpDocType").value = it.is_drhp_stage ? "RHP" : (it.rhp_doc_type || "RHP");
       document.getElementById("editRhpUrls").value = (it.rhp_urls || []).join("\n");
       document.getElementById("editRhpPriceBand").value = it.price_band || "";
-      const isSmeOld = String(it.segment || "").toUpperCase() === "SME";
-      document.getElementById("editSegment").value = isSmeOld ? "SME" : "Mainboard";
+      const oldSegN = normalizeSegmentVal(it.segment);
+      document.getElementById("editSegment").value = oldSegN;
       const exSel = document.getElementById("editExchange");
       if (exSel) {
         const savedEx = String(it.filing_authority || it.exchange || "").trim();
-        exSel.value = savedEx && ["SEBI", "BSE SME", "NSE Emerge", "BSE SME / NSE Emerge"].includes(savedEx)
+        exSel.value = savedEx && ["-", "SEBI", "BSE SME", "NSE Emerge", "BSE SME / NSE Emerge"].includes(savedEx)
           ? savedEx
-          : (isSmeOld ? "BSE SME" : "SEBI");
+          : (oldSegN === "SME" ? "BSE SME" : (oldSegN === "Mainboard" ? "SEBI" : "-"));
       }
       document.getElementById("editPriceBand").value = it.price_band || "";
       document.getElementById("editLotSize").value = it.lot_size || "";
@@ -2062,11 +2088,13 @@
         const oldSlug = String(selected.slug || "").trim().toLowerCase();
         const slugFolder = stripIpoSlugSuffix(oldSlug) || slugify(selected.company);
 
-        const oldSegNorm = (String(selected.segment || "").toUpperCase() === "SME") ? "SME" : "Mainboard";
-        const newSegNorm = (document.getElementById("editSegment") && document.getElementById("editSegment").value) || oldSegNorm;
-        const oldAuthNorm = String(selected.filing_authority || selected.exchange || (oldSegNorm === "SME" ? "BSE SME" : "SEBI")).trim();
-        const rawEditEx = (document.getElementById("editExchange") && document.getElementById("editExchange").value) || (newSegNorm === "SME" ? "BSE SME" : "SEBI");
-        const newAuthNorm = (newSegNorm === "SME") ? (rawEditEx === "SEBI" ? "BSE SME" : rawEditEx) : "SEBI";
+        const oldSegNorm = normalizeSegmentVal(selected.segment);
+        const newSegNorm = normalizeSegmentVal((document.getElementById("editSegment") && document.getElementById("editSegment").value) || oldSegNorm);
+        const oldAuthNorm = String(selected.filing_authority || selected.exchange || (oldSegNorm === "SME" ? "BSE SME" : (oldSegNorm === "Mainboard" ? "SEBI" : "-"))).trim();
+        const rawEditEx = (document.getElementById("editExchange") && document.getElementById("editExchange").value) || (newSegNorm === "SME" ? "BSE SME" : (newSegNorm === "Mainboard" ? "SEBI" : "-"));
+        const newAuthNorm = (newSegNorm === "-")
+          ? (rawEditEx || "-")
+          : (newSegNorm === "SME" ? (rawEditEx === "SEBI" || rawEditEx === "-" ? "BSE SME" : rawEditEx) : "SEBI");
         const isSegmentChanged = (oldSegNorm !== newSegNorm);
         const isExchangeChanged = (oldAuthNorm.toUpperCase() !== newAuthNorm.toUpperCase());
 
