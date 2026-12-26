@@ -1,8 +1,151 @@
 {
-  "updated_at": "2026-12-25T21:38:10+05:30",
-  "total": 51,
+  "updated_at": "2026-12-26T15:52:54+05:30",
+  "total": 52,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "quest-global-drhp-financials-overview",
+      "company": "Quest Global",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "Up to 107,660 million (Fresh Issue up to ₹48,000 million and Offer for Sale up to ₹59,660 million)",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "Check Official RHP",
+      "latest_period": "H1 FY27",
+      "revenue": "₹2,850.70 Cr",
+      "pat": "₹195.70 Cr",
+      "net_worth": "₹1,720.20 Cr",
+      "borrowings": "₹4,049.60 Cr",
+      "scorecard": {
+        "score": 57,
+        "max_score": 75,
+        "score_display": "57 / 75",
+        "normalized_pct": 76,
+        "star_rating": 4.0,
+        "star_rating_display": "4.0 / 5",
+        "verdict_code": "balanced",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "annualised_period": "H1 FY27",
+        "annualised_months": 6,
+        "annualised_eps": 2.95,
+        "annualised_pe": null,
+        "valuation_eps": 2.95,
+        "valuation_pe": null,
+        "valuation_eps_basis": "H1 FY27 Ann. EPS",
+        "blend_mode": "interim_annualised",
+        "post_ipo_eps": 6.77,
+        "pre_ipo_eps": 6.77,
+        "eps_basis": "Pre-IPO EPS",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "valuation_band": {
+          "applicable": false
+        },
+        "roe_pct": 60.07,
+        "pat_margin_pct": 8.85,
+        "rev_growth_yoy_pct": 19.4,
+        "pat_growth_yoy_pct": 25.5,
+        "debt_to_equity": 2.82,
+        "fresh_issue_pct": 44.59,
+        "ofs_pct": 55.41,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "mixed",
+        "cfo_summary": "Mixed Operating Cash Flow (3 positive, 1 negative periods; Latest: -₹61.00 Cr).",
+        "cfo_rows": [
+          {
+            "period": "H1 FY27",
+            "cfo_str": "-₹61.00 Cr",
+            "cfo_cr": -61.0
+          },
+          {
+            "period": "FY26",
+            "cfo_str": "₹1,501.70 Cr",
+            "cfo_cr": 1501.7
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "₹1,488.20 Cr",
+            "cfo_cr": 1488.2
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "₹733.80 Cr",
+            "cfo_cr": 733.8
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +19.4% YoY | PAT +25.5% YoY",
+            "reading": "Consistent growth",
+            "score": 18,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 60.07% | PAT Margin 8.85%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 2.82 (FY26)",
+            "reading": "High leverage (Debt > Net Worth)",
+            "score": 4,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 45% | OFS 55%",
+            "reading": "Balanced mix of Fresh Issue and OFS",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/quest-global-drhp-financials-overview",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/quest-global-drhp-financials-overview",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/quest-global-drhp-financials-overview",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/quest-global-drhp-financials-overview",
+        "te": "https://marketmunafa.com/te/posts/2026/12/quest-global-drhp-financials-overview"
+      },
+      "titles": {
+        "en": "Quest Global Submits DRHP for IPO Approval: Where Will the Funds Go?",
+        "gu": "ક્વેસ્ટ ગ્લોબલે IPO માટે DRHP સબમિટ કર્યું: ₹10,146 કરોડની આવક અને ફંડ પ્લાનની વિગતો",
+        "hi": "क्वेस्ट ग्लोबल ने एसएमई आईपीओ के लिए सेबी के पास डीआरएचपी कराया दाखिल, जानिए वित्तीय आंकड़े और कारोबार",
+        "ta": "குவெஸ்ட் குளோபல் ஐபிஓ டிஆர்எச்பி தாக்கல்: வணிகம், 3 ஆண்டு நிதி நிலை மற்றும் விவரங்கள்",
+        "te": "క్వెస్ట్ గ్లోబల్ ఐపీఓ డీఆర్హెచ్పీ దాఖలు: ఆదాయం, నికర లాభం పూర్తి వివరాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/quest-global-drhp-financials-overview.jpg",
+      "updated_at": "2026-12-26T15:52:53+05:30",
+      "ipo_post_stage": "drhp_filing"
+    },
     {
       "slug": "acko-technology-ipo-drhp-filing",
       "company": "Acko Technology",
