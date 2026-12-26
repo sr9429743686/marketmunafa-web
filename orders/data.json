@@ -24,7 +24,7 @@
   {
     "id": "ord_1df4752ddb",
     "company_name": "Global Education Limited",
-    "short_company_name": "Global Education",
+    "short_company_name": "Global Education Limited",
     "order_value_cr": 1.39,
     "order_value_display": "₹1.39 Cr",
     "client_name": "Candour India Services",
@@ -37,14 +37,11 @@
     "debt_to_equity": null,
     "is_debt_free": false,
     "ratio_pct": 0.15,
-    "source": "NSE Announcement",
-    "date": "26 Dec 2026",
-    "iso_date": "2026-12-26T17:28:31+05:30",
-    "event_ts": 1798277824.0,
-    "added_ts": 1798286311.137304,
-    "article_url": "https://marketmunafa.com/posts/2026/12/olectra-greentech-800-cr-order-wins-26-dec-2026#ord_1df4752ddb",
+    "source": "NSE/BSE Filing",
     "filing_url": "https://nsearchives.nseindia.in/corporate/GLOBAL_26122026150636_GBUpdate1.pdf",
-    "verified": false
+    "iso_date": "2026-12-26T17:28:31+05:30",
+    "verified": false,
+    "article_url": "https://marketmunafa.com/posts/2026/12/olectra-greentech-800-cr-order-wins-26-dec-2026#ord_1df4752ddb"
   },
   {
     "id": "ord_2ad9106c15",
