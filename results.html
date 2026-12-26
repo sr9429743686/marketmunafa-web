@@ -31,22 +31,63 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "name": "Quarterly Financial Results Dashboard",
-    "url": "https://marketmunafa.com/results",
-    "description": "Verified NSE & BSE quarterly financial results with Revenue, Gross Profit, Net Profit, YoY & QoQ growth, multi-quarter bar charts, and debt-free filters.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Market Munafa",
-      "url": "https://marketmunafa.com/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://marketmunafa.com/logo.png"
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Quarterly Financial Results Dashboard",
+      "url": "https://marketmunafa.com/results",
+      "inLanguage": "en-IN",
+      "description": "Verified NSE & BSE quarterly financial results with Revenue, Gross Profit, Net Profit, YoY & QoQ growth, multi-quarter bar charts, and debt-free filters.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Market Munafa",
+        "url": "https://marketmunafa.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://marketmunafa.com/logo.png"
+        }
       }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://marketmunafa.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Quarterly Results Dashboard", "item": "https://marketmunafa.com/results"}
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between YoY and QoQ quarterly results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Year-on-Year (YoY) compares a company's current quarter with the same quarter of the previous financial year to remove seasonal distortions. Quarter-on-Quarter (QoQ) compares the current quarter with the immediately preceding quarter to track short-term momentum."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does Market Munafa source quarterly earnings numbers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All Revenue, Gross Profit, and Net Profit (PAT) numbers in ₹ Crore are compiled directly from official NSE and BSE Regulation 33 quarterly financial result disclosures filed by listed Indian companies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I filter debt-free companies with strong quarterly profit growth?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the Debt-Free Yearly (YoY) or Debt-Free Quarter (QoQ) tabs at the top of the dashboard to rank low-debt or zero-debt listed companies by their latest net profit growth."
+          }
+        }
+      ]
     }
-  }
+  ]
   </script>
 
   <!-- Google Reader Revenue Manager -->
@@ -720,6 +761,85 @@
       font-size: 12px;
     }
 
+
+    /* Static Editorial Guide & FAQs (SEO + Reader Reference) */
+    .seo-guide {
+      margin-top: 26px;
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      padding: 22px 24px;
+    }
+    .seo-guide h2 {
+      font-family: var(--serif);
+      font-size: 19px;
+      font-weight: 900;
+      color: var(--ink);
+      margin: 0 0 10px;
+      padding-left: 11px;
+      border-left: 4px solid var(--accent);
+    }
+    .seo-guide h3 {
+      font-family: var(--serif);
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--ink);
+      margin: 18px 0 8px;
+    }
+    .seo-guide p {
+      font-size: 14px;
+      color: var(--ink-soft);
+      line-height: 1.68;
+      margin-bottom: 11px;
+    }
+    .seo-method-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 12px 0 16px;
+    }
+    .seo-method-box {
+      background: var(--paper-alt);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      padding: 12px 14px;
+    }
+    .seo-method-box strong {
+      display: block;
+      font-size: 13.5px;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .seo-method-box span {
+      display: block;
+      font-size: 12.8px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+    .seo-faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .seo-faq-item {
+      background: var(--paper-alt);
+      border: 1px solid var(--rule);
+      border-radius: 6px;
+      padding: 12px 14px;
+    }
+    .seo-faq-item strong {
+      display: block;
+      font-size: 13.8px;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .seo-faq-item p {
+      margin: 0;
+      font-size: 13.2px;
+      color: var(--muted);
+    }
+
     @media (max-width: 960px) {
       .kpi-grid { grid-template-columns: repeat(2, 1fr); }
     }
@@ -753,21 +873,21 @@
       <li><a href="/live-buying">Live Buying Tracker</a></li>
       <li><a href="/ipo-fundamental">IPO Fundamental Hub</a></li>
       <li><a href="/results">Quarterly Results Dashboard</a></li>
-      <li><a href="https://marketmunafa.com/tools.html">Free Stock Market Calculators</a></li>
+      <li><a href="/tools">Free Stock Market Calculators</a></li>
     </ul>
     <div class="drawer-grp-title">News Sections</div>
     <ul class="drawer-links">
       <li><a href="/">Top Headlines</a></li>
-      <li><a href="/?cat=MARKET%20NEWS">Market News (NSE/BSE/SEBI)</a></li>
-      <li><a href="/?cat=ORDER%20WINS">Order Wins</a></li>
-      <li><a href="/?cat=STOCKS%20RESULT">Quarterly Results</a></li>
-      <li><a href="/?cat=INTRADAY">Intraday &amp; Nifty Pivots</a></li>
-      <li><a href="/?cat=IPO">IPO &amp; Listings</a></li>
-      <li><a href="/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a></li>
-      <li><a href="/?cat=TOP%2010%20STOCKS">Top 10 Stocks</a></li>
-      <li><a href="/?cat=DEBT%20FREE%2010%20STOCKS">Debt-Free 10 Stocks</a></li>
-      <li><a href="/?cat=GOLD">Gold Rates &amp; News</a></li>
-      <li><a href="/?cat=SILVER">Silver Rates &amp; News</a></li>
+      <li><a href="/?cat=MARKET%20NEWS" rel="nofollow">Market News (NSE/BSE/SEBI)</a></li>
+      <li><a href="/?cat=ORDER%20WINS" rel="nofollow">Order Wins</a></li>
+      <li><a href="/?cat=STOCKS%20RESULT" rel="nofollow">Quarterly Results</a></li>
+      <li><a href="/?cat=INTRADAY" rel="nofollow">Intraday &amp; Nifty Pivots</a></li>
+      <li><a href="/?cat=IPO" rel="nofollow">IPO &amp; Listings</a></li>
+      <li><a href="/?cat=BANK%20CREDIT%20CARDS" rel="nofollow">Bank / Credit Cards</a></li>
+      <li><a href="/?cat=TOP%2010%20STOCKS" rel="nofollow">Top 10 Stocks</a></li>
+      <li><a href="/?cat=DEBT%20FREE%2010%20STOCKS" rel="nofollow">Debt-Free 10 Stocks</a></li>
+      <li><a href="/?cat=GOLD" rel="nofollow">Gold Rates &amp; News</a></li>
+      <li><a href="/?cat=SILVER" rel="nofollow">Silver Rates &amp; News</a></li>
     </ul>
     <div class="drawer-grp-title">Policies</div>
     <ul class="drawer-links">
@@ -809,19 +929,19 @@
   <nav class="section-strip" aria-label="News Sections">
     <div class="sec-nav-in">
       <a href="/">Top News</a>
-      <a href="/?cat=MARKET%20NEWS">Market News</a>
-      <a href="/?cat=ORDER%20WINS">Order Wins</a>
-      <a href="/?cat=STOCKS%20RESULT">Results</a>
-      <a href="/?cat=INTRADAY">Nifty &amp; Intraday</a>
-      <a href="/?cat=IPO">IPO</a>
-      <a href="/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a>
-      <a href="/?cat=DEBT%20FREE%2010%20STOCKS">Debt-Free</a>
-      <a href="/?cat=GOLD">Gold &amp; Silver</a>
+      <a href="/?cat=MARKET%20NEWS" rel="nofollow">Market News</a>
+      <a href="/?cat=ORDER%20WINS" rel="nofollow">Order Wins</a>
+      <a href="/?cat=STOCKS%20RESULT" rel="nofollow">Results</a>
+      <a href="/?cat=INTRADAY" rel="nofollow">Nifty &amp; Intraday</a>
+      <a href="/?cat=IPO" rel="nofollow">IPO</a>
+      <a href="/?cat=BANK%20CREDIT%20CARDS" rel="nofollow">Bank / Credit Cards</a>
+      <a href="/?cat=DEBT%20FREE%2010%20STOCKS" rel="nofollow">Debt-Free</a>
+      <a href="/?cat=GOLD" rel="nofollow">Gold &amp; Silver</a>
       <a class="sec-tool-link" href="/orders">Order Tracker &#8599;</a>
       <a class="sec-tool-link" href="/live-buying">Live Buying &#8599;</a>
       <a class="sec-tool-link" href="/ipo-fundamental">IPO Hub &#8599;</a>
       <a class="sec-tool-link active-tab" href="/results">Results Hub &#8599;</a>
-      <a class="sec-tool-link" href="https://marketmunafa.com/tools.html">Calculators &#8599;</a>
+      <a class="sec-tool-link" href="/tools">Calculators &#8599;</a>
     </div>
   </nav>
 
@@ -917,6 +1037,52 @@
       <button class="see-more-btn" id="seeMoreBtn" type="button">Load More Results</button>
     </div>
 
+    <section class="seo-guide" aria-label="Quarterly Financial Results Guide">
+      <h2>How to Read NSE &amp; BSE Quarterly Financial Results</h2>
+      <p>
+        Every listed Indian company files unaudited or audited quarterly earnings with the <strong>National Stock Exchange (NSE)</strong> and <strong>BSE</strong> under SEBI Regulation 33. The <strong>Market Munafa Quarterly Financial Results Dashboard</strong> organizes these filings into clean ₹ Crore tables and multi-quarter bar charts so retail investors can compare revenue scale, operating profitability, and net profit (PAT) trends without opening lengthy exchange PDFs.
+      </p>
+      <div class="seo-method-grid">
+        <div class="seo-method-box">
+          <strong>1. YoY vs. QoQ Growth Toggle</strong>
+          <span>Switch between Year-on-Year (YoY) comparisons to adjust for seasonality and Quarter-on-Quarter (QoQ) comparisons to spot sequential acceleration or slowdown.</span>
+        </div>
+        <div class="seo-method-box">
+          <strong>2. Consolidated vs. Standalone Basis</strong>
+          <span>Each result card clearly flags whether reported figures reflect Consolidated group operations (including subsidiaries) or Standalone parent-company numbers.</span>
+        </div>
+        <div class="seo-method-box">
+          <strong>3. Multi-Quarter Trend Charts</strong>
+          <span>Grouped SVG bar charts plot Revenue, Gross Profit, and Net Profit across up to five recent quarters so turnaround quarters or margin compression stand out visually.</span>
+        </div>
+        <div class="seo-method-box">
+          <strong>4. Debt-Free &amp; Fundamental Filters</strong>
+          <span>Filter directly for Debt-Free Yearly, Debt-Free Quarter, Best of YoY, or Best of QoQ to focus on companies pairing earnings expansion with clean balance sheets.</span>
+        </div>
+      </div>
+
+      <h3>Key Earnings Metrics Explained for Indian Equity Investors</h3>
+      <p>
+        Looking only at Net Profit (PAT) can sometimes mislead because one-time other income or tax adjustments temporarily boost bottom-line numbers. Comparing <strong>Operating Revenue</strong> alongside <strong>Gross / Operating Profit</strong> and <strong>Net Profit</strong> across multiple quarters helps verify whether earnings growth is backed by core business demand and stable margins. Readers can also jump from any company card straight to our <a href="/orders" style="color:var(--accent);font-weight:700;">Corporate Order Wins Tracker</a>, <a href="/ipo-fundamental" style="color:var(--accent);font-weight:700;">IPO Fundamental Hub</a>, or <a href="/tools" style="color:var(--accent);font-weight:700;">Stock Calculators</a>.
+      </p>
+
+      <h3>Frequently Asked Questions</h3>
+      <div class="seo-faq-list">
+        <div class="seo-faq-item">
+          <strong>What is the difference between YoY and QoQ quarterly results?</strong>
+          <p>Year-on-Year (YoY) compares a quarter against the exact same quarter last year (for example, Q2 FY27 vs Q2 FY26) to remove seasonal effects. Quarter-on-Quarter (QoQ) compares consecutive quarters (Q2 FY27 vs Q1 FY27) to track near-term momentum.</p>
+        </div>
+        <div class="seo-faq-item">
+          <strong>Where does Market Munafa source quarterly earnings numbers?</strong>
+          <p>All Revenue, Gross Profit, and Net Profit figures in ₹ Crore are compiled directly from official NSE and BSE Regulation 33 corporate filings published by listed Indian companies.</p>
+        </div>
+        <div class="seo-faq-item">
+          <strong>How can I filter debt-free companies with strong quarterly profit growth?</strong>
+          <p>Click the <strong>Debt-Free Yearly</strong> or <strong>Debt-Free Quarter</strong> filter buttons above the dashboard to sort debt-free companies by their latest YoY or QoQ PAT growth.</p>
+        </div>
+      </div>
+    </section>
+
     <div class="disc-note">
       <strong>Disclaimer:</strong> All quarterly figures (in ₹ Crore) are compiled from verified NSE &amp; BSE financial result filings for informational and educational purposes only. This is not SEBI-registered investment advice.
     </div>
@@ -933,13 +1099,13 @@
       <div>
         <div class="ftr-h">Sections</div>
         <ul class="ftr-ul">
-          <li><a href="/?cat=MARKET%20NEWS">Market News</a></li>
-          <li><a href="/?cat=ORDER%20WINS">Order Wins</a></li>
-          <li><a href="/?cat=STOCKS%20RESULT">Quarterly Results</a></li>
-          <li><a href="/?cat=INTRADAY">Intraday &amp; Nifty Pivots</a></li>
-          <li><a href="/?cat=IPO">IPO Desk</a></li>
-          <li><a href="/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a></li>
-          <li><a href="/?cat=DEBT%20FREE%2010%20STOCKS">Debt-Free 10 Stocks</a></li>
+          <li><a href="/?cat=MARKET%20NEWS" rel="nofollow">Market News</a></li>
+          <li><a href="/?cat=ORDER%20WINS" rel="nofollow">Order Wins</a></li>
+          <li><a href="/?cat=STOCKS%20RESULT" rel="nofollow">Quarterly Results</a></li>
+          <li><a href="/?cat=INTRADAY" rel="nofollow">Intraday &amp; Nifty Pivots</a></li>
+          <li><a href="/?cat=IPO" rel="nofollow">IPO Desk</a></li>
+          <li><a href="/?cat=BANK%20CREDIT%20CARDS" rel="nofollow">Bank / Credit Cards</a></li>
+          <li><a href="/?cat=DEBT%20FREE%2010%20STOCKS" rel="nofollow">Debt-Free 10 Stocks</a></li>
         </ul>
       </div>
       <div>
@@ -949,7 +1115,7 @@
           <li><a href="/live-buying">Live Buying Tracker</a></li>
           <li><a href="/ipo-fundamental">IPO Fundamental Hub</a></li>
           <li><a href="/results">Results Dashboard</a></li>
-          <li><a href="https://marketmunafa.com/tools.html">Free Calculators</a></li>
+          <li><a href="/tools">Free Calculators</a></li>
           <li><a href="/about">About Us</a></li>
           <li><a href="/contact">Contact</a></li>
           <li><a href="/privacy">Privacy Policy</a></li>
@@ -965,7 +1131,7 @@
 
   <script>
     (function () {
-      var FUNDAMENTALS_URL = "https://marketmunafa.com/tools.html";
+      var FUNDAMENTALS_URL = "/tools";
       var PAGE_SIZE = 12;
       var ALL_RESULTS = [];
       var ACTIVE_FILTER = "latest";
