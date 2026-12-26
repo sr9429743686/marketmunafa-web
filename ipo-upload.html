@@ -425,6 +425,15 @@
       display: none;
     }
     .upgrade-slug-box.active { display: block; }
+    .segment-switch-box {
+      background: #ecfeff;
+      border: 1.5px solid #67e8f9;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-top: 12px;
+      display: none;
+    }
+    .segment-switch-box.active { display: block; }
     .meta-line { font-size: 12.8px; color: #334155; margin-top: 5px; }
     .file-list { margin: 8px 0 0; padding-left: 18px; font-size: 12.8px; color: #1e293b; text-align: left; }
     details summary { cursor: pointer; font-weight: 700; font-size: 13.5px; color: #0f172a; }
@@ -666,6 +675,7 @@
             <label for="editActionMenu">2. શું સુધારવું છે? (સુધારાનું મેનુ) *</label>
             <select id="editActionMenu" onchange="onChangeEditAction()">
               <option value="upgrade_to_review_gmp">🚀 DRHP/UDRHP → IPO રિવ્યુ &amp; GMP અપગ્રેડ (નવો Slug, ટાઇટલ + નવી થમ્બનેલ)</option>
+              <option value="change_segment">🔄 સેગમેન્ટ બદલો (SME ↔ Mainboard + Exchange ઓથોરિટી)</option>
               <option value="change_custom_slug">🔗 માત્ર Custom URL Slug બદલો (જૂના URL પર ઓટો SEO Redirect)</option>
               <option value="rhp_auto_full">📄 RHP / Prospectus અપડેટ + આખો કોઠો, % &amp; સ્કોરકાર્ડ ઓટો સુધારો</option>
               <option value="price_valuation">💰 માત્ર Price Band, Lot Size, Dates, EPS &amp; P/E સ્કોરકાર્ડ સુધારો</option>
@@ -681,6 +691,35 @@
             <option value="tables_scorecard_only">⚡ માત્ર આખો કોઠો, સ્કોરકાર્ડ (%), Star Rating + નવી થમ્બનેલ સુધારો (0 આર્ટિકલ ટોકન!)</option>
             <option value="full_republish">🔄 આખો 5-ભાષાનો આર્ટિકલ + નવો Slug + નવું ટાઇટલ + નવી થમ્બનેલ ફરી લખો</option>
           </select>
+        </div>
+
+        <!-- Always-Available Segment Switch Box (SME <-> Mainboard for ANY Old IPO Edit!) -->
+        <div id="editSegmentBox" class="segment-switch-box">
+          <div class="slug-label-row" style="margin-bottom:8px;">
+            <div style="font-weight:800; color:#155e75; font-size:13.5px;">
+              🔄 સેગમેન્ટ બદલો (SME ↔ Mainboard) અને ફાઈલિંગ એક્સચેન્જ
+            </div>
+            <button type="button" class="slug-mini-btn" onclick="quickToggleEditSegment()" style="background:#cffafe; border-color:#22d3ee; color:#155e75;">⇄ SME ↔ Mainboard સ્વિચ</button>
+          </div>
+          <div class="grid-2">
+            <div>
+              <label for="editSegment">સેગમેન્ટ (Mainboard / SME)</label>
+              <select id="editSegment" onchange="onEditSegmentChange()">
+                <option value="Mainboard">Mainboard (SEBI — Retail Min: 1 Lot)</option>
+                <option value="SME">SME (BSE SME / NSE Emerge — Retail Min: 2 Lots)</option>
+              </select>
+            </div>
+            <div>
+              <label for="editExchange">ફાઈલિંગ એક્સચેન્જ / ઓથોરિટી</label>
+              <select id="editExchange" onchange="refreshEditSegmentNote()">
+                <option value="SEBI">SEBI (Mainboard — BSE &amp; NSE)</option>
+                <option value="BSE SME">BSE SME (SME Exchange)</option>
+                <option value="NSE Emerge">NSE Emerge (SME Exchange)</option>
+                <option value="BSE SME / NSE Emerge">BSE SME / NSE Emerge</option>
+              </select>
+            </div>
+          </div>
+          <div id="editSegmentArrowNote" class="hint" style="margin-top:6px; color:#155e75; font-weight:700;"></div>
         </div>
 
         <!-- Slug & Custom URL Control Box (Works for Stage-2 Upgrade AND Any Custom Slug Change!) -->
@@ -751,25 +790,7 @@
 
       <!-- Menu Panel B: Price Band, Dates, Lot, EPS, Fresh/OFS % -->
       <div id="editPanelPrice" class="edit-subpanel">
-        <div style="font-weight:800; color:#b91c1c; margin-bottom:8px; font-size:14px;">💰 Price Band, Segment, Dates, Lot Size, EPS &amp; Fresh/OFS % સુધારો</div>
-        <div class="grid-2" style="margin-bottom:10px;">
-          <div>
-            <label for="editSegment">સેગમેન્ટ (Mainboard / SME)</label>
-            <select id="editSegment" onchange="onEditSegmentChange()">
-              <option value="Mainboard">Mainboard (Retail Min: 1 Lot)</option>
-              <option value="SME">SME (Retail Min: 2 Lots — ~₹2 Lakh+)</option>
-            </select>
-          </div>
-          <div>
-            <label for="editExchange">ફાઈલિંગ એક્સચેન્જ / ઓથોરિટી</label>
-            <select id="editExchange">
-              <option value="SEBI">SEBI (Mainboard — BSE &amp; NSE)</option>
-              <option value="BSE SME">BSE SME (SME Exchange)</option>
-              <option value="NSE Emerge">NSE Emerge (SME Exchange)</option>
-              <option value="BSE SME / NSE Emerge">BSE SME / NSE Emerge</option>
-            </select>
-          </div>
-        </div>
+        <div style="font-weight:800; color:#b91c1c; margin-bottom:8px; font-size:14px;">💰 Price Band, Dates, Lot Size, EPS &amp; Fresh/OFS % સુધારો</div>
         <div class="grid-3">
           <div>
             <label for="editPriceBand">IPO Price Band (₹)</label>
@@ -1076,6 +1097,32 @@
       autoSlug();
     }
 
+    function quickToggleEditSegment() {
+      const segEl = document.getElementById("editSegment");
+      if (!segEl) return;
+      segEl.value = (segEl.value === "SME") ? "Mainboard" : "SME";
+      onEditSegmentChange();
+    }
+
+    function refreshEditSegmentNote() {
+      const noteEl = document.getElementById("editSegmentArrowNote");
+      const idxStr = document.getElementById("editOldIpoSelect").value;
+      if (!noteEl) return;
+      if (idxStr === "" || !oldIpoCatalog[parseInt(idxStr, 10)]) {
+        noteEl.textContent = "";
+        return;
+      }
+      const it = oldIpoCatalog[parseInt(idxStr, 10)];
+      const oldSeg = (String(it.segment || "").toUpperCase() === "SME") ? "SME" : "Mainboard";
+      const newSeg = (document.getElementById("editSegment") && document.getElementById("editSegment").value) || oldSeg;
+      const newEx = (document.getElementById("editExchange") && document.getElementById("editExchange").value) || (newSeg === "SME" ? "BSE SME" : "SEBI");
+      if (oldSeg !== newSeg) {
+        noteEl.textContent = `🔄 સેગમેન્ટ બદલાશે: ${oldSeg} ➡️ ${newSeg} (${newEx}) — 5 ભાષાના આર્ટિકલ, કોઠો, સ્કોરકાર્ડ અને થમ્બનેલ ફરી પબ્લિશ થશે!`;
+      } else {
+        noteEl.textContent = `હાલનું સેગમેન્ટ: ${newSeg} (${newEx}) — બદલવું હોય તો ઉપરથી SME ↔ Mainboard સ્વિચ કરો.`;
+      }
+    }
+
     function onEditSegmentChange() {
       const seg = (document.getElementById("editSegment") && document.getElementById("editSegment").value) || "Mainboard";
       const exEl = document.getElementById("editExchange");
@@ -1086,6 +1133,27 @@
           exEl.value = "SEBI";
         }
       }
+      const idxStr = document.getElementById("editOldIpoSelect").value;
+      if (idxStr !== "" && oldIpoCatalog[parseInt(idxStr, 10)]) {
+        const it = oldIpoCatalog[parseInt(idxStr, 10)];
+        const oldSeg = (String(it.segment || "").toUpperCase() === "SME") ? "SME" : "Mainboard";
+        if (oldSeg !== seg) {
+          document.getElementById("editScopeMode").value = "full_republish";
+          // If old slug has 'sme' when moving to Mainboard (or 'sebi' when moving to SME), auto-suggest clean slug!
+          const curSlugInp = document.getElementById("editTargetSlugInput");
+          const curSlugVal = cleanCustomSlug(curSlugInp ? curSlugInp.value : "");
+          const needsSlugClean = (seg === "Mainboard" && /\bsme\b/i.test(curSlugVal)) || (seg === "SME" && /\bsebi\b/i.test(curSlugVal));
+          if (curSlugInp && needsSlugClean) {
+            const root = (stripIpoSlugSuffix(it.slug) || slugify(it.company)).slice(0, 38).replace(/-+$/g, "");
+            const newEx = exEl ? exEl.value : (seg === "SME" ? "BSE SME" : "SEBI");
+            curSlugInp.value = pickVariedSlug(root, Boolean(it.is_drhp_stage), it.rhp_doc_type || "RHP", seg, newEx);
+            const modeEl = document.getElementById("editTargetSlugMode");
+            if (modeEl) modeEl.value = "custom";
+            refreshEditSlugArrowNote(it);
+          }
+        }
+      }
+      refreshEditSegmentNote();
       updateEditPePreview();
     }
 
@@ -1120,7 +1188,7 @@
         const warnDrhp = (isDrhpStage && /(?:review|gmp)/i.test(slugVal))
           ? " ⚠️ (DRHP/UDRHP માં 'review' કે 'gmp' ટાળવું સારું)"
           : "";
-        const warnSme = (seg === "SME" && / sebi /i.test(slugVal))
+        const warnSme = (seg === "SME" && /\bsebi\b/i.test(slugVal))
           ? " ⚠️ (SME IPO SEBI માં નહીં પણ BSE SME / NSE Emerge માં ફાઈલ થાય છે)"
           : "";
         pill.className = "stage-preview-pill stage-custom";
@@ -1755,18 +1823,25 @@
       const idxStr = document.getElementById("editOldIpoSelect").value;
       const selItem = (idxStr !== "" && oldIpoCatalog[parseInt(idxStr, 10)]) ? oldIpoCatalog[parseInt(idxStr, 10)] : null;
       const isCustomSlugOnly = (act === "change_custom_slug");
-      const isUpgradeFlow = (act === "upgrade_to_review_gmp") || (!isCustomSlugOnly && selItem && selItem.is_drhp_stage);
+      const isSegmentOnly = (act === "change_segment");
+      const isUpgradeFlow = (act === "upgrade_to_review_gmp");
 
       document.getElementById("editPanelRhp").classList.toggle("active", act === "rhp_auto_full" || act === "upgrade_to_review_gmp");
       document.getElementById("editPanelPrice").classList.toggle("active", act === "price_valuation" || act === "rhp_auto_full" || act === "upgrade_to_review_gmp");
       document.getElementById("editPanelDocs").classList.toggle("active", act === "financials_docs");
       document.getElementById("editPanelAutoFetch").classList.toggle("active", act === "auto_fetch_rhp");
-      // Always show Slug box once an IPO is selected (or when change_custom_slug is picked)!
+      // Always show Segment Switch box & Slug box once an IPO is selected (or dedicated menu item is picked)!
+      const segBoxEl = document.getElementById("editSegmentBox");
+      if (segBoxEl) segBoxEl.classList.toggle("active", Boolean(selItem) || isSegmentOnly);
       document.getElementById("editUpgradeBox").classList.toggle("active", Boolean(selItem) || isCustomSlugOnly);
 
       const slugHeading = document.getElementById("editSlugBoxHeading");
       const modeEl = document.getElementById("editTargetSlugMode");
-      if (isCustomSlugOnly) {
+      if (isSegmentOnly) {
+        if (slugHeading) slugHeading.textContent = "🔗 URL Slug સેટિંગ (સેગમેન્ટ મુજબ Slug પણ બદલવો હોય તો અહીં એડિટ કરો)";
+        if (modeEl && modeEl.value === "auto_varied") modeEl.value = "keep_current";
+        document.getElementById("editScopeMode").value = "full_republish";
+      } else if (isCustomSlugOnly) {
         if (slugHeading) slugHeading.textContent = "✏️ નવો Custom URL Slug લખો (હાલનો Stage એવો જ રહેશે અને જૂના URL પર ઓટો Redirect થશે)";
         if (modeEl) modeEl.value = "custom";
         document.getElementById("editScopeMode").value = "full_republish";
@@ -1774,14 +1849,17 @@
         if (slugHeading) slugHeading.textContent = "🚀 Stage-2 અપગ્રેડ + Custom Slug (જરૂર હોય તો સીધું એડિટ કરો)";
         if (modeEl && modeEl.value === "keep_current") modeEl.value = "auto_varied";
         document.getElementById("editScopeMode").value = "full_republish";
-        if (act === "upgrade_to_review_gmp" && document.getElementById("editRhpDocType").value !== "Prospectus") {
+        if (document.getElementById("editRhpDocType").value !== "Prospectus") {
           document.getElementById("editRhpDocType").value = "RHP";
         }
       } else {
         if (slugHeading) slugHeading.textContent = "🔗 URL Slug સેટિંગ (જૂનો જ રાખવો હોય તો એમ જ રાખો, બદલવો હોય તો Custom લખો)";
         if (modeEl && modeEl.value === "auto_varied") modeEl.value = "keep_current";
       }
-      if (selItem) updateTargetSlugPreview();
+      if (selItem) {
+        refreshEditSegmentNote();
+        updateTargetSlugPreview();
+      }
       updateEditPePreview();
     }
 
@@ -1838,6 +1916,8 @@
             company: q.company || sl,
             slug: q.slug,
             segment: q.segment || "Mainboard",
+            exchange: q.exchange || "",
+            filing_authority: q.filing_authority || "",
             price_band: q.price_band || "",
             lot_size: q.lot_size || 0,
             issue_size: q.issue_size || "",
@@ -1921,6 +2001,8 @@
       const sumBox = document.getElementById("oldIpoSummary");
       if (idxStr === "" || !oldIpoCatalog[parseInt(idxStr, 10)]) {
         sumBox.style.display = "none";
+        const segBoxEl = document.getElementById("editSegmentBox");
+        if (segBoxEl) segBoxEl.classList.remove("active");
         document.getElementById("editUpgradeBox").classList.remove("active");
         return;
       }
@@ -1980,21 +2062,33 @@
         const oldSlug = String(selected.slug || "").trim().toLowerCase();
         const slugFolder = stripIpoSlugSuffix(oldSlug) || slugify(selected.company);
 
+        const oldSegNorm = (String(selected.segment || "").toUpperCase() === "SME") ? "SME" : "Mainboard";
+        const newSegNorm = (document.getElementById("editSegment") && document.getElementById("editSegment").value) || oldSegNorm;
+        const oldAuthNorm = String(selected.filing_authority || selected.exchange || (oldSegNorm === "SME" ? "BSE SME" : "SEBI")).trim();
+        const rawEditEx = (document.getElementById("editExchange") && document.getElementById("editExchange").value) || (newSegNorm === "SME" ? "BSE SME" : "SEBI");
+        const newAuthNorm = (newSegNorm === "SME") ? (rawEditEx === "SEBI" ? "BSE SME" : rawEditEx) : "SEBI";
+        const isSegmentChanged = (oldSegNorm !== newSegNorm);
+        const isExchangeChanged = (oldAuthNorm.toUpperCase() !== newAuthNorm.toUpperCase());
+
         const isCustomSlugOnly = (action === "change_custom_slug");
-        const isUpgradeFlow = (action === "upgrade_to_review_gmp") || (!isCustomSlugOnly && Boolean(selected.is_drhp_stage));
+        const isSegmentOnly = (action === "change_segment");
+        const isUpgradeFlow = (action === "upgrade_to_review_gmp");
         const targetSlugMode = document.getElementById("editTargetSlugMode").value;
         const typedTarget = cleanCustomSlug(document.getElementById("editTargetSlugInput").value);
         let targetSlug = typedTarget || oldSlug;
         if (isUpgradeFlow && (!targetSlug || targetSlug === oldSlug && isDrhpFilingSlug(oldSlug))) {
-          targetSlug = pickVariedSlug(slugFolder, false, "RHP");
+          targetSlug = pickVariedSlug(slugFolder, false, "RHP", newSegNorm, newAuthNorm);
         }
         const isSlugChanged = Boolean(oldSlug && targetSlug && oldSlug !== targetSlug);
         if (isCustomSlugOnly && !isSlugChanged) {
           throw new Error("નવો Custom Slug લખો (હાલના Slug થી અલગ હોવો જોઈએ).");
         }
+        if (isSegmentOnly && !isSegmentChanged && !isExchangeChanged && !isSlugChanged) {
+          throw new Error("સેગમેન્ટ (SME ↔ Mainboard) અથવા ફાઈલિંગ એક્સચેન્જ બદલો.");
+        }
         const isCustomTargetSlug = isCustomSlugOnly || (targetSlugMode === "custom") || (isSlugChanged && !ALL_STAGE2_SUFFIXES.some(sfx => targetSlug.endsWith("-" + sfx)) && !ALL_STAGE1_SUFFIXES.some(sfx => targetSlug.endsWith("-" + sfx)));
-        if (isUpgradeFlow || isSlugChanged) {
-          // Changing URL Slug or Stage-2 upgrade needs full_republish so new Slug, Redirect, Title & Thumbnail publish cleanly!
+        if (isUpgradeFlow || isSlugChanged || isSegmentChanged || isExchangeChanged) {
+          // Changing Segment, Exchange, URL Slug or Stage-2 upgrade needs full_republish so 5-lang text, Redirect, Title & Thumbnail update cleanly!
           scope = "full_republish";
         }
 
@@ -2025,8 +2119,8 @@
         if (action === "upgrade_to_review_gmp" && !rhpUrlLines.length && !rhpFiles.length && !priceBand && !openDate && !lotSize) {
           throw new Error("અપગ્રેડ માટે ઓછામાં ઓછો નવો Price Band, RHP લિંક/PDF અથવા તારીખો નાખો.");
         }
-        if (action === "price_valuation" && !isSlugChanged && !priceBand && !lotSize && !openDate && !epsRaw && !freshRaw && !ofsRaw && !issueSize) {
-          throw new Error("ઓછામાં ઓછી 1 વિગત (Price Band, Lot, Dates, EPS, Fresh/OFS % અથવા નવો Custom Slug) નાખો.");
+        if (action === "price_valuation" && !isSlugChanged && !isSegmentChanged && !isExchangeChanged && !priceBand && !lotSize && !openDate && !epsRaw && !freshRaw && !ofsRaw && !issueSize) {
+          throw new Error("ઓછામાં ઓછી 1 વિગત (Segment, Price Band, Lot, Dates, EPS, Fresh/OFS % અથવા Custom Slug) નાખો.");
         }
         if (action === "financials_docs" && !extraFiles.length && !extraUrls.length && !extraNotes) {
           throw new Error("નવી ફાઈલ, લિંક અથવા ફાઇનાન્શિયલ નોટ્સ નાખો.");
@@ -2079,9 +2173,13 @@
         } else if (targetSlugMode === "keep_current" && oldSlug) {
           baseObj.custom_slug_locked = true;
         }
+        if (isUpgradeFlow) {
+          baseObj.ipo_post_stage = "ipo_review";
+        } else if (selected.is_drhp_stage) {
+          baseObj.ipo_post_stage = "drhp_filing";
+        }
         if (oldSlug && oldSlug !== targetSlug) {
           baseObj.upgraded_from_slug = oldSlug;
-          if (isUpgradeFlow) baseObj.ipo_post_stage = "ipo_review";
         }
         if (rhpUrlLines.length) {
           baseObj.rhp_urls = Array.from(new Set([...rhpUrlLines, ...(baseObj.rhp_urls || [])]));
@@ -2101,12 +2199,9 @@
         }
         if (extraNotes) baseObj.notes = extraNotes;
 
-        const editSeg = document.getElementById("editSegment").value || selected.segment || "Mainboard";
-        const editEx = (document.getElementById("editExchange") && document.getElementById("editExchange").value) || (editSeg === "SME" ? "BSE SME" : "SEBI");
-        const editAuth = (editSeg === "SME") ? (editEx === "SEBI" ? "BSE SME" : editEx) : "SEBI";
-        baseObj.segment = editSeg;
-        baseObj.exchange = editAuth;
-        baseObj.filing_authority = editAuth;
+        baseObj.segment = newSegNorm;
+        baseObj.exchange = newAuthNorm;
+        baseObj.filing_authority = newAuthNorm;
         if (priceBand) baseObj.price_band = priceBand;
         if (lotSize > 0) baseObj.lot_size = lotSize;
         if (issueSize) baseObj.issue_size = issueSize;
@@ -2135,11 +2230,14 @@
           `ipo-targeted-update: ${selected.company} (${action} | ${targetSlug})`
         );
         renderQueue(list);
+        const segChangeNote = isSegmentChanged
+          ? `\n🔄 સેગમેન્ટ ફેરફાર: ${oldSegNorm} ➡️ ${newSegNorm} (${newAuthNorm})`
+          : "";
         const upgradeMsg = (oldSlug && oldSlug !== targetSlug)
-          ? `\n🔀 Slug અપગ્રેડ: /${oldSlug} ➡️ /${targetSlug}\n🖼️ નવી "IPO REVIEW | GMP" થમ્બનેલ + નવા 5-ભાષાના ટાઇટલ ઓટો બનશે અને જૂના URL પર રિડાયરેક્ટ સેટ થશે!`
+          ? `${segChangeNote}\n🔀 Slug અપડેટ: /${oldSlug} ➡️ /${targetSlug}\n🖼️ નવી થમ્બનેલ + 5-ભાષાના આર્ટિકલ ઓટો અપડેટ થશે અને જૂના URL પર SEO રિડાયરેક્ટ સેટ થશે!`
           : (scope === "tables_scorecard_only"
-            ? "\n⚡ માત્ર આખો કોઠો, સ્કોરકાર્ડ (%), Star Rating + નવી થમ્બનેલ સુધરશે (0 આર્ટિકલ ટોકન)"
-            : "\n🔄 આખો 5-ભાષાનો આર્ટિકલ + નવું ટાઇટલ + નવી થમ્બનેલ ફરી પબ્લિશ થશે");
+            ? `${segChangeNote}\n⚡ માત્ર આખો કોઠો, સ્કોરકાર્ડ (%), Star Rating + નવી થમ્બનેલ સુધરશે (0 આર્ટિકલ ટોકન)`
+            : `${segChangeNote}\n🔄 આખો 5-ભાષાનો આર્ટિકલ + નવું ટાઇટલ + નવી થમ્બનેલ ફરી પબ્લિશ થશે`);
         setEditStatus("ok", `✅ માત્ર "${selected.company}" માટે સુધારો સેવ થઈ ગયો!${upgradeMsg}\nહવે GitHub Actions ઓટોમેટિક અપડેટ કરી દેશે.`);
       } catch (e) {
         setEditStatus("err", "❌ સુધારામાં ભૂલ: " + e.message);
