@@ -1,8 +1,164 @@
 {
-  "updated_at": "2026-12-26T15:52:54+05:30",
-  "total": 52,
+  "updated_at": "2026-12-26T16:32:12+05:30",
+  "total": 53,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "straive-ipo-drhp-filing",
+      "company": "Straive Limited",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "₹30,000.00 million",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "Check Official RHP",
+      "latest_period": "H1 FY27",
+      "revenue": "₹2,175.17 Cr",
+      "pat": "₹202.70 Cr",
+      "net_worth": "₹116.81 Cr",
+      "borrowings": "₹1,375.36 Cr",
+      "scorecard": {
+        "score": 46,
+        "max_score": 65,
+        "score_display": "46 / 65",
+        "normalized_pct": 71,
+        "star_rating": 3.5,
+        "star_rating_display": "3.5 / 5",
+        "verdict_code": "balanced",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "annualised_period": "H1 FY27",
+        "annualised_months": 6,
+        "annualised_eps": 13.8,
+        "annualised_pe": null,
+        "valuation_eps": 13.8,
+        "valuation_pe": null,
+        "valuation_eps_basis": "H1 FY27 Ann. EPS",
+        "blend_mode": "interim_annualised",
+        "post_ipo_eps": 12.72,
+        "pre_ipo_eps": 12.72,
+        "eps_basis": "Pre-IPO EPS",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": 34.4,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "valuation_band": {
+          "applicable": false
+        },
+        "roe_pct": 42.34,
+        "pat_margin_pct": 10.73,
+        "rev_growth_yoy_pct": 20.3,
+        "pat_growth_yoy_pct": -8.5,
+        "debt_to_equity": 1.47,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "positive",
+        "cfo_summary": "Positive Operating Cash Flow across all 4 reported period(s) (Latest: ₹3,552.90 Cr).",
+        "cfo_rows": [
+          {
+            "period": "H1 FY27",
+            "cfo_str": "₹3,552.90 Cr",
+            "cfo_cr": 3552.9
+          },
+          {
+            "period": "FY26",
+            "cfo_str": "₹4,743.24 Cr",
+            "cfo_cr": 4743.24
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "₹6,728.97 Cr",
+            "cfo_cr": 6728.97
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "₹7,087.09 Cr",
+            "cfo_cr": 7087.09
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "Latent View Analytics Limited",
+            "pe": 19.87,
+            "roe": 11.82,
+            "revenue": "₹1,060.19 Cr"
+          },
+          {
+            "name": "Fractal Analytics Limited",
+            "pe": 48.92,
+            "roe": 9.3,
+            "revenue": "₹3,299.72 Cr"
+          }
+        ],
+        "document_source_label": "Official Prospectus PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +20.3% YoY | PAT -8.5% YoY",
+            "reading": "Moderate / mixed growth",
+            "score": 12,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 42.34% | PAT Margin 10.73%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 1.47 (FY26)",
+            "reading": "High leverage (Debt > Net Worth) | Positive CFO",
+            "score": 4,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 10,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/straive-ipo-drhp-filing",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/straive-ipo-drhp-filing",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/straive-ipo-drhp-filing",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/straive-ipo-drhp-filing",
+        "te": "https://marketmunafa.com/te/posts/2026/12/straive-ipo-drhp-filing"
+      },
+      "titles": {
+        "en": "Straive IPO Review 2026: Revenue of ₹3,482 Cr, 3-Year Profit & Key Debt Risks",
+        "gu": "સ્ટ્રાઈવ લિમિટેડ IPO રિવ્યૂ: 3 વર્ષની કમાણી, નફો, દેવું અને SME ઇશ્યૂની વિગતો",
+        "hi": "स्ट्राइव लिमिटेड आईपीओ रिव्यू: ₹3,482 करोड़ की कमाई, 3 साल का मुनाफा और वित्तीय आंकड़े",
+        "ta": "ஸ்ட்ரெவ் ஐபிஓ விமர்சனம்: வணிகம், 3 ஆண்டு லாபம், கடன் மற்றும் முக்கிய அபாயங்கள்",
+        "te": "స్ట్రైవ్ లిమిటెడ్ ఐపిఓ రివ్యూ: 3 సంవత్సరాల లాభం, ఆర్థిక ఫలితాలు & కీలక రిస్కులు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/straive-ipo-drhp-filing.jpg",
+      "updated_at": "2026-12-26T16:32:12+05:30",
+      "ipo_post_stage": "ipo_review"
+    },
     {
       "slug": "quest-global-drhp-financials-overview",
       "company": "Quest Global",
