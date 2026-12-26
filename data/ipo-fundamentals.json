@@ -1,42 +1,145 @@
 {
-  "updated_at": "2026-12-26T17:16:52+05:30",
+  "updated_at": "2026-12-26T17:33:34+05:30",
   "total": 54,
   "hidden_slugs": [],
   "items": [
     {
-      "slug": "zest-lifestyle-ipo-drhp-filing",
+      "slug": "zest-lifestyle-ipo-price-band-review",
       "company": "ZEST LIFESTYLE LIMITED",
       "segment": "SME",
       "status_hint": "upcoming",
       "price_band": "To Be Announced",
-      "issue_size": "-",
+      "issue_size": "3,85,00,00,30,80,00,07,65,952 Equity Shares",
       "lot_size": 0,
       "open_date": "TBA",
       "close_date": "TBA",
       "registrar": "Check Official RHP",
-      "latest_period": "",
-      "revenue": "-",
-      "pat": "-",
-      "net_worth": "-",
-      "borrowings": "-",
-      "scorecard": null,
+      "latest_period": "H1 FY27",
+      "revenue": "₹13.56 Cr",
+      "pat": "₹1.31 Cr",
+      "net_worth": "₹9.20 Cr",
+      "borrowings": "₹39.08 Cr",
+      "scorecard": {
+        "score": 62,
+        "max_score": 75,
+        "score_display": "62 / 75",
+        "normalized_pct": 83,
+        "star_rating": 4.0,
+        "star_rating_display": "4.0 / 5",
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "annualised_period": "H1 FY27",
+        "annualised_months": 6,
+        "annualised_eps": 1.07,
+        "annualised_pe": null,
+        "valuation_eps": 1.07,
+        "valuation_pe": null,
+        "valuation_eps_basis": "H1 FY27 Ann. EPS",
+        "blend_mode": "interim_annualised",
+        "post_ipo_eps": 1.66,
+        "pre_ipo_eps": 1.66,
+        "eps_basis": "Pre-IPO EPS",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "valuation_band": {
+          "applicable": false
+        },
+        "roe_pct": 51.46,
+        "pat_margin_pct": 8.82,
+        "rev_growth_yoy_pct": 41.2,
+        "pat_growth_yoy_pct": 47.1,
+        "debt_to_equity": 6.27,
+        "fresh_issue_pct": 80.0,
+        "ofs_pct": 20.0,
+        "promoter_holding_pre_pct": 99.99,
+        "promoter_holding_post_pct": 65.0,
+        "cfo_status_code": "mixed",
+        "cfo_summary": "Mixed Operating Cash Flow (2 positive, 1 negative periods; Latest: -₹0.40 Cr).",
+        "cfo_rows": [
+          {
+            "period": "H1 FY27",
+            "cfo_str": "-₹0.40 Cr",
+            "cfo_cr": -0.4
+          },
+          {
+            "period": "FY26",
+            "cfo_str": "₹1.60 Cr",
+            "cfo_cr": 1.6
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "₹0.34 Cr",
+            "cfo_cr": 0.34
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +41.2% YoY | PAT +47.1% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 51.46% | PAT Margin 8.82%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 6.27 (FY26)",
+            "reading": "High leverage (Debt > Net Worth)",
+            "score": 4,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 80% | OFS 20%",
+            "reading": "Majority funds go into company growth/debt reduction",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
       "urls": {
-        "en": "https://marketmunafa.com/posts/2026/12/zest-lifestyle-ipo-drhp-filing",
-        "gu": "https://marketmunafa.com/gu/posts/2026/12/zest-lifestyle-ipo-drhp-filing",
-        "hi": "https://marketmunafa.com/hi/posts/2026/12/zest-lifestyle-ipo-drhp-filing",
-        "ta": "https://marketmunafa.com/ta/posts/2026/12/zest-lifestyle-ipo-drhp-filing",
-        "te": "https://marketmunafa.com/te/posts/2026/12/zest-lifestyle-ipo-drhp-filing"
+        "en": "https://marketmunafa.com/posts/2026/12/zest-lifestyle-ipo-price-band-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/zest-lifestyle-ipo-price-band-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/zest-lifestyle-ipo-price-band-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/zest-lifestyle-ipo-price-band-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/zest-lifestyle-ipo-price-band-review"
       },
       "titles": {
-        "en": "Zest Lifestyle Submits DRHP With BSE SME: Where Will the Funds Go?",
-        "gu": "ઝેસ્ટ લાઈફસ્ટાઈલ લિમિટેડે BSE SME પર ફાઈલ કર્યો DRHP: જાણી લો બિઝનેસ અને પ્રમોટરની વિગતો",
-        "hi": "ज़ेस्ट लाइफस्टाइल ने बीएसई एसएमई पर दाखिल किया डीआरएचपी: जानिए क्या है कंपनी का कारोबार और फंड जुटाने की योजना",
-        "ta": "ஜெஸ்ட் லைஃப்ஸ்டைல் பிஎஸ்இ எஸ்எம்இ ஐபிஓ டிஆர்எப்பி தாக்கல்: முக்கிய விவரங்கள்",
-        "te": "సెస్ట్ లైఫ్‌స్టైల్ ఎస్ఎంఈ ఐపీఓ డ్రాఫ్ట్ ఫైలింగ్: వివరాలు మరియు వ్యాపార ప్రొఫైల్"
+        "en": "Zest Lifestyle IPO Review 2026: Revenue of ₹46.02 Cr, 3-Year Profit & Key Debt Risks",
+        "gu": "ઝેસ્ટ લાઈફસ્ટાઈલ IPO રિવ્યૂ 2026: કમાણી, વેલ્યુએશન અને ગ્રોથની વિગતો",
+        "hi": "ज़ेस्ट लाइफस्टाइल आईपीओ रिव्यू 2026: बिजनेस, 3 साल की कमाई और वैल्युएशन चेक",
+        "ta": "செஸ்ட் லைஃப்ஸ்டைல் ஐபிஓ விமர்சனம்: வருவாய், லாபம் மற்றும் பிஎஸ்இ எஸ்எம்இ விவரங்கள்",
+        "te": "జెస్ట్ లైఫ్ స్టైల్ ఐపిఓ రివ్యూ: బి, 3 సంవత్సరాల ఆర్థిక ఫలితాలు & వ్యాల్యుయేషన్"
       },
-      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/zest-lifestyle-ipo-drhp-filing.jpg",
-      "updated_at": "2026-12-26T17:16:52+05:30",
-      "ipo_post_stage": "drhp_filing"
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/zest-lifestyle-ipo-price-band-review.jpg",
+      "updated_at": "2026-12-26T17:33:33+05:30",
+      "ipo_post_stage": "ipo_review"
     },
     {
       "slug": "straive-ipo-drhp-filing",
