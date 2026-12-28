@@ -5,9 +5,18 @@
     <link>https://marketmunafa.com/</link>
     <description>Indian Stock Market, NSE/BSE Order Wins, Quarterly Results, Intraday Pivots &amp; IPO News</description>
     <language>en-in</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:40:24 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:43:22 +0530</lastBuildDate>
     <atom:link href="https://marketmunafa.com/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>US Dollar Index at 106.37 and WTI Crude at $81.20: How Global Markets Impact Indian Equities</title>
+      <link>https://marketmunafa.com/posts/2026/12/us-dollar-index-wti-crude-global-2026-12-28</link>
+      <guid isPermaLink="true">https://marketmunafa.com/posts/2026/12/us-dollar-index-wti-crude-global-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 15:43:21 +0530</pubDate>
+      <category>US MARKET</category>
+      <description>US Dollar Index trades at 106.37 while WTI Crude drops 3.72 percent to $81.20. Analyze the macro impact on Indian markets and currency movements.</description>
+      <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/us-dollar-index-wti-crude-global-2026-12-28.jpg" medium="image" width="1280" height="720" />
+    </item>
     <item>
       <title>NSE January 2027 CBRICS Calendar &amp; Greenply Updates</title>
       <link>https://marketmunafa.com/posts/2026/12/nse-new-rules-greenply-industries-28-dec-2026</link>
@@ -268,15 +277,6 @@
       <category>SEBI NEWS</category>
       <description>SEBI cuts SME IPO minimum application value to ₹1 lakh, reduces trading lots to 1 share, and removes the additional FPI disclosure framework.</description>
       <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/sebi-key-decisions-taken-board-meeting-22-dec-2026.jpg" medium="image" width="1280" height="720" />
-    </item>
-    <item>
-      <title>SEBI Penalizes SMC Global Securities Over Client Fund Mismatch</title>
-      <link>https://marketmunafa.com/posts/2026/12/sebi-adjudication-order-matter-inspection-smc-22-dec-2026</link>
-      <guid isPermaLink="true">https://marketmunafa.com/posts/2026/12/sebi-adjudication-order-matter-inspection-smc-22-dec-2026</guid>
-      <pubDate>Tue, 22 Dec 2026 23:53:23 +0530</pubDate>
-      <category>SEBI NEWS</category>
-      <description>SEBI penalizes SMC Global Securities after inspection reveals ₹229.71 crore client fund mismatch and unauthorized mapping issues.</description>
-      <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/sebi-adjudication-order-matter-inspection-smc-22-dec-2026.jpg" medium="image" width="1280" height="720" />
     </item>
   </channel>
 </rss>
