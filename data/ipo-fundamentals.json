@@ -1,8 +1,146 @@
 {
-  "updated_at": "2026-12-29T00:48:29+05:30",
+  "updated_at": "2026-12-29T01:02:05+05:30",
   "total": 59,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "fareye-technologies-ipo-review",
+      "company": "FAREYE TECHNOLOGIES",
+      "segment": "-",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "4,81,79,907 Equity Shares",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "Check Official RHP",
+      "latest_period": "FY26",
+      "revenue": "₹246.58 Cr",
+      "pat": "-₹9.41 Cr",
+      "net_worth": "₹272.40 Cr",
+      "borrowings": "₹0 Cr",
+      "scorecard": {
+        "score": 27,
+        "max_score": 65,
+        "score_display": "27 / 65",
+        "normalized_pct": 42,
+        "star_rating": 2.0,
+        "star_rating_display": "2.0 / 5",
+        "verdict_code": "caution",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "annualised_period": null,
+        "annualised_months": null,
+        "annualised_eps": null,
+        "annualised_pe": null,
+        "valuation_eps": null,
+        "valuation_pe": null,
+        "valuation_eps_basis": "EPS",
+        "blend_mode": "full_fy",
+        "post_ipo_eps": null,
+        "pre_ipo_eps": null,
+        "eps_basis": "EPS",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "valuation_band": {
+          "applicable": false
+        },
+        "roe_pct": -3.45,
+        "pat_margin_pct": -3.82,
+        "rev_growth_yoy_pct": 24.6,
+        "pat_growth_yoy_pct": null,
+        "debt_to_equity": 0.0,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "negative",
+        "cfo_summary": "Negative Operating Cash Flow across reported period(s) (Latest: -₹19.34 Cr) — watch cash conversion vs reported profit.",
+        "cfo_rows": [
+          {
+            "period": "FY26",
+            "cfo_str": "-₹19.34 Cr",
+            "cfo_cr": -19.34
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "-₹48.74 Cr",
+            "cfo_cr": -48.74
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "-₹83.58 Cr",
+            "cfo_cr": -83.58
+          }
+        ],
+        "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +22.52 percentage points (-26.34% in FY25 to -3.82% in FY26); track whether this pre-IPO margin jump sustains post-listing.",
+        "listed_peers": [],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +24.6% YoY",
+            "reading": "Moderate / mixed growth",
+            "score": 12,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE -3.45% | PAT Margin -3.82%",
+            "reading": "Negative ROE (loss-making)",
+            "score": 2,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.00 (FY26)",
+            "reading": "Nearly debt-free balance sheet | Negative CFO",
+            "score": 12,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "0/3 Profitable FYs",
+            "reading": "Earnings volatility / loss risk",
+            "score": 1,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/fareye-technologies-ipo-review",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/fareye-technologies-ipo-review",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/fareye-technologies-ipo-review",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/fareye-technologies-ipo-review",
+        "te": "https://marketmunafa.com/te/posts/2026/12/fareye-technologies-ipo-review"
+      },
+      "titles": {
+        "en": "FarEye Technologies IPO Review: DRHP Financials, 3-Year Earnings & Risks",
+        "gu": "ફેરઆય ટેક્નોલોજીસ IPO રિવ્યૂ: ડેટા, 3 વર્ષની કમાણી, જોખમ અને જીએમપી સ્થિતિ",
+        "hi": "फेरेये टेक्नोलॉजीज आईपीओ रिव्यू: बिजनेस, तीन साल की वित्तीय स्थिति और मुख्य जोखिम",
+        "ta": "ஃபார்ஐ டெக்னாலஜிஸ் ஐபிஓ விவரங்கள்: வணிகம், நிதிநிலை மற்றும் முக்கிய ஆபத்துகள்",
+        "te": "ఫార్‌ఐ టెక్నాలజీస్ ఐపిఓ రివ్యూ: రెవెన్యూ ₹246.58 కోట్లు, ఫైనాన్షియల్స్"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/fareye-technologies-ipo-review.jpg",
+      "updated_at": "2026-12-29T01:02:05+05:30",
+      "ipo_post_stage": "ipo_review"
+    },
     {
       "slug": "abc-infratech-engineering-ipo-drhp-filing",
       "company": "ABC INFRATECH ENGINEERING LIMITED",
@@ -152,142 +290,6 @@
       "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/abc-infratech-engineering-ipo-drhp-filing.jpg",
       "updated_at": "2026-12-29T00:48:29+05:30",
       "ipo_post_stage": "ipo_review"
-    },
-    {
-      "slug": "fareye-technologies-ipo-review",
-      "company": "FAREYE TECHNOLOGIES",
-      "segment": "Mainboard",
-      "status_hint": "upcoming",
-      "price_band": "To Be Announced",
-      "issue_size": "Up to 48,179,907 Equity Shares of face value ₹1 each",
-      "lot_size": 0,
-      "open_date": "TBA",
-      "close_date": "TBA",
-      "registrar": "Check Official RHP",
-      "latest_period": "FY26",
-      "revenue": "₹246.58 Cr",
-      "pat": "-₹9.41 Cr",
-      "net_worth": "₹272.40 Cr",
-      "borrowings": "₹0 Cr",
-      "scorecard": {
-        "score": 27,
-        "max_score": 65,
-        "score_display": "27 / 65",
-        "normalized_pct": 42,
-        "verdict_code": "caution",
-        "valuation_code": "price_band_awaited",
-        "valuation_text": "Price Band Awaited (RHP)",
-        "ipo_pe": null,
-        "post_ipo_eps": null,
-        "peer_median_pe": null,
-        "implied_fair_value_inr": null,
-        "roe_pct": -3.45,
-        "pat_margin_pct": -3.82,
-        "rev_growth_yoy_pct": 24.6,
-        "pat_growth_yoy_pct": null,
-        "debt_to_equity": 0.0,
-        "fresh_issue_pct": null,
-        "ofs_pct": null,
-        "promoter_holding_pre_pct": null,
-        "promoter_holding_post_pct": null,
-        "cfo_status_code": "negative",
-        "cfo_summary": "Negative Operating Cash Flow across reported period(s) (Latest: -₹19.34 Cr) — watch cash conversion vs reported profit.",
-        "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +22.52 percentage points (-26.34% in FY25 to -3.82% in FY26); track whether this pre-IPO margin jump sustains post-listing.",
-        "listed_peers": [],
-        "document_source_label": "Official DRHP PDF",
-        "rows": [
-          {
-            "key": "valuation",
-            "label": "Valuation (P/E vs Peers)",
-            "metric": "TBA",
-            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
-            "score": null,
-            "max": null
-          },
-          {
-            "key": "growth",
-            "label": "Revenue & PAT Growth (YoY)",
-            "metric": "Rev +24.6% YoY",
-            "reading": "Moderate / mixed growth",
-            "score": 12,
-            "max": 20
-          },
-          {
-            "key": "profitability",
-            "label": "Profitability (ROE & Margin)",
-            "metric": "ROE -3.45% | PAT Margin -3.82%",
-            "reading": "Negative ROE (loss-making)",
-            "score": 2,
-            "max": 20
-          },
-          {
-            "key": "debt_cfo",
-            "label": "Debt & Cash Flow Check",
-            "metric": "Debt/Equity 0.00 (FY26)",
-            "reading": "Nearly debt-free balance sheet | Negative CFO",
-            "score": 12,
-            "max": 15
-          },
-          {
-            "key": "issue_structure",
-            "label": "Issue Structure (Fresh vs OFS)",
-            "metric": "TBA",
-            "reading": "Fresh Issue vs OFS split awaited from RHP",
-            "score": null,
-            "max": null
-          },
-          {
-            "key": "quality_balance",
-            "label": "Earnings Consistency",
-            "metric": "0/3 Profitable FYs",
-            "reading": "Earnings volatility / loss risk",
-            "score": 1,
-            "max": 10
-          }
-        ],
-        "star_rating": 2.0,
-        "star_rating_display": "2.0 / 5",
-        "valuation_eps_basis": "EPS",
-        "blend_mode": "full_fy",
-        "eps_basis": "EPS",
-        "valuation_band": {
-          "applicable": false
-        },
-        "cfo_rows": [
-          {
-            "period": "FY26",
-            "cfo_str": "-₹19.34 Cr",
-            "cfo_cr": -19.34
-          },
-          {
-            "period": "FY25",
-            "cfo_str": "-₹48.74 Cr",
-            "cfo_cr": -48.74
-          },
-          {
-            "period": "FY24",
-            "cfo_str": "-₹83.58 Cr",
-            "cfo_cr": -83.58
-          }
-        ]
-      },
-      "urls": {
-        "en": "https://marketmunafa.com/posts/2026/12/fareye-technologies-ipo-review",
-        "gu": "https://marketmunafa.com/gu/posts/2026/12/fareye-technologies-ipo-review",
-        "hi": "https://marketmunafa.com/hi/posts/2026/12/fareye-technologies-ipo-review",
-        "ta": "https://marketmunafa.com/ta/posts/2026/12/fareye-technologies-ipo-review",
-        "te": "https://marketmunafa.com/te/posts/2026/12/fareye-technologies-ipo-review"
-      },
-      "titles": {
-        "en": "FarEye Technologies Files DRHP With SEBI: Business Model, ₹246.58 Cr Revenue & Financials",
-        "gu": "ફેરઆઈ ટેક્નોલોજી્સે SEBI સમક્ષ DRHP ફાઇલ કર્યું: ₹246.58 કરોડની આવક અને બિઝનેસનું પૂરું ચિત્ર",
-        "hi": "फेरेये टेक्नोलॉजीज ने सेबी के पास दाखिल किया DRHP: जानें कंपनी का बिजनेस और ₹246.58 करोड़ का राजस्व",
-        "ta": "ஃபேர்டெக்னாலஜிஸ் நிறுவனம் செபியிடம் DRHP தாக்கல்: ₹246.58 கோடி வருவாய் விவரங்கள்",
-        "te": "ఫేరెయ్ టెక్నాలజీస్ సెబీ వద్ద డీఆర్‌హెచ్‌పి దాఖలు: వ్యాపారం మరియు ₹246.58 కోట్ల ఆదాయ వివరాలు"
-      },
-      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/fareye-technologies-ipo-review.jpg",
-      "updated_at": "2026-12-29T00:29:19+05:30",
-      "ipo_post_stage": "drhp_filing"
     },
     {
       "slug": "abc-infratech-ipo-details",
