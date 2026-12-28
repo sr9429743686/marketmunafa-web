@@ -156,7 +156,7 @@
     {
       "slug": "fareye-technologies-ipo-review",
       "company": "FAREYE TECHNOLOGIES",
-      "segment": "-",
+      "segment": "Mainboard",
       "status_hint": "upcoming",
       "price_band": "To Be Announced",
       "issue_size": "Up to 48,179,907 Equity Shares of face value ₹1 each",
@@ -174,29 +174,13 @@
         "max_score": 65,
         "score_display": "27 / 65",
         "normalized_pct": 42,
-        "star_rating": 2.0,
-        "star_rating_display": "2.0 / 5",
         "verdict_code": "caution",
         "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
         "ipo_pe": null,
-        "annualised_period": null,
-        "annualised_months": null,
-        "annualised_eps": null,
-        "annualised_pe": null,
-        "valuation_eps": null,
-        "valuation_pe": null,
-        "valuation_eps_basis": "EPS",
-        "blend_mode": "full_fy",
         "post_ipo_eps": null,
-        "pre_ipo_eps": null,
-        "eps_basis": "EPS",
-        "post_ipo_market_cap_cr": null,
         "peer_median_pe": null,
-        "pe_vs_peer_pct": null,
         "implied_fair_value_inr": null,
-        "valuation_band": {
-          "applicable": false
-        },
         "roe_pct": -3.45,
         "pat_margin_pct": -3.82,
         "rev_growth_yoy_pct": 24.6,
@@ -208,6 +192,67 @@
         "promoter_holding_post_pct": null,
         "cfo_status_code": "negative",
         "cfo_summary": "Negative Operating Cash Flow across reported period(s) (Latest: -₹19.34 Cr) — watch cash conversion vs reported profit.",
+        "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +22.52 percentage points (-26.34% in FY25 to -3.82% in FY26); track whether this pre-IPO margin jump sustains post-listing.",
+        "listed_peers": [],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": null
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Rev +24.6% YoY",
+            "reading": "Moderate / mixed growth",
+            "score": 12,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "ROE -3.45% | PAT Margin -3.82%",
+            "reading": "Negative ROE (loss-making)",
+            "score": 2,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "Debt/Equity 0.00 (FY26)",
+            "reading": "Nearly debt-free balance sheet | Negative CFO",
+            "score": 12,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": null
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "0/3 Profitable FYs",
+            "reading": "Earnings volatility / loss risk",
+            "score": 1,
+            "max": 10
+          }
+        ],
+        "star_rating": 2.0,
+        "star_rating_display": "2.0 / 5",
+        "valuation_eps_basis": "EPS",
+        "blend_mode": "full_fy",
+        "eps_basis": "EPS",
+        "valuation_band": {
+          "applicable": false
+        },
         "cfo_rows": [
           {
             "period": "FY26",
@@ -223,53 +268,6 @@
             "period": "FY24",
             "cfo_str": "-₹83.58 Cr",
             "cfo_cr": -83.58
-          }
-        ],
-        "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +22.52 percentage points (-26.34% in FY25 to -3.82% in FY26); track whether this pre-IPO margin jump sustains post-listing.",
-        "listed_peers": [],
-        "document_source_label": "Official DRHP PDF",
-        "rows": [
-          {
-            "key": "valuation",
-            "metric": "TBA",
-            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
-            "score": null,
-            "max": 25
-          },
-          {
-            "key": "growth",
-            "metric": "Rev +24.6% YoY",
-            "reading": "Moderate / mixed growth",
-            "score": 12,
-            "max": 20
-          },
-          {
-            "key": "profitability",
-            "metric": "ROE -3.45% | PAT Margin -3.82%",
-            "reading": "Negative ROE (loss-making)",
-            "score": 2,
-            "max": 20
-          },
-          {
-            "key": "debt_cfo",
-            "metric": "Debt/Equity 0.00 (FY26)",
-            "reading": "Nearly debt-free balance sheet | Negative CFO",
-            "score": 12,
-            "max": 15
-          },
-          {
-            "key": "issue_structure",
-            "metric": "TBA",
-            "reading": "Fresh Issue vs OFS split awaited from RHP",
-            "score": null,
-            "max": 10
-          },
-          {
-            "key": "quality_balance",
-            "metric": "0/3 Profitable FYs",
-            "reading": "Earnings volatility / loss risk",
-            "score": 1,
-            "max": 10
           }
         ]
       },
