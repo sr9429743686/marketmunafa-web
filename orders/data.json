@@ -2,7 +2,7 @@
   {
     "id": "ord_abeae4a4d5",
     "company_name": "Premier Explosives Limited",
-    "short_company_name": "Premier Explosives",
+    "short_company_name": "Premier Explosives Limited",
     "order_value_cr": 374.84,
     "order_value_display": "₹374.84 Cr",
     "client_name": "Government of the Republic of India, Ministry of Defence",
@@ -15,14 +15,11 @@
     "debt_to_equity": null,
     "is_debt_free": false,
     "ratio_pct": 12.95,
-    "source": "NSE Announcement",
-    "date": "28 Dec 2026",
-    "iso_date": "2026-12-28T18:39:50+05:30",
-    "event_ts": 1798460099.0,
-    "added_ts": 1798463390.2758477,
-    "article_url": "https://marketmunafa.com/posts/2026/12/rail-vikas-premier-explosives-order-wins-28-dec-2026#ord_abeae4a4d5",
+    "source": "NSE/BSE Filing",
     "filing_url": "https://nsearchives.nseindia.in/corporate/PREMEXPLN_28122026174412_BSENSEReceiptofOrdersMOD28122026.pdf",
-    "verified": true
+    "iso_date": "2026-12-28T18:39:50+05:30",
+    "verified": true,
+    "article_url": "https://marketmunafa.com/posts/2026/12/rail-vikas-premier-explosives-order-wins-28-dec-2026#ord_abeae4a4d5"
   },
   {
     "id": "ord_fa027d108a",
