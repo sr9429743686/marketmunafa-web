@@ -1,8 +1,146 @@
 {
-  "updated_at": "2026-12-28T19:43:37+05:30",
-  "total": 55,
+  "updated_at": "2026-12-28T19:57:23+05:30",
+  "total": 56,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "universal-prophylactic-ipo-drhp-filing-bse",
+      "company": "Universal Prophylactic",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "44,40,000 Equity Shares",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "Check Official RHP",
+      "latest_period": "Q1 FY27",
+      "revenue": "₹13.65 Cr",
+      "pat": "₹3.84 Cr",
+      "net_worth": "₹26.68 Cr",
+      "borrowings": "₹0.14 Cr",
+      "scorecard": {
+        "score": 68,
+        "max_score": 75,
+        "score_display": "68 / 75",
+        "normalized_pct": 91,
+        "star_rating": 4.5,
+        "star_rating_display": "4.5 / 5",
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "annualised_period": null,
+        "annualised_months": null,
+        "annualised_eps": null,
+        "annualised_pe": null,
+        "valuation_eps": null,
+        "valuation_pe": null,
+        "valuation_eps_basis": "EPS",
+        "blend_mode": "full_fy",
+        "post_ipo_eps": null,
+        "pre_ipo_eps": null,
+        "eps_basis": "EPS",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "valuation_band": {
+          "applicable": false
+        },
+        "roe_pct": 29.74,
+        "pat_margin_pct": 20.43,
+        "rev_growth_yoy_pct": 4.0,
+        "pat_growth_yoy_pct": 35.8,
+        "debt_to_equity": 0.01,
+        "fresh_issue_pct": 100.0,
+        "ofs_pct": 0.0,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "positive",
+        "cfo_summary": "Positive Operating Cash Flow across all 3 reported period(s) (Latest: ₹6.53 Cr).",
+        "cfo_rows": [
+          {
+            "period": "FY26",
+            "cfo_str": "₹6.53 Cr",
+            "cfo_cr": 6.53
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "₹3.60 Cr",
+            "cfo_cr": 3.6
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "₹3.97 Cr",
+            "cfo_cr": 3.97
+          }
+        ],
+        "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +4.78 percentage points (15.65% in FY24 to 20.43% in FY25); track whether this pre-IPO margin jump sustains post-listing.",
+        "listed_peers": [],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev +4.0% YoY | PAT +35.8% YoY",
+            "reading": "Consistent growth",
+            "score": 15,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 29.74% | PAT Margin 20.43%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.01 (FY25)",
+            "reading": "Nearly debt-free balance sheet | Positive CFO",
+            "score": 15,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 100% | OFS 0%",
+            "reading": "Majority funds go into company growth/debt reduction",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/universal-prophylactic-ipo-drhp-filing-bse",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/universal-prophylactic-ipo-drhp-filing-bse",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/universal-prophylactic-ipo-drhp-filing-bse",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/universal-prophylactic-ipo-drhp-filing-bse",
+        "te": "https://marketmunafa.com/te/posts/2026/12/universal-prophylactic-ipo-drhp-filing-bse"
+      },
+      "titles": {
+        "en": "Universal Prophylactic Files DRHP With BSE SME: 3-Year Profit Track Record, Debt & Risks",
+        "gu": "યુનિવર્સલ પ્રોફાઈલેક્ટિકે BSE SME પર ડ્રાફ્ટ પેપર ફાઈલ કર્યા: 3 વર્ષની કમાણી અને દેવાની સ્થિતિ",
+        "hi": "यूनिवर्सल प्रोफिलैक्टिक आईपीओ: बीएसई एसएमई पर डीआरएचपी दाखिल, जानिए बिजनेस और वित्तीय आंकड़े",
+        "ta": "யுனிவர்சல் ப்ராபிலாக்டிக் ஐபிஓ drhp தாக்கல்: வணிகம், 3 ஆண்டு முடிவுகள் & அபாயங்கள்",
+        "te": "యూనివర్సల్ ప్రొఫిలాక్టిక్ బిఎస్ఈ ఎస్‌ఎంఈ డిఆర్‌హెచ్‌పి ఫైలింగ్: వ్యాపారం, 3 ఏళ్ల లాభాలు & అప్పుల వివరాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/universal-prophylactic-ipo-drhp-filing-bse.jpg",
+      "updated_at": "2026-12-28T19:57:23+05:30",
+      "ipo_post_stage": "drhp_filing"
+    },
     {
       "slug": "chaitanya-projects-consultancy-ipo-drhp-filing",
       "company": "Chaitanya Projects Consultancy",
