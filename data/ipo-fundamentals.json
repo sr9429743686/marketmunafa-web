@@ -1,8 +1,158 @@
 {
-  "updated_at": "2026-12-29T00:29:20+05:30",
-  "total": 58,
+  "updated_at": "2026-12-29T00:48:29+05:30",
+  "total": 59,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "abc-infratech-engineering-ipo-drhp-filing",
+      "company": "ABC INFRATECH ENGINEERING LIMITED",
+      "segment": "SME",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "45,93,600 Equity Shares",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "Check Official RHP",
+      "latest_period": "FY26",
+      "revenue": "₹54.86 Cr",
+      "pat": "₹3.84 Cr",
+      "net_worth": "₹0.38 Cr",
+      "borrowings": "-",
+      "scorecard": {
+        "score": 40,
+        "max_score": 50,
+        "score_display": "40 / 50",
+        "normalized_pct": 80,
+        "star_rating": 4.0,
+        "star_rating_display": "4.0 / 5",
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "annualised_period": null,
+        "annualised_months": null,
+        "annualised_eps": null,
+        "annualised_pe": null,
+        "valuation_eps": null,
+        "valuation_pe": null,
+        "valuation_eps_basis": "EPS",
+        "blend_mode": "full_fy",
+        "post_ipo_eps": null,
+        "pre_ipo_eps": null,
+        "eps_basis": "EPS",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": 20.81,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "valuation_band": {
+          "applicable": false
+        },
+        "roe_pct": 1010.53,
+        "pat_margin_pct": 7.0,
+        "rev_growth_yoy_pct": -20.9,
+        "pat_growth_yoy_pct": 53.0,
+        "debt_to_equity": null,
+        "fresh_issue_pct": null,
+        "ofs_pct": null,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "mixed",
+        "cfo_summary": "Mixed Operating Cash Flow (3 positive, 1 negative periods; Latest: ₹4.93 Cr).",
+        "cfo_rows": [
+          {
+            "period": "Five months ended Au",
+            "cfo_str": "₹4.93 Cr",
+            "cfo_cr": 4.93
+          },
+          {
+            "period": "FY26",
+            "cfo_str": "₹0.45 Cr",
+            "cfo_cr": 0.45
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "₹3.25 Cr",
+            "cfo_cr": 3.25
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "-₹0.38 Cr",
+            "cfo_cr": -0.38
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "Bansal Roofing Products Limited",
+            "pe": 20.81,
+            "roe": 47.62,
+            "revenue": "₹154.30 Cr"
+          }
+        ],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Rev -20.9% YoY | PAT +53.0% YoY",
+            "reading": "Moderate / mixed growth",
+            "score": 12,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 1010.53% | PAT Margin 7.00%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "TBA",
+            "reading": "Borrowings & Operating Cash Flow awaited from Balance Sheet / RHP",
+            "score": null,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "TBA",
+            "reading": "Fresh Issue vs OFS split awaited from RHP",
+            "score": null,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/abc-infratech-engineering-ipo-drhp-filing",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/abc-infratech-engineering-ipo-drhp-filing",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/abc-infratech-engineering-ipo-drhp-filing",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/abc-infratech-engineering-ipo-drhp-filing",
+        "te": "https://marketmunafa.com/te/posts/2026/12/abc-infratech-engineering-ipo-drhp-filing"
+      },
+      "titles": {
+        "en": "ABC Infratech Engineering IPO Review: Balance Sheet, 3-Year Earnings & Peer P/E Comparison",
+        "gu": "એબીસી ઇન્ફ્રાટેક એન્જિનિયરિંગ IPO રિવ્યૂ: બિઝનેસ મોડેલ, કમાણી અને ફાઇનાન્શિયલ આંકડા",
+        "hi": "एबीसी इंफ्राटेक इंजीनियरिंग आईपीओ ड्राफ्ट: जानें कारोबार, वित्तीय स्थिति और मुख्य आंकड़े",
+        "ta": "ஏபிசி இன்ஃப்ராடெக் என்ஜினியரிங் ஐபிஓ விவரங்கள் மற்றும் நிதி நிலைமதிப்பு",
+        "te": "ఏబీసీ ఇన్ఫ్రాటెక్ ఇంజనీరింగ్ ఐపీఓ రివ్యూ: వ్యాపారం, ఆర్థిక ఫలితాలు మరియు బ్యాలెన్స్ షీట్ వివరాలు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/abc-infratech-engineering-ipo-drhp-filing.jpg",
+      "updated_at": "2026-12-29T00:48:29+05:30",
+      "ipo_post_stage": "ipo_review"
+    },
     {
       "slug": "fareye-technologies-ipo-review",
       "company": "FAREYE TECHNOLOGIES",
