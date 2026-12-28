@@ -1,0 +1,44 @@
+name: Clean Sitemap (MarketMunafa)
+
+on:
+  workflow_dispatch:
+    inputs:
+      clean_langs:
+        description: "Languages to include (en,gu,hi,ta,te)"
+        required: true
+        default: "en,gu,hi,ta,te"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  clean-sitemap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Rebuild Clean sitemap.xml Only
+        env:
+          SITE_BASE_URL: https://marketmunafa.com
+          CLEAN_LANGS: ${{ github.event.inputs.clean_langs }}
+        run: python -u .github/scripts/clean_sitemap.py
+
+      - name: Commit & Push sitemap.xml
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sitemap.xml
+          if git diff --cached --quiet; then
+            echo "sitemap.xml is already clean."
+          else
+            git commit -m "chore: rebuild clean sitemap.xml"
+            git push
+          fi
