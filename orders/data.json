@@ -2,7 +2,7 @@
   {
     "id": "ord_5d8beed9f8",
     "company_name": "SPML Infra Limited",
-    "short_company_name": "SPML Infra",
+    "short_company_name": "SPML Infra Limited",
     "order_value_cr": 532.0,
     "order_value_display": "₹532.00 Cr",
     "client_name": "Power Grid Corporation of India Limited",
@@ -15,14 +15,11 @@
     "debt_to_equity": null,
     "is_debt_free": false,
     "ratio_pct": 44.3,
-    "source": "NSE Announcement",
-    "date": "29 Dec 2026",
-    "iso_date": "2026-12-29T11:33:22+05:30",
-    "event_ts": 1798520152.0,
-    "added_ts": 1798524202.1433458,
-    "article_url": "https://marketmunafa.com/posts/2026/12/spml-infra-532-cr-order-win-29-dec-2026#ord_5d8beed9f8",
+    "source": "NSE/BSE Filing",
     "filing_url": "https://nsearchives.nseindia.in/corporate/SPMLINFRA_29122026102534_Cover_letter_signed-output__1_.pdf",
-    "verified": true
+    "iso_date": "2026-12-29T11:33:22+05:30",
+    "verified": true,
+    "article_url": "https://marketmunafa.com/posts/2026/12/spml-infra-532-cr-order-win-29-dec-2026#ord_5d8beed9f8"
   },
   {
     "id": "ord_abeae4a4d5",
