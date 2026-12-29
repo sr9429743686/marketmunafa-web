@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/nse-dividend-kama-holdings-29-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T22:49:44+05:30</news:publication_date>
+      <news:title>NSE Adjusts IOC F&amp;O Contracts; Kama Holdings Buyback &amp; Dixon Updates (29 Dec)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/nse-dividend-kama-holdings-29-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T22:49:44+05:30</news:publication_date>
+      <news:title>NSE Exchange Update: IOC F&amp;O कॉन्ट्रैक्ट्स में बदलाव और बाजार की बड़ी खबरें</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/solar-industries-3400-cr-order-wins-29-dec-2026</loc>
     <news:news>
       <news:publication>
@@ -57,17 +79,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://marketmunafa.com/posts/2026/12/nse-ipo-listing-29-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T20:20:23+05:30</news:publication_date>
-      <news:title>NSE Lists Sagar Defence &amp; Supreet Chemicals IPOs</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://marketmunafa.com/gu/posts/2026/12/nse-ipo-listing-29-dec-2026</loc>
     <news:news>
       <news:publication>
@@ -76,17 +87,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T20:20:23+05:30</news:publication_date>
       <news:title>NSE Exchange Update: Sagar Defence IPO, Dixon JV Cancelled &amp; Top Market Filings (29 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/nse-ipo-listing-29-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T20:20:23+05:30</news:publication_date>
-      <news:title>NSE पर Sagar Defence Engineering का IPO लिस्टिंग और JSW Steel रिजल्ट डेट (29 Dec)</news:title>
     </news:news>
   </url>
   <url>
