@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/us-nasdaq-dow-wall-street-india-2026-12-29</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T11:39:40+05:30</news:publication_date>
+      <news:title>US Market Update 29 Dec 2026: S&amp;P 500 +1.61%, Nasdaq +0.81%, Dow +1.83% — Wall Street &amp; India Impact</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/gu/posts/2026/12/us-nasdaq-dow-wall-street-india-2026-12-29</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>gu</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T11:39:40+05:30</news:publication_date>
+      <news:title>US માર્કેટ અપડેટ: એસ એન્ડ પી 500 1.61% અને નાસ્ડેક 0.81% વધીને બંધ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/us-nasdaq-dow-wall-street-india-2026-12-29</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T11:39:40+05:30</news:publication_date>
+      <news:title>यूएस मार्केट अपडेट: एसएंडपी 500 +1.61% और नैस्डैक +0.81% उछला, जानिए भारतीय बाजारों पर असर</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/ta/posts/2026/12/us-nasdaq-dow-wall-street-india-2026-12-29</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>ta</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T11:39:40+05:30</news:publication_date>
+      <news:title>அமெரிக்க பங்குச்சந்தை இன்று: எஸ் அண்ட் பி 7,418 புள்ளிகள் உயர்வு | இந்தியச் சந்தை தாக்கம்</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/te/posts/2026/12/us-nasdaq-dow-wall-street-india-2026-12-29</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>te</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T11:39:40+05:30</news:publication_date>
+      <news:title>వాల్ స్ట్రీట్ అప్‌డేట్: ఎస్ అండ్ పి 500 +1.61%, నాస్‌డాక్ +0.81% — మార్కెట్ ప్రభావం</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/rbi-imposes-penalty-udhamsinghnagar-district-coo-2026-12-29</loc>
     <news:news>
       <news:publication>
