@@ -1,7 +1,187 @@
 {
   "active_quarter": "Q2 FY27",
-  "updated_at": "29 Dec 2026, 04:23 AM IST",
+  "updated_at": "29 Dec 2026, 01:04 PM IST",
   "results": [
+    {
+      "company": "Kama Holdings Ltd",
+      "screener_slug": "/company/kamahold/consolidated/",
+      "basis": "Consolidated",
+      "cmp": 2333.0,
+      "market_cap": 7487.0,
+      "roe": 12.6,
+      "roce": 14.0,
+      "debt_to_equity": 0.63,
+      "fundamental_score": 13.3,
+      "is_debt_free": false,
+      "curr_q_label": "Sep 2026",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026",
+      "prev_yoy_label": "Sep 2025",
+      "rev_curr": 4942.0,
+      "rev_qoq_prev": 5071.0,
+      "rev_yoy_prev": 3672.0,
+      "gp_curr": 969.0,
+      "gp_qoq_prev": 1258.0,
+      "gp_yoy_prev": 792.0,
+      "np_curr": 504.0,
+      "np_qoq_prev": 762.0,
+      "np_yoy_prev": 390.0,
+      "quarterly_history": [
+        {
+          "q": "Jun 25",
+          "net_profit": 436.0
+        },
+        {
+          "q": "Sep 25",
+          "net_profit": 390.0
+        },
+        {
+          "q": "Dec 25",
+          "net_profit": 434.0
+        },
+        {
+          "q": "Mar 26",
+          "net_profit": 584.0
+        },
+        {
+          "q": "Jun 26",
+          "net_profit": 762.0
+        },
+        {
+          "q": "Sep 26",
+          "net_profit": 504.0
+        }
+      ],
+      "rev_qoq": -2.5,
+      "rev_yoy": 34.6,
+      "gp_qoq": -23.0,
+      "gp_yoy": 22.3,
+      "net_profit_qoq": -33.9,
+      "net_profit_yoy": 29.2,
+      "post_url": "https://marketmunafa.com/posts/2026/12/kama-holdings-buyback-dcm-shriram-jsw-steel-29-dec-2026",
+      "date": "2026-12-29",
+      "date_display": "29 Dec 2026"
+    },
+    {
+      "company": "DCM Shriram Ltd",
+      "screener_slug": "/company/dcmshriram/consolidated/",
+      "basis": "Consolidated",
+      "cmp": 800.0,
+      "market_cap": 12475.0,
+      "roe": 11.5,
+      "roce": 11.5,
+      "debt_to_equity": 0.24,
+      "fundamental_score": 11.5,
+      "is_debt_free": false,
+      "curr_q_label": "Sep 2026",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026",
+      "prev_yoy_label": "Sep 2025",
+      "rev_curr": 3977.0,
+      "rev_qoq_prev": 3564.0,
+      "rev_yoy_prev": 3272.0,
+      "gp_curr": 291.0,
+      "gp_qoq_prev": 337.0,
+      "gp_yoy_prev": 309.0,
+      "np_curr": 106.0,
+      "np_qoq_prev": 693.0,
+      "np_yoy_prev": 159.0,
+      "quarterly_history": [
+        {
+          "q": "Jun 25",
+          "net_profit": 114.0
+        },
+        {
+          "q": "Sep 25",
+          "net_profit": 159.0
+        },
+        {
+          "q": "Dec 25",
+          "net_profit": 213.0
+        },
+        {
+          "q": "Mar 26",
+          "net_profit": 371.0
+        },
+        {
+          "q": "Jun 26",
+          "net_profit": 693.0
+        },
+        {
+          "q": "Sep 26",
+          "net_profit": 106.0
+        }
+      ],
+      "rev_qoq": 11.6,
+      "rev_yoy": 21.5,
+      "gp_qoq": -13.6,
+      "gp_yoy": -5.8,
+      "net_profit_qoq": -84.7,
+      "net_profit_yoy": -33.3,
+      "post_url": "https://marketmunafa.com/posts/2026/12/kama-holdings-buyback-dcm-shriram-jsw-steel-29-dec-2026",
+      "date": "2026-12-29",
+      "date_display": "29 Dec 2026"
+    },
+    {
+      "company": "JSW Steel Ltd",
+      "screener_slug": "/company/jswsteel/consolidated/",
+      "basis": "Consolidated",
+      "cmp": 1302.0,
+      "market_cap": 318361.0,
+      "roe": 10.2,
+      "roce": 11.0,
+      "debt_to_equity": 0.62,
+      "fundamental_score": 10.6,
+      "is_debt_free": false,
+      "curr_q_label": "Sep 2026",
+      "quarter_tag": "Q2 FY27",
+      "prev_qoq_label": "Jun 2026",
+      "prev_yoy_label": "Sep 2025",
+      "rev_curr": 54486.0,
+      "rev_qoq_prev": 47364.0,
+      "rev_yoy_prev": 45152.0,
+      "gp_curr": 10120.0,
+      "gp_qoq_prev": 9285.0,
+      "gp_yoy_prev": 7027.0,
+      "np_curr": 5359.0,
+      "np_qoq_prev": 4696.0,
+      "np_yoy_prev": 1646.0,
+      "quarterly_history": [
+        {
+          "q": "Jun 25",
+          "net_profit": 2209.0
+        },
+        {
+          "q": "Sep 25",
+          "net_profit": 1646.0
+        },
+        {
+          "q": "Dec 25",
+          "net_profit": 2410.0
+        },
+        {
+          "q": "Mar 26",
+          "net_profit": 19243.0
+        },
+        {
+          "q": "Jun 26",
+          "net_profit": 4696.0
+        },
+        {
+          "q": "Sep 26",
+          "net_profit": 5359.0
+        }
+      ],
+      "rev_qoq": 15.0,
+      "rev_yoy": 20.7,
+      "gp_qoq": 9.0,
+      "gp_yoy": 44.0,
+      "net_profit_qoq": 14.1,
+      "net_profit_yoy": 225.6,
+      "post_url": "https://marketmunafa.com/posts/2026/12/kama-holdings-buyback-dcm-shriram-jsw-steel-29-dec-2026",
+      "date": "2026-12-29",
+      "date_display": "29 Dec 2026"
+    },
     {
       "company": "Swara Baby Products Ltd",
       "screener_slug": "/company/swara/consolidated/",
