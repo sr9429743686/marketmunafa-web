@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29T14:28:35+05:30",
+  "updated_at": "2026-12-29T15:00:13+05:30",
   "total": 60,
   "hidden_slugs": [],
   "items": [
     {
-      "slug": "battery-smart-ipo-filing-drhp-in-sebi",
+      "slug": "battery-smart-ipo-drhp-filing-in-sebi",
       "company": "Battery Smart",
       "segment": "Mainboard",
       "status_hint": "upcoming",
@@ -20,8 +20,8 @@
       "net_worth": "-",
       "borrowings": "-",
       "scorecard": {
-        "score": 27,
-        "max_score": 30,
+        "score": 14,
+        "max_score": 20,
         "score_display": "Partial Data Only",
         "normalized_pct": null,
         "star_rating": null,
@@ -49,21 +49,16 @@
         },
         "roe_pct": null,
         "pat_margin_pct": null,
-        "rev_growth_yoy_pct": 32.7,
+        "rev_growth_yoy_pct": 27.6,
         "pat_growth_yoy_pct": null,
         "debt_to_equity": null,
         "fresh_issue_pct": 50.0,
         "ofs_pct": 50.0,
         "promoter_holding_pre_pct": null,
         "promoter_holding_post_pct": null,
-        "cfo_status_code": "mixed",
-        "cfo_summary": "Mixed Operating Cash Flow (1 positive, 3 negative periods; Latest: ₹18.28 Cr).",
+        "cfo_status_code": "negative",
+        "cfo_summary": "Negative Operating Cash Flow across reported period(s) (Latest: -₹17.11 Cr) — watch cash conversion vs reported profit.",
         "cfo_rows": [
-          {
-            "period": "9M FY27",
-            "cfo_str": "₹18.28 Cr",
-            "cfo_cr": 18.28
-          },
           {
             "period": "FY26",
             "cfo_str": "-₹17.11 Cr",
@@ -93,10 +88,10 @@
           },
           {
             "key": "growth",
-            "metric": "Rev +32.7% YoY",
-            "reading": "Consistent growth",
-            "score": 20,
-            "max": 20
+            "metric": "Income +27.6% YoY",
+            "reading": "Revenue growing, but EBITDA negative (PAT awaited)",
+            "score": 7,
+            "max": 10
           },
           {
             "key": "profitability",
@@ -107,8 +102,8 @@
           },
           {
             "key": "debt_cfo",
-            "metric": "TBA",
-            "reading": "Borrowings & Operating Cash Flow awaited from Balance Sheet / RHP",
+            "metric": "CFO: -₹17.11 Cr",
+            "reading": "Negative CFO reported; Borrowings / Net Worth awaited from RHP",
             "score": null,
             "max": 15
           },
@@ -129,22 +124,22 @@
         ]
       },
       "urls": {
-        "en": "https://marketmunafa.com/posts/2026/12/battery-smart-ipo-filing-drhp-in-sebi",
-        "gu": "https://marketmunafa.com/gu/posts/2026/12/battery-smart-ipo-filing-drhp-in-sebi",
-        "hi": "https://marketmunafa.com/hi/posts/2026/12/battery-smart-ipo-filing-drhp-in-sebi",
-        "ta": "https://marketmunafa.com/ta/posts/2026/12/battery-smart-ipo-filing-drhp-in-sebi",
-        "te": "https://marketmunafa.com/te/posts/2026/12/battery-smart-ipo-filing-drhp-in-sebi"
+        "en": "https://marketmunafa.com/posts/2026/12/battery-smart-ipo-drhp-filing-in-sebi",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/battery-smart-ipo-drhp-filing-in-sebi",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/battery-smart-ipo-drhp-filing-in-sebi",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/battery-smart-ipo-drhp-filing-in-sebi",
+        "te": "https://marketmunafa.com/te/posts/2026/12/battery-smart-ipo-drhp-filing-in-sebi"
       },
       "titles": {
-        "en": "Battery Smart Files DRHP With SEBI: Inside Its Business & ₹83.60 Cr Revenue",
-        "gu": "બેટરી સ્માર્ટ એ SEBI સમક્ષ ડ્રૉફ્ટ પેપર રજૂ કર્યા: બિઝનેસ અને ₹83.60 કરોડની આવકનું પૃથ્થકરણ",
-        "hi": "बैटरी स्मार्ट ने सेबी के पास डीआरएचपी दाखिल किया: बिजनेस, ₹83.60 करोड़ राजस्व और मुख्य आंकड़े",
-        "ta": "பேட்டரி ஸ்மார்ட் செபி வசம் DRHP தாக்கல்: வணிகம் மற்றும் ₹83.60 கோடி வருவாய் முழு விவரம்",
-        "te": "బ్యాటరీ స్మార్ట్ సెబీ వద్ద డీఆర్‌హెచ్‌పీ దాఖలు: వ్యాపార వివరాలు మరియు ₹83.60 కోట్ల ఆదాయం"
+        "en": "Battery Smart IPO Review: Financials, Debt, Risks & GMP Reality",
+        "gu": "બેટરી સ્માર્ટ IPO રિવ્યૂ: પ્રાઇસ બેન્ડ, બિઝનેસ મોડેલ અને ફાયનાન્શિયલ આંકડા",
+        "hi": "बैटरी स्मार्ट आईपीओ रिव्यू: बिजनेस, आकड़े और जरूरी जोखिम",
+        "ta": "பேட்டரி ஸ்மார்ட் IPO விமர்சனம்: வணிகம், 3 ஆண்டு நிதி முடிவுகள் மற்றும் முக்கிய அபாயங்கள்",
+        "te": "బ్యాటరీ స్మార్ట్ ఐపీఓ రివ్యూ 2026: బిజినెస్ మోడల్, నా మరియు జీఎంపీ విశ్లేషణ"
       },
-      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/battery-smart-ipo-filing-drhp-in-sebi.jpg",
-      "updated_at": "2026-12-29T14:28:35+05:30",
-      "ipo_post_stage": "drhp_filing"
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/battery-smart-ipo-drhp-filing-in-sebi.jpg",
+      "updated_at": "2026-12-29T15:00:13+05:30",
+      "ipo_post_stage": "ipo_review"
     },
     {
       "slug": "fareye-technologies-ipo-review",
