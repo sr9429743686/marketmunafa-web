@@ -49,7 +49,7 @@
   {
     "id": "ord_a24b065785",
     "company_name": "Ashoka Buildcon Limited",
-    "short_company_name": "Ashoka Buildcon",
+    "short_company_name": "Ashoka Buildcon Limited",
     "order_value_cr": 2758.31,
     "order_value_display": "₹2,758.31 Cr",
     "client_name": "Rajasthan Metro Rail Corporation Limited",
@@ -62,14 +62,11 @@
     "debt_to_equity": null,
     "is_debt_free": false,
     "ratio_pct": 96.55,
-    "source": "NSE Announcement",
-    "date": "29 Dec 2026",
-    "iso_date": "2026-12-29T17:50:55+05:30",
-    "event_ts": 1798543021.0,
-    "added_ts": 1798546855.3783598,
-    "article_url": "https://marketmunafa.com/posts/2026/12/solar-industries-3400-cr-order-wins-29-dec-2026#ord_a24b065785",
+    "source": "NSE/BSE Filing",
     "filing_url": "https://nsearchives.nseindia.in/corporate/ASHOKA_29122026164606_524_ABL_BSE_NSE_Announcement_LoA_Raj_Metro_291226.pdf",
-    "verified": true
+    "iso_date": "2026-12-29T17:50:55+05:30",
+    "verified": true,
+    "article_url": "https://marketmunafa.com/posts/2026/12/solar-industries-3400-cr-order-wins-29-dec-2026#ord_a24b065785"
   },
   {
     "id": "ord_e3183c9cc1",
