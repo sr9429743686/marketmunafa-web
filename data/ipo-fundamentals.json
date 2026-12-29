@@ -1,8 +1,146 @@
 {
-  "updated_at": "2026-12-29T15:21:32+05:30",
-  "total": 61,
+  "updated_at": "2026-12-29T16:21:31+05:30",
+  "total": 62,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "s-d-international-ipo-drhp-filing-sebi",
+      "company": "S.D. International",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "1,65,00,000 Equity Shares",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "Check Official RHP",
+      "latest_period": "FY26",
+      "revenue": "₹302.28 Cr",
+      "pat": "₹31.74 Cr",
+      "net_worth": "₹126.28 Cr",
+      "borrowings": "₹119.75 Cr",
+      "scorecard": {
+        "score": 69,
+        "max_score": 75,
+        "score_display": "69 / 75",
+        "normalized_pct": 92,
+        "star_rating": 4.0,
+        "star_rating_display": "4.0 / 5",
+        "verdict_code": "strong",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "annualised_period": null,
+        "annualised_months": null,
+        "annualised_eps": null,
+        "annualised_pe": null,
+        "valuation_eps": 5.1,
+        "valuation_pe": null,
+        "valuation_eps_basis": "Post-IPO EPS (Auto)",
+        "blend_mode": "full_fy",
+        "post_ipo_eps": 5.1,
+        "pre_ipo_eps": 6.45,
+        "eps_basis": "Post-IPO EPS (Auto)",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "valuation_band": {
+          "applicable": false
+        },
+        "roe_pct": 25.13,
+        "pat_margin_pct": 10.48,
+        "rev_growth_yoy_pct": 33.9,
+        "pat_growth_yoy_pct": 59.8,
+        "debt_to_equity": 0.95,
+        "fresh_issue_pct": 78.8,
+        "ofs_pct": 21.2,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "positive",
+        "cfo_summary": "Positive Operating Cash Flow across all 3 reported period(s) (Latest: ₹27.67 Cr).",
+        "cfo_rows": [
+          {
+            "period": "FY26",
+            "cfo_str": "₹27.67 Cr",
+            "cfo_cr": 27.67
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "₹5.59 Cr",
+            "cfo_cr": 5.59
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "₹15.52 Cr",
+            "cfo_cr": 15.52
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Income +33.9% YoY | PAT +59.8% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 25.13% | PAT Margin 10.48%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.95 (FY26)",
+            "reading": "Moderate leverage | Positive CFO",
+            "score": 9,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 79% | OFS 21%",
+            "reading": "Majority funds go into company growth/debt reduction",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 10,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/s-d-international-ipo-drhp-filing-sebi",
+        "gu": "https://marketmunafa.com/gu/posts/2026/12/s-d-international-ipo-drhp-filing-sebi",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/s-d-international-ipo-drhp-filing-sebi",
+        "ta": "https://marketmunafa.com/ta/posts/2026/12/s-d-international-ipo-drhp-filing-sebi",
+        "te": "https://marketmunafa.com/te/posts/2026/12/s-d-international-ipo-drhp-filing-sebi"
+      },
+      "titles": {
+        "en": "S.D. International Files DRHP With SEBI: Inside Its Business & ₹302.28 Cr Revenue",
+        "gu": "એસ.ડી. ઇન્ટરનેશનલ લાવશે IPO: SEBI સમક્ષ DRHP ફાઇલ, ₹302 કરોડથી વધુનું ટર્નઓવર",
+        "hi": "एस.डी. इंटरनेशनल ने सेबी के पास दाखिल किया DRHP: जानिए बिजनेस और ₹302.28 करोड़ के रेवेन्यू की पूरी डिटेल",
+        "ta": "எஸ்.டி. இன்டர்நேஷனல் செபி அமைப்பிடம் DRHP தாக்கல்: வணிகம் மற்றும் ₹302.28 கோடியை எட்டிய வருவாய்",
+        "te": "ఎస్.డి. ఇంటర్నేషనల్ DRHP ఫైలింగ్: ₹302.28 కోట్ల ఆదాయంతో సెబీ ముందుకు"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/s-d-international-ipo-drhp-filing-sebi.jpg",
+      "updated_at": "2026-12-29T16:21:31+05:30",
+      "ipo_post_stage": "drhp_filing"
+    },
     {
       "slug": "battery-smart-ipo-drhp-filing-in-sebi",
       "company": "Battery Smart",
