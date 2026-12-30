@@ -1,8 +1,158 @@
 {
-  "updated_at": "2026-12-29T16:21:31+05:30",
-  "total": 62,
+  "updated_at": "2026-12-30T18:02:49+05:30",
+  "total": 63,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "moveinsync-technology-solutions-ipo-details",
+      "company": "MoveInSync Technology Solutions",
+      "segment": "-",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "₹320.00 crores Fresh Issue + Up to 2,85,71,428 Equity Shares OFS",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "Check Official RHP",
+      "latest_period": "H1 FY27",
+      "revenue": "₹582.40 Cr",
+      "pat": "₹30.98 Cr",
+      "net_worth": "₹210.61 Cr",
+      "borrowings": "₹158.97 Cr",
+      "scorecard": {
+        "score": 57,
+        "max_score": 75,
+        "score_display": "57 / 75",
+        "normalized_pct": 76,
+        "star_rating": 4.0,
+        "star_rating_display": "4.0 / 5",
+        "verdict_code": "balanced",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "annualised_period": null,
+        "annualised_months": null,
+        "annualised_eps": null,
+        "annualised_pe": null,
+        "valuation_eps": 2.0,
+        "valuation_pe": null,
+        "valuation_eps_basis": "Pre-IPO EPS",
+        "blend_mode": "full_fy",
+        "post_ipo_eps": 2.0,
+        "pre_ipo_eps": 2.0,
+        "eps_basis": "Pre-IPO EPS",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": 189.44,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "valuation_band": {
+          "applicable": false
+        },
+        "roe_pct": 12.68,
+        "pat_margin_pct": 2.85,
+        "rev_growth_yoy_pct": 43.7,
+        "pat_growth_yoy_pct": 2261.1,
+        "debt_to_equity": 0.57,
+        "fresh_issue_pct": 50.0,
+        "ofs_pct": 50.0,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "mixed",
+        "cfo_summary": "Mixed Operating Cash Flow (2 positive, 2 negative periods; Latest: ₹4.25 Cr).",
+        "cfo_rows": [
+          {
+            "period": "H1 FY27",
+            "cfo_str": "₹4.25 Cr",
+            "cfo_cr": 4.25
+          },
+          {
+            "period": "FY26",
+            "cfo_str": "-₹17.83 Cr",
+            "cfo_cr": -17.83
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "₹12.62 Cr",
+            "cfo_cr": 12.62
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "-₹12.03 Cr",
+            "cfo_cr": -12.03
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "Shadowfax Technologies Limited",
+            "pe": 148.39,
+            "roe": 6.4,
+            "revenue": "₹4,202.44 Cr"
+          },
+          {
+            "name": "Delhivery Limited",
+            "pe": 230.5,
+            "roe": 1.57,
+            "revenue": "₹10,508.31 Cr"
+          }
+        ],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Income +43.7% YoY | PAT +2261.1% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 12.68% | PAT Margin 2.85%",
+            "reading": "Moderate return on equity",
+            "score": 13,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.57 (FY26)",
+            "reading": "Moderate leverage",
+            "score": 9,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 50% | OFS 50%",
+            "reading": "Balanced mix of Fresh Issue and OFS",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/moveinsync-technology-solutions-ipo-details",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/moveinsync-technology-solutions-ipo-details"
+      },
+      "titles": {
+        "en": "MoveInSync Technology Solutions Files DRHP With SEBI: Inside Its Business & ₹582.40 Cr Revenue",
+        "hi": "मूवइनसिंक टेक्नोलॉजी सॉल्यूशंस ने सेबी के पास दाखिल किया DRHP: जानिए बिजनेस और ₹582.40 करोड़ के रेवेन्यू की पूरी"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/moveinsync-technology-solutions-ipo-details.jpg",
+      "updated_at": "2026-12-30T18:02:49+05:30",
+      "ipo_post_stage": "drhp_filing"
+    },
     {
       "slug": "s-d-international-ipo-drhp-filing-sebi",
       "company": "S.D. International",
