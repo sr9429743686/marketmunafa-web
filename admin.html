@@ -225,7 +225,7 @@
         <div class="row-3" style="margin-top:6px;">
           <div>
             <label>☁️ Cloudflare AI Thumb Worker URL <span class="hint">(ટાઇટલથી AI ફોટો)</span></label>
-            <input type="url" id="cfWorkerUrl" placeholder="https://mm-thumb-ai.yourname.workers.dev" />
+            <input type="url" id="cfWorkerUrl" value="https://mm-thumb-ai.sr9429743686.workers.dev" placeholder="https://mm-thumb-ai.sr9429743686.workers.dev" />
           </div>
           <div>
             <label>Cloudflare Worker Secret <span class="hint">(વૈકલ્પિક)</span></label>
@@ -357,6 +357,7 @@ const AUTHOR_NAME = "Sachin Patel";
 const GA_MEASUREMENT_ID = "G-N1L369CWM4";
 const WHATSAPP_CHANNEL_URL = "https://whatsapp.com/channel/0029VbDO2ieL2ATpYUYuPN2T";
 const TICKER_WORKER_URL = "https://mm-live-tracker.sr9429743686.workers.dev";
+const DEFAULT_CF_THUMB_WORKER_URL = "https://mm-thumb-ai.sr9429743686.workers.dev";
 const THEME_MARKER = "<!-- MM_THEME:EDITORIAL_NEWSPAPER_V3_EN_HI -->";
 const LANG_ORDER = ["en", "hi"];
 
@@ -607,7 +608,7 @@ function unlockApp() {
   document.getElementById("ghToken").value = localStorage.getItem("mm_gh_token") || "";
   document.getElementById("ghRepo").value = localStorage.getItem("mm_gh_repo") || "sr9429743686/marketmunafa-web";
   document.getElementById("geminiKey").value = localStorage.getItem("mm_gemini_key") || "";
-  document.getElementById("cfWorkerUrl").value = localStorage.getItem("mm_cf_worker_url") || "";
+  document.getElementById("cfWorkerUrl").value = (localStorage.getItem("mm_cf_worker_url") || DEFAULT_CF_THUMB_WORKER_URL).replace(/\/+$/, "");
   document.getElementById("cfWorkerSecret").value = localStorage.getItem("mm_cf_worker_secret") || "";
   document.getElementById("pexelsKey").value = localStorage.getItem("mm_pexels_key") || "";
 }
@@ -640,7 +641,7 @@ function saveSettings() {
   localStorage.setItem("mm_gh_token", document.getElementById("ghToken").value.trim());
   localStorage.setItem("mm_gh_repo", document.getElementById("ghRepo").value.trim());
   localStorage.setItem("mm_gemini_key", document.getElementById("geminiKey").value.trim());
-  localStorage.setItem("mm_cf_worker_url", document.getElementById("cfWorkerUrl").value.trim().replace(/\/+$/, ""));
+  localStorage.setItem("mm_cf_worker_url", (document.getElementById("cfWorkerUrl").value.trim() || DEFAULT_CF_THUMB_WORKER_URL).replace(/^https?:\/\//i, m => m.toLowerCase()).replace(/\/+$/, ""));
   localStorage.setItem("mm_cf_worker_secret", document.getElementById("cfWorkerSecret").value.trim());
   localStorage.setItem("mm_pexels_key", document.getElementById("pexelsKey").value.trim());
   showStatus("✅ GitHub, Gemini, Cloudflare AI Worker અને Pexels સેટિંગ્સ સેવ થઈ ગયા છે.", "status-ok");
@@ -986,8 +987,19 @@ Return ONLY JSON: {"prompt": "..."}`;
   return basePrompt;
 }
 
+function loadDataUrlImage(dataUrl) {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => (img.naturalWidth >= 256) ? resolve(img) : reject(new Error("Small CF image"));
+    img.onerror = () => reject(new Error("CF dataUrl decode failed"));
+    img.src = dataUrl;
+  });
+}
+
 async function fetchCloudflareAIThumbnail(promptText, seedNum = 0) {
-  const workerUrl = (document.getElementById("cfWorkerUrl")?.value || "").trim().replace(/\/+$/, "");
+  const workerUrl = ((document.getElementById("cfWorkerUrl")?.value || "").trim() || DEFAULT_CF_THUMB_WORKER_URL)
+    .replace(/^https?:\/\//i, m => m.toLowerCase())
+    .replace(/\/+$/, "");
   if (!workerUrl) return null;
   const secret = (document.getElementById("cfWorkerSecret")?.value || "").trim();
   const headers = { "Content-Type": "application/json" };
@@ -1019,7 +1031,7 @@ async function fetchCloudflareAIThumbnail(promptText, seedNum = 0) {
       const data = await res.json();
       const b64 = data.image || data.result?.image || "";
       if (!b64) return null;
-      const img = await loadCorsImage(b64.startsWith("data:") ? b64 : `data:image/jpeg;base64,${b64}`);
+      const img = await loadDataUrlImage(b64.startsWith("data:") ? b64 : `data:image/jpeg;base64,${b64}`);
       return { img, source: "Cloudflare Workers AI (FLUX 1280×720)" };
     }
     const blob = await res.blob();
@@ -1214,7 +1226,7 @@ async function generateAutoThumbnail(isShuffle = false, aiThumbHint = null) {
     }
 
     const note = document.getElementById("thumbSourceNote");
-    const workerUrl = (document.getElementById("cfWorkerUrl")?.value || "").trim();
+    const workerUrl = ((document.getElementById("cfWorkerUrl")?.value || "").trim() || DEFAULT_CF_THUMB_WORKER_URL);
     let found = null;
 
     // 1. PRIMARY: Cloudflare Workers AI Image Generation directly from Title!
