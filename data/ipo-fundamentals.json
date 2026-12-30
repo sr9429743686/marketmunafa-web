@@ -150,7 +150,7 @@
     {
       "slug": "euro-safety-footwear-ipo-filing-drhp",
       "company": "Euro Safety Footwear",
-      "segment": "-",
+      "segment": "Mainboard",
       "status_hint": "upcoming",
       "price_band": "To Be Announced",
       "issue_size": "14,40,00,00,12,80,00,00,15,72,864 Equity Shares",
@@ -168,29 +168,13 @@
         "max_score": 75,
         "score_display": "57 / 75",
         "normalized_pct": 76,
-        "star_rating": 4.0,
-        "star_rating_display": "4.0 / 5",
         "verdict_code": "balanced",
         "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
         "ipo_pe": null,
-        "annualised_period": null,
-        "annualised_months": null,
-        "annualised_eps": null,
-        "annualised_pe": null,
-        "valuation_eps": null,
-        "valuation_pe": null,
-        "valuation_eps_basis": "EPS",
-        "blend_mode": "full_fy",
         "post_ipo_eps": null,
-        "pre_ipo_eps": null,
-        "eps_basis": "EPS",
-        "post_ipo_market_cap_cr": null,
         "peer_median_pe": 25.66,
-        "pe_vs_peer_pct": null,
         "implied_fair_value_inr": null,
-        "valuation_band": {
-          "applicable": false
-        },
         "roe_pct": 19.13,
         "pat_margin_pct": 7.9,
         "rev_growth_yoy_pct": 36.8,
@@ -202,23 +186,6 @@
         "promoter_holding_post_pct": null,
         "cfo_status_code": "mixed",
         "cfo_summary": "Mixed Operating Cash Flow (2 positive, 1 negative periods; Latest: ₹238.05 Cr).",
-        "cfo_rows": [
-          {
-            "period": "FY26",
-            "cfo_str": "₹238.05 Cr",
-            "cfo_cr": 238.05
-          },
-          {
-            "period": "FY25",
-            "cfo_str": "-₹151.35 Cr",
-            "cfo_cr": -151.35
-          },
-          {
-            "period": "FY24",
-            "cfo_str": "₹51.23 Cr",
-            "cfo_cr": 51.23
-          }
-        ],
         "pre_ipo_margin_jump_alert": "PAT margin expanded sharply by +2.81 percentage points (5.09% in FY25 to 7.90% in FY26); track whether this pre-IPO margin jump sustains post-listing.",
         "listed_peers": [
           {
@@ -244,13 +211,15 @@
         "rows": [
           {
             "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
             "metric": "TBA",
             "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
             "score": null,
-            "max": 25
+            "max": null
           },
           {
             "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
             "metric": "Income +36.8% YoY | PAT +112.5% YoY",
             "reading": "Consistent growth",
             "score": 20,
@@ -258,6 +227,7 @@
           },
           {
             "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
             "metric": "ROE 19.13% | PAT Margin 7.90%",
             "reading": "Healthy capital efficiency",
             "score": 17,
@@ -265,6 +235,7 @@
           },
           {
             "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
             "metric": "Debt/Equity 1.34 (FY26)",
             "reading": "High leverage (Debt > Net Worth)",
             "score": 4,
@@ -272,6 +243,7 @@
           },
           {
             "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
             "metric": "Fresh 89% | OFS 11%",
             "reading": "Majority funds go into company growth/debt reduction",
             "score": 10,
@@ -279,10 +251,36 @@
           },
           {
             "key": "quality_balance",
+            "label": "Earnings Consistency",
             "metric": "3/3 Profitable FYs",
             "reading": "Mixed signals — review risks carefully",
             "score": 6,
             "max": 10
+          }
+        ],
+        "star_rating": 4.0,
+        "star_rating_display": "4.0 / 5",
+        "valuation_eps_basis": "EPS",
+        "blend_mode": "full_fy",
+        "eps_basis": "EPS",
+        "valuation_band": {
+          "applicable": false
+        },
+        "cfo_rows": [
+          {
+            "period": "FY26",
+            "cfo_str": "₹238.05 Cr",
+            "cfo_cr": 238.05
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "-₹151.35 Cr",
+            "cfo_cr": -151.35
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "₹51.23 Cr",
+            "cfo_cr": 51.23
           }
         ]
       },
