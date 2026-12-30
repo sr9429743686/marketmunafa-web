@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/surya-roshni-152-cr-order-wins-30-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:36:43+05:30</news:publication_date>
+      <news:title>Surya Roshni Bags ₹151.81 Cr Export Order, Magellanic Cloud Secures ₹110 Cr Deal (30 Dec)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/surya-roshni-152-cr-order-wins-30-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T14:36:43+05:30</news:publication_date>
+      <news:title>Surya Roshni Limited को 151.81 करोड़ का बड़ा ऑर्डर मिला (30 Dec)</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/sebi-employee-asset-rules-goodluck-amalgamation-honasa-30-dec-2026</loc>
     <news:news>
       <news:publication>
@@ -21,28 +43,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T14:35:27+05:30</news:publication_date>
       <news:title>SEBI कर्मचारी नियमों में संशोधन, Goodluck India का मर्जर और Honasa की नई डील (30 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/surya-roshni-152-cr-order-wins-30-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:16:15+05:30</news:publication_date>
-      <news:title>Surya Roshni Bags ₹151.81 Cr Order Along With Magellanic Cloud (30 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/surya-roshni-152-cr-order-wins-30-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T13:16:15+05:30</news:publication_date>
-      <news:title>Surya Roshni Limited को मिला 151.81 करोड़ का बड़ा ऑर्डर (30 Dec)</news:title>
     </news:news>
   </url>
   <url>
