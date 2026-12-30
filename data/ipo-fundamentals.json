@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-30T18:16:03+05:30",
+  "updated_at": "2026-12-30T18:29:14+05:30",
   "total": 66,
   "hidden_slugs": [],
   "items": [
     {
       "slug": "aggcon-equipments-international-ipo-drhp-filing",
       "company": "Aggcon Equipments International",
-      "segment": "-",
+      "segment": "Mainboard",
       "status_hint": "upcoming",
       "price_band": "To Be Announced",
       "issue_size": "Up to ₹266.95 Cr (Fresh Issue) + 7,100,000 Equity Shares (OFS)",
@@ -24,29 +24,13 @@
         "max_score": 75,
         "score_display": "51 / 75",
         "normalized_pct": 68,
-        "star_rating": 3.5,
-        "star_rating_display": "3.5 / 5",
         "verdict_code": "balanced",
         "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
         "ipo_pe": null,
-        "annualised_period": null,
-        "annualised_months": null,
-        "annualised_eps": null,
-        "annualised_pe": null,
-        "valuation_eps": null,
-        "valuation_pe": null,
-        "valuation_eps_basis": "EPS",
-        "blend_mode": "full_fy",
         "post_ipo_eps": null,
-        "pre_ipo_eps": null,
-        "eps_basis": "EPS",
-        "post_ipo_market_cap_cr": null,
         "peer_median_pe": null,
-        "pe_vs_peer_pct": null,
         "implied_fair_value_inr": null,
-        "valuation_band": {
-          "applicable": false
-        },
         "roe_pct": 19.28,
         "pat_margin_pct": 18.58,
         "rev_growth_yoy_pct": 10.0,
@@ -58,6 +42,67 @@
         "promoter_holding_post_pct": null,
         "cfo_status_code": "positive",
         "cfo_summary": "Positive Operating Cash Flow across all 4 reported period(s) (Latest: ₹27.80 Cr).",
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": null
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Income +10.0% YoY | PAT +4.8% YoY",
+            "reading": "Moderate / mixed growth",
+            "score": 13,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "ROE 19.28% | PAT Margin 18.58%",
+            "reading": "Healthy capital efficiency",
+            "score": 17,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "Debt/Equity 2.12 (FY26)",
+            "reading": "High leverage (Debt > Net Worth) | Positive CFO",
+            "score": 4,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "Fresh 50% | OFS 50%",
+            "reading": "Balanced mix of Fresh Issue and OFS",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 10,
+            "max": 10
+          }
+        ],
+        "star_rating": 3.5,
+        "star_rating_display": "3.5 / 5",
+        "valuation_eps_basis": "EPS",
+        "blend_mode": "full_fy",
+        "eps_basis": "EPS",
+        "valuation_band": {
+          "applicable": false
+        },
         "cfo_rows": [
           {
             "period": "9M FY27",
@@ -78,53 +123,6 @@
             "period": "FY24",
             "cfo_str": "₹60.37 Cr",
             "cfo_cr": 60.37
-          }
-        ],
-        "pre_ipo_margin_jump_alert": null,
-        "listed_peers": [],
-        "document_source_label": "Official DRHP PDF",
-        "rows": [
-          {
-            "key": "valuation",
-            "metric": "TBA",
-            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
-            "score": null,
-            "max": 25
-          },
-          {
-            "key": "growth",
-            "metric": "Income +10.0% YoY | PAT +4.8% YoY",
-            "reading": "Moderate / mixed growth",
-            "score": 13,
-            "max": 20
-          },
-          {
-            "key": "profitability",
-            "metric": "ROE 19.28% | PAT Margin 18.58%",
-            "reading": "Healthy capital efficiency",
-            "score": 17,
-            "max": 20
-          },
-          {
-            "key": "debt_cfo",
-            "metric": "Debt/Equity 2.12 (FY26)",
-            "reading": "High leverage (Debt > Net Worth) | Positive CFO",
-            "score": 4,
-            "max": 15
-          },
-          {
-            "key": "issue_structure",
-            "metric": "Fresh 50% | OFS 50%",
-            "reading": "Balanced mix of Fresh Issue and OFS",
-            "score": 7,
-            "max": 10
-          },
-          {
-            "key": "quality_balance",
-            "metric": "3/3 Profitable FYs",
-            "reading": "Profitable & stable track record",
-            "score": 10,
-            "max": 10
           }
         ]
       },
