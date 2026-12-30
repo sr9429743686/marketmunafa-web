@@ -157,7 +157,7 @@
     {
       "slug": "moveinsync-technology-solutions-ipo-details",
       "company": "MoveInSync Technology Solutions",
-      "segment": "-",
+      "segment": "Mainboard",
       "status_hint": "upcoming",
       "price_band": "To Be Announced",
       "issue_size": "₹320.00 crores Fresh Issue + Up to 2,85,71,428 Equity Shares OFS",
@@ -175,29 +175,13 @@
         "max_score": 75,
         "score_display": "57 / 75",
         "normalized_pct": 76,
-        "star_rating": 4.0,
-        "star_rating_display": "4.0 / 5",
         "verdict_code": "balanced",
         "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
         "ipo_pe": null,
-        "annualised_period": null,
-        "annualised_months": null,
-        "annualised_eps": null,
-        "annualised_pe": null,
-        "valuation_eps": 2.0,
-        "valuation_pe": null,
-        "valuation_eps_basis": "Pre-IPO EPS",
-        "blend_mode": "full_fy",
         "post_ipo_eps": 2.0,
-        "pre_ipo_eps": 2.0,
-        "eps_basis": "Pre-IPO EPS",
-        "post_ipo_market_cap_cr": null,
         "peer_median_pe": 189.44,
-        "pe_vs_peer_pct": null,
         "implied_fair_value_inr": null,
-        "valuation_band": {
-          "applicable": false
-        },
         "roe_pct": 12.68,
         "pat_margin_pct": 2.85,
         "rev_growth_yoy_pct": 43.7,
@@ -209,6 +193,82 @@
         "promoter_holding_post_pct": null,
         "cfo_status_code": "mixed",
         "cfo_summary": "Mixed Operating Cash Flow (2 positive, 2 negative periods; Latest: ₹4.25 Cr).",
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "Shadowfax Technologies Limited",
+            "pe": 148.39,
+            "roe": 6.4,
+            "revenue": "₹4,202.44 Cr"
+          },
+          {
+            "name": "Delhivery Limited",
+            "pe": 230.5,
+            "roe": 1.57,
+            "revenue": "₹10,508.31 Cr"
+          }
+        ],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": null
+          },
+          {
+            "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
+            "metric": "Income +43.7% YoY | PAT +2261.1% YoY",
+            "reading": "Consistent growth",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
+            "metric": "ROE 12.68% | PAT Margin 2.85%",
+            "reading": "Moderate return on equity",
+            "score": 13,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
+            "metric": "Debt/Equity 0.57 (FY26)",
+            "reading": "Moderate leverage",
+            "score": 9,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
+            "metric": "Fresh 50% | OFS 50%",
+            "reading": "Balanced mix of Fresh Issue and OFS",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "label": "Earnings Consistency",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ],
+        "star_rating": 4.0,
+        "star_rating_display": "4.0 / 5",
+        "valuation_eps": 2.0,
+        "valuation_eps_basis": "Pre-IPO EPS",
+        "blend_mode": "full_fy",
+        "pre_ipo_eps": 2.0,
+        "eps_basis": "Pre-IPO EPS",
+        "valuation_band": {
+          "applicable": false
+        },
         "cfo_rows": [
           {
             "period": "H1 FY27",
@@ -229,66 +289,6 @@
             "period": "FY24",
             "cfo_str": "-₹12.03 Cr",
             "cfo_cr": -12.03
-          }
-        ],
-        "pre_ipo_margin_jump_alert": null,
-        "listed_peers": [
-          {
-            "name": "Shadowfax Technologies Limited",
-            "pe": 148.39,
-            "roe": 6.4,
-            "revenue": "₹4,202.44 Cr"
-          },
-          {
-            "name": "Delhivery Limited",
-            "pe": 230.5,
-            "roe": 1.57,
-            "revenue": "₹10,508.31 Cr"
-          }
-        ],
-        "document_source_label": "Official DRHP PDF",
-        "rows": [
-          {
-            "key": "valuation",
-            "metric": "TBA",
-            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
-            "score": null,
-            "max": 25
-          },
-          {
-            "key": "growth",
-            "metric": "Income +43.7% YoY | PAT +2261.1% YoY",
-            "reading": "Consistent growth",
-            "score": 20,
-            "max": 20
-          },
-          {
-            "key": "profitability",
-            "metric": "ROE 12.68% | PAT Margin 2.85%",
-            "reading": "Moderate return on equity",
-            "score": 13,
-            "max": 20
-          },
-          {
-            "key": "debt_cfo",
-            "metric": "Debt/Equity 0.57 (FY26)",
-            "reading": "Moderate leverage",
-            "score": 9,
-            "max": 15
-          },
-          {
-            "key": "issue_structure",
-            "metric": "Fresh 50% | OFS 50%",
-            "reading": "Balanced mix of Fresh Issue and OFS",
-            "score": 7,
-            "max": 10
-          },
-          {
-            "key": "quality_balance",
-            "metric": "3/3 Profitable FYs",
-            "reading": "Profitable & stable track record",
-            "score": 8,
-            "max": 10
           }
         ]
       },
