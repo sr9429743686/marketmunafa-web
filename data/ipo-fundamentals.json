@@ -1,8 +1,145 @@
 {
-  "updated_at": "2026-12-30T18:11:20+05:30",
-  "total": 65,
+  "updated_at": "2026-12-30T18:16:03+05:30",
+  "total": 66,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "aggcon-equipments-international-ipo-drhp-filing",
+      "company": "Aggcon Equipments International",
+      "segment": "-",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "Up to ₹266.95 Cr (Fresh Issue) + 7,100,000 Equity Shares (OFS)",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "Check Official RHP",
+      "latest_period": "Q1 FY27",
+      "revenue": "₹50.25 Cr",
+      "pat": "₹9.59 Cr",
+      "net_worth": "₹184.75 Cr",
+      "borrowings": "₹357.73 Cr",
+      "scorecard": {
+        "score": 51,
+        "max_score": 75,
+        "score_display": "51 / 75",
+        "normalized_pct": 68,
+        "star_rating": 3.5,
+        "star_rating_display": "3.5 / 5",
+        "verdict_code": "balanced",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "annualised_period": null,
+        "annualised_months": null,
+        "annualised_eps": null,
+        "annualised_pe": null,
+        "valuation_eps": null,
+        "valuation_pe": null,
+        "valuation_eps_basis": "EPS",
+        "blend_mode": "full_fy",
+        "post_ipo_eps": null,
+        "pre_ipo_eps": null,
+        "eps_basis": "EPS",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": null,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "valuation_band": {
+          "applicable": false
+        },
+        "roe_pct": 19.28,
+        "pat_margin_pct": 18.58,
+        "rev_growth_yoy_pct": 10.0,
+        "pat_growth_yoy_pct": 4.8,
+        "debt_to_equity": 2.12,
+        "fresh_issue_pct": 50.0,
+        "ofs_pct": 50.0,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "positive",
+        "cfo_summary": "Positive Operating Cash Flow across all 4 reported period(s) (Latest: ₹27.80 Cr).",
+        "cfo_rows": [
+          {
+            "period": "9M FY27",
+            "cfo_str": "₹27.80 Cr",
+            "cfo_cr": 27.8
+          },
+          {
+            "period": "FY26",
+            "cfo_str": "₹88.11 Cr",
+            "cfo_cr": 88.11
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "₹48.74 Cr",
+            "cfo_cr": 48.74
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "₹60.37 Cr",
+            "cfo_cr": 60.37
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Income +10.0% YoY | PAT +4.8% YoY",
+            "reading": "Moderate / mixed growth",
+            "score": 13,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 19.28% | PAT Margin 18.58%",
+            "reading": "Healthy capital efficiency",
+            "score": 17,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 2.12 (FY26)",
+            "reading": "High leverage (Debt > Net Worth) | Positive CFO",
+            "score": 4,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 50% | OFS 50%",
+            "reading": "Balanced mix of Fresh Issue and OFS",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 10,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/aggcon-equipments-international-ipo-drhp-filing",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/aggcon-equipments-international-ipo-drhp-filing"
+      },
+      "titles": {
+        "en": "Aggcon Equipments International Files DRHP With SEBI: Inside Its Business & ₹181.60 Cr Total Income",
+        "hi": "एग्कॉन इक्विपमेंट्स इंटरनेशनल ने सेबी और एक्सचेंज के पास दाखिल किया DRHP, जानिए बिजनेस और बैलेंस शीट के आंकड़े"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/aggcon-equipments-international-ipo-drhp-filing.jpg",
+      "updated_at": "2026-12-30T18:16:03+05:30",
+      "ipo_post_stage": "drhp_filing"
+    },
     {
       "slug": "pan-gulf-technologies-drhp-financials-overview",
       "company": "Pan Gulf Technologies",
