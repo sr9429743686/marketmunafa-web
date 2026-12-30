@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/hexaware-technologies-us-subsidiary-merger</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T22:27:37+05:30</news:publication_date>
+      <news:title>Hexaware Technologies US Subsidiary Merger Gets New Jersey Treasury Nod</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/hexaware-technologies-subsidiary-merger-hindi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T22:27:37+05:30</news:publication_date>
+      <news:title>हेक्सावेयर टेक्नोलॉजीज की अमेरिकी सहायक कंपनी के विलय को न्यू जर्सी ट्रेजरी की मंजूरी</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/yes-bank-open-offer-sumitomo-mitsui-bond-futures-30-dec-2026</loc>
     <news:news>
       <news:publication>
