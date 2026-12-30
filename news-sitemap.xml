@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/yes-bank-open-offer-sumitomo-mitsui-bond-futures-30-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T22:27:12+05:30</news:publication_date>
+      <news:title>Yes Bank Open Offer &amp; Hexaware US Merger: Market Updates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/aaj-ke-share-bazar-samachar-30-dec-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T22:27:12+05:30</news:publication_date>
+      <news:title>Yes Bank ओपन ऑफर, Hexaware मर्जर और आज के बड़े शेयर बाजार अपडेट्स (30 Dec)</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/tejas-networks-648-cr-telecom-order</loc>
     <news:news>
       <news:publication>
@@ -87,17 +109,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T18:28:52+05:30</news:publication_date>
       <news:title>BHEL और Surya Roshni को मिले बड़े ऑर्डर, जानिए आज के कॉर्पोरेट अपडेट्स (30 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/yes-bank-open-offer-sumitomo-mitsui-bond-futures-30-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:28:50+05:30</news:publication_date>
-      <news:title>Yes Bank Open Offer for 26% Stake by Sumitomo Mitsui &amp; NSE Bond Futures (30 Dec)</news:title>
     </news:news>
   </url>
   <url>
