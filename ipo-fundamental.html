@@ -1469,13 +1469,19 @@
       return Math.round((b - a) / 86400000);
     }
 
+    function isBlankOrTbaDate(raw) {
+      const s = String(raw || "").trim();
+      return !s || /^(tba|tbd|-|–|—|n\/a|na|null|none|upcoming|expected|awaited|soon|to\s+be\s+announced|not\s+announced|check\s+review|coming\s+soon)$/i.test(s);
+    }
+
     function parseIpoDateToYmd(raw, fallbackYear) {
       let s = String(raw || "")
         .replace(/(\d{1,2})(?:st|nd|rd|th)\b/gi, "$1")
+        .replace(/['’](\d{2})\b/g, " 20$1")
         .replace(/,/g, " ")
         .replace(/\s+/g, " ")
         .trim();
-      if (!s || /^(tba|tbd|-|–|—|n\/a|null|none|upcoming|expected|awaited|soon)$/i.test(s)) return null;
+      if (isBlankOrTbaDate(s)) return null;
 
       const makeYmd = (yr, mo, dy) => {
         const yNum = Number(yr);
@@ -1503,7 +1509,7 @@
         if (mm) return makeYmd(yy, mm, mdy4[2]);
       }
 
-      const numDmy = s.match(/^(\d{1,2})[\-/.](\d{1,2})[\-/.](\d{2,4})\b/);
+      const numDmy = s.match(/\b(\d{1,2})[\-/.](\d{1,2})[\-/.](\d{2,4})\b/);
       if (numDmy) {
         const yy = numDmy[3].length === 2 ? (2000 + Number(numDmy[3])) : Number(numDmy[3]);
         return makeYmd(yy, numDmy[2], numDmy[1]);
@@ -1529,8 +1535,8 @@
 
       const rawOpen = String(item.open_date || "").trim();
       const rawClose = String(item.close_date || "").trim();
-      const combinedRangeStr = (!rawClose || /^(tba|tbd|-|–|—|n\/a)$/i.test(rawClose))
-        ? (rawOpen || String(item.dates || "").trim())
+      const combinedRangeStr = isBlankOrTbaDate(rawClose)
+        ? (!isBlankOrTbaDate(rawOpen) ? rawOpen : String(item.dates || item.ipo_dates || item.bidding_dates || "").trim())
         : "";
 
       let openYmd = null;
@@ -1538,9 +1544,14 @@
 
       // Support combined range strings like "22-24 Dec 2026", "22 Dec - 24 Dec 2026", "Dec 22 to Dec 24, 2026"
       if (combinedRangeStr) {
-        const cleanR = combinedRangeStr.replace(/(\d{1,2})(?:st|nd|rd|th)\b/gi, "$1").replace(/,/g, " ").replace(/\s+/g, " ").trim();
-        const sameMonDmy = cleanR.match(/^(\d{1,2})\s*(?:-|–|—|to)\s*(\d{1,2})\s+([a-z]{3,9})(?:\s+(\d{2,4}))?/i);
-        const sameMonMdy = cleanR.match(/^([a-z]{3,9})\s+(\d{1,2})\s*(?:-|–|—|to)\s*(\d{1,2})(?:\s+(\d{2,4}))?/i);
+        const cleanR = combinedRangeStr
+          .replace(/(\d{1,2})(?:st|nd|rd|th)\b/gi, "$1")
+          .replace(/['’](\d{2})\b/g, " 20$1")
+          .replace(/,/g, " ")
+          .replace(/\s+/g, " ")
+          .trim();
+        const sameMonDmy = cleanR.match(/(\d{1,2})\s*(?:-|–|—|to)\s*(\d{1,2})\s+([a-z]{3,9})(?:\s+(\d{2,4}))?/i);
+        const sameMonMdy = cleanR.match(/([a-z]{3,9})\s+(\d{1,2})\s*(?:-|–|—|to)\s*(\d{1,2})(?:\s+(\d{2,4}))?/i);
         if (sameMonDmy) {
           const yr = sameMonDmy[4] || String(refYear);
           openYmd = parseIpoDateToYmd(`${sameMonDmy[1]} ${sameMonDmy[3]} ${yr}`, refYear);
@@ -1550,7 +1561,7 @@
           openYmd = parseIpoDateToYmd(`${sameMonMdy[2]} ${sameMonMdy[1]} ${yr}`, refYear);
           closeYmd = parseIpoDateToYmd(`${sameMonMdy[3]} ${sameMonMdy[1]} ${yr}`, refYear);
         } else {
-          const splitParts = cleanR.split(/\s+(?:to|-|–|—)\s+/i);
+          const splitParts = cleanR.split(/\s*(?:\bto\b|–|—)\s*|\s+-\s+/i);
           if (splitParts.length === 2) {
             closeYmd = parseIpoDateToYmd(splitParts[1], refYear);
             const openFbYr = closeYmd ? Number(closeYmd.slice(0, 4)) : refYear;
@@ -1580,9 +1591,15 @@
       const ov = String(item.status_override || "").trim().toLowerCase();
       if (ov === "closed") return "closed";
 
+      const stage = String(item.ipo_post_stage || "").trim().toLowerCase();
+      const titleBlob = `${item.status_hint || ""} ${item.status || ""} ${(item.titles && item.titles.en) || ""} ${item.slug || ""}`.toLowerCase();
+      if (/\b(withdrawn|cancelled|canceled|allotment|listed|listing\s+gain|market\s+debut|closed)\b/.test(titleBlob)) {
+        return "closed";
+      }
+
       const istNow = getIstNowParts();
       const today = istNow.ymd;
-      const { openYmd, closeYmd, updYmd } = extractOpenCloseYmd(item);
+      const { openYmd, closeYmd } = extractOpenCloseYmd(item);
 
       // If allotment or listing date has already arrived, IPO bidding is strictly closed
       const allotYmd = parseIpoDateToYmd(item.allotment_date, istNow.year);
@@ -1593,26 +1610,25 @@
       // Always overrides stale `status_override: "live"` or `status_hint: "live"`
       if (closeYmd) {
         if (today > closeYmd || (today === closeYmd && istNow.hour >= 17)) return "closed";
-        if (openYmd && today < openYmd) return "upcoming";
-        return "live";
+        if (openYmd) {
+          if (today < openYmd) return "upcoming";
+          return "live";
+        }
+        const daysToClose = diffYmdDays(today, closeYmd);
+        return (daysToClose != null && daysToClose <= 4) ? "live" : "upcoming";
       }
 
-      // 2. Open Date present, Close Date missing/TBA -> standard Indian IPO stays open ~3-5 calendar days max
+      // 2. Open Date present, Close Date missing/TBA -> standard Indian IPO bidding stays open max 3 days
       if (openYmd) {
         if (today < openYmd) return "upcoming";
         const daysOpen = diffYmdDays(openYmd, today);
-        return (daysOpen != null && daysOpen <= 4) ? "live" : "closed";
+        if (daysOpen != null && (daysOpen < 2 || (daysOpen === 2 && istNow.hour < 17))) return "live";
+        return "closed";
       }
 
-      // 3. No parseable dates -> use override / hint safely, auto-expiring stale "live" posts older than 4 days
-      const hint = String(item.status_hint || item.status || "").toLowerCase();
-      if (/\b(closed|allotment|listed|past)\b/.test(hint)) return "closed";
-      if (ov === "upcoming") return "upcoming";
-      if (ov === "live" || (/\b(live|open|bidding)\b/.test(hint) && !/upcoming/.test(hint))) {
-        const ageDays = diffYmdDays(updYmd, today);
-        if (ageDays != null && ageDays > 4) return "closed";
-        return "live";
-      }
+      // 3. STRICT RULE: No verified Open/Close bidding dates (Dates: TBA) -> NEVER show as Live!
+      // DRHP filings or unannounced issues stay cleanly in Upcoming.
+      if (stage === "drhp_filing" || ov === "upcoming") return "upcoming";
       return "upcoming";
     }
 
@@ -1637,9 +1653,8 @@
       const labels = (p.labels || p.tags || []).join(" ").toLowerCase();
       const isIpo = slug.includes("ipo") || /\bipo\b/i.test(title) || labels.includes("ipo");
       if (!isIpo || slug === "ipo-fundamental") return null;
-      // Skip multi-company daily subscription status bulletins (keep dedicated company IPO reviews!)
-      if (/\bsubscription\s+status\b/i.test(title) && /\band\b|&/i.test(title)) return null;
-      if (/\ballotment\s+chances?\b/i.test(title)) return null;
+      // Skip daily subscription, allotment, listing-day, and GMP news bulletins (keep dedicated IPO reviews!)
+      if (/\b(subscription\s+status|day\s*[123]\s+(?:live|subscription)|allotment\s+(?:status|chances?)|listing\s+(?:gain|debut|day|price)|gmp\s+today|opens?\s+today|closes?\s+today)\b/i.test(title)) return null;
 
       const urls = {};
       const titles = {};
@@ -1709,6 +1724,18 @@
         merged.set(k, it);
       }
 
+      // Build normalized company-name index from primary hub JSON so posts/index.json never creates duplicate TBA cards
+      const normCompanyKey = (name) => String(name || "")
+        .toLowerCase()
+        .replace(/\b(limited|ltd|private|pvt|india|industries|technologies|infra|ipo|sme|review|drhp|rhp)\b/g, "")
+        .replace(/[^a-z0-9]+/g, "")
+        .trim();
+      const hubCompanies = new Set();
+      for (const ex of merged.values()) {
+        const ck = normCompanyKey(ex.company);
+        if (ck.length >= 4) hubCompanies.add(ck);
+      }
+
       // 2. Backfill older published IPO reviews from `posts/index.json` or `posts.json`
       const postList = Array.isArray(postsIdx)
         ? postsIdx
@@ -1717,8 +1744,11 @@
       for (const p of postList) {
         const norm = normalizePostToItem(p);
         if (!norm || !norm.slug || hiddenSet.has(norm.slug)) continue;
+        const ck = normCompanyKey(norm.company);
         if (!merged.has(norm.slug)) {
+          if (ck.length >= 4 && hubCompanies.has(ck)) continue;
           merged.set(norm.slug, norm);
+          if (ck.length >= 4) hubCompanies.add(ck);
         } else {
           const ex = merged.get(norm.slug);
           ex.urls = { ...(ex.urls || {}), ...(norm.urls || {}) };
