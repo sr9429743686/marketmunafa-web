@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Market Munafa — AI Newsroom &amp; 5-Language Admin Editor</title>
+  <title>Market Munafa — AI Newsroom &amp; EN + HI Admin Editor</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; background: #f1f5f9; color: #0f172a; line-height: 1.6; padding-bottom: 58px; }
@@ -29,6 +29,7 @@
       border-radius: 8px; font-size: 15px; font-weight: 800; cursor: pointer;
     }
     #loginErr { color: #dc2626; font-size: 13px; font-weight: 700; margin-top: 10px; display: none; }
+
     /* Main Editor */
     #appWrap { display: none; }
     header { background: #111827; color: #fff; padding: 13px 18px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; border-bottom: 3px solid #b91c1c; }
@@ -42,7 +43,7 @@
     label { display: block; font-size: 13.5px; font-weight: 700; color: #334155; margin-bottom: 6px; margin-top: 12px; }
     label:first-child { margin-top: 0; }
     .hint { font-size: 12px; color: #64748b; font-weight: 400; margin-left: 4px; }
-    input[type="text"], input[type="password"], select, textarea {
+    input[type="text"], input[type="password"], input[type="url"], select, textarea {
       width: 100%; padding: 10px 12px; border: 1.5px solid #cbd5e1; border-radius: 8px;
       font-size: 14.8px; font-family: inherit; outline: none; background: #f8fafc; line-height: 1.55;
     }
@@ -51,8 +52,7 @@
     textarea.desc-input { resize: vertical; min-height: 60px; }
     .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
     .row-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
-    .row-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
-    @media (max-width: 720px) { .row, .row-3, .row-4 { grid-template-columns: 1fr; } }
+    @media (max-width: 720px) { .row, .row-3 { grid-template-columns: 1fr; } }
 
     /* Mode Switcher */
     .mode-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; justify-content: space-between; }
@@ -77,14 +77,16 @@
     .post-item-meta { font-size: 12px; color: #64748b; margin-top: 2px; }
     .btn-load { background: #1d4ed8; color: #fff; border: none; padding: 7px 12px; border-radius: 6px; font-size: 12.5px; font-weight: 700; cursor: pointer; white-space: nowrap; }
 
-    /* Auto Thumbnail Studio */
-    .thumb-studio {
-      background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 14px; margin-top: 14px;
+    /* Quick Rough Input Box (Write in Gujarati / Hindi / English -> Generates EN + HI) */
+    .quick-draft-box {
+      background: #fffbeb; border: 1.5px solid #fcd34d; border-radius: 10px; padding: 14px; margin-bottom: 14px;
     }
+
+    /* Cloudflare AI Thumbnail Studio */
     .thumb-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
     .btn-thumb {
-      background: #b91c1c; color: #fff; border: none; padding: 9px 14px; border-radius: 8px;
-      font-size: 13px; font-weight: 700; cursor: pointer;
+      background: #ea580c; color: #fff; border: none; padding: 9px 14px; border-radius: 8px;
+      font-size: 13px; font-weight: 800; cursor: pointer;
     }
     .btn-thumb-alt {
       background: #0f766e; color: #fff; border: none; padding: 9px 14px; border-radius: 8px;
@@ -92,8 +94,8 @@
     }
     .btn-thumb:disabled, .btn-thumb-alt:disabled { opacity: 0.6; cursor: wait; }
     .chk-inline { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: #334155; cursor: pointer; margin: 0; }
-    .thumb-preview { width: 100%; max-width: 420px; border-radius: 8px; margin-top: 12px; display: none; border: 1px solid #cbd5e1; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
-    .thumb-source-note { font-size: 12px; color: #047857; font-weight: 600; margin-top: 6px; display: none; }
+    .thumb-preview { width: 100%; max-width: 460px; border-radius: 8px; margin-top: 12px; display: none; border: 1px solid #cbd5e1; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+    .thumb-source-note { font-size: 12.5px; color: #047857; font-weight: 700; margin-top: 8px; display: none; }
 
     /* AI Magic Bar + Google Trends Strip */
     .ai-bar {
@@ -112,17 +114,17 @@
       padding: 10px 12px; margin-bottom: 12px; font-size: 12.8px; color: #92400e;
     }
 
-    /* Language Tabs & 200/200 Score Pill */
+    /* Language Tabs (EN + HI Only) & 200/200 Score Pill */
     .lang-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; padding-bottom: 10px; border-bottom: 2px solid #e2e8f0; }
     .lang-tab {
-      padding: 8px 13px; border: 1.5px solid #cbd5e1; border-radius: 8px; background: #f8fafc;
-      color: #0f172a; font-weight: 700; font-size: 13.8px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+      padding: 9px 16px; border: 1.5px solid #cbd5e1; border-radius: 8px; background: #f8fafc;
+      color: #0f172a; font-weight: 800; font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; gap: 7px;
     }
     .lang-tab.active { background: #111827; color: #facc15; border-color: #111827; }
     .lang-dot { width: 8px; height: 8px; border-radius: 50%; background: #cbd5e1; display: inline-block; }
     .lang-tab.filled .lang-dot { background: #10b981; }
     .score-pill {
-      font-size: 11px; font-weight: 800; padding: 2px 6px; border-radius: 99px;
+      font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 99px;
       background: #e2e8f0; color: #334155; display: none;
     }
     .score-pill.pass { background: #dcfce7; color: #166534; display: inline-block; }
@@ -135,18 +137,17 @@
     }
     .gate-log { font-size: 12px; color: #047857; font-weight: 700; }
 
-    /* Toolbar & Sub-blocks (Conclusion, FAQs, Keywords) */
+    /* Toolbar & Sub-blocks */
     .toolbar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; padding: 8px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }
     .toolbar button {
       background: #fff; border: 1px solid #cbd5e1; padding: 6px 10px; border-radius: 6px;
       font-size: 12.5px; font-weight: 700; cursor: pointer; color: #0f172a;
     }
     .toolbar button:hover { background: #111827; color: #fff; }
-    .sub-box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; margin-top: 12px; }
     details.auto-details { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px 14px; margin-top: 12px; }
-    details.auto-details summary { cursor: pointer; font-size: 13.5px; font-weight: 700; color: #0f172a; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+    details.auto-details summary { cursor: pointer; font-size: 13.5px; font-weight: 700; color: #0f172a; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
     details.auto-details summary::-webkit-details-marker { display: none; }
-    .auto-pill { background: #dcfce7; color: #166534; font-size: 11px; font-weight: 800; padding: 2px 8px; border-radius: 99px; }
+    .auto-pill { background: #dcfce7; color: #166534; font-size: 11px; font-weight: 800; padding: 2px 8px; border-radius: 99px; white-space: nowrap; }
     .faq-pair { display: grid; grid-template-columns: 1fr; gap: 6px; padding: 10px; background: #fff; border: 1px solid #e2e8f0; border-radius: 6px; margin-top: 8px; }
 
     .btn-primary {
@@ -183,7 +184,7 @@
   <div id="loginOverlay">
     <div class="login-box">
       <h2>🔒 Market Munafa Admin</h2>
-      <p>ન્યૂઝરૂમ એડિટર ખોલવા માટે તમારો પાસવર્ડ નાખો</p>
+      <p>EN + HI ન્યૂઝરૂમ એડિટર ખોલવા માટે પાસવર્ડ નાખો</p>
       <input type="password" id="adminPassInput" placeholder="Password" onkeydown="if(event.key==='Enter') checkLogin()" />
       <button type="button" onclick="checkLogin()">Unlock Editor</button>
       <div id="loginErr">❌ ખોટો પાસવર્ડ! ફરી પ્રયાસ કરો.</div>
@@ -193,7 +194,7 @@
   <!-- Main Editor App -->
   <div id="appWrap">
     <header>
-      <h1>Market <span>Munafa</span> — Newsroom Admin (200/200 Gate)</h1>
+      <h1>Market <span>Munafa</span> — Newsroom Admin (EN + HI • Cloudflare AI Thumb)</h1>
       <div class="header-links">
         <a href="https://marketmunafa.com/" target="_blank">View Live Site ↗</a>
         <button class="logout-btn" type="button" onclick="logoutAdmin()">Logout</button>
@@ -201,15 +202,15 @@
     </header>
 
     <div class="container">
-      <!-- GitHub, Gemini & Optional Pexels Settings -->
+      <!-- GitHub, Gemini & Cloudflare AI Worker Settings -->
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
-          <strong style="font-size:14px; color:#111827;">🔐 Settings (માત્ર ૧ વાર તમારા ડિવાઇસમાં સેવ કરો)</strong>
+          <strong style="font-size:14px; color:#111827;">🔐 Settings (માત્ર ૧ વાર આ ડિવાઇસમાં સેવ કરો)</strong>
           <button class="btn-secondary" type="button" onclick="saveSettings()">Save Keys</button>
         </div>
-        <div class="row-4" style="margin-top:8px;">
+        <div class="row-3" style="margin-top:8px;">
           <div>
-            <label>GitHub Token</label>
+            <label>GitHub Token <span class="hint">(ફરજિયાત)</span></label>
             <input type="password" id="ghToken" placeholder="ghp_xxxxxxxxxxxx" />
           </div>
           <div>
@@ -220,8 +221,18 @@
             <label>Gemini API Key <span class="hint">(ફરજિયાત)</span></label>
             <input type="password" id="geminiKey" placeholder="AIzaSy..." />
           </div>
+        </div>
+        <div class="row-3" style="margin-top:6px;">
           <div>
-            <label>Pexels Key <span class="hint">(વૈકલ્પિક ફોટા)</span></label>
+            <label>☁️ Cloudflare AI Thumb Worker URL <span class="hint">(ટાઇટલથી AI ફોટો)</span></label>
+            <input type="url" id="cfWorkerUrl" placeholder="https://mm-thumb-ai.yourname.workers.dev" />
+          </div>
+          <div>
+            <label>Cloudflare Worker Secret <span class="hint">(વૈકલ્પિક)</span></label>
+            <input type="password" id="cfWorkerSecret" placeholder="Optional X-Admin-Secret" />
+          </div>
+          <div>
+            <label>Pexels Key <span class="hint">(વૈકલ્પિક બેકઅપ ફોટા)</span></label>
             <input type="password" id="pexelsKey" placeholder="Optional Pexels API Key" />
           </div>
         </div>
@@ -238,22 +249,22 @@
         </div>
         <div id="editPickerWrap">
           <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
-            <input type="text" id="postSearchInput" placeholder="પોસ્ટ શોધો (દા.ત. Paras, Gold, IPO)..." oninput="renderPostsList()" style="flex:1; min-width:200px;" />
+            <input type="text" id="postSearchInput" placeholder="પોસ્ટ શોધો (દા.ત. Tata, Gold, IPO)..." oninput="renderPostsList()" style="flex:1; min-width:200px;" />
             <button type="button" class="btn-secondary" id="loadPostsBtn" onclick="fetchPostsForEdit()">📥 પોસ્ટ લિસ્ટ લાવો</button>
           </div>
           <div id="postsListBox" class="post-list-box" style="display:none;"></div>
         </div>
       </div>
 
-      <!-- Common Post Metadata + Auto Thumbnail Studio -->
+      <!-- Common Post Metadata + Cloudflare AI Thumbnail Studio -->
       <div class="card">
-        <strong style="font-size:14.5px; color:#0f172a;">📌 પોસ્ટની મુખ્ય વિગતો અને ઓટો થમ્બનેલ સ્ટુડિયો (1280×720)</strong>
-        <div class="row-3" style="margin-top:8px;">
+        <strong style="font-size:14.5px; color:#0f172a;">📌 પોસ્ટની કેટેગરી અને ☁️ Cloudflare AI થમ્બનેલ સ્ટુડિયો (1280×720)</strong>
+        <div class="row" style="margin-top:8px;">
           <div>
             <label>મુખ્ય કેટેગરી (Category)</label>
             <select id="postCategory">
-              <option value="ORDER WINS">ORDER WINS</option>
               <option value="MARKET NEWS">MARKET NEWS</option>
+              <option value="ORDER WINS">ORDER WINS</option>
               <option value="STOCKS RESULT">STOCKS RESULT</option>
               <option value="IPO">IPO</option>
               <option value="INTRADAY">INTRADAY</option>
@@ -268,22 +279,18 @@
             <label>વધારાના લેબલ્સ (કોમાથી અલગ કરો)</label>
             <input type="text" id="postLabels" placeholder="NSE, Large Cap, Dividend" />
           </div>
-          <div>
-            <label>કસ્ટમ URL Slug <span class="hint">(ઓટો બનશે)</span></label>
-            <input type="text" id="customSlug" placeholder="tata-motors-q3-results-2026" />
-          </div>
         </div>
 
-        <!-- Auto Real-Photo Thumbnail Generator (100% Automatic; Optional Override) -->
-        <details class="auto-details" id="thumbDetails">
+        <!-- Cloudflare AI + Real-Photo Thumbnail Generator -->
+        <details class="auto-details" id="thumbDetails" open>
           <summary>
-            <span>🖼️ થમ્બનેલ ઓટોમેટિક બની જશે (કસ્ટમ આઈડિયા કે ફોટો બદલવા અહીં ક્લિક કરો)</span>
-            <span class="auto-pill">100% AUTO</span>
+            <span>☁️ Cloudflare AI થમ્બનેલ — ટાઇટલ જોઈને 1280×720 ફોટો આપમેળે બની જશે</span>
+            <span class="auto-pill">CLOUDFLARE AI</span>
           </summary>
           <div class="row-3" style="margin-top:10px;">
             <div>
-              <label>થમ્બનેલ ફોટો આઈડિયા <span class="hint">(વૈકલ્પિક — ખાલી રાખશો તો Gemini નક્કી કરશે)</span></label>
-              <input type="text" id="thumbIdeaInput" placeholder="દા.ત. BSE building Mumbai, Gold bars, Solar plant" />
+              <label>થમ્બનેલ સીન / પ્રોમ્પ્ટ <span class="hint">(ખાલી રાખશો તો ટાઇટલ પરથી ઓટો બનશે)</span></label>
+              <input type="text" id="thumbIdeaInput" placeholder="દા.ત. Modern Indian solar plant sunset, Gold bullion" />
             </div>
             <div>
               <label>ઉપરનું બેજ / ટાઇટલ <span class="hint">(ઓટો ભરાશે)</span></label>
@@ -295,8 +302,8 @@
             </div>
           </div>
           <div class="thumb-actions">
-            <button type="button" class="btn-thumb" id="btnGenThumb" onclick="generateAutoThumbnail(false)">🎨 અત્યારે થમ્બનેલ બનાવી જુઓ</button>
-            <button type="button" class="btn-thumb-alt" id="btnShuffleThumb" onclick="generateAutoThumbnail(true)">🔄 બીજો અસલી ફોટો લાવો</button>
+            <button type="button" class="btn-thumb" id="btnGenThumb" onclick="generateAutoThumbnail(false)">☁️ ટાઇટલ પરથી Cloudflare AI થમ્બનેલ બનાવો</button>
+            <button type="button" class="btn-thumb-alt" id="btnShuffleThumb" onclick="generateAutoThumbnail(true)">🔄 નવું વેરિએશન બનાવો</button>
             <label class="chk-inline">
               <input type="checkbox" id="chkCleanPhotoOnly" onchange="if(lastRealPhotoImg) renderThumbnailCanvas()" />
               ફોટા પર ટેક્સ્ટ વગર (Pure Photo Only)
@@ -307,34 +314,36 @@
         </details>
       </div>
 
-      <!-- 1-Language Input -> Full 5-Language AI + Trends + FAQ + Conclusion + 200/200 Gate -->
+      <!-- Quick Rough Notes (Any Language) -> Independent Detailed EN + HI Articles -->
       <div class="card">
+        <div class="quick-draft-box">
+          <label style="margin-top:0; color:#92400e;">💡 ઝડપી ડ્રાફ્ટ / નોટ્સ (ગુજરાતી, હિન્દી કે અંગ્રેજીમાં વિગત અહીં મૂકો — અથવા સીધું નીચેના English / हिन्दी ટેબમાં લખો)</label>
+          <input type="text" id="quickTopicTitle" placeholder="મુખ્ય વિષય કે ટાઇટલ (દા.ત. Tata Steel ને NINL મર્જર માટે NCLT ની મંજૂરી મળી)" style="margin-bottom:8px; background:#fff;" />
+          <textarea id="quickRawNotes" rows="4" placeholder="સંપૂર્ણ વિગત, આંકડા (₹ કરોડ, %, તારીખ, ક્લાયન્ટ, નિયમ) અહીં પેસ્ટ કરો — AI તેના પરથી અંગ્રેજી અને હિન્દીમાં બે અલગ-અલગ, વિગતવાર, 100% માણસ જેવા આર્ટિકલ લખી દેશે..." style="background:#fff;"></textarea>
+        </div>
+
         <div class="ai-bar">
           <div class="ai-bar-text">
-            ✍️ <strong>તમે ખાલી ૧ ભાષામાં ટાઇટલ અને આર્ટિકલ લખો</strong> — નીચેનું <strong>🚀 1-ક્લિકમાં Auto-AI &amp; Publish</strong> બટન દબાવશો એટલે બોટ જાતે જ
-            <strong>Google Trends કીવર્ડ્સ</strong>, <strong>૫ ભાષા (200/200)</strong>, <strong>નિષ્કર્ષ</strong>, <strong>3 FAQs</strong>,
-            <strong>થમ્બનેલ</strong>, <strong>લેટેસ્ટ વેબસાઈટ લિંક્સ</strong> અને <strong>ડિસ્ક્લેમર</strong> ઉમેરીને સીધું પબ્લિશ કરી દેશે!
+            ✍️ <strong>માત્ર ૨ નેટિવ ભાષા (English + हिन्दी)</strong> — બંનેમાં <strong>જુદા-જુદા ટાઇટલ</strong>, <strong>જુદા ટૂંકા URL Slug</strong>,
+            <strong>વિગતવાર માનવીય લખાણ (પ્રશ્નો સાથે)</strong>, <strong>નિષ્કર્ષ</strong>, <strong>3 FAQs</strong>, <strong>200/200 આંકડાકીય ચેક</strong> અને <strong>Cloudflare AI થમ્બનેલ</strong>!
           </div>
-          <button class="btn-ai" id="aiMagicBtn" type="button" onclick="runFullAiNewsroomPipeline(false)">✨ પહેલા તૈયાર કરીને જુઓ (Publish વગર)</button>
+          <button class="btn-ai" id="aiMagicBtn" type="button" onclick="runFullAiNewsroomPipeline(false)">✨ પહેલા EN + HI અને થમ્બનેલ તૈયાર કરો</button>
         </div>
 
         <div id="trendsStrip" class="trends-strip"></div>
 
         <div class="lang-tabs" id="langTabs">
           <button type="button" class="lang-tab active" data-lang="en" onclick="switchLang('en')"><span class="lang-dot"></span>English * <span class="score-pill" id="score_en"></span></button>
-          <button type="button" class="lang-tab" data-lang="gu" onclick="switchLang('gu')"><span class="lang-dot"></span>ગુજરાતી <span class="score-pill" id="score_gu"></span></button>
-          <button type="button" class="lang-tab" data-lang="hi" onclick="switchLang('hi')"><span class="lang-dot"></span>हिन्दी <span class="score-pill" id="score_hi"></span></button>
-          <button type="button" class="lang-tab" data-lang="ta" onclick="switchLang('ta')"><span class="lang-dot"></span>தமிழ் <span class="score-pill" id="score_ta"></span></button>
-          <button type="button" class="lang-tab" data-lang="te" onclick="switchLang('te')"><span class="lang-dot"></span>తెలుగు <span class="score-pill" id="score_te"></span></button>
+          <button type="button" class="lang-tab" data-lang="hi" onclick="switchLang('hi')"><span class="lang-dot"></span>हिन्दी * <span class="score-pill" id="score_hi"></span></button>
         </div>
 
         <div id="langPanelsWrap"></div>
 
         <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:10px 14px;margin-top:12px;font-size:13px;color:#334155;">
-          ✅ <strong>ઓટોમેટિક ઉમેરાશે:</strong> આપણી નવી <strong>Editorial Newspaper થીમ</strong> (હોમપેજ જેવી જ), લાઈવ Nifty/Sensex ટિકર, વેબસાઈટની <strong>૩ સંબંધિત આંતરિક લિંક્સ</strong> + Order/Result/Tools લિંક્સ, <strong>નિષ્કર્ષ</strong>, <strong>3 FAQs + FAQPage Schema</strong> અને <strong>ડિસ્ક્લેમર</strong>.
+          ✅ <strong>ઓટોમેટિક પબ્લિશ થશે:</strong> English + हिन्दी પેજ (અલગ URL સાથે) + <strong>Protected Google Translate Switcher</strong> (ગુજરાતી/મરાઠી/તમિલ/તેલુગુ માટે આંકડા લોક રાખીને) + <code>posts/index.json</code> + <code>sitemap.xml</code> + <code>news-sitemap.xml</code> + <code>rss.xml</code> + આંતરિક લિંક્સ + FAQ Schema.
         </div>
 
-        <button class="btn-primary" id="publishBtn" type="button" onclick="publishPost()">🚀 1-ક્લિકમાં Auto-AI (5 ભાષા + FAQ + નિષ્કર્ષ + થમ્બનેલ + લિંક્સ) &amp; Publish કરો</button>
+        <button class="btn-primary" id="publishBtn" type="button" onclick="publishPost()">🚀 1-ક્લિકમાં EN + HI (જુદા ટાઇટલ, જુદા Slug, Cloudflare AI થમ્બનેલ) &amp; Publish કરો</button>
         <div id="status"></div>
       </div>
     </div>
@@ -348,36 +357,41 @@ const AUTHOR_NAME = "Sachin Patel";
 const GA_MEASUREMENT_ID = "G-N1L369CWM4";
 const WHATSAPP_CHANNEL_URL = "https://whatsapp.com/channel/0029VbDO2ieL2ATpYUYuPN2T";
 const TICKER_WORKER_URL = "https://mm-live-tracker.sr9429743686.workers.dev";
-const THEME_MARKER = "<!-- MM_THEME:EDITORIAL_NEWSPAPER_V2 -->";
-const LANG_ORDER = ["en", "gu", "hi", "ta", "te"];
+const THEME_MARKER = "<!-- MM_THEME:EDITORIAL_NEWSPAPER_V3_EN_HI -->";
+const LANG_ORDER = ["en", "hi"];
 
-const SCRIPT_REGEX = {
-  gu: /[\u0A80-\u0AFF]/g,
-  hi: /[\u0900-\u097F]/g,
-  ta: /[\u0B80-\u0BFF]/g,
-  te: /[\u0C00-\u0C7F]/g
-};
+// Non-global regexes for safe .test(), separate /g for .match()
+const HI_SCRIPT_TEST = /[\u0900-\u097F]/;
+const HI_SCRIPT_ALL = /[\u0900-\u097F]/g;
+const CROSS_SCRIPT_TEST = /[\u0A80-\u0AFF\u0B80-\u0BFF\u0C00-\u0C7F]/;
 const ARABIC_URDU_RE = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
+const MIXED_SCRIPT_WORD_RE = /\S*(?:[A-Za-z][\u0900-\u0CFF]|[\u0900-\u0CFF][A-Za-z])\S*/;
+
+const STRICT_ZERO_AI_BOT_RE = /(?:\b(?:ai|a\.i\.|bot|bots|chatbot|chatgpt|openai|gemini|claude|llm|gpt|artificial\s+intelligence|machine\s+learning|deep\s+learning|neural\s+network|auto[\s-]*generated|auto[\s-]*published|automated|automation|algorithms?|algorithmic|robotic|robots?|ai[\s-]*powered|ai[\s-]*driven|language\s+model|scrapers?|scraping|rss\s+feed)\b|बॉट|एआई|ए\.आई\.|ऑटोमेटेड|ऑटो-जेनरेटेड|रोबोटिक|रोबोट|एल्गोरिदम|मशीन\s+द्वारा|कृत्रिम\s+बुद्धिमत्ता|चैटजीपीटी|जेमिनी)/i;
+
 const BANNED_AI_PHRASES = [
-  "delve into", "tapestry", "in conclusion", "in summary", "game-changer", "testament to",
-  "ever-evolving", "rollercoaster", "pivotal moment", "underscores the importance",
+  "delve into", "delving into", "tapestry", "in conclusion", "in summary", "game-changer", "game changer",
+  "testament to", "ever-evolving", "rollercoaster", "pivotal moment", "underscores the importance",
   "it is worth noting", "it is crucial to note", "paving the way", "all eyes are on",
   "only time will tell", "remains to be seen", "moreover,", "furthermore,", "additionally,",
   "notably,", "crucially,", "in addition,", "let's dive", "let's break down", "let's examine",
   "in this article", "in this report", "here is a look at", "without further ado",
   "cautious optimism", "market participants", "showcasing", "demonstrating", "underscoring",
-  "artificial intelligence", "ai-generated", "ai generated", "automated bot", "chatgpt",
   "guaranteed profit", "guaranteed return", "buy now", "strong buy",
-  "sell now", "target price", "price target", "multibagger", "analysts say", "experts believe",
-  "sources say", "વધુમાં જણાવીએ તો", "ખાસ નોંધનીય છે કે", "અંતમાં કહીએ તો", "એકંદરે જોઈએ તો",
-  "નોંધનીય બાબત એ છે કે", "આ લેખમાં આપણે", "ચાલો જાણીએ", "બોટ દ્વારા", "એઆઈ દ્વારા",
-  "ગેરંટીડ નફો", "ટાર્ગેટ પ્રાઇસ", "બૌર્સીસ",
-  "इसके अलावा,", "यह ध्यान देने योग्य है कि", "निष्कर्ष के तौर पर", "संक्षेप में कहें तो",
-  "महत्वपूर्ण बात यह है कि", "इस लेख में हम", "आइए जानते हैं", "बॉट द्वारा", "एआई द्वारा",
-  "टारगेट प्राइस", "शेयर भागेगा",
-  "முடிவாக கூறினால்", "இந்த கட்டுரையில்", "ముగింపులో", "ఈ వ్యాసంలో"
+  "sell now", "target price", "price target", "stop loss", "multibagger", "analysts say",
+  "experts believe", "sources say",
+  "इसके अलावा,", "इसके अतिरिक्त,", "गौरतलब है कि", "उल्लेखनीय है कि", "यह ध्यान देने योग्य है कि",
+  "निष्कर्ष के तौर पर", "संक्षेप में कहें तो", "कुल मिलाकर,", "इस लेख में", "आइए जानते हैं",
+  "आइए नजर डालते हैं", "टारगेट प्राइस", "शेयर भागेगा", "मल्टीबैगर", "खरीदारी करें", "खरीदें या बेचें"
 ];
 const UNSAFE_KW_TERMS = ["target", "buy call", "sell call", "prediction", "multibagger", "forecast", "jackpot", "sure shot", "upper circuit"];
+
+const SLUG_STOP_WORDS = new Set([
+  "the","a","an","of","for","to","in","on","at","by","from","with","into","over",
+  "and","or","its","their","this","that","has","have","are","was","were","will",
+  "ltd","limited","private","pvt","india","company","today","latest","breaking",
+  "news","update","updates","report","article","post","details","complete","full","rs","inr"
+]);
 
 const LANG_META = {
   en: {
@@ -394,42 +408,19 @@ const LANG_META = {
     faq_lbl: "Frequently Asked Questions",
     also_read: "Also Read on Market Munafa",
     q_prefix: "Q:",
-    title_ph: "e.g. Tata Motors Q3 Results: Net Profit Rises 22% YoY...",
-    desc_ph: "Complete 115-150 char summary sentence for Google Search...",
-    body_ph: "Write your article here (even rough points work — click the AI button above to polish & generate all 5 languages)...",
-    tbl_h1: "Parameter", tbl_h2: "Details",
+    title_ph: "e.g. Tata Motors Q3 Profit Jumps 22% YoY on Strong JLR Margins",
+    slug_ph: "e.g. tata-motors-q3-profit-jumps-22-percent",
+    desc_ph: "Complete 110-150 char newsroom summary sentence for Google Search...",
+    body_ph: "Write detailed English article here (or paste notes in the yellow box above and click Generate)...",
+    tbl_h1: "Parameter", tbl_h2: "Verified Detail",
     disclaimer_lbl: "Disclaimer",
-    disclaimer_txt: "This report on Market Munafa is prepared strictly for informational and educational purposes based on publicly available disclosures and market data. It is not SEBI-registered investment advice; please consult a SEBI-registered advisor before investing.",
+    disclaimer_txt: "This report on Market Munafa is prepared strictly for informational and educational purposes based on verified disclosures and public data. It is not SEBI-registered investment advice; please consult a SEBI-registered advisor before making investment decisions.",
     hub_links: [
+      ["/ipo-fundamental", "IPO Fundamental Analysis Hub (Mainboard & SME)"],
       ["/orders", "Live Corporate Order Wins Tracker (1M, 3M, 6M, 1Y & Debt-Free)"],
       ["/results", "Quarterly Financial Results Dashboard (YoY & QoQ)"],
+      ["/live-buying", "Live Market Screener (NSE/BSE)"],
       ["/tools", "Free Stock Average, Pivot Point, Scorecard & SIP Calculators"]
-    ]
-  },
-  gu: {
-    name: "Gujarati", btn: "ગુજરાતી", short: "ગુજ", html_lang: "gu-IN", og_locale: "gu_IN",
-    swg_lang: "gu", news_lang: "gu", hreflang: "gu-IN",
-    font_href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Merriweather:wght@700;900&family=Noto+Sans+Gujarati:wght@400;600;700;800&display=swap",
-    font_css: "'Inter', 'Noto Sans Gujarati', -apple-system, BlinkMacSystemFont, sans-serif",
-    serif_css: "'Merriweather', 'Noto Sans Gujarati', Georgia, serif",
-    pub_label: "પ્રકાશિત", by_label: "લેખક", verified_badge: "NSE/BSE ફાઈલિંગ ડેસ્ક",
-    share_wa: "WhatsApp પર શેર કરો",
-    wa_cta: "લાઈવ NSE/BSE ઓર્ડર અને રિઝલ્ટ અલર્ટ્સ માટે Market Munafa WhatsApp ચેનલ જોડાઓ",
-    wa_btn: "WhatsApp જોડાઓ",
-    concl_lbl: "મુખ્ય નિષ્કર્ષ (Bottom Line)",
-    faq_lbl: "વારંવાર પૂછાતા પ્રશ્નો (FAQs)",
-    also_read: "Market Munafa પર વધુ વાંચો",
-    q_prefix: "પ્ર:",
-    title_ph: "દા.ત. Tata Motors Q3 રિઝલ્ટ: ચોખ્ખો નફો 22% વધ્યો...",
-    desc_ph: "Google Search માટે ગુજરાતીમાં ટૂંકો સારાંશ (150 અક્ષર)...",
-    body_ph: "અહીં ગુજરાતીમાં તમારો લેખ કે મુખ્ય મુદ્દા લખો — પછી ઉપરનું ✨ AI બટન દબાવશો એટલે ૫ ભાષા, FAQ, નિષ્કર્ષ અને થમ્બનેલ જાતે બની જશે...",
-    tbl_h1: "વિગત", tbl_h2: "માહિતી",
-    disclaimer_lbl: "ડિસ્ક્લેમર",
-    disclaimer_txt: "Market Munafa પરનો આ અહેવાલ માત્ર માહિતી અને શૈક્ષણિક હેતુ માટે સત્તાવાર ફાઈલિંગ અને પબ્લિક ડેટા પર આધારિત છે. આ કોઈ SEBI-રજિસ્ટર્ડ રોકાણ સલાહ નથી; કોઈ પણ રોકાણ નિર્ણય પહેલાં તમારા નાણાકીય સલાહકારની સલાહ લો.",
-    hub_links: [
-      ["/orders", "લાઈવ કોર્પોરેટ ઓર્ડર ટ્રેકર (1M, 3M, 6M, 1Y અને દેવામુક્ત કંપનીઓ)"],
-      ["/results", "લાઈવ ક્વાર્ટરલી રિઝલ્ટ્સ ડેશબોર્ડ (YoY અને QoQ)"],
-      ["/tools", "ફ્રી સ્ટોક એવરેજ, પિવોટ પોઈન્ટ, સ્કોરકાર્ડ અને SIP કેલ્ક્યુલેટર"]
     ]
   },
   hi: {
@@ -443,76 +434,27 @@ const LANG_META = {
     wa_cta: "लाइव NSE/BSE ऑर्डर और रिजल्ट अलर्ट के लिए Market Munafa WhatsApp चैनल से जुड़ें",
     wa_btn: "WhatsApp जुड़ें",
     concl_lbl: "मुख्य निष्कर्ष (Bottom Line)",
-    faq_lbl: "अक्सर पूछे जाने वाले सवाल (FAQs)",
+    faq_lbl: "निवेशकों के अहम सवाल (FAQs)",
     also_read: "Market Munafa पर यह भी पढ़ें",
     q_prefix: "प्र:",
-    title_ph: "जैसे: Tata Motors Q3 नतीजे: शुद्ध मुनाफा 22% बढ़ा...",
-    desc_ph: "Google Search के लिए हिंदी में संक्षिप्त विवरण...",
-    body_ph: "यहाँ हिंदी में आर्टिकल लिखें...",
-    tbl_h1: "विवरण", tbl_h2: "जानकारी",
+    title_ph: "जैसे: Tata Motors का Q3 मुनाफा 22% उछला, JLR की मजबूत बिक्री से बढ़ा मार्जिन",
+    slug_ph: "e.g. tata-motors-q3-munafa-22-pratishat-badha",
+    desc_ph: "Google Search के लिए हिंदी में सटीक 110-150 अक्षर का विवरण...",
+    body_ph: "यहाँ हिंदी में विस्तृत आर्टिकल लिखें (या ऊपर पीले बॉक्स में नोट्स डालकर Auto-Generate दबाएँ)...",
+    tbl_h1: "विवरण", tbl_h2: "सत्यापित जानकारी",
     disclaimer_lbl: "डिस्क्लेमर",
-    disclaimer_txt: "Market Munafa पर यह रिपोर्ट केवल जानकारी और शैक्षणिक उद्देश्य के लिए आधिकारिक फाइलिंग और पब्लिक डेटा पर आधारित है। यह कोई SEBI-रजिस्टर्ड निवेश सलाह नहीं है।",
+    disclaimer_txt: "Market Munafa पर यह रिपोर्ट केवल जानकारी और शैक्षणिक उद्देश्य के लिए आधिकारिक फाइलिंग और पब्लिक डेटा पर आधारित है। यह कोई SEBI-रजिस्टर्ड निवेश या खरीद-बिक्री की सलाह नहीं है।",
     hub_links: [
+      ["/ipo-fundamental", "IPO फंडामेंटल एनालिसिस हब (Mainboard और SME)"],
       ["/orders", "लाइव कॉर्पोरेट ऑर्डर ट्रैकर (1M, 3M, 6M, 1Y और कर्ज-मुक्त कंपनियां)"],
       ["/results", "लाइव तिमाही नतीजे डैशबोर्ड (YoY और QoQ)"],
+      ["/live-buying", "लाइव मार्केट स्क्रीनर (NSE/BSE)"],
       ["/tools", "फ्री स्टॉक एवरेज, पिवट पॉइंट, स्कोरकार्ड और SIP कैलकुलेटर"]
-    ]
-  },
-  ta: {
-    name: "Tamil", btn: "தமிழ்", short: "தமிழ்", html_lang: "ta-IN", og_locale: "ta_IN",
-    swg_lang: "ta", news_lang: "ta", hreflang: "ta-IN",
-    font_href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Merriweather:wght@700;900&family=Noto+Sans+Tamil:wght@400;600;700;800&display=swap",
-    font_css: "'Inter', 'Noto Sans Tamil', -apple-system, BlinkMacSystemFont, sans-serif",
-    serif_css: "'Merriweather', 'Noto Sans Tamil', Georgia, serif",
-    pub_label: "வெளியிடப்பட்டது", by_label: "எழுதியவர்", verified_badge: "NSE/BSE தரவுப் பிரிவு",
-    share_wa: "WhatsApp-இல் பகிர்க",
-    wa_cta: "நேரடி NSE/BSE ஆர்டர் மற்றும் காலாண்டு முடிவுகளுக்கு Market Munafa WhatsApp சேனலில் இணையுங்கள்",
-    wa_btn: "WhatsApp சேருங்கள்",
-    concl_lbl: "முக்கிய முடிவு (Key Takeaway)",
-    faq_lbl: "அடிக்கடி கேட்கப்படும் கேள்விகள் (FAQs)",
-    also_read: "Market Munafa-வில் மேலும் படிக்க",
-    q_prefix: "கே:",
-    title_ph: "எ.கா: Tata Motors Q3 முடிவுகள்: நிகர லாபம் 22% உயர்வு...",
-    desc_ph: "Google Search-க்கான சுருக்கமான தமிழ் விளக்கம்...",
-    body_ph: "தமிழ் கட்டுரையை இங்கே எழுதவும்...",
-    tbl_h1: "விவரம்", tbl_h2: "தகவல்",
-    disclaimer_lbl: "பொறுப்புத் துறப்பு",
-    disclaimer_txt: "Market Munafa-வின் இந்த அறிக்கை தகவல் மற்றும் கல்வி நோக்கத்திற்காக மட்டுமே. இது SEBI பதிவு செய்யப்பட்ட முதலீட்டு ஆலோசனை அல்ல.",
-    hub_links: [
-      ["/orders", "நேரடி கார்ப்பரேட் ஆர்டர் டிராக்கர்"],
-      ["/results", "காலாண்டு நிதி முடிவுகள் டாஷ்போர்டு"],
-      ["/tools", "இலவச பங்கு சந்தை கால்குலேட்டர்கள்"]
-    ]
-  },
-  te: {
-    name: "Telugu", btn: "తెలుగు", short: "తెలుగు", html_lang: "te-IN", og_locale: "te_IN",
-    swg_lang: "te", news_lang: "te", hreflang: "te-IN",
-    font_href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Merriweather:wght@700;900&family=Noto+Sans+Telugu:wght@400;600;700;800&display=swap",
-    font_css: "'Inter', 'Noto Sans Telugu', -apple-system, BlinkMacSystemFont, sans-serif",
-    serif_css: "'Merriweather', 'Noto Sans Telugu', Georgia, serif",
-    pub_label: "ప్రచురించబడింది", by_label: "రచయిత", verified_badge: "NSE/BSE ఫైలింగ్ డెస్క్",
-    share_wa: "WhatsApp లో షేర్ చేయండి",
-    wa_cta: "లైవ్ NSE/BSE ఆర్డర్ మరియు ఫలితాల అలర్ట్‌ల కోసం Market Munafa WhatsApp ఛానెల్‌లో చేరండి",
-    wa_btn: "WhatsApp చేరండి",
-    concl_lbl: "ముఖ్య ముగింపు (Key Takeaway)",
-    faq_lbl: "తరచుగా అడిగే ప్రశ్నలు (FAQs)",
-    also_read: "Market Munafa లో మరిన్ని వార్తలు",
-    q_prefix: "ప్ర:",
-    title_ph: "ఉదా: Tata Motors Q3 ఫలితాలు: నికర లాభం 22% పెరుగుదల...",
-    desc_ph: "Google Search కోసం తెలుగులో సంక్షిప్త వివరణ...",
-    body_ph: "తెలుగు వ్యాసాన్ని ఇక్కడ రాయండి...",
-    tbl_h1: "వివరం", tbl_h2: "సమాచారం",
-    disclaimer_lbl: "గమనిక (Disclaimer)",
-    disclaimer_txt: "Market Munafa లోని ఈ నివేదిక కేవలం సమాచారం మరియు అవగాహన కోసం మాత్రమే. ఇది SEBI-నమోదిత పెట్టుబడి సలహా కాదు.",
-    hub_links: [
-      ["/orders", "లైవ్ కార్పొరేట్ ఆర్డర్ ట్రాకర్"],
-      ["/results", "త్రైమాసిక ఫలితాల డాష్‌బోర్డ్"],
-      ["/tools", "ఉచిత స్టాక్ మార్కెట్ కాలిక్యులేటర్లు"]
     ]
   }
 };
 
-let activeLang = "gu";
+let activeLang = "en";
 let editorMode = "new";
 let editContext = null;
 let loadedIndexPosts = [];
@@ -530,17 +472,25 @@ function buildLanguagePanels() {
     return `
       <div class="lang-panel ${lc === activeLang ? "active" : ""}" id="panel_${lc}">
         <div class="lang-banner">
-          <span>📝 <strong>${m.btn}</strong> એડિટર</span>
+          <span>📝 <strong>${m.btn}</strong> એડિટર (સ્વતંત્ર ટાઇટલ, અલગ Slug અને વિગતવાર લખાણ)</span>
           <span class="gate-log" id="gatelog_${lc}"></span>
         </div>
 
         <label>SEO Title (${m.btn}) <span class="char-count" id="tcnt_${lc}">0 chars</span></label>
         <textarea class="title-input" id="title_${lc}" rows="2" placeholder="${m.title_ph}" oninput="onTitleInput('${lc}')"></textarea>
 
-        <label>Meta Description (${m.btn}) <span class="char-count" id="cnt_${lc}">0 / 155</span></label>
-        <textarea class="desc-input" id="desc_${lc}" rows="2" placeholder="${m.desc_ph}" oninput="updateDescCount('${lc}')"></textarea>
+        <div class="row">
+          <div>
+            <label>URL Slug (${m.btn} માટે અલગ ટૂંકું Slug)</label>
+            <input type="text" id="slug_${lc}" placeholder="${m.slug_ph}" />
+          </div>
+          <div>
+            <label>Meta Description (${m.btn}) <span class="char-count" id="cnt_${lc}">0 / 155</span></label>
+            <textarea class="desc-input" id="desc_${lc}" rows="2" placeholder="${m.desc_ph}" oninput="updateDescCount('${lc}')"></textarea>
+          </div>
+        </div>
 
-        <label>Article Body (${m.btn})</label>
+        <label>Detailed Article Body (${m.btn}) <span class="hint">(વિગતવાર + પ્રશ્નોવાળા H2 હેડિંગ)</span></label>
         <div class="toolbar">
           <button type="button" onclick="wrapTag('${lc}','h2')">H2 Heading</button>
           <button type="button" onclick="wrapTag('${lc}','p')">Paragraph</button>
@@ -551,11 +501,11 @@ function buildLanguagePanels() {
           <button type="button" onclick="formatBodyNow('${lc}')">🧹 Auto-Format</button>
           <button type="button" onclick="togglePreview('${lc}')">👁️ Live Preview</button>
         </div>
-        <textarea id="body_${lc}" rows="11" placeholder="${m.body_ph}" oninput="refreshTabDots()"></textarea>
+        <textarea id="body_${lc}" rows="13" placeholder="${m.body_ph}" oninput="refreshTabDots()"></textarea>
 
         <details class="auto-details">
           <summary>
-            <span>⚙️ નિષ્કર્ષ, 3 FAQs અને Google Trends કીવર્ડ્સ — તમારે ભરવાના નથી (બોટ જાતે ઉમેરશે)</span>
+            <span>⚙️ નિષ્કર્ષ, 3 FAQs અને Google Trends કીવર્ડ્સ (Gemini ઓટો ભરી દેશે — અહીંથી એડિટ પણ કરી શકાય)</span>
             <span class="auto-pill">AUTO BY GEMINI</span>
           </summary>
           <div style="margin-top:10px;">
@@ -629,7 +579,7 @@ function setScoreBadge(lc, gateScore, edScore) {
     pill.className = `score-pill ${total >= 190 ? "pass" : "warn"}`;
   }
   if (logEl) {
-    logEl.textContent = `Quality Score: Gate ${gateScore}/100 + Editor ${edScore}/100 = ${total}/200`;
+    logEl.textContent = `Quality: Gate ${gateScore}/100 + Editor ${edScore}/100 = ${total}/200`;
   }
 }
 
@@ -641,10 +591,10 @@ function setEditorMode(mode) {
   if (mode === "new") {
     editContext = null;
     document.getElementById("editBadge").style.display = "none";
-    document.getElementById("customSlug").disabled = false;
-    document.getElementById("publishBtn").textContent = "🚀 1-ક્લિકમાં Auto-AI (5 ભાષા + FAQ + નિષ્કર્ષ + થમ્બનેલ + લિંક્સ) & Publish કરો";
+    LANG_ORDER.forEach(lc => { const el = document.getElementById(`slug_${lc}`); if (el) el.disabled = false; });
+    document.getElementById("publishBtn").textContent = "🚀 1-ક્લિકમાં EN + HI (જુદા ટાઇટલ, જુદા Slug, Cloudflare AI થમ્બનેલ) & Publish કરો";
   } else {
-    document.getElementById("publishBtn").textContent = "💾 Save & Update Post (1 Atomic Commit)";
+    document.getElementById("publishBtn").textContent = "💾 Save & Update Post (URL લોક રહેશે)";
     if (loadedIndexPosts.length === 0) fetchPostsForEdit();
   }
 }
@@ -653,10 +603,12 @@ function unlockApp() {
   document.getElementById("loginOverlay").style.display = "none";
   document.getElementById("appWrap").style.display = "block";
   buildLanguagePanels();
-  switchLang("gu");
+  switchLang("en");
   document.getElementById("ghToken").value = localStorage.getItem("mm_gh_token") || "";
   document.getElementById("ghRepo").value = localStorage.getItem("mm_gh_repo") || "sr9429743686/marketmunafa-web";
   document.getElementById("geminiKey").value = localStorage.getItem("mm_gemini_key") || "";
+  document.getElementById("cfWorkerUrl").value = localStorage.getItem("mm_cf_worker_url") || "";
+  document.getElementById("cfWorkerSecret").value = localStorage.getItem("mm_cf_worker_secret") || "";
   document.getElementById("pexelsKey").value = localStorage.getItem("mm_pexels_key") || "";
 }
 
@@ -688,8 +640,10 @@ function saveSettings() {
   localStorage.setItem("mm_gh_token", document.getElementById("ghToken").value.trim());
   localStorage.setItem("mm_gh_repo", document.getElementById("ghRepo").value.trim());
   localStorage.setItem("mm_gemini_key", document.getElementById("geminiKey").value.trim());
+  localStorage.setItem("mm_cf_worker_url", document.getElementById("cfWorkerUrl").value.trim().replace(/\/+$/, ""));
+  localStorage.setItem("mm_cf_worker_secret", document.getElementById("cfWorkerSecret").value.trim());
   localStorage.setItem("mm_pexels_key", document.getElementById("pexelsKey").value.trim());
-  showStatus("✅ GitHub Token, Repo, Gemini Key અને Pexels Key સેવ થઈ ગયા છે.", "status-ok");
+  showStatus("✅ GitHub, Gemini, Cloudflare AI Worker અને Pexels સેટિંગ્સ સેવ થઈ ગયા છે.", "status-ok");
 }
 
 function showStatus(msg, cls) {
@@ -719,8 +673,24 @@ function toEnglishDigits(s) {
   const map = { "૦":"0","૧":"1","૨":"2","૩":"3","૪":"4","૫":"5","૬":"6","૭":"7","૮":"8","૯":"9", "०":"0","१":"1","२":"2","३":"3","४":"4","५":"5","६":"6","७":"7","८":"8","९":"9" };
   return String(s || "").replace(/[૦-૯०-९]/g, ch => map[ch] || ch);
 }
+function cleanHumanProse(s, lc = "en") {
+  let out = toEnglishDigits(String(s || ""));
+  out = out.replace(/\*\*([^*]+)\*\*/g, "$1");
+  out = out.replace(/\b(?:ai[\s-]*generated|generated\s+by\s+ai|ai[\s-]*written)\b/gi, "editorial");
+  out = out.replace(/\b(?:auto[\s-]*generated|auto[\s-]*published|automated)\b/gi, "structured");
+  out = out.replace(/\b(?:chatbot|chatgpt|openai|gemini|claude|llm|algorithmic|robotic|robots?|bots?)\b/gi, "digital");
+  out = out.replace(/(?:बॉट\s+द्वारा|एआई\s+द्वारा|मशीन\s+द्वारा)/g, "आधिकारिक डेटा से");
+  if (lc === "hi") {
+    out = out.replace(/(\d[\d,.]*)\s*(?:Cr\.?|crores?)\b/gi, "$1 करोड़");
+    out = out.replace(/\b(\d+(?:\.\d+)?)\s*months?\b/gi, "$1 महीने");
+    out = out.replace(/\b(\d+(?:\.\d+)?)\s*years?\b/gi, "$1 साल");
+    out = out.replace(/\b(\d+(?:\.\d+)?)\s*days?\b/gi, "$1 दिन");
+    out = out.replace(/त्रैमासिक/g, "तिमाही");
+  }
+  return out.trim();
+}
 function smartTruncate(text, maxLen = 155, lc = "en") {
-  let s = String(text || "").replace(/\s+/g, " ").trim();
+  let s = cleanHumanProse(text, lc).replace(/\s+/g, " ").trim();
   const endP = lc === "hi" ? "।" : ".";
   if (s.length <= maxLen) return (s && !/[.!?।]$/.test(s)) ? s + endP : s;
   const cut = s.slice(0, maxLen);
@@ -729,8 +699,34 @@ function smartTruncate(text, maxLen = 155, lc = "en") {
   if (out && !/[.!?।]$/.test(out)) out += endP;
   return out;
 }
-function slugify(text) {
-  return (text || "").toLowerCase().replace(/[^a-z0-9\s-]/g, "").trim().replace(/[\s_-]+/g, "-").slice(0, 68) || "market-update";
+function cleanShortSlug(rawText, lc = "en", otherSlug = "", existingSlugs = new Set(), dayStr = "01") {
+  let s = String(rawText || "").toLowerCase().replace(/(\d),(\d)/g, "$1$2");
+  const rawToks = s.replace(/[^a-z0-9\s-]/g, " ").replace(/-/g, " ").split(/\s+/).filter(Boolean);
+  const kept = [], seen = new Set();
+  for (const w of rawToks) {
+    if (seen.has(w) || SLUG_STOP_WORDS.has(w)) continue;
+    if (/^20\d{2}$/.test(w) || /^\d{1,2}(?:st|nd|rd|th)$/.test(w)) continue;
+    if (w.length < 2 && !/^\d+$/.test(w)) continue;
+    seen.add(w);
+    kept.push(w);
+    if (kept.length >= 6) break;
+  }
+  let slug = (kept.join("-") || (lc === "hi" ? "share-bazar-khabar" : "market-news")).slice(0, 56).replace(/-+$/, "");
+  if (lc === "hi" && otherSlug && slug === otherSlug) {
+    const swaps = [
+      ["-approval", "-manjuri"], ["-rules", "-niyam"], ["-order", "-naya-order"],
+      ["-results", "-natije"], ["-profit", "-munafa"], ["-dividend", "-dividend-elan"],
+      ["-buyback", "-buyback-ghoshna"], ["-merger", "-merger-manjuri"], ["-ipo", "-ipo-jankari"]
+    ];
+    for (const [o, n] of swaps) {
+      if (slug.includes(o)) { slug = slug.replace(o, n); break; }
+    }
+    if (slug === otherSlug) slug = `${slug.slice(0, 44).replace(/-+$/, "")}-hindi-news`;
+  }
+  if (existingSlugs && existingSlugs.has(slug)) {
+    slug = `${slug.slice(0, 48).replace(/-+$/, "")}-${dayStr}`;
+  }
+  return slug.replace(/-{2,}/g, "-").replace(/^-|-$/g, "") || (lc === "hi" ? "market-hindi-news" : "market-update");
 }
 function utf8ToBase64(str) {
   const bytes = new TextEncoder().encode(str);
@@ -749,13 +745,14 @@ function getISTNow() {
   const ist = new Date(now.getTime() + (5.5 * 60 * 60 * 1000) + (now.getTimezoneOffset() * 60 * 1000));
   const pad = n => String(n).padStart(2, "0");
   const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const days = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
   return {
     year: ist.getFullYear(),
     month: pad(ist.getMonth() + 1),
     day: pad(ist.getDate()),
-    hms: pad(ist.getHours()) + pad(ist.getMinutes()) + pad(ist.getSeconds()),
     dateStr: `${ist.getFullYear()}-${pad(ist.getMonth() + 1)}-${pad(ist.getDate())}`,
     iso: `${ist.getFullYear()}-${pad(ist.getMonth() + 1)}-${pad(ist.getDate())}T${pad(ist.getHours())}:${pad(ist.getMinutes())}:${pad(ist.getSeconds())}+05:30`,
+    rfc822: `${days[ist.getDay()]}, ${pad(ist.getDate())} ${months[ist.getMonth()]} ${ist.getFullYear()} ${pad(ist.getHours())}:${pad(ist.getMinutes())}:${pad(ist.getSeconds())} +0530`,
     display: `${pad(ist.getDate())} ${months[ist.getMonth()]} ${ist.getFullYear()}`
   };
 }
@@ -771,18 +768,18 @@ function wrapTag(lc, tag) {
   const ta = document.getElementById(`body_${lc}`);
   const start = typeof ta.selectionStart === "number" ? ta.selectionStart : ta.value.length;
   const end = typeof ta.selectionEnd === "number" ? ta.selectionEnd : ta.value.length;
-  const sel = ta.value.substring(start, end) || (tag === "h2" ? "મથાળું અહીં લખો" : "અહીં લખો");
+  const sel = ta.value.substring(start, end) || (tag === "h2" ? (lc === "hi" ? "मुख्य सवाल यहाँ लिखें?" : "Key Question Heading?") : "Text here");
   ta.value = ta.value.substring(0, start) + `<${tag}>${sel}</${tag}>${tag === "strong" ? "" : "\n"}` + ta.value.substring(end);
   ta.focus();
   refreshTabDots();
 }
 function insertList(lc) {
-  insertAtCursor(document.getElementById(`body_${lc}`), `\n<ul>\n  <li>મુદ્દો 1</li>\n  <li>મુદ્દો 2</li>\n</ul>\n`);
+  insertAtCursor(document.getElementById(`body_${lc}`), `\n<ul>\n  <li>Point 1</li>\n  <li>Point 2</li>\n</ul>\n`);
   refreshTabDots();
 }
 function insertTable(lc) {
   const m = LANG_META[lc];
-  insertAtCursor(document.getElementById(`body_${lc}`), `\n<div class="mm-table-wrap"><table>\n  <thead><tr><th>${m.tbl_h1}</th><th>${m.tbl_h2}</th></tr></thead>\n  <tbody>\n    <tr><td>વિગત 1</td><td>-</td></tr>\n    <tr><td>વિગત 2</td><td>-</td></tr>\n  </tbody>\n</table></div>\n`);
+  insertAtCursor(document.getElementById(`body_${lc}`), `\n<div class="mm-table-wrap"><table>\n  <thead><tr><th>${m.tbl_h1}</th><th>${m.tbl_h2}</th></tr></thead>\n  <tbody>\n    <tr><td>Item 1</td><td>-</td></tr>\n    <tr><td>Item 2</td><td>-</td></tr>\n  </tbody>\n</table></div>\n`);
   refreshTabDots();
 }
 function insertLink(lc) {
@@ -828,7 +825,12 @@ function normalizeBodyHtml(raw) {
     out.push(`<p>${formatInlineLine(line)}</p>`);
   }
   flushLists();
-  return out.join("\n");
+  // Ensure every bare <table> is wrapped in .mm-table-wrap for mobile horizontal scroll
+  let finalHtml = out.join("\n");
+  if (/<table\b/i.test(finalHtml) && !/mm-table-wrap/i.test(finalHtml)) {
+    finalHtml = finalHtml.replace(/(<table\b[\s\S]*?<\/table>)/gi, '<div class="mm-table-wrap">$1</div>');
+  }
+  return finalHtml;
 }
 function formatBodyNow(lc) {
   const ta = document.getElementById(`body_${lc}`);
@@ -851,7 +853,7 @@ function togglePreview(lc) {
   box.style.display = "block";
 }
 
-// ================= GOOGLE TRENDS + 5-LANGUAGE SUGGEST KEYWORDS (JSONP) =================
+// ================= GOOGLE TRENDS + EN/HI SUGGEST KEYWORDS =================
 function fetchGoogleSuggestJSONP(query, hl = "en") {
   return new Promise(resolve => {
     const cbName = "mm_sug_" + Math.random().toString(36).slice(2, 10);
@@ -883,7 +885,7 @@ async function fetchGoogleTrendsIndiaRSS() {
     if (!r.ok) return [];
     const data = await r.json();
     const items = Array.isArray(data.items) ? data.items : [];
-    const finRe = /(nifty|sensex|stock|share|market|gold|silver|ipo|dividend|bonus|split|rbi|bank|rupee|crude|nse|bse|sebi|tat|reliance|hdfc|adani|infosys|tcs)/i;
+    const finRe = /(nifty|sensex|stock|share|market|gold|silver|ipo|dividend|bonus|split|rbi|bank|rupee|crude|nse|bse|sebi|tata|reliance|hdfc|adani|infosys|tcs)/i;
     return items
       .map(it => String(it.title || "").trim())
       .filter(t => t && finRe.test(t) && !UNSAFE_KW_TERMS.some(u => t.toLowerCase().includes(u)))
@@ -895,28 +897,22 @@ async function fetchGoogleTrendsIndiaRSS() {
 
 async function gatherLiveTrendsAndKeywords(seedTitle, category) {
   const cleanSeed = stripHtml(seedTitle).split(/[:|\-–—]/)[0].trim().slice(0, 48) || category;
-  const [trendsIndia, enS, guS, hiS, taS, teS] = await Promise.all([
+  const [trendsIndia, enS, hiS] = await Promise.all([
     fetchGoogleTrendsIndiaRSS(),
     fetchGoogleSuggestJSONP(`${cleanSeed} india`, "en"),
-    fetchGoogleSuggestJSONP(cleanSeed, "gu"),
-    fetchGoogleSuggestJSONP(cleanSeed, "hi"),
-    fetchGoogleSuggestJSONP(cleanSeed, "ta"),
-    fetchGoogleSuggestJSONP(cleanSeed, "te")
+    fetchGoogleSuggestJSONP(cleanSeed, "hi")
   ]);
   const cleanList = (arr) => [...new Set((arr || []).filter(k => k.length >= 3 && k.length <= 75 && !UNSAFE_KW_TERMS.some(u => k.toLowerCase().includes(u))))].slice(0, 6);
   return {
     trendsIndia: cleanList(trendsIndia),
     byLang: {
       en: cleanList([...enS, ...trendsIndia.slice(0, 3)]),
-      gu: cleanList(guS),
-      hi: cleanList(hiS),
-      ta: cleanList(taS),
-      te: cleanList(teS)
+      hi: cleanList(hiS)
     }
   };
 }
 
-// ================= AUTO EDITORIAL REAL-PHOTO THUMBNAIL STUDIO (1280x720) =================
+// ================= CLOUDFLARE AI + REAL-PHOTO THUMBNAIL STUDIO (1280x720) =================
 function previewThumb(e) {
   const file = e.target.files && e.target.files[0];
   const img = document.getElementById("thumbPreview");
@@ -951,10 +947,90 @@ function loadCorsImage(url) {
   return new Promise((resolve, reject) => {
     const img = new Image();
     img.crossOrigin = "anonymous";
-    img.onload = () => (img.naturalWidth >= 600 && img.naturalWidth >= img.naturalHeight * 1.1) ? resolve(img) : reject(new Error("Small/portrait image"));
+    img.onload = () => (img.naturalWidth >= 512) ? resolve(img) : reject(new Error("Small image"));
     img.onerror = () => reject(new Error("Image load failed"));
     img.src = url;
   });
+}
+
+function loadBlobImage(blob) {
+  return new Promise((resolve, reject) => {
+    const objUrl = URL.createObjectURL(blob);
+    const img = new Image();
+    img.onload = () => { URL.revokeObjectURL(objUrl); resolve(img); };
+    img.onerror = () => { URL.revokeObjectURL(objUrl); reject(new Error("CF image decode failed")); };
+    img.src = objUrl;
+  });
+}
+
+async function buildCloudflareVisualPromptFromTitle(titleText, category, userHint) {
+  const basePrompt = userHint
+    ? `${userHint}, editorial business news photography, crisp natural lighting, ultra detailed, 16:9 widescreen, zero text, no words, no letters, no watermark`
+    : `Editorial Indian financial newspaper photography representing ${category}: ${titleText.slice(0, 90)}, crisp natural lighting, ultra sharp 16:9 widescreen photojournalism, zero text, no letters, no logos, no watermark`;
+
+  const geminiKey = (document.getElementById("geminiKey")?.value || "").trim();
+  if (!geminiKey || userHint.length >= 25) return basePrompt;
+
+  try {
+    const p = `Create ONE crisp, photorealistic English image-generation prompt (30-45 words) for a 16:9 Indian business newspaper thumbnail based on this headline:
+Headline: "${titleText}"
+Category: "${category}"
+User Visual Hint: "${userHint}"
+Rules: Describe a clean real-world photographic scene (architecture, industry, power plant, factory, gold bullion, Mumbai skyline, railway, bank, etc.) with sharp editorial lighting. STRICTLY NO text, NO words, NO numbers, NO watermarks, NO logos in the image.
+Return ONLY JSON: {"prompt": "..."}`;
+    const res = await callGeminiJSON(geminiKey, p, 0.35);
+    if (res && res.prompt && String(res.prompt).trim().length > 20) {
+      return `${String(res.prompt).trim()}, photorealistic editorial news photography, 16:9 widescreen, strictly no text, no letters, no watermark`;
+    }
+  } catch (_) {}
+  return basePrompt;
+}
+
+async function fetchCloudflareAIThumbnail(promptText, seedNum = 0) {
+  const workerUrl = (document.getElementById("cfWorkerUrl")?.value || "").trim().replace(/\/+$/, "");
+  if (!workerUrl) return null;
+  const secret = (document.getElementById("cfWorkerSecret")?.value || "").trim();
+  const headers = { "Content-Type": "application/json" };
+  if (secret) headers["X-Admin-Secret"] = secret;
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 35000);
+  try {
+    const res = await fetch(workerUrl, {
+      method: "POST",
+      headers,
+      signal: controller.signal,
+      body: JSON.stringify({
+        prompt: promptText,
+        width: 1280,
+        height: 720,
+        steps: 6,
+        seed: seedNum > 0 ? seedNum : Math.floor(Math.random() * 999999) + 1
+      })
+    });
+    clearTimeout(timer);
+    if (!res.ok) {
+      const errTxt = await res.text();
+      console.warn("Cloudflare AI Worker error:", res.status, errTxt.slice(0, 180));
+      return null;
+    }
+    const ct = (res.headers.get("Content-Type") || "").toLowerCase();
+    if (ct.includes("application/json")) {
+      const data = await res.json();
+      const b64 = data.image || data.result?.image || "";
+      if (!b64) return null;
+      const img = await loadCorsImage(b64.startsWith("data:") ? b64 : `data:image/jpeg;base64,${b64}`);
+      return { img, source: "Cloudflare Workers AI (FLUX 1280×720)" };
+    }
+    const blob = await res.blob();
+    if (!blob || blob.size < 2000) return null;
+    const img = await loadBlobImage(blob);
+    return { img, source: "Cloudflare Workers AI (FLUX 1280×720)" };
+  } catch (err) {
+    clearTimeout(timer);
+    console.warn("Cloudflare AI Thumb fetch warning:", err);
+    return null;
+  }
 }
 
 async function fetchPexelsRealPhoto(query, offset = 0) {
@@ -973,7 +1049,7 @@ async function fetchPexelsRealPhoto(query, offset = 0) {
       if (!src) continue;
       try {
         const im = await loadCorsImage(src);
-        return { img: im, source: `Pexels Studio Photo (${query})` };
+        return { img: im, source: `Pexels Photo (${query})` };
       } catch (_) {}
     }
   } catch (_) {}
@@ -1000,10 +1076,9 @@ async function fetchWikimediaRealPhoto(queries, offset = 0) {
       for (let k = 0; k < Math.min(4, valid.length); k++) {
         const pg = valid[(offset + k) % valid.length];
         const ii = pg.imageinfo[0];
-        const imgUrl = ii.thumburl || ii.url;
         try {
-          const im = await loadCorsImage(imgUrl);
-          return { img: im, source: `Wikimedia Commons Real Photo (${q})` };
+          const im = await loadCorsImage(ii.thumburl || ii.url);
+          return { img: im, source: `Wikimedia Real Photo (${q})` };
         } catch (_) {}
       }
     } catch (_) {}
@@ -1018,7 +1093,6 @@ function renderThumbnailCanvas() {
   const ctx = canvas.getContext("2d");
 
   if (lastRealPhotoImg) {
-    // Center-crop 16:9 cover fit
     const iw = lastRealPhotoImg.naturalWidth || lastRealPhotoImg.width;
     const ih = lastRealPhotoImg.naturalHeight || lastRealPhotoImg.height;
     const scale = Math.max(W / iw, H / ih);
@@ -1026,7 +1100,6 @@ function renderThumbnailCanvas() {
     const dx = (W - dw) / 2, dy = (H - dh) * 0.45;
     ctx.drawImage(lastRealPhotoImg, dx, dy, dw, dh);
   } else {
-    // Clean Mint/Bloomberg architectural market fallback (ZERO author photo)
     const grad = ctx.createLinearGradient(0, 0, 0, H);
     grad.addColorStop(0, "#0c182c");
     grad.addColorStop(1, "#1c385e");
@@ -1050,14 +1123,12 @@ function renderThumbnailCanvas() {
 
   const purePhoto = Boolean(document.getElementById("chkCleanPhotoOnly")?.checked);
   if (!purePhoto) {
-    // Subtle dark gradient only in bottom 225px so 82% of real photo stays crystal clear
     const vig = ctx.createLinearGradient(0, H - 235, 0, H);
     vig.addColorStop(0, "rgba(8,15,28,0)");
     vig.addColorStop(1, "rgba(8,15,28,0.88)");
     ctx.fillStyle = vig;
     ctx.fillRect(0, H - 235, W, 235);
 
-    // Top-left editorial crimson newsroom pill
     const badge = String(document.getElementById("thumbBadgeInput")?.value || lastThumbMeta.badge || "MARKET NEWS").toUpperCase().replace(/[^A-Z0-9\s/&|\-]/g, "").slice(0, 26).trim() || "MARKET DESK";
     ctx.font = "800 21px Inter, Arial, sans-serif";
     const bw = ctx.measureText(badge).width + 34;
@@ -1066,7 +1137,6 @@ function renderThumbnailCanvas() {
     ctx.fillStyle = "#ffffff";
     ctx.fillText(badge, 59, 62);
 
-    // Bottom-left crimson bar + nameplate + 1-line subtitle
     ctx.fillStyle = "#ef4444";
     ctx.fillRect(42, H - 122, 7, 80);
 
@@ -1082,7 +1152,6 @@ function renderThumbnailCanvas() {
       ctx.fillText(subTxt, 64, H - 48);
     }
 
-    // Discreet bottom-right brand tag
     const br = "MARKET MUNAFA";
     ctx.font = "800 18px Inter, Arial, sans-serif";
     const brW = ctx.measureText(br).width + 28;
@@ -1108,7 +1177,7 @@ function guessSectorQueries(textBlob, category) {
   if (/(defence|defense|hal|bel|aircraft|navy|shipyard)/i.test(low)) return ["fighter jet military aviation", "naval ship shipyard dock"];
   if (/(highway|bridge|infra|construction|epc|road)/i.test(low)) return ["highway bridge construction crane", "modern highway expressway overpass"];
   if (/(bank|hdfc|icici|sbi|rbi|finance|nbfc)/i.test(low)) return ["Mumbai BKC financial district skyline", "Bombay Stock Exchange building Dalal Street Mumbai"];
-  if (/(it|software|tcs|infosys|tech|ai|semiconductor)/i.test(low)) return ["modern technology office campus glass", "server data center technology"];
+  if (/(it|software|tcs|infosys|tech|semiconductor)/i.test(low)) return ["modern technology office campus glass", "server data center technology"];
   return ["Bombay Stock Exchange building Dalal Street Mumbai", "National Stock Exchange Mumbai building", "Mumbai BKC financial district skyline"];
 }
 
@@ -1120,19 +1189,21 @@ async function generateAutoThumbnail(isShuffle = false, aiThumbHint = null) {
     const userIdea = (document.getElementById("thumbIdeaInput")?.value || "").trim();
     const cat = document.getElementById("postCategory").value;
     const enTitle = (document.getElementById("title_en")?.value || "").trim();
-    const curTitle = (document.getElementById(`title_${activeLang}`)?.value || enTitle || "").trim();
+    const hiTitle = (document.getElementById("title_hi")?.value || "").trim();
+    const quickTitle = (document.getElementById("quickTopicTitle")?.value || "").trim();
+    const activeTitle = enTitle || quickTitle || hiTitle || cat;
 
     if (aiThumbHint) {
       lastThumbMeta = {
         badge: aiThumbHint.badge || `${cat} | NSE`,
-        main: aiThumbHint.main || (enTitle.split(/[:|\-–—]/)[0] || cat).slice(0, 32),
+        main: aiThumbHint.main || (activeTitle.split(/[:|\-–—]/)[0] || cat).slice(0, 32),
         sub: aiThumbHint.sub || enTitle.slice(0, 64)
       };
       if (!document.getElementById("thumbBadgeInput").value.trim()) {
         document.getElementById("thumbBadgeInput").value = lastThumbMeta.badge;
       }
-      if (!userIdea && aiThumbHint.photo_query) {
-        document.getElementById("thumbIdeaInput").value = aiThumbHint.photo_query;
+      if (!userIdea && aiThumbHint.cf_prompt) {
+        document.getElementById("thumbIdeaInput").value = aiThumbHint.cf_prompt;
       }
     } else {
       lastThumbMeta = {
@@ -1142,20 +1213,35 @@ async function generateAutoThumbnail(isShuffle = false, aiThumbHint = null) {
       };
     }
 
-    const activeIdea = (document.getElementById("thumbIdeaInput")?.value || "").trim();
-    const fallbackQs = guessSectorQueries(`${activeIdea} ${enTitle} ${curTitle}`, cat);
-    const searchQs = activeIdea ? [activeIdea, ...fallbackQs] : fallbackQs;
-
     const note = document.getElementById("thumbSourceNote");
-    note.textContent = "⏳ અસલી એડિટોરિયલ ફોટો શોધાઈ રહ્યો છે...";
-    note.style.display = "block";
+    const workerUrl = (document.getElementById("cfWorkerUrl")?.value || "").trim();
+    let found = null;
 
-    let found = await fetchPexelsRealPhoto(searchQs[0], thumbShuffleOffset);
-    if (!found) found = await fetchWikimediaRealPhoto(searchQs, thumbShuffleOffset);
+    // 1. PRIMARY: Cloudflare Workers AI Image Generation directly from Title!
+    if (workerUrl) {
+      note.textContent = "☁️ Cloudflare AI પર ટાઇટલ મુજબ 1280×720 થમ્બનેલ બની રહ્યું છે...";
+      note.style.display = "block";
+      const cfPrompt = (aiThumbHint && aiThumbHint.cf_prompt && !userIdea)
+        ? `${aiThumbHint.cf_prompt}, photorealistic editorial news photography, 16:9 widescreen, strictly no text, no letters, no watermark`
+        : await buildCloudflareVisualPromptFromTitle(activeTitle, cat, userIdea);
+      found = await fetchCloudflareAIThumbnail(cfPrompt, isShuffle ? Date.now() % 999999 : 0);
+    }
+
+    // 2. FALLBACK: Pexels -> Wikimedia -> Editorial Canvas
+    if (!found) {
+      note.textContent = workerUrl
+        ? "⚠️ Cloudflare Worker જવાબ ન મળ્યો — બેકઅપ એડિટોરિયલ ફોટો લોડ થાય છે..."
+        : "⏳ એડિટોરિયલ ફોટો લોડ થાય છે... (Cloudflare AI માટે Settings માં Worker URL નાખો)";
+      note.style.display = "block";
+      const fallbackQs = guessSectorQueries(`${userIdea} ${activeTitle}`, cat);
+      const searchQs = (aiThumbHint && aiThumbHint.photo_query) ? [aiThumbHint.photo_query, ...fallbackQs] : (userIdea ? [userIdea, ...fallbackQs] : fallbackQs);
+      found = await fetchPexelsRealPhoto(searchQs[0], thumbShuffleOffset);
+      if (!found) found = await fetchWikimediaRealPhoto(searchQs, thumbShuffleOffset);
+    }
 
     if (found && found.img) {
       lastRealPhotoImg = found.img;
-      note.textContent = `✅ અસલી ફોટો લોડ થયો: ${found.source} (1280×720)`;
+      note.textContent = `✅ થમ્બનેલ તૈયાર: ${found.source}`;
     } else {
       lastRealPhotoImg = null;
       note.textContent = "ℹ️ ઓનલાઇન ફોટો ન મળ્યો — ક્લીન એડિટોરિયલ માર્કેટ ગ્રાફિક થમ્બનેલ બનાવ્યું છે (1280×720).";
@@ -1166,46 +1252,53 @@ async function generateAutoThumbnail(isShuffle = false, aiThumbHint = null) {
   }
 }
 
-// ================= CLIENT-SIDE 100/100 HARD QUALITY GATE (PART OF 200/200) =================
-function runHardQualityGate(lc, obj) {
+// ================= CLIENT-SIDE 100/100 HARD QUALITY GATE (EN + HI ONLY) =================
+function runHardQualityGate(lc, obj, otherLangObj = null) {
   const errs = [];
   const title = String(obj.title || "").trim();
   const desc = String(obj.description || "").trim();
   const body = String(obj.body_html || "").trim();
   const concl = String(obj.conclusion || "").trim();
+  const slugVal = String(obj.url_slug || "").trim();
   const faqs = Array.isArray(obj.faqs) ? obj.faqs : [];
   const flat = `${title} ${desc} ${stripHtml(body)} ${concl} ${faqs.map(f => `${f.q} ${f.a}`).join(" ")}`;
+  const wordCount = stripHtml(body).split(/\s+/).filter(Boolean).length;
+  const qHeadings = (body.match(/<h2[^>]*>[^<]*\?[^<]*<\/h2>/gi) || []).length;
 
   if (lc === "en") {
-    if (title.length < 35 || title.length > 88) errs.push(`EN title length (${title.length}) should be 42-80 chars.`);
-    if (desc.length < 95 || desc.length > 158) errs.push(`EN meta description (${desc.length}) should be 105-150 chars.`);
-    if (stripHtml(body).split(/\s+/).filter(Boolean).length < 180) errs.push("EN body is too short (expand with concrete verified details).");
+    if (title.length < 34 || title.length > 82) errs.push(`EN title length (${title.length}) should be 38-78 chars.`);
+    if (desc.length < 95 || desc.length > 156) errs.push(`EN meta description (${desc.length}) should be 105-150 chars.`);
   } else {
-    const rx = SCRIPT_REGEX[lc];
-    const nativeCount = (flat.match(rx) || []).length;
-    if (nativeCount < 280) errs.push(`${LANG_META[lc].name} text has too few native script characters (${nativeCount}).`);
-    for (const oc of ["gu", "hi", "ta", "te"]) {
-      if (oc !== lc && SCRIPT_REGEX[oc].test(flat)) {
-        errs.push(`Cross-script leak: ${LANG_META[oc].name} characters found inside ${LANG_META[lc].name}.`);
-      }
+    if (title.length < 34 || title.length > 95) errs.push(`HI title length (${title.length}) should be 38-90 chars.`);
+    const nativeCount = (flat.match(HI_SCRIPT_ALL) || []).length;
+    if (nativeCount < 450) errs.push(`Hindi text has too few Devanagari characters (${nativeCount}). Write full detailed Hindi.`);
+    if (CROSS_SCRIPT_TEST.test(flat)) errs.push("Cross-script leak (Gujarati/Tamil/Telugu chars) detected in Hindi.");
+    if (MIXED_SCRIPT_WORD_RE.test(flat)) errs.push("Mixed Latin+Devanagari word glitch detected in Hindi.");
+    if (/\d\s+Cr\b/.test(flat)) errs.push("English 'Cr' leaked into Hindi text — use 'करोड़'.");
+    if (/\b\d+\s*(?:months?|years?|days?)\b/i.test(flat)) errs.push("English timeline unit leaked into Hindi text — use 'महीने/साल/दिन'.");
+    if (otherLangObj && otherLangObj.url_slug && slugVal && slugVal.toLowerCase() === String(otherLangObj.url_slug).toLowerCase()) {
+      errs.push("Hindi url_slug must be distinct from English url_slug.");
     }
   }
+  if (wordCount < 350) errs.push(`${lc.toUpperCase()} body too thin (${wordCount} words) — expand with detailed verified analysis (500-750 words).`);
+  if (qHeadings < 2) errs.push(`Include at least 2 natural human question <h2> headings ending with '?' (found ${qHeadings}).`);
   if (ARABIC_URDU_RE.test(flat)) errs.push("Arabic/Urdu characters detected.");
   if (/\*\*|##/.test(flat)) errs.push("Raw markdown (** or ##) found.");
+  if (STRICT_ZERO_AI_BOT_RE.test(flat)) errs.push("Forbidden AI/bot/automation word detected — remove completely!");
   const hitBanned = BANNED_AI_PHRASES.filter(p => flat.toLowerCase().includes(p));
-  if (hitBanned.length) errs.push(`Banned AI/robotic/SEBI-unsafe phrases: ${hitBanned.slice(0, 3).join(", ")}.`);
+  if (hitBanned.length) errs.push(`Banned AI/SEBI phrases: ${hitBanned.slice(0, 3).join(", ")}.`);
   const emCount = (stripHtml(body).match(/—/g) || []).length;
-  if (emCount > 3) errs.push(`Too many em-dashes (${emCount} '—' — AI tell). Use commas or full stops.`);
-  if (concl.length < 35) errs.push("Conclusion (નિષ્કર્ષ) is missing or too short.");
+  if (emCount > 2) errs.push(`Too many em-dashes (${emCount} '—'). Keep at most 1.`);
+  if (concl.length < 35) errs.push("Conclusion is missing or too short.");
   if (faqs.length < 3 || faqs.some(f => !f.q || !f.a)) errs.push("Must contain 3 complete FAQs (q & a).");
 
-  const gateScore = errs.length === 0 ? 100 : Math.max(0, 100 - errs.length * 15);
+  const gateScore = errs.length === 0 ? 100 : Math.max(0, 100 - errs.length * 14);
   return { gateScore, errs };
 }
 
-// ================= GEMINI CALLER (1-LANGUAGE -> 5 LANGUAGES + 200/200 AUDIT) =================
+// ================= GEMINI CALLER (ANY INPUT -> DETAILED INDEPENDENT EN + HI) =================
 async function callGeminiJSON(apiKey, prompt, temperature = 0.35) {
-  const models = ["gemini-3.5-flash-lite", "gemini-2.5-flash", "gemini-2.0-flash"];
+  const models = ["gemini-3.5-flash-lite", "gemini-2.5-flash"];
   let lastErr = "";
   for (const model of models) {
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`;
@@ -1229,15 +1322,18 @@ async function callGeminiJSON(apiKey, prompt, temperature = 0.35) {
 
 function fillLangFields(lc, obj) {
   if (!obj) return;
-  document.getElementById(`title_${lc}`).value = toEnglishDigits(obj.title || "").trim();
-  document.getElementById(`desc_${lc}`).value = smartTruncate(toEnglishDigits(obj.description || ""), 155, lc);
-  document.getElementById(`body_${lc}`).value = normalizeBodyHtml(toEnglishDigits(obj.body_html || ""));
-  document.getElementById(`concl_${lc}`).value = toEnglishDigits(obj.conclusion || "").trim();
+  document.getElementById(`title_${lc}`).value = cleanHumanProse(obj.title || "", lc);
+  if (obj.url_slug !== undefined && !document.getElementById(`slug_${lc}`).disabled) {
+    document.getElementById(`slug_${lc}`).value = String(obj.url_slug || "").trim();
+  }
+  document.getElementById(`desc_${lc}`).value = smartTruncate(obj.description || "", 155, lc);
+  document.getElementById(`body_${lc}`).value = normalizeBodyHtml(cleanHumanProse(obj.body_html || "", lc));
+  document.getElementById(`concl_${lc}`).value = cleanHumanProse(obj.conclusion || "", lc);
   const faqs = Array.isArray(obj.faqs) ? obj.faqs : [];
   for (let i = 1; i <= 3; i++) {
     const f = faqs[i - 1] || {};
-    document.getElementById(`fq${i}_${lc}`).value = toEnglishDigits(f.q || "").trim();
-    document.getElementById(`fa${i}_${lc}`).value = toEnglishDigits(f.a || "").trim();
+    document.getElementById(`fq${i}_${lc}`).value = cleanHumanProse(f.q || "", lc);
+    document.getElementById(`fa${i}_${lc}`).value = cleanHumanProse(f.a || "", lc);
   }
   const kws = Array.isArray(obj.keywords) ? obj.keywords.join(", ") : String(obj.keywords || "");
   document.getElementById(`kws_${lc}`).value = kws.trim();
@@ -1259,131 +1355,162 @@ async function runFullAiNewsroomPipeline(silentForPublish = false) {
   const apiKey = document.getElementById("geminiKey").value.trim();
   if (!apiKey) { showStatus("❌ પહેલા ઉપર Settings માં Gemini API Key નાખીને Save કરો.", "status-err"); return false; }
 
-  // Detect which language the user wrote in
-  let srcLang = null;
-  const order = [activeLang, ...LANG_ORDER.filter(x => x !== activeLang)];
-  for (const lc of order) {
-    const t = document.getElementById(`title_${lc}`).value.trim();
-    const b = document.getElementById(`body_${lc}`).value.trim();
-    if (t && b) { srcLang = lc; break; }
+  // Gather source input from Quick Draft box OR active English/Hindi tab
+  let srcTitle = document.getElementById("quickTopicTitle").value.trim();
+  let srcBody = document.getElementById("quickRawNotes").value.trim();
+  if (!srcTitle || !srcBody) {
+    const order = [activeLang, ...LANG_ORDER.filter(x => x !== activeLang)];
+    for (const lc of order) {
+      const t = document.getElementById(`title_${lc}`).value.trim();
+      const b = document.getElementById(`body_${lc}`).value.trim();
+      if (t && b) { srcTitle = srcTitle || t; srcBody = srcBody || b; break; }
+    }
   }
-  if (!srcLang) {
-    { showStatus("❌ પહેલા કોઈ પણ ૧ ભાષામાં (દા.ત. ગુજરાતી કે English) ટાઇટલ અને પોસ્ટ લખો.", "status-err"); return false; }
+  if (!srcTitle && !srcBody) {
+    showStatus("❌ પહેલા ઉપરના પીળા બોક્સમાં (અથવા English/हिन्दी ટેબમાં) વિષય અને વિગતો લખો.", "status-err");
+    return false;
   }
+  if (!srcTitle) srcTitle = srcBody.split(/\r?\n/)[0].slice(0, 90);
+  if (!srcBody) srcBody = srcTitle;
 
   const btn = document.getElementById("aiMagicBtn");
   btn.disabled = true;
-  const srcTitle = document.getElementById(`title_${srcLang}`).value.trim();
-  const srcBody = document.getElementById(`body_${srcLang}`).value.trim();
   const category = document.getElementById("postCategory").value;
   const userThumbIdea = document.getElementById("thumbIdeaInput").value.trim();
 
   try {
-    // STEP 1: Live Google Trends & 5-Language Suggest Keywords
-    showStatus("⏳ 1/4: Google Trends India અને પાંચેય ભાષાના લાઈવ સર્ચ કીવર્ડ્સ શોધાઈ રહ્યા છે...", "status-info");
+    // STEP 1: Live Google Trends & EN + HI Search Keywords
+    showStatus("⏳ 1/4: Google Trends India અને EN + HI લાઈવ સર્ચ કીવર્ડ્સ શોધાઈ રહ્યા છે...", "status-info");
     const trendsData = await gatherLiveTrendsAndKeywords(srcTitle, category);
     const strip = document.getElementById("trendsStrip");
     strip.innerHTML =
       `<strong>📈 Live Google Trends &amp; Search Keywords:</strong> ` +
       `EN: ${escHtml(trendsData.byLang.en.join(", ") || "-")} | ` +
-      `ગુજ: ${escHtml(trendsData.byLang.gu.join(", ") || "-")} | ` +
       `हिन्दी: ${escHtml(trendsData.byLang.hi.join(", ") || "-")}`;
     strip.style.display = "block";
 
-    // STEP 2: Generate Human-Grade Master + All 5 Languages + FAQs + Conclusion + Thumbnail Idea
-    showStatus("⏳ 2/4: સંપૂર્ણ માનવીય ભાષામાં ૫ ભાષાના લેખ, નિષ્કર્ષ, 3 FAQs અને થમ્બનેલ આઈડિયા તૈયાર થઈ રહ્યા છે...", "status-info");
-    const draftPrompt = `You are Sachin Patel, Senior Financial Editor at Market Munafa (Indian Stock Market Newspaper like Mint / Divya Bhaskar Business / ET Hindi).
-Take the user's ${LANG_META[srcLang].name} draft/notes below and produce a polished, 100% HUMAN-WRITTEN article in ALL 5 languages: en (English), gu (Gujarati), hi (Hindi), ta (Tamil), te (Telugu).
+    // STEP 2: Generate INDEPENDENT Detailed EN & HI Articles (Different Titles, Different Slugs, Different Angles!)
+    showStatus("⏳ 2/4: English અને हिन्दी માં બે અલગ-અલગ, વિગતવાર, 100% માણસ જેવા આર્ટિકલ તૈયાર થઈ રહ્યા છે...", "status-info");
+    const draftPrompt = `You are Sachin Patel, Senior Financial Editor at Market Munafa.
+Read the user's raw topic/notes below (which may be in Gujarati, Hindi, or English) and write TWO COMPLETELY INDEPENDENT, DETAILED, 100% HUMAN-WRITTEN articles in ONLY TWO LANGUAGES:
+1) "en" (English — sharp Mint / Economic Times Mumbai newsdesk style)
+2) "hi" (Hindi — conversational, engaging Dainik Bhaskar / Moneycontrol Hindi style — NEVER a literal translation of English!)
 
-STRICT HUMAN-JOURNALISM & 200/200 QUALITY RULES:
-1. STRICT 100% HUMAN-WRITTEN JOURNALISM MANDATE (NON-NEGOTIABLE):
-   - Write strictly as a real human Indian financial journalist — the reader must NEVER feel a bot or AI wrote this.
-   - Start directly with the sharpest fact; NEVER write meta-openers ("In this article...", "Let's explore...", "આ લેખમાં...", "ચાલો જાણીએ...", "इस लेख में...", "आइए जानते हैं...").
-   - Mix short 8-12 word sentences with medium 16-22 word sentences in crisp 2-3 sentence paragraphs. Avoid em-dash spam ("—").
-   - NEVER use AI clichés or machine-translated phrases ("moreover,", "furthermore,", "additionally,", "notably,", "in conclusion", "in summary", "delve into", "testament to", "game-changer", "all eyes are on", "cautious optimism", "market participants", "વધુમાં જણાવીએ તો", "ખાસ નોંધનીય છે કે", "અંતમાં કહીએ તો", "इसके अलावा,", "यह ध्यान देने योग्य है कि", "निष्कर्ष के तौर पर").
-   - NEVER mention AI, bots, or automation inside the article. Write Gujarati, Hindi, Tamil, and Telugu natively like real newspapers (Divya Bhaskar, Mint Hindi, Dinamalar, Eenadu), NEVER word-for-word translation.
-2. 0% NUMERIC ERROR & SEBI SAFETY: Keep every number from the user's draft 100% exact in English digits (0-9). Never invent unverified figures, price targets, or Buy/Sell tips.
-3. PURE NATIVE SCRIPT PER LANGUAGE: Zero cross-script leaks (no Hindi in Gujarati, no Urdu/Arabic, no untranslated English sentences). Keep official company names & acronyms (NSE, BSE, SEBI, IPO, PAT, EBITDA, ROE, P/E) in English.
-4. GOOGLE TRENDS & LIVE KEYWORDS: Naturally weave the live search keywords below into each language's title, meta description, headings, and FAQs (zero keyword stuffing):
-   ${JSON.stringify(trendsData)}
-5. AUTO CONCLUSION (નિષ્કર્ષ) & 3 FAQs: For EVERY language, write a thoughtful, balanced 2-3 sentence SEBI-safe conclusion based strictly on the post's facts, AND 3 high-intent reader FAQs.
-6. AUTO THUMBNAIL DIRECTION: Suggest the best clean real-photo search phrase (e.g., "Bombay Stock Exchange building Mumbai", "Solar power plant farm India", "Gold bullion bars") respecting user's idea if given ("${userThumbIdea}"), plus a crisp 2-3 word English badge, short nameplate (<=28 chars), and 1-line subtitle (<=60 chars).
-7. CLEAN HTML ONLY in body_html (<p>, <h2>, <ul>, <li>, <table>, <thead>, <tbody>, <tr>, <th>, <td>, <strong>). Start body_html directly with <p> (NO leading <h2>). Zero markdown (** or ##).
+CRITICAL SEPARATION & QUALITY RULES (200/200 MANDATE):
+1. COMPLETELY DIFFERENT TITLES, SLUGS & ANGLES:
+   - "en" title & "hi" title MUST use different headline angles/hooks suited to English vs Hindi readers on Google Discover & Search!
+   - "en.url_slug": Short, crisp 3-6 word English focus slug (NO date/year, e.g. "tata-motors-q3-profit-jlr-margin").
+   - "hi.url_slug": Short, crisp 3-6 word HINDI-SEARCH Romanized ASCII slug DIFFERENT from English slug (NO date/year, e.g. "tata-motors-q3-munafa-jlr-bikri").
+2. DETAILED & WELL-STRUCTURED (500 to 720 WORDS EACH — NO SHALLOW SUMMARIES, NO FLUFF!):
+   - Cover EVERY concrete fact, ₹ figure, date, percentage, ratio, and practical investor implication from the notes in clear 2-3 sentence paragraphs.
+   - Include a clean HTML 2-column summary table (<div class="mm-table-wrap"><table>...</table></div>) whenever numbers/key facts exist.
+   - Include at least 2 to 3 NATURAL HUMAN QUESTION <h2> headings ending with "?" (e.g. EN: "What exactly did the company announce?", "How does this impact existing shareholders?" | HI: "कंपनी के इस बड़े फैसले में असल में क्या है?", "शेयरधारकों पर इसका क्या असर पड़ेगा?").
+3. 100% HUMAN VOICE & ZERO AI/BOT WORDS:
+   - Strictly ZERO AI/bot/automation words anywhere. Ban: "delve", "robust", "pivotal", "moreover,", "furthermore,", "additionally,", "notably,", "in conclusion", "in summary", "in this article", "game-changer", "इसके अलावा,", "गौरतलब है कि", "निष्कर्ष के तौर पर", "कुल मिलाकर,", "आइए जानते हैं".
+   - Hindi prose MUST use 'करोड़', 'लाख', 'महीने/साल/दिन' (NEVER English 'Cr' or 'months' inside Hindi sentences!). Keep digits in 0-9 and official company names/acronyms (NSE, BSE, SEBI, RBI, IPO, PAT, ROE, EPC, JV) clean in English.
+4. 200/200 NUMERIC ACCURACY & SEBI SAFETY:
+   - Keep EVERY number 100% exact to the user's input — NEVER invent unverified figures, target prices, stop-loss, or buy/sell calls.
+5. CLOUDFLARE AI THUMBNAIL PROMPT (BASED ON HEADLINE):
+   - Write "thumb.cf_prompt": a rich 30-45 word photorealistic English visual scene prompt matching the exact news title (sharp editorial photojournalism, 16:9 widescreen, STRICTLY NO text, NO words, NO letters, NO logos inside the photo).
+   - Also provide "thumb.photo_query" (short Pexels/Wikimedia backup query), "thumb.badge" (2-3 word uppercase badge), "thumb.main" (short nameplate <=28 chars), and "thumb.sub" (1-line English subtitle <=60 chars).
+6. LIVE SEARCH KEYWORDS TO WEAVE NATURALLY (NO STUFFING): ${JSON.stringify(trendsData)}
 
-USER CATEGORY: ${category}
-USER SOURCE DRAFT (${srcLang}):
-Title: ${srcTitle}
-Content: ${srcBody}
+CATEGORY: ${category}
+USER THUMBNAIL HINT: ${userThumbIdea || "(Auto from title)"}
+USER INPUT TITLE: ${srcTitle}
+USER INPUT DETAILS / NOTES:
+${srcBody}
 
 Return ONLY valid JSON:
 {
   "thumb": {
-    "photo_query": "Clean English real-photo search query for Wikimedia/Pexels",
-    "badge": "2-3 WORD UPPERCASE BADGE",
-    "main": "SHORT COMPANY OR TOPIC NAME",
+    "cf_prompt": "Detailed photorealistic 16:9 editorial photography scene with zero text/letters...",
+    "photo_query": "Short backup photo query",
+    "badge": "2-3 WORD BADGE",
+    "main": "SHORT COMPANY OR TOPIC",
     "sub": "Crisp 1-line English subtitle under 60 chars"
   },
-  "en": { "title": "...", "description": "...", "body_html": "<p>...</p><h2>...</h2>...", "conclusion": "...", "faqs": [{"q":"...","a":"..."},{"q":"...","a":"..."},{"q":"...","a":"..."}], "keywords": ["kw1","kw2","kw3","kw4","kw5"] },
-  "gu": { "title": "...", "description": "...", "body_html": "...", "conclusion": "...", "faqs": [...], "keywords": [...] },
-  "hi": { "title": "...", "description": "...", "body_html": "...", "conclusion": "...", "faqs": [...], "keywords": [...] },
-  "ta": { "title": "...", "description": "...", "body_html": "...", "conclusion": "...", "faqs": [...], "keywords": [...] },
-  "te": { "title": "...", "description": "...", "body_html": "...", "conclusion": "...", "faqs": [...], "keywords": [...] }
+  "en": {
+    "title": "...",
+    "url_slug": "short-english-focused-slug",
+    "description": "110-148 char crisp English standfirst",
+    "body_html": "<p>...</p><h2>Question?</h2><p>...</p>...",
+    "conclusion": "Balanced 2-3 sentence SEBI-safe bottom line",
+    "faqs": [{"q":"...","a":"..."},{"q":"...","a":"..."},{"q":"...","a":"..."}],
+    "keywords": ["kw1","kw2","kw3","kw4","kw5"]
+  },
+  "hi": {
+    "title": "...",
+    "url_slug": "short-hindi-focused-slug",
+    "description": "110-148 अक्षर का सटीक हिंदी सारांश",
+    "body_html": "<p>...</p><h2>स्वाभाविक सवाल?</h2><p>...</p>...",
+    "conclusion": "संतुलित 2-3 वाक्यों का निष्कर्ष",
+    "faqs": [{"q":"...","a":"..."},{"q":"...","a":"..."},{"q":"...","a":"..."}],
+    "keywords": ["kw1","kw2","kw3","kw4","kw5"]
+  }
 }`;
 
-    const result = await callGeminiJSON(apiKey, draftPrompt, 0.42);
+    const result = await callGeminiJSON(apiKey, draftPrompt, 0.38);
 
-    // STEP 3: 200/200 Dual Quality Audit (100 Hard JS Gate + 100 Chief Editor Audit)
-    showStatus("⏳ 3/4: 200/200 ક્વોલિટી ગેટ (100 હાર્ડ ગેટ + 100 ચીફ એડિટર ઓડિટ) ચાલી રહ્યું છે...", "status-info");
+    // STEP 3: 200/200 Dual Quality & Numeric Audit (100 Hard JS Gate + 100 Chief Editor Audit)
+    showStatus("⏳ 3/4: 200/200 ક્વોલિટી અને આંકડાકીય ઓડિટ (EN + HI) ચાલી રહ્યું છે...", "status-info");
     const auditFailures = {};
     for (const lc of LANG_ORDER) {
       if (!result[lc]) continue;
-      const g = runHardQualityGate(lc, result[lc]);
+      const g = runHardQualityGate(lc, result[lc], lc === "hi" ? result.en : null);
       if (g.errs.length) auditFailures[lc] = g.errs;
     }
 
     let finalResult = result;
-    const auditPrompt = `You are the Ruthless Chief Editor of Market Munafa.
-Audit and polish ALL 5 languages below to achieve 100/100 human-written newspaper quality.
-HARD GATE ERRORS TO FIX 100% (if any):
+    const auditPrompt = `You are the Chief Editor of Market Munafa. Audit and polish BOTH "en" and "hi" articles below to 100/100 human journalism and 200/200 numeric accuracy.
+HARD GATE ISSUES TO FIX 100%:
 ${JSON.stringify(auditFailures)}
 
 CHECKLIST:
 - Fix every single Hard Gate error above.
-- STRICT HUMAN-VOICE RULE: Rewrite ANY sentence that sounds even slightly robotic, stiff, textbook-like, or machine-translated so a human reader genuinely feels a real newspaper journalist wrote every word. Remove em-dash spam ('—'), meta-openers ('In this article...', 'ચાલો જાણીએ', 'आइए जानते हैं'), AI clichés, cross-script leaks, and markdown.
-- Keep all numbers 100% accurate in English digits (0-9) and SEBI-safe.
-- Return ONLY valid JSON with keys "en", "gu", "hi", "ta", "te" (each having title, description, body_html, conclusion, faqs, keywords) PLUS "editor_scores": {"en":100,"gu":100,"hi":100,"ta":100,"te":100}.
+- Ensure "en" and "hi" have genuinely DIFFERENT headline angles, DIFFERENT short slugs (en.url_slug != hi.url_slug), detailed 500-720 word human journalism, at least 2 question <h2> headings ending with '?', ZERO AI/bot words, ZERO English 'Cr'/'months' in Hindi, and 100% exact verified numbers from the user's input.
+- Return ONLY valid JSON with keys "en", "hi", and "editor_scores": {"en":100,"hi":100}.
+
+USER ORIGINAL FACTS (GROUND TRUTH):
+${srcTitle}
+${srcBody}
 
 DRAFT JSON:
-${JSON.stringify({ en: result.en, gu: result.gu, hi: result.hi, ta: result.ta, te: result.te })}`;
+${JSON.stringify({ en: result.en, hi: result.hi })}`;
 
     try {
       const audited = await callGeminiJSON(apiKey, auditPrompt, 0.14);
-      if (audited && audited.en) {
+      if (audited && audited.en && audited.hi) {
         finalResult = { ...result, ...audited };
       }
     } catch (audErr) {
       console.warn("Audit pass warning:", audErr);
     }
 
+    const enCleanSlug = cleanShortSlug(finalResult.en?.url_slug || finalResult.en?.title || srcTitle, "en");
+    const hiCleanSlug = cleanShortSlug(finalResult.hi?.url_slug || finalResult.en?.title || srcTitle, "hi", enCleanSlug);
+    if (finalResult.en) finalResult.en.url_slug = enCleanSlug;
+    if (finalResult.hi) finalResult.hi.url_slug = hiCleanSlug;
+
     const edScores = finalResult.editor_scores || {};
     for (const lc of LANG_ORDER) {
       if (!finalResult[lc]) continue;
       fillLangFields(lc, finalResult[lc]);
-      const g2 = runHardQualityGate(lc, finalResult[lc]);
-      const edSc = Number(edScores[lc] || (g2.gateScore === 100 ? 100 : 90));
+      const g2 = runHardQualityGate(lc, finalResult[lc], lc === "hi" ? finalResult.en : null);
+      const edSc = Number(edScores[lc] || (g2.gateScore === 100 ? 100 : 92));
       setScoreBadge(lc, g2.gateScore, edSc);
     }
     refreshTabDots();
 
-    // STEP 4: Auto Generate Editorial Real-Photo Thumbnail (1280x720)
+    // STEP 4: Auto Generate Cloudflare AI Thumbnail based on Title (1280x720)
     if (!document.getElementById("thumbFile").files[0] && !(cachedThumbData && cachedThumbData.b64)) {
-      showStatus("⏳ 4/4: અસલી ફોટા સાથે 1280×720 એડિટોરિયલ થમ્બનેલ બની રહ્યું છે...", "status-info");
+      showStatus("⏳ 4/4: ☁️ ટાઇટલ મુજબ Cloudflare AI 1280×720 થમ્બનેલ બની રહ્યું છે...", "status-info");
       await generateAutoThumbnail(false, result.thumb || null);
     }
 
     if (!silentForPublish) {
       document.getElementById("thumbDetails").open = true;
-      showStatus("✅ બધી ૫ ભાષાઓ, Google Trends કીવર્ડ્સ, નિષ્કર્ષ, 3 FAQs, 200/200 ઓડિટ અને થમ્બનેલ તૈયાર છે! હવે નીચેનું Publish બટન દબાવો.", "status-ok");
+      showStatus("✅ English અને हिन्दी ના બંને અલગ-અલગ વિગતવાર આર્ટિકલ, અલગ Slug, 3 FAQs, નિષ્કર્ષ અને થમ્બનેલ તૈયાર છે! હવે Publish દબાવો.", "status-ok");
     }
     return true;
   } catch (err) {
@@ -1469,7 +1596,7 @@ async function ghCommitAtomic(repo, token, filesMap, message, onProgress = null)
   }
 }
 
-// ================= LOAD & EDIT EXISTING POSTS =================
+// ================= LOAD & EDIT EXISTING POSTS (SUPPORTS SEPARATE EN & HI SLUGS!) =================
 async function fetchPostsForEdit() {
   const token = document.getElementById("ghToken").value.trim();
   const repo = document.getElementById("ghRepo").value.trim();
@@ -1499,7 +1626,7 @@ function renderPostsList() {
     return;
   }
   box.innerHTML = filtered.map(p => {
-    const langsList = p.langs ? Object.keys(p.langs).map(x => x.toUpperCase()).join("/") : "EN";
+    const langsList = p.langs ? Object.keys(p.langs).filter(x => LANG_ORDER.includes(x)).map(x => x.toUpperCase()).join("/") : "EN";
     return `<div class="post-item"><div style="flex:1;min-width:200px;"><div class="post-item-title">${escHtml(p.title || p.slug)}</div><div class="post-item-meta">${escHtml(p.date || "")} • ${escHtml(p.category || "MARKET NEWS")} • [${langsList}]</div></div><button type="button" class="btn-load" onclick="loadPostIntoEditor(${loadedIndexPosts.indexOf(p)})">✏️ Edit</button></div>`;
   }).join("");
   box.style.display = "block";
@@ -1516,7 +1643,6 @@ function extractPartsFromPostHtml(htmlText) {
   const faqs = [];
   let keywords = "";
 
-  // Extract JSON-LD keywords & FAQs if present
   doc.querySelectorAll('script[type="application/ld+json"]').forEach(sc => {
     try {
       const parsed = JSON.parse(sc.textContent);
@@ -1538,10 +1664,23 @@ function extractPartsFromPostHtml(htmlText) {
     const clone = contentDiv.cloneNode(true);
     const conclEl = clone.querySelector(".mm-auto-conclusion p");
     if (conclEl) conclusion = conclEl.textContent.trim();
-    clone.querySelectorAll(".mm-auto-conclusion, .mm-auto-faqs, .mm-auto-related, .mm-auto-disclaimer, .mm-langbar").forEach(el => el.remove());
-    bodyHtml = clone.innerHTML.trim();
+    clone.querySelectorAll(".mm-auto-conclusion, .mm-auto-faqs, .mm-auto-related, .mm-auto-disclaimer, .mm-langbar, #mm_gt_host, .mm-gt-status, script, style").forEach(el => el.remove());
+    // Strip duplicated leading figure if present inside article wrapper
+    const innerArt = clone.querySelector("article");
+    if (innerArt) {
+      innerArt.querySelectorAll("figure").forEach((fg, idx) => { if (idx === 0) fg.remove(); });
+      bodyHtml = innerArt.innerHTML.trim();
+    } else {
+      bodyHtml = clone.innerHTML.trim();
+    }
   }
   return { title, metaDesc, bodyHtml, conclusion, faqs, keywords, ogImg, pubTime };
+}
+
+function parsePostUrlParts(urlStr, fallbackYear, fallbackMonth, fallbackSlug) {
+  const m = String(urlStr || "").match(/\/posts\/(\d{4})\/(\d{2})\/([^\/?#]+)/);
+  if (!m) return { year: fallbackYear, month: fallbackMonth, slug: fallbackSlug };
+  return { year: m[1], month: m[2], slug: m[3].replace(/\.html$/i, "") };
 }
 
 async function loadPostIntoEditor(idx) {
@@ -1549,26 +1688,38 @@ async function loadPostIntoEditor(idx) {
   if (!post) return;
   const token = document.getElementById("ghToken").value.trim();
   const repo = document.getElementById("ghRepo").value.trim();
-  const m = String(post.url || "").match(/\/posts\/(\d{4})\/(\d{2})\/([^\/?#]+)/);
-  if (!m) return showStatus("❌ આ પોસ્ટનો URL ફોર્મેટ અલગ છે.", "status-err");
-  const [, year, month, slug] = m;
-  showStatus(`⏳ "${post.title}" ની બધી ભાષાઓ લોડ થઈ રહી છે...`, "status-info");
+  const enParts = parsePostUrlParts(post.url, "", "", post.slug || "");
+  if (!enParts.year || !enParts.month || !enParts.slug) return showStatus("❌ આ પોસ્ટનો URL ફોર્મેટ અલગ છે.", "status-err");
+
+  showStatus(`⏳ "${post.title}" ના EN અને HI પેજ લોડ થઈ રહ્યા છે...`, "status-info");
 
   for (const lc of LANG_ORDER) {
-    fillLangFields(lc, { title: "", description: "", body_html: "", conclusion: "", faqs: [], keywords: "" });
+    const slEl = document.getElementById(`slug_${lc}`);
+    if (slEl) slEl.disabled = false;
+    fillLangFields(lc, { title: "", url_slug: "", description: "", body_html: "", conclusion: "", faqs: [], keywords: "" });
   }
+
+  const slugByLang = { en: enParts.slug, hi: enParts.slug };
   let loadedCount = 0;
   let detectedThumb = post.thumb || post.thumbnail || `${SITE_BASE}/logo.png`;
   let detectedIso = post.iso_date || "";
+
   for (const lc of LANG_ORDER) {
+    const locMeta = post.langs && post.langs[lc] ? post.langs[lc] : null;
+    const lcParts = locMeta && locMeta.url
+      ? parsePostUrlParts(locMeta.url, enParts.year, enParts.month, locMeta.slug || enParts.slug)
+      : { year: enParts.year, month: enParts.month, slug: (locMeta && locMeta.slug) || enParts.slug };
+    slugByLang[lc] = lcParts.slug;
+
     const prefix = lc === "en" ? "" : `${lc}/`;
     try {
-      const fObj = await ghApi(repo, token, `contents/${prefix}posts/${year}/${month}/${slug}.html?ref=${BRANCH}`);
+      const fObj = await ghApi(repo, token, `contents/${prefix}posts/${lcParts.year}/${lcParts.month}/${lcParts.slug}.html?ref=${BRANCH}`);
       if (fObj && fObj.content) {
         const parsed = extractPartsFromPostHtml(base64ToUtf8(fObj.content));
         fillLangFields(lc, {
-          title: parsed.title || post.langs?.[lc]?.title || "",
-          description: parsed.metaDesc || post.langs?.[lc]?.excerpt || "",
+          title: parsed.title || locMeta?.title || "",
+          url_slug: lcParts.slug,
+          description: parsed.metaDesc || locMeta?.excerpt || "",
           body_html: parsed.bodyHtml,
           conclusion: parsed.conclusion,
           faqs: parsed.faqs,
@@ -1577,33 +1728,40 @@ async function loadPostIntoEditor(idx) {
         if (parsed.ogImg && lc === "en") detectedThumb = parsed.ogImg;
         if (parsed.pubTime && lc === "en") detectedIso = parsed.pubTime;
         loadedCount++;
+      } else {
+        document.getElementById(`slug_${lc}`).value = lcParts.slug;
       }
-    } catch (_) {}
+    } catch (_) {
+      document.getElementById(`slug_${lc}`).value = lcParts.slug;
+    }
+    document.getElementById(`slug_${lc}`).disabled = true; // Lock existing URLs in Edit Mode!
   }
   refreshTabDots();
+
   const catSel = document.getElementById("postCategory");
   const catVal = post.category || (post.labels && post.labels[0]) || "MARKET NEWS";
   if ([...catSel.options].some(o => o.value === catVal)) catSel.value = catVal;
   document.getElementById("postLabels").value = (post.labels || []).filter(l => l !== catSel.value).join(", ");
-  document.getElementById("customSlug").value = slug;
-  document.getElementById("customSlug").disabled = true;
   if (detectedThumb) {
     const imgEl = document.getElementById("thumbPreview");
     imgEl.src = detectedThumb;
     imgEl.style.display = "block";
   }
   editContext = {
-    slug, year, month, existingThumbUrl: detectedThumb,
+    slugs: slugByLang,
+    year: enParts.year,
+    month: enParts.month,
+    existingThumbUrl: detectedThumb,
     origDateStr: post.date || getISTNow().display,
     origIsoDate: detectedIso || post.iso_date || getISTNow().iso
   };
-  document.getElementById("editSlugLabel").textContent = `${year}/${month}/${slug}`;
+  document.getElementById("editSlugLabel").textContent = `EN: ${slugByLang.en} | HI: ${slugByLang.hi}`;
   document.getElementById("editBadge").style.display = "inline-block";
-  switchLang("gu");
-  showStatus(`✅ પોસ્ટ લોડ થઈ ગઈ (${loadedCount} ભાષા)! સુધારા કરીને 'Save & Update Post' દબાવો.`, "status-ok");
+  switchLang("en");
+  showStatus(`✅ પોસ્ટ લોડ થઈ ગઈ (${loadedCount} ભાષા)! URL લોક રાખ્યા છે — સુધારા કરીને 'Save & Update Post' દબાવો.`, "status-ok");
 }
 
-// ================= AUTO BLOCKS: CONCLUSION + FAQs + WEBSITE INTERNAL LINKS =================
+// ================= AUTO BLOCKS: CONCLUSION + FAQs + INTERNAL LINKS + PROTECTED GOOGLE TRANSLATE =================
 function renderConclusionHtml(lc, conclText) {
   const txt = String(conclText || "").trim();
   if (!txt) return "";
@@ -1619,8 +1777,8 @@ function renderFaqsHtml(lc, faqs) {
   if (!faqs || !faqs.length) return "";
   const m = LANG_META[lc];
   const cards = faqs.map(f => {
-    const qClean = String(f.q || "").replace(/^(?:Q|પ્ર|प्र|கே|ప్ర)\s*[:：]\s*/i, "").trim();
-    return `<div style="background:var(--paper-alt,#f7f8fa);border:1px solid var(--rule,#e5e7eb);border-radius:6px;padding:13px 15px;margin-bottom:10px;"><h3 style="margin:0 0 6px 0;font-size:15.5px;">${m.q_prefix} ${escHtml(qClean)}</h3><p style="margin:0;font-size:14.5px;line-height:1.7;">${escHtml(f.a)}</p></div>`;
+    const qClean = String(f.q || "").replace(/^(?:Q|પ્ર|प्र)\s*[:：]\s*/i, "").trim();
+    return `<div class="mm-faq-card" style="background:var(--paper-alt,#f7f8fa);border:1px solid var(--rule,#e5e7eb);border-radius:6px;padding:13px 15px;margin-bottom:10px;"><h3 style="margin:0 0 6px 0;font-size:15.5px;">${m.q_prefix} ${escHtml(qClean)}</h3><p style="margin:0;font-size:14.5px;line-height:1.7;">${escHtml(f.a)}</p></div>`;
   }).join("");
   return `
       <div class="mm-auto-faqs" style="margin:24px 0;">
@@ -1633,28 +1791,15 @@ function renderRelatedLinksHtml(lc, existingPosts, labels, currentUrl) {
   const m = LANG_META[lc];
   const lset = new Set((labels || []).map(x => String(x).toLowerCase()));
   const pool = (existingPosts || []).filter(p => p && p.url && p.url !== currentUrl);
-  // Always include 2 newest latest posts + 2 category-matched posts (total 4 unique readable links)
-  const chosen = [];
-  const seenU = new Set();
-  for (const p of pool.slice(0, 2)) {
-    chosen.push(p);
-    seenU.add(p.url);
-  }
+  const chosen = [], seenU = new Set();
+  for (const p of pool.slice(0, 2)) { chosen.push(p); seenU.add(p.url); }
   const byCat = pool
     .filter(p => !seenU.has(p.url))
-    .map(p => {
-      const pLabels = (p.labels || []).map(x => String(x).toLowerCase());
-      return { overlap: pLabels.filter(x => lset.has(x)).length, p };
-    })
+    .map(p => ({ overlap: (p.labels || []).map(x => String(x).toLowerCase()).filter(x => lset.has(x)).length, p }))
     .sort((a, b) => b.overlap - a.overlap);
-  for (const row of byCat) {
-    if (chosen.length >= 4) break;
-    chosen.push(row.p);
-    seenU.add(row.p.url);
-  }
-  const scored = chosen.map(p => ({ p }));
+  for (const row of byCat) { if (chosen.length >= 4) break; chosen.push(row.p); seenU.add(row.p.url); }
 
-  const postLi = scored.map(({ p }) => {
+  const postLi = chosen.map(p => {
     const loc = p.langs && p.langs[lc] ? p.langs[lc] : null;
     let u = (loc && loc.url) ? loc.url : p.url;
     const t = (loc && loc.title) ? loc.title : p.title;
@@ -1676,7 +1821,36 @@ function renderRelatedLinksHtml(lc, existingPosts, labels, currentUrl) {
       </div>`;
 }
 
-// ================= UNIFIED EDITORIAL NEWSPAPER HTML BUILDER (MATCHES index.html & web_publisher.py) =================
+function buildProtectedTranslatorBar(lc, publicUrls, activeLangs) {
+  const nativeBtns = activeLangs.map(code => {
+    if (code === lc) {
+      return `<button type="button" class="mm-gt-btn mm-gt-active" data-mm-lang="${code}" aria-current="page" onclick="mmResetOriginalLang()">${LANG_META[code].btn}</button>`;
+    }
+    return `<a class="mm-gt-btn" data-mm-lang="${code}" href="${escHtml(publicUrls[code])}" hreflang="${LANG_META[code].hreflang}" onclick="mmClearGtCookie()">${LANG_META[code].btn}</a>`;
+  }).join("");
+
+  const quickLangs = [
+    ["gu","ગુજરાતી"],["mr","मराठी"],["bn","বাংলা"],["ta","தமிழ்"],
+    ["te","తెలుగు"],["kn","ಕನ್ನಡ"],["ml","മലയാളം"],["ur","اردو"]
+  ];
+  const quickBtns = quickLangs.map(([code, lbl]) =>
+    `<button type="button" class="mm-gt-btn" data-mm-lang="${code}" onclick="mmTranslateTo('${code}')">${lbl}</button>`
+  ).join("");
+
+  const moreSelect = `<select class="mm-gt-select" aria-label="More Languages" onchange="if(this.value){mmTranslateTo(this.value);}">` +
+    `<option value="">🌐 अन्य भाषा / More ▾</option>` +
+    `<option value="pa">ਪੰਜਾਬੀ (Punjabi)</option><option value="or">ଓଡ଼ିଆ (Odia)</option><option value="as">অসমীয়া (Assamese)</option>` +
+    `<option value="ne">नेपाली (Nepali)</option><option value="bho">भोजपुरी (Bhojpuri)</option><option value="ar">العربية (Arabic)</option>` +
+    `<option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ja">日本語</option>` +
+    `</select>`;
+
+  return `<nav class="mm-langbar notranslate" translate="no" aria-label="Language & Translator Switcher">` +
+    `<div class="mm-langbar-row">${nativeBtns}${quickBtns}${moreSelect}</div>` +
+    `<div id="mm-gt-status" class="mm-gt-status notranslate" translate="no"><span id="mm-gt-status-txt"></span><button type="button" onclick="mmResetOriginalLang()">Reset / Original</button></div>` +
+    `</nav><div id="mm_gt_host" class="notranslate" translate="no" style="display:none !important;position:absolute;left:-9999px;"></div>`;
+}
+
+// ================= UNIFIED EDITORIAL NEWSPAPER HTML BUILDER (SYNCED WITH web_publisher.py) =================
 function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUrl, pubIso, modIso, pubDateStr, existingPosts) {
   const m = LANG_META[lc];
   const canonicalUrl = publicUrls[lc];
@@ -1695,22 +1869,18 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
     for (const code of activeLangs) {
       hl.push(`  <link rel="alternate" hreflang="${LANG_META[code].hreflang}" href="${escHtml(publicUrls[code])}" />`);
       if (code !== lc) altLoc.push(`  <meta property="og:locale:alternate" content="${LANG_META[code].og_locale}" />`);
-      edLangLinks.push(`<a class="lang-btn${code === lc ? " active" : ""}" href="${escHtml(publicUrls[code])}" hreflang="${LANG_META[code].hreflang}">${LANG_META[code].short}</a>`);
+      if (code === lc) {
+        edLangLinks.push(`<a class="lang-btn active" href="${escHtml(publicUrls[code])}" hreflang="${LANG_META[code].hreflang}" onclick="if(window.mmResetOriginalLang){event.preventDefault();mmResetOriginalLang();}">${LANG_META[code].short}</a>`);
+      } else {
+        edLangLinks.push(`<a class="lang-btn" href="${escHtml(publicUrls[code])}" hreflang="${LANG_META[code].hreflang}" onclick="if(window.mmClearGtCookie){mmClearGtCookie();}">${LANG_META[code].short}</a>`);
+      }
     }
     hl.push(`  <link rel="alternate" hreflang="x-default" href="${escHtml(publicUrls.en || canonicalUrl)}" />`);
     hreflangTags = "\n" + hl.join("\n");
     ogAltLocales = "\n" + altLoc.join("\n");
   }
   const edLangsHtml = edLangLinks.length ? edLangLinks.join("") : `<span class="lang-btn active">${m.short}</span>`;
-
-  let langBarHtml = "";
-  if (activeLangs.length > 1) {
-    const btns = activeLangs.map(code => {
-      if (code === lc) return `<span aria-current="page" style="padding:7px 14px;border:1.5px solid #111827;border-radius:6px;background:#111827;color:#fff;font-weight:700;font-size:14px;">${LANG_META[code].btn}</span>`;
-      return `<a href="${escHtml(publicUrls[code])}" hreflang="${LANG_META[code].hreflang}" style="padding:7px 14px;border:1.5px solid #cbd5e1;border-radius:6px;background:#fff;color:#111827;font-weight:700;font-size:14px;text-decoration:none;">${LANG_META[code].btn}</a>`;
-    }).join("\n        ");
-    langBarHtml = `<nav class="mm-langbar" aria-label="Language Switcher" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;background:var(--paper-alt);padding:10px 12px;border-radius:8px;border:1px solid var(--rule);margin:0 0 18px;">${btns}</nav>`;
-  }
+  const langBarHtml = buildProtectedTranslatorBar(lc, publicUrls, activeLangs);
 
   const schemaBundle = [{
     "@context": "https://schema.org",
@@ -1735,12 +1905,12 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
       "@type": "FAQPage",
       mainEntity: payload.faqs.map(f => ({
         "@type": "Question",
-        name: String(f.q || "").replace(/^(?:Q|પ્ર|प्र|கே|ప్ర)\s*[:：]\s*/i, "").trim(),
+        name: String(f.q || "").replace(/^(?:Q|પ્ર|प्र)\s*[:：]\s*/i, "").trim(),
         acceptedAnswer: { "@type": "Answer", text: String(f.a || "").trim() }
       }))
     });
   }
-  const schemaJson = JSON.stringify(schemaBundle);
+  const schemaJson = JSON.stringify(schemaBundle).replace(/<\/script>/gi, "<\\/script>");
 
   const conclHtml = renderConclusionHtml(lc, payload.conclusion);
   const faqsHtml = renderFaqsHtml(lc, payload.faqs);
@@ -1765,6 +1935,7 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
   <meta name="author" content="${AUTHOR_NAME}" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="${escHtml(canonicalUrl)}" />${hreflangTags}
+  <link rel="alternate" type="application/rss+xml" title="Market Munafa RSS Feed" href="${SITE_BASE}/rss.xml" />
   <link rel="preload" as="image" href="${escHtml(thumbUrl)}" fetchpriority="high" />
   <link rel="icon" type="image/png" sizes="48x48" href="${safeLogo}" />
   <link rel="icon" type="image/png" sizes="192x192" href="${safeLogo}" />
@@ -1810,17 +1981,21 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
       --serif: ${m.serif_css}; --sans: ${m.font_css};
     }
     body.dark-mode {
+      color-scheme: dark;
       --paper: #0f141c; --paper-alt: #161d28; --ink: #f3f4f6; --ink-soft: #d1d5db;
       --muted: #9ca3af; --rule: #253041; --rule-strong: #f3f4f6;
-      --accent: #ef4444; --accent-blue: #60a5fa; --accent-green: #34d399;
+      --accent: #f87171; --accent-blue: #60a5fa; --accent-green: #34d399;
       --up: #4ade80; --dn: #f87171;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { width: 100%; background: var(--paper); color: var(--ink); }
-    body { font-family: var(--sans); font-size: 15.5px; line-height: 1.72; -webkit-font-smoothing: antialiased; }
+    body { font-family: var(--sans); font-size: 15.5px; line-height: 1.72; -webkit-font-smoothing: antialiased; top: 0 !important; position: static !important; }
     a { color: inherit; text-decoration: none; }
-    a:hover { color: var(--accent-blue); }
+    a:hover { color: var(--accent); }
     img { max-width: 100%; height: auto; }
+    .goog-te-banner-frame, iframe.goog-te-banner-frame, .VIpgJd-ZVi9od-ORHb-OEVmcd, .skiptranslate > iframe, #goog-gt-tt, .goog-te-balloon-frame { display:none !important; visibility:hidden !important; height:0 !important; }
+    .goog-text-highlight { background:transparent !important; box-shadow:none !important; }
+    span.notranslate { unicode-bidi:isolate; }
     .edition-bar { background: var(--paper-alt); border-bottom: 1px solid var(--rule); font-size: 12px; color: var(--muted); }
     .edition-in { max-width: 1240px; margin: 0 auto; padding: 6px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
     .ed-left { display: flex; align-items: center; gap: 8px; }
@@ -1870,15 +2045,23 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
     .byline-bar a.author { color: var(--ink); font-weight: 700; text-decoration: underline; }
     .share-wa { display: inline-flex; align-items: center; background: #15803d; color: #fff !important; font-weight: 700; font-size: 12px; padding: 5px 11px; border-radius: 4px; }
     .lead-fig { margin: 0 0 18px 0; }
-    .lead-fig img { width: 100%; height: auto; border-radius: 4px; display: block; }
+    .lead-fig img { width: 100%; height: auto; border-radius: 6px; display: block; }
+    .mm-langbar { display:flex; flex-direction:column; gap:8px; align-items:center; background:var(--paper-alt); padding:11px 12px; border-radius:10px; border:1px solid var(--rule); margin-bottom:18px; }
+    .mm-langbar-row { display:flex; flex-wrap:wrap; gap:7px; justify-content:center; align-items:center; width:100%; }
+    .mm-gt-btn { padding:7px 13px; border:1.5px solid #cbd5e1; border-radius:7px; background:var(--paper); color:var(--ink); font-weight:700; font-size:13.5px; text-decoration:none; cursor:pointer; line-height:1.25; font-family:inherit; display:inline-flex; align-items:center; }
+    .mm-gt-btn.mm-gt-active { background:#0f172a !important; border-color:#0f172a !important; color:#ffffff !important; }
+    body.dark-mode .mm-gt-btn.mm-gt-active { background:#ef4444 !important; border-color:#ef4444 !important; }
+    .mm-gt-select { padding:7px 11px; border:1.5px solid #cbd5e1; border-radius:7px; background:var(--paper); color:var(--ink); font-weight:700; font-size:13px; cursor:pointer; max-width:210px; font-family:inherit; }
+    .mm-gt-status { display:none; font-size:12px; color:var(--muted); text-align:center; }
+    .mm-gt-status button { margin-left:8px; padding:2px 8px; border-radius:5px; border:1px solid var(--rule); background:var(--paper); color:var(--accent); font-weight:700; font-size:11.5px; cursor:pointer; }
     .content h2 { font-family: var(--serif); font-size: 20px; margin: 24px 0 10px; border-left: 4px solid var(--accent); padding-left: 10px; color: var(--ink); }
     .content p { margin-bottom: 15px; color: var(--ink-soft); font-size: 15.5px; }
-    .content ul, .content ol { margin: 0 0 18px 0; padding-left: 28px; }
+    .content ul, .content ol { margin: 0 0 18px 0; padding-left: 26px; }
     .content li { margin-bottom: 8px; font-size: 15.5px; color: var(--ink-soft); }
-    .mm-table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 16px 0 20px; border-radius: 8px; border: 1px solid #cbd5e1; }
-    .content table { width: 100%; min-width: 460px; border-collapse: collapse; font-size: 14px; }
+    .mm-table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 16px 0 20px; border-radius: 8px; border: 1px solid var(--rule); }
+    .content table { width: 100%; min-width: 440px; border-collapse: collapse; font-size: 14px; }
     .content th { background: #111827; color: #fff; padding: 10px 12px; border: 1px solid #334155; text-align: left; font-weight: 700; }
-    .content td { padding: 10px 12px; border: 1px solid #e2e8f0; background: var(--paper); }
+    .content td { padding: 10px 12px; border: 1px solid var(--rule); background: var(--paper); color: var(--ink-soft); }
     .content tr:nth-child(even) td { background: var(--paper-alt); }
     .wa-cta-box { margin-top: 24px; padding: 14px 16px; background: var(--paper-alt); border: 1px solid var(--rule); border-left: 4px solid #15803d; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; font-weight: 600; color: var(--ink); }
     .wa-cta-box a { background: #15803d; color: #fff !important; font-weight: 700; font-size: 13px; padding: 8px 15px; border-radius: 4px; white-space: nowrap; }
@@ -1891,14 +2074,17 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
   </style>
 </head>
 <body>
+  <script>if (localStorage.getItem("mm_dark") === "1") { document.body.classList.add("dark-mode"); }<\/script>
   <div class="drawer-backdrop" id="drawer-backdrop"></div>
-  <aside class="side-drawer" id="side-drawer" aria-label="All Sections">
+  <aside class="side-drawer notranslate" translate="no" id="side-drawer" aria-label="All Sections">
     <div class="drawer-hdr">
       <strong style="font-family:var(--serif);font-size:18px;">Market Munafa</strong>
       <button class="icon-btn" id="drawer-close" type="button" aria-label="Close Menu">&times;</button>
     </div>
     <div class="drawer-grp-title">Live Dashboards &amp; Tools</div>
     <ul class="drawer-links">
+      <li><a href="${SITE_BASE}/ipo-fundamental">IPO Fundamental Hub</a></li>
+      <li><a href="${SITE_BASE}/live-buying">Live Buying Tracker</a></li>
       <li><a href="${SITE_BASE}/orders">Corporate Order Wins Tracker</a></li>
       <li><a href="${SITE_BASE}/results">Quarterly Results Dashboard</a></li>
       <li><a href="${SITE_BASE}/tools">Free Stock Market Calculators</a></li>
@@ -1906,12 +2092,13 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
     <div class="drawer-grp-title">News Sections</div>
     <ul class="drawer-links">
       <li><a href="${SITE_BASE}/">Top Headlines</a></li>
-      <li><a href="${SITE_BASE}/?cat=ORDER%20WINS">Order Wins</a></li>
-      <li><a href="${SITE_BASE}/?cat=STOCKS%20RESULT">Quarterly Results</a></li>
-      <li><a href="${SITE_BASE}/?cat=INTRADAY">Intraday &amp; Nifty Pivots</a></li>
-      <li><a href="${SITE_BASE}/?cat=IPO">IPO &amp; Listings</a></li>
-      <li><a href="${SITE_BASE}/?cat=GOLD">Gold &amp; Silver</a></li>
-      <li><a href="${SITE_BASE}/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a></li>
+      <li><a href="${SITE_BASE}/?cat=MARKET%20NEWS" rel="nofollow">Market News</a></li>
+      <li><a href="${SITE_BASE}/?cat=ORDER%20WINS" rel="nofollow">Order Wins</a></li>
+      <li><a href="${SITE_BASE}/?cat=STOCKS%20RESULT" rel="nofollow">Quarterly Results</a></li>
+      <li><a href="${SITE_BASE}/?cat=INTRADAY" rel="nofollow">Intraday &amp; Nifty Pivots</a></li>
+      <li><a href="${SITE_BASE}/?cat=IPO" rel="nofollow">IPO &amp; Listings</a></li>
+      <li><a href="${SITE_BASE}/?cat=GOLD" rel="nofollow">Gold &amp; Silver</a></li>
+      <li><a href="${SITE_BASE}/?cat=BANK%20CREDIT%20CARDS" rel="nofollow">Bank / Credit Cards</a></li>
     </ul>
     <div class="drawer-grp-title">Policies</div>
     <ul class="drawer-links">
@@ -1922,14 +2109,14 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
     </ul>
   </aside>
 
-  <div class="edition-bar">
+  <div class="edition-bar notranslate" translate="no">
     <div class="edition-in">
       <div class="ed-left"><span id="mkt-dot" class="dot-live"></span><span id="mkt-status">Markets Desk</span></div>
       <div class="ed-langs">${edLangsHtml}</div>
     </div>
   </div>
 
-  <header class="masthead">
+  <header class="masthead notranslate" translate="no">
     <div class="mast-in">
       <button class="icon-btn" id="menu-open-btn" type="button" aria-label="Open Menu">&#9776;</button>
       <a class="mast-brand" href="${SITE_BASE}/">
@@ -1943,33 +2130,35 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
     </div>
   </header>
 
-  <nav class="section-strip" aria-label="News Sections">
+  <nav class="section-strip notranslate" translate="no" aria-label="News Sections">
     <div class="sec-nav-in">
       <a href="${SITE_BASE}/">Top News</a>
-      <a href="${SITE_BASE}/?cat=ORDER%20WINS">Order Wins</a>
-      <a href="${SITE_BASE}/?cat=STOCKS%20RESULT">Results</a>
-      <a href="${SITE_BASE}/?cat=INTRADAY">Nifty &amp; Intraday</a>
-      <a href="${SITE_BASE}/?cat=IPO">IPO</a>
-      <a href="${SITE_BASE}/?cat=GOLD">Gold &amp; Silver</a>
-      <a href="${SITE_BASE}/?cat=BANK%20CREDIT%20CARDS">Bank / Credit Cards</a>
+      <a href="${SITE_BASE}/?cat=MARKET%20NEWS" rel="nofollow">Market News</a>
+      <a href="${SITE_BASE}/?cat=ORDER%20WINS" rel="nofollow">Order Wins</a>
+      <a href="${SITE_BASE}/?cat=STOCKS%20RESULT" rel="nofollow">Results</a>
+      <a href="${SITE_BASE}/?cat=INTRADAY" rel="nofollow">Nifty &amp; Intraday</a>
+      <a href="${SITE_BASE}/?cat=IPO" rel="nofollow">IPO</a>
+      <a href="${SITE_BASE}/?cat=GOLD" rel="nofollow">Gold &amp; Silver</a>
+      <a class="sec-tool-link" href="${SITE_BASE}/ipo-fundamental">IPO Hub &#8599;</a>
+      <a class="sec-tool-link" href="${SITE_BASE}/live-buying">Live Buying &#8599;</a>
       <a class="sec-tool-link" href="${SITE_BASE}/orders">Order Tracker &#8599;</a>
       <a class="sec-tool-link" href="${SITE_BASE}/results">Results Hub &#8599;</a>
       <a class="sec-tool-link" href="${SITE_BASE}/tools">Calculators &#8599;</a>
     </div>
   </nav>
 
-  <div class="ticker-bar" id="mm-live-strip" style="display:none;"><div class="ticker-in" id="mm-live-indices"></div></div>
+  <div class="ticker-bar notranslate" translate="no" id="mm-live-strip" style="display:none;"><div class="ticker-in" id="mm-live-indices"></div></div>
 
   <main class="article-wrap">
-    <div class="breadcrumb"><a href="${SITE_BASE}/">Home</a> &rsaquo; <a href="${escHtml(catHref)}">${safeCat}</a></div>
+    <div class="breadcrumb notranslate" translate="no"><a href="${SITE_BASE}/">Home</a> &rsaquo; <a href="${escHtml(catHref)}" rel="nofollow">${safeCat}</a></div>
     <div class="kicker-row">
-      <a class="kicker" href="${escHtml(catHref)}">${safeCat}</a>
-      <span class="verified-tag">&#10003; ${escHtml(m.verified_badge)}</span>
+      <a class="kicker" href="${escHtml(catHref)}" rel="nofollow">${safeCat}</a>
+      <span class="verified-tag notranslate" translate="no">&#10003; ${escHtml(m.verified_badge)}</span>
     </div>
     <h1 class="article-h1">${safeTitle}</h1>
     <div class="byline-bar">
       <div>${m.pub_label}: <time datetime="${pubIso}">${pubDateStr}</time> &nbsp;&bull;&nbsp; ${m.by_label} <a class="author" href="${SITE_BASE}/about">${AUTHOR_NAME}</a></div>
-      <a class="share-wa" href="${escHtml(waShareHref)}" target="_blank" rel="noopener noreferrer">${escHtml(m.share_wa)}</a>
+      <a class="share-wa notranslate" translate="no" href="${escHtml(waShareHref)}" target="_blank" rel="noopener noreferrer">${escHtml(m.share_wa)}</a>
     </div>
     <figure class="lead-fig"><img src="${escHtml(thumbUrl)}" alt="${safeTitle}" width="1280" height="720" loading="eager" fetchpriority="high" /></figure>
     <div class="content">
@@ -1990,6 +2179,8 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
     <div class="ftr-title">Market <span>Munafa</span></div>
     <p>&copy; ${yearNum} Market Munafa &bull; Independent Indian Equity News &amp; Financial Data</p>
     <div class="ftr-links">
+      <a href="${SITE_BASE}/ipo-fundamental">IPO Hub</a>
+      <a href="${SITE_BASE}/live-buying">Live Buying</a>
       <a href="${SITE_BASE}/orders">Order Tracker</a>
       <a href="${SITE_BASE}/results">Results Hub</a>
       <a href="${SITE_BASE}/tools">Calculators</a>
@@ -2029,54 +2220,150 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
         }).join("");
         document.getElementById("mm-live-strip").style.display = "block";
       }).catch(function () {});
+
+      // Protected Google Translate Engine (Locks Numbers & Company Names in English!)
+      var SRC_LANG = "${lc}";
+      var INC_LANGS = "gu,mr,bn,ta,te,kn,ml,ur,pa,or,as,ne,bho,ar,es,fr,de,ja";
+      var protDone = false, gtLoaded = false, pendLang = "";
+      function protectData() {
+        if (protDone) return;
+        protDone = true;
+        var roots = [document.querySelector(".content"), document.querySelector("h1.article-h1")].filter(Boolean);
+        var re = new RegExp("(\\\\b[A-Z][A-Za-z0-9&.\\\\-]*(?:\\\\s+[A-Z][A-Za-z0-9&.\\\\-]*){0,4}\\\\s+(?:Limited|Ltd\\\\.?|Industries|Infra|Projects|Bank|Motors|Pharma|Power|Energy|Steel|Technologies|Solutions|Engineering|Holdings|Capital|Finance|Enterprises|Corp\\\\.?|Systems|Logistics|Chemicals|Realty|Buildcon|Defence)\\\\b|(?:₹|Rs\\\\.?|INR|USD|\\\\$|EUR|€)\\\\s*[+-]?\\\\d[\\\\d,]*(?:\\\\.\\\\d+)?(?:\\\\s*(?:Cr\\\\.?|Crores?|Lakhs?|Bn|Mn|K))?|[+-]?\\\\d[\\\\d,]*(?:\\\\.\\\\d+)?(?:\\\\s*(?:%|x\\\\b|bps\\\\b|MW\\\\b|Cr\\\\.?\\\\b))?|\\\\b(?:Market\\\\s+Munafa|Nifty\\\\s*50|Sensex|NSE|BSE|SEBI|RBI|PIB|IPO|SME|DRHP|RHP|QIB|NII|FII|DII|MCap|CMP|P\\\\/E|ROE|ROCE|EPS|EBITDA|PAT|USFDA|NCLT|EPC|JV|LoA|PSU|FY\\\\d{2,4}|Q[1-4]|YoY|QoQ)\\\\b)", "g");
+        var skip = { SCRIPT:1, STYLE:1, SVG:1, SELECT:1, OPTION:1, NAV:1, CODE:1, PRE:1 };
+        roots.forEach(function (root) {
+          var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+            acceptNode: function (n) {
+              if (!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+              var p = n.parentElement;
+              while (p) { if (skip[p.tagName] || (p.classList && p.classList.contains("notranslate")) || (p.getAttribute && p.getAttribute("translate") === "no")) return NodeFilter.FILTER_REJECT; p = p.parentElement; }
+              return NodeFilter.FILTER_ACCEPT;
+            }
+          });
+          var ns = [], c; while ((c = w.nextNode())) ns.push(c);
+          ns.forEach(function (tn) {
+            var t = tn.nodeValue; re.lastIndex = 0; if (!re.test(t)) return; re.lastIndex = 0;
+            var f = document.createDocumentFragment(), l = 0, m;
+            while ((m = re.exec(t)) !== null) {
+              if (!m[0].length) { re.lastIndex++; continue; }
+              if (m.index > l) f.appendChild(document.createTextNode(t.slice(l, m.index)));
+              var sp = document.createElement("span"); sp.className = "notranslate"; sp.setAttribute("translate", "no"); sp.textContent = m[0];
+              f.appendChild(sp); l = re.lastIndex;
+            }
+            if (l < t.length) f.appendChild(document.createTextNode(t.slice(l)));
+            if (tn.parentNode) tn.parentNode.replaceChild(f, tn);
+          });
+        });
+      }
+      function setCookieAll(v) {
+        var exp = v ? "" : "; expires=Thu, 01 Jan 1970 00:00:00 GMT";
+        document.cookie = "googtrans=" + v + exp + "; path=/";
+        var h = location.hostname || "";
+        if (h.indexOf(".") !== -1) {
+          document.cookie = "googtrans=" + v + exp + "; path=/; domain=" + h;
+          var ps = h.split("."); if (ps.length >= 2) document.cookie = "googtrans=" + v + exp + "; path=/; domain=." + ps.slice(-2).join(".");
+        }
+      }
+      function updUi(lang) {
+        document.querySelectorAll(".mm-langbar .mm-gt-btn").forEach(function (el) { el.classList.toggle("mm-gt-active", el.getAttribute("data-mm-lang") === lang); });
+        var st = document.getElementById("mm-gt-status"), stT = document.getElementById("mm-gt-status-txt");
+        if (st && stT) { if (lang && lang !== SRC_LANG) { stT.textContent = "Google Translate (" + lang.toUpperCase() + ") • Numbers & Company Names Locked"; st.style.display = "block"; } else { st.style.display = "none"; } }
+      }
+      function applyCombo(t, tries) {
+        var c = document.querySelector("#mm_gt_host select.goog-te-combo, select.goog-te-combo");
+        if (c) { c.value = t; c.dispatchEvent(new Event("change", { bubbles: true })); updUi(t); return; }
+        if (tries > 0) setTimeout(function () { applyCombo(t, tries - 1); }, 250);
+      }
+      window.mmGtInit = function () {
+        if (window.google && google.translate && google.translate.TranslateElement) {
+          new google.translate.TranslateElement({ pageLanguage: SRC_LANG, includedLanguages: INC_LANGS, autoDisplay: false }, "mm_gt_host");
+          if (pendLang) { var t = pendLang; pendLang = ""; applyCombo(t, 28); }
+        }
+      };
+      window.mmClearGtCookie = function () { setCookieAll(""); };
+      window.mmResetOriginalLang = function () {
+        setCookieAll(""); updUi(SRC_LANG);
+        if (document.documentElement.classList.contains("translated-ltr") || document.documentElement.classList.contains("translated-rtl")) location.reload();
+      };
+      window.mmTranslateTo = function (t) {
+        if (!t || t === SRC_LANG) { window.mmResetOriginalLang(); return; }
+        protectData(); setCookieAll("/" + SRC_LANG + "/" + t); updUi(t);
+        var c = document.querySelector("#mm_gt_host select.goog-te-combo, select.goog-te-combo");
+        if (c) applyCombo(t, 10);
+        else { pendLang = t; if (!gtLoaded) { gtLoaded = true; var s = document.createElement("script"); s.src = "https://translate.google.com/translate_a/element.js?cb=mmGtInit"; s.async = true; document.head.appendChild(s); } }
+      };
     })();
   <\/script>
 </body>
 </html>`;
 }
 
-// ================= PUBLISH OR UPDATE POST IN 1 ATOMIC COMMIT =================
+// ================= RSS 2.0 FEED BUILDER (KEEPS rss.xml SYNCED ON MANUAL POSTS!) =================
+function buildRssXml(items, ist) {
+  const topItems = (items || []).slice(0, 30).map(p => {
+    const u = String(p.url || "").startsWith("http") ? p.url : `${SITE_BASE}${p.url}`;
+    const th = String(p.thumb || p.thumbnail || "").startsWith("http") ? (p.thumb || p.thumbnail) : "";
+    const mediaTag = th ? `\n      <media:content url="${escXml(th)}" medium="image" width="1280" height="720" />` : "";
+    return `    <item>
+      <title>${escXml(p.title || "")}</title>
+      <link>${escXml(u)}</link>
+      <guid isPermaLink="true">${escXml(u)}</guid>
+      <pubDate>${ist.rfc822}</pubDate>
+      <category>${escXml(p.category || "MARKET NEWS")}</category>
+      <description>${escXml(p.excerpt || p.description || p.title || "")}</description>${mediaTag}
+    </item>`;
+  }).join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Market Munafa</title>
+    <link>${SITE_BASE}/</link>
+    <description>Indian Stock Market, NSE/BSE Order Wins, Quarterly Results &amp; IPO News</description>
+    <language>en-in</language>
+    <lastBuildDate>${ist.rfc822}</lastBuildDate>
+    <atom:link href="${SITE_BASE}/rss.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+${topItems}
+  </channel>
+</rss>\n`;
+}
+
+// ================= PUBLISH OR UPDATE POST (2 LANGUAGES • SEPARATE SLUGS • 1 ATOMIC COMMIT) =================
 async function publishPost() {
   const token = document.getElementById("ghToken").value.trim();
   const repo = document.getElementById("ghRepo").value.trim();
   const geminiKey = document.getElementById("geminiKey").value.trim();
   const category = document.getElementById("postCategory").value;
   const extraLabels = document.getElementById("postLabels").value.split(",").map(s => s.trim()).filter(Boolean);
-  const customSlugRaw = document.getElementById("customSlug").value.trim();
   if (!token || !repo) return showStatus("❌ પહેલા GitHub Token અને Repo નાખીને Save કરો.", "status-err");
 
   const isEdit = Boolean(editorMode === "edit" && editContext);
   const btn = document.getElementById("publishBtn");
   btn.disabled = true;
 
-  // Check if user only wrote 1 language (or hasn't generated FAQs/Conclusion/5 languages yet) -> AUTO-RUN full AI pipeline!
+  const hasQuickDraft = Boolean(document.getElementById("quickTopicTitle").value.trim() || document.getElementById("quickRawNotes").value.trim());
   const filledCount = LANG_ORDER.filter(lc => document.getElementById(`title_${lc}`).value.trim() && document.getElementById(`body_${lc}`).value.trim()).length;
-  if (filledCount === 0) {
+  if (filledCount === 0 && !hasQuickDraft) {
     btn.disabled = false;
-    return showStatus("❌ પહેલા કોઈ પણ ૧ ભાષામાં (દા.ત. ગુજરાતી) ટાઇટલ અને આર્ટિકલ લખો.", "status-err");
+    return showStatus("❌ પહેલા પીળા બોક્સમાં (અથવા English/हिन्दी ટેબમાં) વિગતો લખો.", "status-err");
   }
 
-  const enMissing = !(document.getElementById("title_en").value.trim() && document.getElementById("body_en").value.trim());
   const faqsOrConclMissing = LANG_ORDER.some(lc => {
     const hasPost = document.getElementById(`title_${lc}`).value.trim() && document.getElementById(`body_${lc}`).value.trim();
     return hasPost && (!document.getElementById(`concl_${lc}`).value.trim() || collectFaqs(lc).length === 0);
   });
 
-  if (!isEdit && (filledCount < 5 || enMissing || faqsOrConclMissing)) {
+  if (!isEdit && (filledCount < 2 || faqsOrConclMissing)) {
     if (!geminiKey) {
       btn.disabled = false;
-      return showStatus("❌ ઓટો 5 ભાષા + FAQ + નિષ્કર્ષ + થમ્બનેલ માટે Settings માં Gemini API Key સેવ કરો.", "status-err");
+      return showStatus("❌ ઓટો EN + HI (જુદા ટાઇટલ, Slug, FAQ, નિષ્કર્ષ) માટે Settings માં Gemini API Key સેવ કરો.", "status-err");
     }
     const aiOk = await runFullAiNewsroomPipeline(true);
-    if (!aiOk) {
-      btn.disabled = false;
-      return;
-    }
+    if (!aiOk) { btn.disabled = false; return; }
   }
 
-  // Ensure a real-photo editorial thumbnail is generated automatically if none uploaded
   if (!isEdit && !(cachedThumbData && cachedThumbData.b64)) {
-    showStatus("⏳ અસલી ફોટા સાથે ઓટો થમ્બનેલ તૈયાર થઈ રહ્યું છે...", "status-info");
+    showStatus("⏳ ☁️ ટાઇટલ પરથી Cloudflare AI થમ્બનેલ બની રહ્યું છે...", "status-info");
     await generateAutoThumbnail(false, null);
   }
 
@@ -2089,6 +2376,7 @@ async function publishPost() {
       const rawD = document.getElementById(`desc_${lc}`).value.trim() || stripHtml(b) || t;
       payloads[lc] = {
         title: t,
+        rawSlug: document.getElementById(`slug_${lc}`).value.trim(),
         description: smartTruncate(rawD, 155, lc),
         body_html: b,
         conclusion: (document.getElementById(`concl_${lc}`).value || "").trim(),
@@ -2100,36 +2388,61 @@ async function publishPost() {
   const activeLangs = LANG_ORDER.filter(lc => Boolean(payloads[lc]));
   if (!payloads.en) {
     btn.disabled = false;
-    return showStatus("❌ English વર્ઝન તૈયાર ન થયું — કૃપા કરીને Gemini API Key તપાસી ફરી પ્રયાસ કરો.", "status-err");
+    return showStatus("❌ English વર્ઝન જરૂરી છે — Gemini API Key તપાસી ફરી પ્રયાસ કરો.", "status-err");
   }
-  showStatus(`⏳ 1/3: વેબસાઈટ ઇન્ડેક્સ અને આંતરિક લિંક્સ લોડ થઈ રહી છે...`, "status-info");
 
+  showStatus("⏳ 1/3: વેબસાઈટ ઇન્ડેક્સ અને આંતરિક લિંક્સ લોડ થઈ રહી છે...", "status-info");
   try {
     const ist = getISTNow();
     const year = isEdit ? editContext.year : ist.year;
     const month = isEdit ? editContext.month : ist.month;
-    const slug = isEdit ? editContext.slug : `${customSlugRaw ? slugify(customSlugRaw) : slugify(payloads.en.title)}-${ist.hms}`;
     const pubIso = isEdit ? editContext.origIsoDate : ist.iso;
     const modIso = ist.iso;
     const pubDateStr = isEdit ? editContext.origIsoDate.slice(0, 10) : ist.dateStr;
     const dispDate = isEdit ? editContext.origDateStr : ist.display;
     const labels = [category, ...extraLabels.filter(l => l !== category)].slice(0, 4);
 
-    // Fetch posts/index.json FIRST so we can inject 3 relevant internal links from marketmunafa.com!
     const idxFile = await ghApi(repo, token, `contents/posts/index.json?ref=${BRANCH}`);
     let items = idxFile ? JSON.parse(base64ToUtf8(idxFile.content)) : [];
+
+    // Collect existing slugs in this YYYY/MM folder to prevent accidental collisions without adding ugly timestamps!
+    const ymTag = `/posts/${year}/${month}/`;
+    const monthSlugs = new Set();
+    items.forEach(it => {
+      const urls = [it.url, ...(it.langs ? Object.values(it.langs).map(v => v?.url) : [])];
+      urls.forEach(u => {
+        if (u && u.includes(ymTag)) {
+          const sl = u.replace(/\.html$/i, "").split("/").pop().toLowerCase();
+          if (sl) monthSlugs.add(sl);
+        }
+      });
+    });
+
+    const langSlugs = {};
+    if (isEdit) {
+      langSlugs.en = editContext.slugs.en;
+      langSlugs.hi = editContext.slugs.hi || editContext.slugs.en;
+    } else {
+      langSlugs.en = cleanShortSlug(payloads.en.rawSlug || payloads.en.title, "en", "", monthSlugs, ist.day);
+      monthSlugs.add(langSlugs.en);
+      if (payloads.hi) {
+        langSlugs.hi = cleanShortSlug(payloads.hi.rawSlug || payloads.en.title, "hi", langSlugs.en, monthSlugs, ist.day);
+        monthSlugs.add(langSlugs.hi);
+      }
+    }
 
     const filePaths = {}, publicUrls = {};
     for (const lc of activeLangs) {
       const prefix = lc === "en" ? "" : `${lc}/`;
-      filePaths[lc] = `${prefix}posts/${year}/${month}/${slug}.html`;
-      publicUrls[lc] = `${SITE_BASE}/${prefix}posts/${year}/${month}/${slug}`;
+      const lcSlug = langSlugs[lc];
+      filePaths[lc] = `${prefix}posts/${year}/${month}/${lcSlug}.html`;
+      publicUrls[lc] = `${SITE_BASE}/${prefix}posts/${year}/${month}/${lcSlug}`;
     }
 
     const filesMap = {};
     let thumbUrl = isEdit ? (editContext.existingThumbUrl || `${SITE_BASE}/logo.png`) : `${SITE_BASE}/logo.png`;
     if (cachedThumbData && cachedThumbData.b64) {
-      const thumbPath = `assets/thumbs/${year}/${month}/${slug}.${cachedThumbData.ext || "jpg"}`;
+      const thumbPath = `assets/thumbs/${year}/${month}/${langSlugs.en}.${cachedThumbData.ext || "jpg"}`;
       filesMap[thumbPath] = { content: cachedThumbData.b64 };
       thumbUrl = `${SITE_BASE}/${thumbPath}`;
     }
@@ -2139,18 +2452,18 @@ async function publishPost() {
       filesMap[filePaths[lc]] = { content: utf8ToBase64(htmlStr) };
     }
 
-    showStatus("⏳ 2/3: Homepage Index, Sitemap અને News Sitemap અપડેટ થાય છે...", "status-info");
+    showStatus("⏳ 2/3: Homepage Index, Sitemap, News Sitemap અને RSS Feed અપડેટ થાય છે...", "status-info");
     const langsMeta = {};
     for (const lc of activeLangs) {
-      langsMeta[lc] = { title: payloads[lc].title, url: publicUrls[lc], excerpt: payloads[lc].description };
+      langsMeta[lc] = { title: payloads[lc].title, slug: langSlugs[lc], url: publicUrls[lc], excerpt: payloads[lc].description };
     }
     const newEntry = {
-      title: payloads.en.title, slug, url: publicUrls.en, labels, category,
+      title: payloads.en.title, slug: langSlugs.en, url: publicUrls.en, labels, category,
       excerpt: payloads.en.description, description: payloads.en.description,
       thumb: thumbUrl, thumbnail: thumbUrl, date: dispDate, iso_date: pubIso, langs: langsMeta
     };
     if (isEdit) {
-      const existIdx = items.findIndex(x => x.url === publicUrls.en || x.slug === slug);
+      const existIdx = items.findIndex(x => x.url === publicUrls.en || x.slug === langSlugs.en);
       if (existIdx >= 0) items[existIdx] = newEntry; else items = [newEntry, ...items];
     } else {
       items = [newEntry, ...items.filter(x => x.url !== publicUrls.en)].slice(0, 150);
@@ -2159,6 +2472,7 @@ async function publishPost() {
     const idxB64 = utf8ToBase64(JSON.stringify(items, null, 2));
     filesMap["posts/index.json"] = { content: idxB64 };
     filesMap["posts.json"] = { content: idxB64 };
+    filesMap["rss.xml"] = { content: utf8ToBase64(buildRssXml(items, ist)) };
 
     const smFile = await ghApi(repo, token, `contents/sitemap.xml?ref=${BRANCH}`);
     if (smFile) {
@@ -2166,7 +2480,7 @@ async function publishPost() {
       if (smXml.includes("</urlset>")) {
         for (const lc of activeLangs) {
           const u = publicUrls[lc];
-          const rx = new RegExp(`<url>\\s*<loc>${u.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}<\\/loc>[\\s\\S]*?<\\/url>`, "i");
+          const rx = new RegExp(`<url>\\s*<loc>${u.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?:\\.html)?<\\/loc>[\\s\\S]*?<\\/url>`, "i");
           const blk = `  <url>\n    <loc>${escXml(u)}</loc>\n    <lastmod>${ist.dateStr}</lastmod>\n    <priority>0.8</priority>\n  </url>`;
           smXml = rx.test(smXml) ? smXml.replace(rx, blk) : smXml.replace("</urlset>", `${blk}\n</urlset>`);
         }
@@ -2174,17 +2488,29 @@ async function publishPost() {
       }
     }
 
+    // News Sitemap with automatic 48-hour pruning (Google News compliance!)
     const nsFile = await ghApi(repo, token, `contents/news-sitemap.xml?ref=${BRANCH}`);
     if (nsFile) {
       let nsXml = base64ToUtf8(nsFile.content);
       if (nsXml.includes("</urlset>")) {
-        for (const lc of activeLangs) {
-          const u = publicUrls[lc];
-          const rx = new RegExp(`<url>\\s*<loc>${u.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}<\\/loc>[\\s\\S]*?<\\/url>`, "i");
-          const blk = `  <url>\n    <loc>${escXml(u)}</loc>\n    <news:news>\n      <news:publication>\n        <news:name>Market Munafa</news:name>\n        <news:language>${LANG_META[lc].news_lang}</news:language>\n      </news:publication>\n      <news:publication_date>${pubIso}</news:publication_date>\n      <news:title>${escXml(payloads[lc].title)}</news:title>\n    </news:news>\n  </url>`;
-          nsXml = rx.test(nsXml) ? nsXml.replace(rx, blk) : nsXml.replace("</urlset>", `${blk}\n</urlset>`);
+        const cutoffMs = Date.now() - (48 * 60 * 60 * 1000);
+        const keptBlocks = [];
+        const newUrlSet = new Set(activeLangs.map(lc => publicUrls[lc].toLowerCase()));
+        const existingMatches = nsXml.match(/<url>[\s\S]*?<\/url>/gi) || [];
+        for (const blk of existingMatches) {
+          const lm = blk.match(/<loc>(.*?)<\/loc>/i);
+          const dm = blk.match(/<news:publication_date>(.*?)<\/news:publication_date>/i);
+          if (!lm || !dm) continue;
+          const locClean = lm[1].trim().replace(/\.html$/i, "").toLowerCase();
+          if (newUrlSet.has(locClean)) continue;
+          const dtMs = Date.parse(dm[1].trim());
+          if (!isNaN(dtMs) && dtMs >= cutoffMs) keptBlocks.push("  " + blk.trim());
         }
-        filesMap["news-sitemap.xml"] = { content: utf8ToBase64(nsXml) };
+        const freshBlocks = activeLangs.map(lc =>
+          `  <url>\n    <loc>${escXml(publicUrls[lc])}</loc>\n    <news:news>\n      <news:publication>\n        <news:name>Market Munafa</news:name>\n        <news:language>${LANG_META[lc].news_lang}</news:language>\n      </news:publication>\n      <news:publication_date>${pubIso}</news:publication_date>\n      <news:title>${escXml(payloads[lc].title)}</news:title>\n    </news:news>\n  </url>`
+        );
+        const rebuiltNs = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n${[...freshBlocks, ...keptBlocks].slice(0, 500).join("\n")}\n</urlset>\n`;
+        filesMap["news-sitemap.xml"] = { content: utf8ToBase64(rebuiltNs) };
       }
     }
 
@@ -2193,14 +2519,15 @@ async function publishPost() {
     await ghCommitAtomic(repo, token, filesMap, commitMsg, (msg) => showStatus(msg, "status-info"));
 
     const linksHtml = activeLangs.map(lc => `<div>🔗 <strong>${LANG_META[lc].btn}:</strong> <a href="${publicUrls[lc]}" target="_blank" style="color:#166534;text-decoration:underline;">${publicUrls[lc]}</a></div>`).join("");
-    showStatus(`✅ ${isEdit ? "પોસ્ટ અપડેટ થઈ ગઈ!" : `પોસ્ટ ${activeLangs.length} ભાષામાં નવી ન્યૂઝપેપર થીમમાં પબ્લિશ થઈ ગઈ!`}<div style="margin-top:8px;">${linksHtml}</div>`, "status-ok");
+    showStatus(`✅ ${isEdit ? "પોસ્ટ અપડેટ થઈ ગઈ (URL બદલાયા વગર)!" : "પોસ્ટ English અને हिन्दी (અલગ ટાઇટલ + અલગ Slug + RSS/Sitemap) સાથે પબ્લિશ થઈ ગઈ!"}<div style="margin-top:8px;">${linksHtml}</div>`, "status-ok");
 
     if (!isEdit) {
       for (const lc of LANG_ORDER) {
-        fillLangFields(lc, { title: "", description: "", body_html: "", conclusion: "", faqs: [], keywords: "" });
+        fillLangFields(lc, { title: "", url_slug: "", description: "", body_html: "", conclusion: "", faqs: [], keywords: "" });
         document.getElementById(`preview_${lc}`).style.display = "none";
       }
-      document.getElementById("customSlug").value = "";
+      document.getElementById("quickTopicTitle").value = "";
+      document.getElementById("quickRawNotes").value = "";
       document.getElementById("thumbIdeaInput").value = "";
       document.getElementById("thumbBadgeInput").value = "";
       document.getElementById("thumbFile").value = "";
