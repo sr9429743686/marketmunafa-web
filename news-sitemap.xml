@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/data-patterns-148-cr-radar-order</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:07:58+05:30</news:publication_date>
+      <news:title>Data Patterns Bags ₹148.17 Cr Radar System Order From LRDE</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/data-patterns-lrde-radar-order</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T13:07:58+05:30</news:publication_date>
+      <news:title>Data Patterns को LRDE से मिला ₹148.17 करोड़ का रडार सिस्टम ऑर्डर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-share-news-31-12-2026</loc>
     <news:news>
       <news:publication>
