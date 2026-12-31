@@ -1198,7 +1198,7 @@
   <footer class="news-footer">
     <div class="ftr-grid">
       <div>
-        <div class="ftr-title">Market <span>Munafa</span></div>
+        <div class="ftr-title notranslate" translate="no">Market <span>Munafa</span></div>
         <p>Independent Indian financial news desk covering official NSE/BSE corporate order wins, quarterly financial results, Nifty &amp; Bank Nifty pivot levels, IPO filings, and investor calculators across 5 Indian languages.</p>
         <a class="wa-inline-btn" href="https://whatsapp.com/channel/0029VbDO2ieL2ATpYUYuPN2T" target="_blank" rel="noopener">Join WhatsApp Channel</a>
       </div>
@@ -1770,7 +1770,7 @@
         syncDarkIcon();
       });
 
-      // Native EN / हिन्दी + Protected Google Translate Engine (Numbers, ₹ Figures, Tickers & Company Names Locked!)
+      // Native EN / हिन्दी + Clean Full-Page Google Translate Engine
       var HOME_INC_LANGS = "gu,mr,bn,ta,te,kn,ml,ur,pa,or,as,ne,gom,mai,doi,sa,sd,bho,mni-Mtei,lus,ar,es,fr,de,ja,zh-CN,ko,ru,pt,id,tr,th,vi,sw";
       var homeGtLoaded = false;
       var homePendingLang = "";
@@ -1791,40 +1791,6 @@
       function mmGetGtCookieLang() {
         var m = document.cookie.match(/(?:^|;\s*)googtrans=\/[^\/]+\/([^;\s]+)/);
         return m ? decodeURIComponent(m[1]) : "";
-      }
-      function mmProtectHomeFinancialText() {
-        var mainEl = document.querySelector("main.page-wrap");
-        if (!mainEl) return;
-        var re = new RegExp("(\\b[A-Z][A-Za-z0-9&.\\-]*(?:\\s+[A-Z][A-Za-z0-9&.\\-]*){0,4}\\s+(?:Limited|Ltd\\.?|Private\\s+Limited|Pvt\\.?\\s*Ltd\\.?|Industries|Infra|Infrastructure|Projects|Bank|Motors|Pharma|Pharmaceuticals|Power|Energy|Steel|Technologies|Solutions|Engineering|Holdings|Capital|Finance|Enterprises|Corp\\.?|Corporation|Systems|Logistics|Chemicals|Realty|Securities|Metals|Foods|Healthcare|Buildcon|Defence)\\b|(?:₹|Rs\\.?|INR|USD|\\$|EUR|€)\\s*[+-]?\\d[\\d,]*(?:\\.\\d+)?(?:\\s*(?:Cr\\.?|Crores?|Lakhs?|Bn|Mn|K))?|\\b\\d{1,2}\\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\s+20\\d{2}\\b|[+-]?\\d[\\d,]*(?:\\.\\d+)?(?:\\s*(?:%|x\\b|bps\\b|Cr\\.?\\b))?|\\b(?:Market\\s+Munafa|Nifty\\s*50|Bank\\s+Nifty|GIFT\\s+Nifty|NSE|BSE|SEBI|RBI|NPCI|UPI|IPO|SME|DRHP|UDRHP|RHP|GMP|QIB|NII|sNII|bNII|RII|HNI|FII|FPI|DII|MCap|CMP|P\\/E|PE|ROE|ROCE|EPS|NAV|EBITDA|PAT|NPA|MCLR|Repo|GDP|CPI|FOMC|Fed|PIB|GST|Sensex|Nasdaq|EPC|JV|LoA|PSU|FY\\d{2,4}|Q[1-4]|YoY|QoQ)\\b)", "g");
-        var skip = { SCRIPT:1, STYLE:1, SVG:1, SELECT:1, OPTION:1, NAV:1, CODE:1, PRE:1 };
-        var w = document.createTreeWalker(mainEl, NodeFilter.SHOW_TEXT, {
-          acceptNode: function(n) {
-            if (!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
-            var p = n.parentElement;
-            while (p) {
-              if (skip[p.tagName] || (p.classList && p.classList.contains("notranslate")) || (p.getAttribute && p.getAttribute("translate") === "no")) return NodeFilter.FILTER_REJECT;
-              p = p.parentElement;
-            }
-            return NodeFilter.FILTER_ACCEPT;
-          }
-        });
-        var nodes = [], cur;
-        while ((cur = w.nextNode())) nodes.push(cur);
-        nodes.forEach(function(tn) {
-          var txt = tn.nodeValue; re.lastIndex = 0;
-          if (!re.test(txt)) return;
-          re.lastIndex = 0;
-          var frag = document.createDocumentFragment(), last = 0, m;
-          while ((m = re.exec(txt)) !== null) {
-            if (!m[0].length) { re.lastIndex++; continue; }
-            if (m.index > last) frag.appendChild(document.createTextNode(txt.slice(last, m.index)));
-            var sp = document.createElement("span");
-            sp.className = "notranslate"; sp.setAttribute("translate", "no"); sp.textContent = m[0];
-            frag.appendChild(sp); last = re.lastIndex;
-          }
-          if (last < txt.length) frag.appendChild(document.createTextNode(txt.slice(last)));
-          if (tn.parentNode) tn.parentNode.replaceChild(frag, tn);
-        });
       }
       function mmSyncHomeLangButtons(activeCode) {
         document.querySelectorAll(".ed-langs .lang-btn").forEach(function(b) {
@@ -1879,7 +1845,6 @@
           renderAllViews();
         }
         homeActiveGt = targetLang;
-        mmProtectHomeFinancialText();
         mmSetGtCookie("/en/" + targetLang);
         mmSyncHomeLangButtons(targetLang);
         var combo = document.querySelector("#mm_gt_host select.goog-te-combo, select.goog-te-combo");
