@@ -5,9 +5,18 @@
     <link>https://marketmunafa.com/</link>
     <description>Indian Stock Market, NSE/BSE Order Wins, Quarterly Results, Intraday Pivots &amp; IPO News</description>
     <language>en-in</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:27:37 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:12:10 +0530</lastBuildDate>
     <atom:link href="https://marketmunafa.com/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>US Stock Market Update: S&amp;P 500 +0.18%, Dow +0.36% &amp; Fed FOMC Minutes Release</title>
+      <link>https://marketmunafa.com/posts/2026/12/us-stock-dow-fed-fomc-minutes-2026-12-31</link>
+      <guid isPermaLink="true">https://marketmunafa.com/posts/2026/12/us-stock-dow-fed-fomc-minutes-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 08:12:09 +0530</pubDate>
+      <category>US MARKET</category>
+      <description>US markets closed mixed as S&amp;P 500 gained 0.18% to 7,331.44 and Dow added 0.36% to 49,962.51 while FOMC December minutes revealed tightening financial.</description>
+      <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/us-stock-dow-fed-fomc-minutes-2026-12-31.jpg" medium="image" width="1280" height="720" />
+    </item>
     <item>
       <title>Hexaware Technologies US Subsidiary Merger Gets New Jersey Treasury Nod</title>
       <link>https://marketmunafa.com/posts/2026/12/hexaware-technologies-us-subsidiary-merger</link>
@@ -268,15 +277,6 @@
       <category>ECONOMY &amp; POLICY</category>
       <description>New railway line proposal for Jammu &amp; Kashmir taken up with Railway Minister Ashwini Vaishnaw alongside latest DRDO portal and automated laundry.</description>
       <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/jitendra-singh-pushes-bilawar-basoli-bani-2026-12-27.jpg" medium="image" width="1280" height="720" />
-    </item>
-    <item>
-      <title>Jan Dhan Account 2026: 59.87 Crore Total Accounts, Rs 2 Lakh Insurance &amp; Rs 10,000 Overdraft Rules</title>
-      <link>https://marketmunafa.com/posts/2026/12/dhan-account-total-accounts-insurance-overdraft-2026-12-27</link>
-      <guid isPermaLink="true">https://marketmunafa.com/posts/2026/12/dhan-account-total-accounts-insurance-overdraft-2026-12-27</guid>
-      <pubDate>Sun, 27 Dec 2026 20:53:48 +0530</pubDate>
-      <category>BANK CREDIT CARDS</category>
-      <description>Understand Jan Dhan account 2026 rules including Rs 2 lakh accident insurance, Rs 10,000 overdraft facility, and DBT mapper settings across 59.87 crore.</description>
-      <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/dhan-account-total-accounts-insurance-overdraft-2026-12-27.jpg" medium="image" width="1280" height="720" />
     </item>
   </channel>
 </rss>

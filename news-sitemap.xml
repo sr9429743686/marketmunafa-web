@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/us-stock-dow-fed-fomc-minutes-2026-12-31</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T08:12:09+05:30</news:publication_date>
+      <news:title>US Stock Market Update: S&amp;P 500 +0.18%, Dow +0.36% &amp; Fed FOMC Minutes Release</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/us-stock-dow-fed-fomc-minutes-2026-12-31</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T08:12:09+05:30</news:publication_date>
+      <news:title>यूएस मार्केट अपडेट: एसएंडपी 500 और डॉव जोन्स में तेजी, नैस्डैक में सुस्ती और फेड मिनट्सेज़ का असर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/hexaware-technologies-us-subsidiary-merger</loc>
     <news:news>
       <news:publication>
@@ -637,116 +659,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T11:37:47+05:30</news:publication_date>
       <news:title>ఆర్బీఐ తాజా కొరడా: ఉధమ్‌సింగ్‌నగర్ సహకార బ్యాంకుపై ₹15 లక్షల జరిమానా</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/fareye-technologies-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T01:01:55+05:30</news:publication_date>
-      <news:title>FarEye Technologies IPO Review: DRHP Financials, 3-Year Earnings &amp; Risks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/fareye-technologies-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T01:01:55+05:30</news:publication_date>
-      <news:title>ફેરઆય ટેક્નોલોજીસ IPO રિવ્યૂ: ડેટા, 3 વર્ષની કમાણી, જોખમ અને જીએમપી સ્થિતિ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/fareye-technologies-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T01:01:55+05:30</news:publication_date>
-      <news:title>फेरेये टेक्नोलॉजीज आईपीओ रिव्यू: बिजनेस, तीन साल की वित्तीय स्थिति और मुख्य जोखिम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/fareye-technologies-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T01:01:55+05:30</news:publication_date>
-      <news:title>ஃபார்ஐ டெக்னாலஜிஸ் ஐபிஓ விவரங்கள்: வணிகம், நிதிநிலை மற்றும் முக்கிய ஆபத்துகள்</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/fareye-technologies-ipo-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T01:01:55+05:30</news:publication_date>
-      <news:title>ఫార్‌ఐ టెక్నాలజీస్ ఐపిఓ రివ్యూ: రెవెన్యూ ₹246.58 కోట్లు, ఫైనాన్షియల్స్</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/abc-infratech-engineering-ipo-drhp-filing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T00:48:19+05:30</news:publication_date>
-      <news:title>ABC Infratech Engineering IPO Review: Balance Sheet, 3-Year Earnings &amp; Peer P/E Comparison</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/abc-infratech-engineering-ipo-drhp-filing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T00:48:19+05:30</news:publication_date>
-      <news:title>એબીસી ઇન્ફ્રાટેક એન્જિનિયરિંગ IPO રિવ્યૂ: બિઝનેસ મોડેલ, કમાણી અને ફાઇનાન્શિયલ આંકડા</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/abc-infratech-engineering-ipo-drhp-filing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T00:48:19+05:30</news:publication_date>
-      <news:title>एबीसी इंफ्राटेक इंजीनियरिंग आईपीओ ड्राफ्ट: जानें कारोबार, वित्तीय स्थिति और मुख्य आंकड़े</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/abc-infratech-engineering-ipo-drhp-filing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T00:48:19+05:30</news:publication_date>
-      <news:title>ஏபிசி இன்ஃப்ராடெக் என்ஜினியரிங் ஐபிஓ விவரங்கள் மற்றும் நிதி நிலைமதிப்பு</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/abc-infratech-engineering-ipo-drhp-filing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T00:48:19+05:30</news:publication_date>
-      <news:title>ఏబీసీ ఇన్ఫ్రాటెక్ ఇంజనీరింగ్ ఐపీఓ రివ్యూ: వ్యాపారం, ఆర్థిక ఫలితాలు మరియు బ్యాలెన్స్ షీట్ వివరాలు</news:title>
     </news:news>
   </url>
 </urlset>
