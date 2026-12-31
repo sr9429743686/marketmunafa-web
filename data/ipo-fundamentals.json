@@ -1,8 +1,159 @@
 {
-  "updated_at": "2026-12-30T18:29:14+05:30",
-  "total": 66,
+  "updated_at": "2026-12-31T10:03:20+05:30",
+  "total": 67,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "premier-industrial-corporation-ipo-filing-drhp-in-bse",
+      "company": "Premier Industrial Corporation",
+      "segment": "-",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "27,90,00,00,22,50,00,00,39,93,600 Equity Shares",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "Check Official RHP",
+      "latest_period": "H1 FY27",
+      "revenue": "₹114.21 Cr",
+      "pat": "₹15.31 Cr",
+      "net_worth": "₹262.88 Cr",
+      "borrowings": "₹117.79 Cr",
+      "scorecard": {
+        "score": 55,
+        "max_score": 75,
+        "score_display": "55 / 75",
+        "normalized_pct": 73,
+        "star_rating": 3.5,
+        "star_rating_display": "3.5 / 5",
+        "verdict_code": "balanced",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "annualised_period": "H1 FY27",
+        "annualised_months": 6,
+        "annualised_eps": 1.09,
+        "annualised_pe": null,
+        "valuation_eps": 1.09,
+        "valuation_pe": null,
+        "valuation_eps_basis": "H1 FY27 Ann. EPS",
+        "blend_mode": "interim_annualised",
+        "post_ipo_eps": 1.76,
+        "pre_ipo_eps": 1.91,
+        "eps_basis": "Post-IPO EPS (Auto)",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": 37.26,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "valuation_band": {
+          "applicable": false
+        },
+        "roe_pct": 20.03,
+        "pat_margin_pct": 11.14,
+        "rev_growth_yoy_pct": -7.5,
+        "pat_growth_yoy_pct": -3.2,
+        "debt_to_equity": 0.45,
+        "fresh_issue_pct": 80.6,
+        "ofs_pct": 19.4,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "mixed",
+        "cfo_summary": "Mixed Operating Cash Flow (2 positive, 1 negative periods; Latest: ₹12.68 Cr).",
+        "cfo_rows": [
+          {
+            "period": "FY26",
+            "cfo_str": "₹12.68 Cr",
+            "cfo_cr": 12.68
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "-₹11.41 Cr",
+            "cfo_cr": -11.41
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "₹16.77 Cr",
+            "cfo_cr": 16.77
+          }
+        ],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "Diffusion Engineers Limited",
+            "pe": 37.26,
+            "roe": 11.61,
+            "revenue": "₹3,542.03 million"
+          },
+          {
+            "name": "Ador Welding Limited",
+            "pe": 29.29,
+            "roe": 14.68,
+            "revenue": "₹11,354.50 million"
+          },
+          {
+            "name": "ESAB India Limited",
+            "pe": 38.42,
+            "roe": 48.14,
+            "revenue": "₹15,081.50 million"
+          }
+        ],
+        "document_source_label": "DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "Income -7.5% YoY | PAT -3.2% YoY",
+            "reading": "Slowdown or earnings pressure",
+            "score": 4,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 20.03% | PAT Margin 11.14%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 0.45 (FY26)",
+            "reading": "Comfortable, manageable debt",
+            "score": 13,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 81% | OFS 19%",
+            "reading": "Majority funds go into company growth/debt reduction",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "3/3 Profitable FYs",
+            "reading": "Profitable & stable track record",
+            "score": 8,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2026/12/premier-industrial-corporation-ipo-filing-drhp-in-bse",
+        "hi": "https://marketmunafa.com/hi/posts/2026/12/premier-industrial-corporation-ipo-filing-drhp-in-bse"
+      },
+      "titles": {
+        "en": "Premier Industrial Files DRHP With SEBI: Inside Its 640 SKUs & FY26 Revenue",
+        "hi": "प्रीमियर इंडस्ट्रियल कॉरपोरेशन ने सेबी और एक्सचेंज के पास दाखिल किया DRHP, जानिए बिजनेस और वित्तीय"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2026/12/premier-industrial-corporation-ipo-filing-drhp-in-bse.jpg",
+      "updated_at": "2026-12-31T10:03:20+05:30",
+      "ipo_post_stage": "drhp_filing"
+    },
     {
       "slug": "aggcon-equipments-international-ipo-drhp-filing",
       "company": "Aggcon Equipments International",
