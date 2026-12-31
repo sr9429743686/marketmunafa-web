@@ -461,7 +461,7 @@
         <h1>Market Munafa — IPO Uploader &amp; Targeted Update Panel</h1>
         <button type="button" class="btn-lock" onclick="lockPanel()">🔒 લોક કરો</button>
       </div>
-      <p>RHP / DRHP લિંક અથવા PDF અલગથી ઉમેરો, Annual Report અપલોડ કરો અને IPO નો સાચો ભાવ (Price Band) નાખો — બોટ 100% ચોક્કસ P/E, ROE, Debt, Fresh vs OFS અને Fundamental Scorecard સાથે 5 ભાષામાં પોસ્ટ પબ્લિશ કરશે.</p>
+      <p>RHP / DRHP લિંક અથવા PDF અલગથી ઉમેરો, Annual Report અપલોડ કરો અને IPO નો સાચો ભાવ (Price Band) નાખો — બોટ 100% ચોક્કસ P/E, ROE, Debt, Fresh vs OFS અને Fundamental Scorecard સાથે English + हिन्दी (+ Google Translate) માં પોસ્ટ પબ્લિશ કરશે.</p>
     </div>
 
     <!-- 1. GitHub Connection -->
@@ -691,7 +691,7 @@
           <label for="editScopeMode">3. કેટલું સુધારવું છે? (ટોકન બચત કંટ્રોલ)</label>
           <select id="editScopeMode">
             <option value="tables_scorecard_only">⚡ માત્ર આખો કોઠો, સ્કોરકાર્ડ (%), Star Rating + નવી થમ્બનેલ સુધારો (0 આર્ટિકલ ટોકન!)</option>
-            <option value="full_republish">🔄 આખો 5-ભાષાનો આર્ટિકલ + નવો Slug + નવું ટાઇટલ + નવી થમ્બનેલ ફરી લખો</option>
+            <option value="full_republish">🔄 આખો English + हिन्दी આર્ટિકલ + નવો Slug + નવું ટાઇટલ + નવી થમ્બનેલ ફરી લખો</option>
           </select>
         </div>
 
@@ -1032,7 +1032,7 @@
         }
       }
       return s
-        .replace(/-(?:ipo-)?(?:sebi-udrhp-filing|sebi-drhp-filing|udrhp-filing|drhp-filing|udrhp|drhp|review-gmp-details|review-analysis|price-band-review|dates-valuation-review|review-gmp|gmp-review|review|gmp)$/i, "")
+        .replace(/-(?:ipo-)?(?:filing-drhp-in-sebi|drhp-filing-in-sebi|sebi-udrhp-filing|sebi-drhp-filing|udrhp-filing|drhp-filing|udrhp|drhp|review-gmp-details|review-analysis|price-band-review|dates-valuation-review|review-gmp|gmp-review|review|gmp)$/i, "")
         .replace(/^-+|-+$/g, "");
     }
 
@@ -1136,7 +1136,7 @@
       const newSeg = normalizeSegmentVal(document.getElementById("editSegment") && document.getElementById("editSegment").value);
       const newEx = (document.getElementById("editExchange") && document.getElementById("editExchange").value) || (newSeg === "SME" ? "BSE SME" : (newSeg === "Mainboard" ? "SEBI" : "-"));
       if (oldSeg !== newSeg) {
-        noteEl.textContent = `🔄 સેગમેન્ટ બદલાશે: ${oldSeg} ➡️ ${newSeg} (${newEx}) — 5 ભાષાના આર્ટિકલ, કોઠો, સ્કોરકાર્ડ અને થમ્બનેલ ફરી પબ્લિશ થશે!`;
+        noteEl.textContent = `🔄 સેગમેન્ટ બદલાશે: ${oldSeg} ➡️ ${newSeg} (${newEx}) — English + हिन्दी આર્ટિકલ, કોઠો, સ્કોરકાર્ડ અને થમ્બનેલ ફરી પબ્લિશ થશે!`;
       } else {
         noteEl.textContent = `હાલનું સેગમેન્ટ: ${newSeg} (${newEx}) — બદલવું હોય તો ઉપરથી - / Mainboard / SME પસંદ કરો.`;
       }
@@ -1702,15 +1702,28 @@
         if (manualNotes) entry.notes = manualNotes;
 
 
+        const compKeyNew = slugify(company);
         const existingIdx = list.findIndex(x => {
           const xs = String(x.slug || "").toLowerCase();
-          return xs === slugRaw.toLowerCase() || (stripIpoSlugSuffix(xs) === slugFolder && slugFolder.length >= 3);
+          const xc = slugify(x.company || "");
+          return (
+            xs === slugRaw.toLowerCase()
+            || (stripIpoSlugSuffix(xs) === slugFolder && slugFolder.length >= 3)
+            || (compKeyNew.length >= 4 && xc && (xc === compKeyNew || (xc.length >= 5 && (xc.includes(compKeyNew) || compKeyNew.includes(xc)))))
+          );
         });
+        const liveDupHub = (oldIpoCatalog || []).find(x => {
+          const xc = slugify(x.company || "");
+          return compKeyNew.length >= 4 && xc && xc === compKeyNew;
+        });
+        if (existingIdx < 0 && liveDupHub) {
+          throw new Error(`"${liveDupHub.company || company}" પહેલેથી વેબસાઈટ પર પબ્લિશ થઈ ચૂક્યો છે (/${liveDupHub.slug}) — ડુપ્લિકેટ પોસ્ટ ટાળવા માટે નીચે બોક્સ 3 (જૂના IPO માં સુધારો / અપગ્રેડ) નો ઉપયોગ કરો.`);
+        }
         if (existingIdx >= 0) {
           const prev = list[existingIdx];
           const prevStatus = String(prev.status || "").toLowerCase();
           if (["published", "done", "completed"].includes(prevStatus)) {
-            throw new Error(`"${prev.company || company}" પહેલેથી પબ્લિશ થઈ ચૂક્યો છે — અહીં માત્ર નવા અને Upcoming IPO જ ઉમેરી શકાય.`);
+            throw new Error(`"${prev.company || company}" પહેલેથી પબ્લિશ થઈ ચૂક્યો છે (/${prev.slug || ""}) — ડુપ્લિકેટ પોસ્ટ રોકવા માટે નીચે બોક્સ 3 (જૂના IPO માં સુધારો / DRHP → IPO રિવ્યુ અપગ્રેડ) નો ઉપયોગ કરો.`);
           }
           entry.pdf_paths = Array.from(new Set([...(prev.pdf_paths || []), ...uploadedPaths]));
           entry.pdf_urls = Array.from(new Set([...(prev.pdf_urls || []), ...urlLines]));
@@ -1734,7 +1747,7 @@
         const rhpSummary = (uploadedRhpPaths.length || rhpUrlLines.length)
           ? `\n${rhpDocType}: ${rhpUrlLines.length} લિંક + ${uploadedRhpPaths.length} PDF`
           : "";
-        setStatus("ok", `✅ સફળતાપૂર્વક અપલોડ થયું!\nકંપની: ${company}\nભાવ (Price Band): ${priceBand || "RHP/PDF/NSE માંથી ઓટો-ચેક"}${rhpSummary}\nઅન્ય Files/Links: ${uploadedPaths.length + urlLines.length}${manualNotes ? ' + Notes' : ''}\nહવે GitHub Actions ઓટોમેટિક 5 ભાષામાં IPO રિવ્યૂ અને Fundamental Scorecard પબ્લિશ કરી દેશે.`);
+        setStatus("ok", `✅ સફળતાપૂર્વક અપલોડ થયું!\nકંપની: ${company}\nભાવ (Price Band): ${priceBand || "RHP/PDF/NSE માંથી ઓટો-ચેક"}${rhpSummary}\nઅન્ય Files/Links: ${uploadedPaths.length + urlLines.length}${manualNotes ? ' + Notes' : ''}\nહવે GitHub Actions ઓટોમેટિક English + हिन्दी માં IPO રિવ્યૂ અને Fundamental Scorecard પબ્લિશ કરી દેશે.`);
       } catch (e) {
         setStatus("err", "❌ ભૂલ: " + e.message);
       } finally {
@@ -2262,10 +2275,10 @@
           ? `\n🔄 સેગમેન્ટ ફેરફાર: ${oldSegNorm} ➡️ ${newSegNorm} (${newAuthNorm})`
           : "";
         const upgradeMsg = (oldSlug && oldSlug !== targetSlug)
-          ? `${segChangeNote}\n🔀 Slug અપડેટ: /${oldSlug} ➡️ /${targetSlug}\n🖼️ નવી થમ્બનેલ + 5-ભાષાના આર્ટિકલ ઓટો અપડેટ થશે અને જૂના URL પર SEO રિડાયરેક્ટ સેટ થશે!`
+          ? `${segChangeNote}\n🔀 Slug અપડેટ: /${oldSlug} ➡️ /${targetSlug}\n🖼️ નવી થમ્બનેલ + English + हिन्दी આર્ટિકલ ઓટો અપડેટ થશે અને જૂના URL પર SEO રિડાયરેક્ટ સેટ થશે!`
           : (scope === "tables_scorecard_only"
             ? `${segChangeNote}\n⚡ માત્ર આખો કોઠો, સ્કોરકાર્ડ (%), Star Rating + નવી થમ્બનેલ સુધરશે (0 આર્ટિકલ ટોકન)`
-            : `${segChangeNote}\n🔄 આખો 5-ભાષાનો આર્ટિકલ + નવું ટાઇટલ + નવી થમ્બનેલ ફરી પબ્લિશ થશે`);
+            : `${segChangeNote}\n🔄 આખો English + हिन्दी આર્ટિકલ + નવું ટાઇટલ + નવી થમ્બનેલ ફરી પબ્લિશ થશે`);
         setEditStatus("ok", `✅ માત્ર "${selected.company}" માટે સુધારો સેવ થઈ ગયો!${upgradeMsg}\nહવે GitHub Actions ઓટોમેટિક અપડેટ કરી દેશે.`);
       } catch (e) {
         setEditStatus("err", "❌ સુધારામાં ભૂલ: " + e.message);
