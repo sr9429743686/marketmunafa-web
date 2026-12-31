@@ -122,105 +122,193 @@
     }
     a { color: inherit; text-decoration: none; }
 
-    /* Top Header & Navbar */
+    /* Ultra-Slim Single-Row Auto-Hide Header (Zero Mobile Screen Bloat) */
     .topbar {
       position: sticky;
       top: 0;
-      z-index: 40;
+      z-index: 90;
       background: #0f172a;
       color: #fff;
-      border-bottom: 3px solid var(--brand);
-      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.14);
+      border-bottom: 2.5px solid var(--brand);
+      box-shadow: 0 3px 12px rgba(15, 23, 42, 0.14);
+      transition: transform 0.22s ease;
+      will-change: transform;
+    }
+    .topbar.nav-hidden {
+      transform: translateY(-105%);
     }
     .topbar-inner {
       max-width: 1120px;
       margin: 0 auto;
-      padding: 12px 16px;
+      padding: 8px 14px;
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
+      min-height: 52px;
     }
-    .brand {
+    .topbar-left {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
+      min-width: 0;
+    }
+    .menu-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 7px;
+      border: 1px solid rgba(255,255,255,0.22);
+      background: rgba(255,255,255,0.08);
+      color: #fff;
+      font-size: 18px;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+      line-height: 1;
+    }
+    .menu-btn:hover { background: rgba(255,255,255,0.16); }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
       font-weight: 900;
-      font-size: 19px;
+      font-size: 18px;
       letter-spacing: -0.02em;
+      white-space: nowrap;
     }
     .brand-dot {
-      width: 30px;
-      height: 30px;
-      border-radius: 8px;
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
       background: var(--brand);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 900;
       color: #fff;
+      flex-shrink: 0;
     }
     .nav-links {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
-      gap: 6px;
+      gap: 4px;
     }
     .nav-links a {
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 700;
       color: #cbd5e1;
-      padding: 7px 11px;
+      padding: 6px 10px;
       border-radius: 7px;
+      white-space: nowrap;
       transition: background 0.15s, color 0.15s;
     }
     .nav-links a:hover { background: rgba(255,255,255,0.1); color: #fff; }
     .nav-links a.active { background: var(--brand); color: #fff; }
+
+    /* Compact Single Language Selector Pill */
+    .lang-picker-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .lang-gt-select {
+      background: rgba(255,255,255,0.12);
+      color: #f8fafc;
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      max-width: 148px;
+      height: 34px;
+    }
+    .lang-gt-select:focus { outline: none; border-color: #f87171; }
+    .lang-gt-select option, .lang-gt-select optgroup { background: #0f172a; color: #f8fafc; }
+
+    /* Slide-out Mobile Navigation Drawer */
+    .drawer-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      z-index: 200;
+    }
+    .drawer-backdrop.open { display: block; }
+    .side-drawer {
+      position: fixed;
+      top: 0;
+      left: -290px;
+      width: 275px;
+      height: 100%;
+      background: #0f172a;
+      color: #f8fafc;
+      z-index: 210;
+      padding: 16px;
+      overflow-y: auto;
+      transition: left 0.22s ease;
+      box-shadow: 4px 0 24px rgba(0, 0, 0, 0.35);
+    }
+    .side-drawer.open { left: 0; }
+    .drawer-hdr {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid rgba(255,255,255,0.14);
+    }
+    .drawer-close {
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 7px;
+      width: 32px;
+      height: 32px;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .drawer-grp {
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #94a3b8;
+      margin: 14px 0 6px;
+    }
+    .drawer-links { list-style: none; margin: 0; padding: 0; }
+    .drawer-links li { border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .drawer-links a {
+      display: block;
+      padding: 10px 6px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #e2e8f0;
+      border-radius: 6px;
+    }
+    .drawer-links a.active { color: #f87171; }
+    .drawer-links a:hover { background: rgba(255,255,255,0.07); color: #fff; }
 
     .goog-te-banner-frame, iframe.goog-te-banner-frame, .VIpgJd-ZVi9od-ORHb-OEVmcd, .skiptranslate > iframe { display:none !important; visibility:hidden !important; height:0 !important; }
     body { top:0 !important; position:static !important; }
     #goog-gt-tt, .goog-te-balloon-frame, .VIpgJd-ZVi9od-aZ2wEe-wOHMyf { display:none !important; }
     .goog-text-highlight { background:transparent !important; box-shadow:none !important; }
     span.notranslate { unicode-bidi:isolate; }
-    .lang-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
-    .lang-btn {
-      background: rgba(255,255,255,0.08);
-      color: #e2e8f0;
-      border: 1px solid rgba(255,255,255,0.18);
-      border-radius: 6px;
-      padding: 5px 9px;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-      font-family: inherit;
-      white-space: nowrap;
-      transition: all 0.14s ease;
-    }
-    .lang-btn:hover { background: rgba(255,255,255,0.16); color: #fff; }
-    .lang-btn.active { background: #fff; color: #0f172a; border-color: #fff; }
-    .lang-gt-select {
-      background: rgba(255,255,255,0.1);
-      color: #f8fafc;
-      border: 1px solid rgba(255,255,255,0.24);
-      border-radius: 6px;
-      padding: 5px 8px;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-      font-family: inherit;
-      max-width: 155px;
-    }
-    .lang-gt-select option { background: #0f172a; color: #f8fafc; }
     .mm-gt-status {
       display: none;
-      margin: 0 0 14px;
-      padding: 9px 14px;
+      margin: 0 0 12px;
+      padding: 8px 12px;
       background: #eff6ff;
       border: 1px solid #bfdbfe;
       border-left: 4px solid #1d4ed8;
-      border-radius: 10px;
+      border-radius: 9px;
       font-size: 12.5px;
       font-weight: 600;
       color: #1e3a8a;
@@ -239,6 +327,13 @@
       font-size: 12px;
       cursor: pointer;
       font-family: inherit;
+    }
+
+    @media (max-width: 860px) {
+      .menu-btn { display: inline-flex; }
+      .nav-links { display: none; }
+      .brand { font-size: 16.5px; }
+      .lang-gt-select { max-width: 126px; font-size: 12px; padding: 5px 8px; }
     }
 
     .container {
@@ -867,8 +962,16 @@
     .site-footer-links a:hover { color: #facc15; text-decoration: underline; }
 
     @media (max-width: 640px) {
-      .hero { padding: 17px 15px; }
-      .hero h1 { font-size: 20px; }
+      .container { padding: 12px 10px 44px; }
+      .hero { padding: 14px 13px; margin-bottom: 12px; border-radius: 12px; }
+      .hero h1 { font-size: 18.5px; }
+      .hero p { font-size: 12.8px; }
+      .kpi-strip { grid-template-columns: repeat(3, 1fr); gap: 7px; margin-top: 11px; }
+      .kpi-box { padding: 8px 9px; }
+      .kpi-val { font-size: 17px; }
+      .kpi-lbl { font-size: 10.5px; }
+      .filter-panel { padding: 11px 11px; margin-bottom: 14px; }
+      .pill { padding: 5px 10px; font-size: 12.2px; }
       .sc-card { padding: 14px 12px; }
       .sc-title { font-size: 16.5px; }
       table.sc-table { font-size: 12.8px; min-width: 540px; }
@@ -878,12 +981,40 @@
   </style>
 </head>
 <body>
-  <header class="topbar notranslate" translate="no">
+  <!-- Slide-out Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" onclick="toggleDrawer(false)"></div>
+  <aside class="side-drawer notranslate" translate="no" id="sideDrawer" aria-label="Navigation Menu">
+    <div class="drawer-hdr">
+      <a href="/" class="brand"><span class="brand-dot">MM</span><span>Market Munafa</span></a>
+      <button type="button" class="drawer-close" aria-label="Close Menu" onclick="toggleDrawer(false)">&times;</button>
+    </div>
+    <div class="drawer-grp">Dashboards &amp; News</div>
+    <ul class="drawer-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/ipo-fundamental" class="active">IPO Fundamental</a></li>
+      <li><a href="/live-buying">Live Buying</a></li>
+      <li><a href="/orders">Order Wins Tracker</a></li>
+      <li><a href="/results">Quarterly Results</a></li>
+      <li><a href="/tools">Free Calculators</a></li>
+    </ul>
+    <div class="drawer-grp">Policies</div>
+    <ul class="drawer-links">
+      <li><a href="/about">About Us</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/privacy">Privacy Policy</a></li>
+      <li><a href="/disclaimer">Disclaimer</a></li>
+    </ul>
+  </aside>
+
+  <header class="topbar notranslate" translate="no" id="mmTopbar">
     <div class="topbar-inner">
-      <a href="/" class="brand">
-        <span class="brand-dot">MM</span>
-        <span>Market Munafa</span>
-      </a>
+      <div class="topbar-left">
+        <button type="button" class="menu-btn" aria-label="Open Menu" onclick="toggleDrawer(true)">&#9776;</button>
+        <a href="/" class="brand">
+          <span class="brand-dot">MM</span>
+          <span>Market Munafa</span>
+        </a>
+      </div>
       <nav class="nav-links" aria-label="Main Navigation">
         <a href="/">Home</a>
         <a href="/ipo-fundamental" class="active">IPO Fundamental</a>
@@ -892,45 +1023,50 @@
         <a href="/results">Results</a>
         <a href="/tools">Tools</a>
       </nav>
-      <div class="lang-bar notranslate" translate="no" role="group" aria-label="Language &amp; Translator Switcher">
-        <button class="lang-btn active" type="button" data-lang="en" data-native="1" onclick="mmTranslateHubTo('en')">EN</button>
-        <button class="lang-btn" type="button" data-lang="hi" data-native="1" onclick="mmTranslateHubTo('hi')">हिन्दी</button>
-        <button class="lang-btn" type="button" data-gt="gu" onclick="mmTranslateHubTo('gu')">ગુજરાતી</button>
-        <button class="lang-btn" type="button" data-gt="mr" onclick="mmTranslateHubTo('mr')">मराठी</button>
-        <button class="lang-btn" type="button" data-gt="bn" onclick="mmTranslateHubTo('bn')">বাংলা</button>
-        <button class="lang-btn" type="button" data-gt="ta" onclick="mmTranslateHubTo('ta')">தமிழ்</button>
-        <button class="lang-btn" type="button" data-gt="te" onclick="mmTranslateHubTo('te')">తెలుగు</button>
-        <button class="lang-btn" type="button" data-gt="kn" onclick="mmTranslateHubTo('kn')">ಕನ್ನಡ</button>
-        <button class="lang-btn" type="button" data-gt="ml" onclick="mmTranslateHubTo('ml')">മലയാളം</button>
-        <button class="lang-btn" type="button" data-gt="ur" onclick="mmTranslateHubTo('ur')">اردو</button>
-        <select id="mm-hub-gt-select" class="lang-gt-select" aria-label="More Languages" onchange="if(this.value){mmTranslateHubTo(this.value);}">
-          <option value="">🌐 More ▾</option>
-          <option value="pa">ਪੰਜਾਬੀ (Punjabi)</option>
-          <option value="or">ଓଡ଼ିଆ (Odia)</option>
-          <option value="as">অসমীয়া (Assamese)</option>
-          <option value="ne">नेपाली (Nepali)</option>
-          <option value="gom">कोंकणी (Konkani)</option>
-          <option value="mai">मैथिली (Maithili)</option>
-          <option value="doi">डोगरी (Dogri)</option>
-          <option value="sa">संस्कृतम् (Sanskrit)</option>
-          <option value="sd">सिंधी (Sindhi)</option>
-          <option value="bho">भोजपुरी (Bhojpuri)</option>
-          <option value="mni-Mtei">Manipuri</option>
-          <option value="lus">Mizo</option>
-          <option value="ar">العربية (Arabic)</option>
-          <option value="es">Español</option>
-          <option value="fr">Français</option>
-          <option value="de">Deutsch</option>
-          <option value="ja">日本語</option>
-          <option value="zh-CN">中文</option>
-          <option value="ko">한국어</option>
-          <option value="ru">Русский</option>
-          <option value="pt">Português</option>
-          <option value="id">Bahasa Indonesia</option>
-          <option value="tr">Türkçe</option>
-          <option value="th">ไทย</option>
-          <option value="vi">Tiếng Việt</option>
-          <option value="sw">Kiswahili</option>
+      <div class="lang-picker-wrap notranslate" translate="no">
+        <select id="mm-hub-gt-select" class="lang-gt-select" aria-label="Select Language" onchange="mmTranslateHubTo(this.value)">
+          <optgroup label="Native Editions">
+            <option value="en">🌐 English</option>
+            <option value="hi">🌐 हिन्दी</option>
+          </optgroup>
+          <optgroup label="Indian Languages (Translate)">
+            <option value="gu">ગુજરાતી (Gujarati)</option>
+            <option value="mr">मराठी (Marathi)</option>
+            <option value="bn">বাংলা (Bengali)</option>
+            <option value="ta">தமிழ் (Tamil)</option>
+            <option value="te">తెలుగు (Telugu)</option>
+            <option value="kn">ಕನ್ನಡ (Kannada)</option>
+            <option value="ml">മലയാളം (Malayalam)</option>
+            <option value="ur">اردو (Urdu)</option>
+            <option value="pa">ਪੰਜਾਬੀ (Punjabi)</option>
+            <option value="or">ଓଡ଼ିଆ (Odia)</option>
+            <option value="as">অসমীয়া (Assamese)</option>
+            <option value="ne">नेपाली (Nepali)</option>
+            <option value="gom">कोंकणी (Konkani)</option>
+            <option value="mai">मैथिली (Maithili)</option>
+            <option value="doi">डोगरी (Dogri)</option>
+            <option value="sa">संस्कृतम् (Sanskrit)</option>
+            <option value="sd">सिंधी (Sindhi)</option>
+            <option value="bho">भोजपुरी (Bhojpuri)</option>
+            <option value="mni-Mtei">Manipuri</option>
+            <option value="lus">Mizo</option>
+          </optgroup>
+          <optgroup label="Global Languages">
+            <option value="ar">العربية (Arabic)</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="ja">日本語</option>
+            <option value="zh-CN">中文</option>
+            <option value="ko">한국어</option>
+            <option value="ru">Русский</option>
+            <option value="pt">Português</option>
+            <option value="id">Bahasa Indonesia</option>
+            <option value="tr">Türkçe</option>
+            <option value="th">ไทย</option>
+            <option value="vi">Tiếng Việt</option>
+            <option value="sw">Kiswahili</option>
+          </optgroup>
         </select>
       </div>
     </div>
@@ -1064,7 +1200,7 @@
         </div>
         <div class="faq-item">
           <strong>How can I read IPO scorecards &amp; reviews in Hindi, Gujarati, Marathi, Tamil, or other languages?</strong>
-          <p>English and Hindi editions are natively published by the Market Munafa editorial desk. For ગુજરાતી, मराठी, বাংলা, தமிழ், తెలుగు, ಕನ್ನಡ, മലയാളം, اردو, and 25+ additional languages, tap any language button or the More dropdown in the top bar — numbers, ₹ amounts, P/E ratios, and company names stay locked in English for 100% financial accuracy.</p>
+          <p>English and Hindi editions are natively published by the Market Munafa editorial desk. For ગુજરાતી, मराठी, বাংলা, தமிழ், తెలుగు, ಕನ್ನಡ, മലയാളം, اردو, and 25+ additional languages, tap the Language dropdown in the top-right corner for instant full-page Google Translate.</p>
         </div>
       </div>
     </section>
@@ -1474,6 +1610,16 @@
       return !s || /^(tba|tbd|-|–|—|n\/a|na|null|none|upcoming|expected|awaited|soon|to\s+be\s+announced|not\s+announced|check\s+review|coming\s+soon)$/i.test(s);
     }
 
+    function hasConfirmedPriceBand(item) {
+      const pb = String((item && item.price_band) || "").trim();
+      if (!pb) return false;
+      if (/^(tba|tbd|-|–|—|n\/a|na|null|none|awaited|upcoming|check\s+review|to\s+be\s+announced|not\s+announced)$/i.test(pb)) return false;
+      const nums = (pb.match(/\d+(?:,\d+)*(?:\.\d+)?/g) || [])
+        .map(x => parseFloat(x.replace(/,/g, "")))
+        .filter(n => !isNaN(n) && n > 0 && n < 200000);
+      return nums.length > 0;
+    }
+
     function parseIpoDateToYmd(raw, fallbackYear) {
       let s = String(raw || "")
         .replace(/(\d{1,2})(?:st|nd|rd|th)\b/gi, "$1")
@@ -1491,7 +1637,7 @@
         return `${String(yNum)}-${String(mNum).padStart(2, "0")}-${String(dNum).padStart(2, "0")}`;
       };
 
-      const iso = s.match(/(\d{4})[-/](\d{1,2})[-/](\d{1,2})/);
+      const iso = s.match(/(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})/);
       if (iso) return makeYmd(iso[1], iso[2], iso[3]);
 
       const months = { jan:1, feb:2, mar:3, apr:4, may:5, jun:6, jul:7, aug:8, sep:9, oct:10, nov:11, dec:12 };
@@ -1514,6 +1660,9 @@
         const yy = numDmy[3].length === 2 ? (2000 + Number(numDmy[3])) : Number(numDmy[3]);
         return makeYmd(yy, numDmy[2], numDmy[1]);
       }
+
+      // Guard against month+2-digit-year like "Dec 26" being misparsed as 26 Dec!
+      if (/^(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s+2[4-9]$/i.test(s)) return null;
 
       const refYear = Number(fallbackYear) || getIstNowParts().year;
       const dmyNoYr = s.match(/\b(\d{1,2})[\s\-/.]+([a-z]{3,9})\b/i);
@@ -1542,7 +1691,6 @@
       let openYmd = null;
       let closeYmd = null;
 
-      // Support combined range strings like "22-24 Dec 2026", "22 Dec - 24 Dec 2026", "Dec 22 to Dec 24, 2026"
       if (combinedRangeStr) {
         const cleanR = combinedRangeStr
           .replace(/(\d{1,2})(?:st|nd|rd|th)\b/gi, "$1")
@@ -1578,7 +1726,6 @@
       if (!openYmd) openYmd = parseIpoDateToYmd(rawOpen, openFallbackYr);
       if (openYmd && !closeYmd) closeYmd = parseIpoDateToYmd(rawClose, Number(openYmd.slice(0, 4)));
 
-      // Handle Dec -> Jan year rollover when only one date had a year
       if (openYmd && closeYmd && openYmd > closeYmd) {
         if (openYmd.slice(5, 7) === "12" && closeYmd.slice(5, 7) === "01") {
           closeYmd = `${Number(openYmd.slice(0, 4)) + 1}${closeYmd.slice(4)}`;
@@ -1592,7 +1739,9 @@
       if (ov === "closed") return "closed";
 
       const stage = String(item.ipo_post_stage || "").trim().toLowerCase();
-      const titleBlob = `${item.status_hint || ""} ${item.status || ""} ${(item.titles && item.titles.en) || ""} ${item.slug || ""}`.toLowerCase();
+      const slugLow = String(item.slug || "").trim().toLowerCase();
+      const titleEn = String((item.titles && item.titles.en) || "").toLowerCase();
+      const titleBlob = `${item.status_hint || ""} ${item.status || ""} ${titleEn} ${slugLow}`.toLowerCase();
       if (/\b(withdrawn|cancelled|canceled|allotment|listed|listing\s+gain|market\s+debut|closed)\b/.test(titleBlob)) {
         return "closed";
       }
@@ -1601,34 +1750,44 @@
       const today = istNow.ymd;
       const { openYmd, closeYmd } = extractOpenCloseYmd(item);
 
-      // If allotment or listing date has already arrived, IPO bidding is strictly closed
+      // 1. Allotment or Listing date reached -> strictly closed
       const allotYmd = parseIpoDateToYmd(item.allotment_date, istNow.year);
       const listYmd = parseIpoDateToYmd(item.listing_date, istNow.year);
       if ((allotYmd && today >= allotYmd) || (listYmd && today >= listYmd)) return "closed";
 
-      // 1. Authoritative Close Date check (Indian IPO bidding closes at 5:00 PM IST on Close Date!)
-      // Always overrides stale `status_override: "live"` or `status_hint: "live"`
-      if (closeYmd) {
-        if (today > closeYmd || (today === closeYmd && istNow.hour >= 17)) return "closed";
-        if (openYmd) {
-          if (today < openYmd) return "upcoming";
-          return "live";
-        }
-        const daysToClose = diffYmdDays(today, closeYmd);
-        return (daysToClose != null && daysToClose <= 4) ? "live" : "upcoming";
-      }
-
-      // 2. Open Date present, Close Date missing/TBA -> standard Indian IPO bidding stays open max 3 days
-      if (openYmd) {
-        if (today < openYmd) return "upcoming";
-        const daysOpen = diffYmdDays(openYmd, today);
-        if (daysOpen != null && (daysOpen < 2 || (daysOpen === 2 && istNow.hour < 17))) return "live";
+      // 2. Close Date passed (Indian IPO bidding closes at 5:00 PM IST on Close Date) -> strictly closed
+      if (closeYmd && (today > closeYmd || (today === closeYmd && istNow.hour >= 17))) {
         return "closed";
       }
 
-      // 3. STRICT RULE: No verified Open/Close bidding dates (Dates: TBA) -> NEVER show as Live!
-      // DRHP filings or unannounced issues stay cleanly in Upcoming.
-      if (stage === "drhp_filing" || ov === "upcoming") return "upcoming";
+      // 3. DRHP / UDRHP filings or IPOs WITHOUT a confirmed numeric Price Band can NEVER be Live!
+      const isDrhpStage = stage === "drhp_filing" || /(?:^|-)(?:u?drhp)(?:-|$)/.test(slugLow);
+      const hasPrice = hasConfirmedPriceBand(item);
+      if (isDrhpStage && !hasPrice) return "upcoming";
+      if (ov === "upcoming") return "upcoming";
+
+      // 4. STRICT LIVE GATE: Both Open & Close dates AND confirmed Price Band AND realistic 1–10 day SEBI bidding window
+      if (openYmd && closeYmd) {
+        const spanDays = diffYmdDays(openYmd, closeYmd);
+        if (spanDays != null && spanDays >= 0 && spanDays <= 10) {
+          if (today < openYmd) return "upcoming";
+          if (hasPrice && (today < closeYmd || (today === closeYmd && istNow.hour < 17))) {
+            return "live";
+          }
+          return hasPrice ? "closed" : "upcoming";
+        }
+        // Corrupted/bogus date span (> 10 days or negative): never falsely mark as Live!
+        return "upcoming";
+      }
+
+      // 5. Only Open Date exists (Close Date missing): mark closed once past 3-day window; NEVER falsely show as Live without Close Date + Price Band
+      if (openYmd) {
+        if (today < openYmd) return "upcoming";
+        const daysOpen = diffYmdDays(openYmd, today);
+        if (daysOpen != null && daysOpen > 3) return "closed";
+        return "upcoming";
+      }
+
       return "upcoming";
     }
 
@@ -1653,8 +1812,9 @@
       const labels = (p.labels || p.tags || []).join(" ").toLowerCase();
       const isIpo = slug.includes("ipo") || /\bipo\b/i.test(title) || labels.includes("ipo");
       if (!isIpo || slug === "ipo-fundamental") return null;
-      // Skip daily subscription, allotment, listing-day, and GMP news bulletins (keep dedicated IPO reviews!)
-      if (/\b(subscription\s+status|day\s*[123]\s+(?:live|subscription)|allotment\s+(?:status|chances?)|listing\s+(?:gain|debut|day|price)|gmp\s+today|opens?\s+today|closes?\s+today)\b/i.test(title)) return null;
+      // Skip daily news roundups, SEBI/RBI policy news, subscription/allotment/listing bulletins
+      if (/^(today-share-news|today-share-order|sebi-|rbi-|stocks-in-news|daily-market|us-market)/.test(slug)) return null;
+      if (/\b(subscription\s+status|day\s*[123]\s+(?:live|subscription)|allotment\s+(?:status|chances?)|listing\s+(?:gain|debut|day|price)|gmp\s+today|opens?\s+today|closes?\s+today|sebi\s+(?:cuts|clears|approves|board|rules|norms)|upcoming\s+ipos\s+(?:this|next)\s+week)\b/i.test(title)) return null;
 
       const urls = {};
       const titles = {};
@@ -1673,7 +1833,7 @@
         slug,
         company: cleanCompanyFromTitle(title, slug),
         segment: normalizeSegment(labels, title),
-        status_hint: /\b(allotment|closed|listed)\b/i.test(title) ? "closed" : (/\b(live|day\s*[123])\b/i.test(title) ? "live" : "upcoming"),
+        status_hint: /\b(allotment|closed|listed)\b/i.test(title) ? "closed" : "upcoming",
         price_band: "To Be Announced",
         open_date: "TBA",
         close_date: "TBA",
@@ -1770,92 +1930,51 @@
       }
     }
 
-    function mmEscRe(s) {
-      return String(s || "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    function toggleDrawer(open) {
+      const dr = document.getElementById("sideDrawer");
+      const bd = document.getElementById("drawerBackdrop");
+      if (!dr || !bd) return;
+      dr.classList.toggle("open", !!open);
+      bd.classList.toggle("open", !!open);
+      document.body.style.overflow = open ? "hidden" : "";
     }
 
-    function mmProtectIpoFinancialData() {
-      const root = document.getElementById("mm-ipo-hub-main");
-      if (!root) return;
-      root.querySelectorAll(".kpi-val, .cnt, .col-score, .val-band-price, .val-band-diff, .star-num-big, .star-num-max, .tbl-stars, .tag-mainboard, .tag-sme, svg, select, option").forEach(el => {
-        el.classList.add("notranslate");
-        el.setAttribute("translate", "no");
-      });
-      const entSet = new Set();
-      for (const it of (state.items || [])) {
-        if (it && it.company && String(it.company).trim().length >= 3) entSet.add(String(it.company).trim());
-        const peers = it && it.scorecard && Array.isArray(it.scorecard.listed_peers) ? it.scorecard.listed_peers : [];
-        for (const p of peers) {
-          if (p && p.name && String(p.name).trim().length >= 3) entSet.add(String(p.name).trim());
-        }
-      }
-      const entsAll = Array.from(entSet).sort((a, b) => b.length - a.length).slice(0, 120);
-      const parts = [];
-      if (entsAll.length) {
-        const alts = entsAll.map(mmEscRe).filter(Boolean);
-        if (alts.length) parts.push("(?:" + alts.join("|") + ")");
-      }
-      parts.push("\\b[A-Z][A-Za-z0-9&.-]*(?:\\s+[A-Z][A-Za-z0-9&.-]*){0,4}\\s+(?:Limited|Ltd\\.?|Private\\s+Limited|Pvt\\.?\\s*Ltd\\.?|Industries|Infra|Infrastructure|Projects|Bank|Motors|Pharma|Pharmaceuticals|Power|Energy|Steel|Technologies|Solutions|Engineering|Holdings|Capital|Finance|Enterprises|Corp\\.?|Corporation|Systems|Logistics|Chemicals|Realty|Securities|Metals|Foods|Healthcare|Buildcon|Defence)\\b");
-      parts.push("(?:₹|Rs\\.?|INR|USD|\\$|EUR|€)\\s*[+-]?\\d[\\d,]*(?:\\.\\d+)?(?:\\s*(?:Cr\\.?|Crores?|Lakhs?|Lacs?|Bn|Mn|K))?");
-      parts.push("\\b\\d{1,2}\\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\s+20\\d{2}\\b");
-      parts.push("[+-]?\\d[\\d,]*(?:\\.\\d+)?(?:\\s*(?:%|x\\b|bps\\b|Cr\\.?\\b|sh\\b))?");
-      parts.push("\\b(?:Market\\s+Munafa|NSE\\s+Emerge|BSE\\s+SME|Mainboard|SME|NSE|BSE|SEBI|RBI|IPO|DRHP|UDRHP|RHP|GMP|QIB|NII|sNII|bNII|RII|HNI|FII|FPI|DII|MCap|CMP|P\\/E|P\\/B|PE|ROE|ROCE|RoNW|EPS|NAV|EBITDA|PAT|PBT|CFO|OFS|TBA|NPA|PSU|FY\\d{2,4}|Q[1-4]|H[12]|9M|6M|YoY|QoQ|IST)\\b");
-
-      const masterRe = new RegExp("(" + parts.join("|") + ")", "g");
-      const skip = { SCRIPT:1, STYLE:1, SVG:1, SELECT:1, OPTION:1, NAV:1, CODE:1, PRE:1, INPUT:1 };
-      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
-        acceptNode(n) {
-          if (!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
-          let p = n.parentElement;
-          while (p) {
-            if (skip[p.tagName] || (p.classList && p.classList.contains("notranslate")) || (p.getAttribute && p.getAttribute("translate") === "no")) {
-              return NodeFilter.FILTER_REJECT;
+    // Auto-hide slim header on scroll down for full-screen IPO fundamental reading; reappear immediately on scroll up
+    (function initSmartHeader() {
+      let lastY = window.scrollY || 0;
+      let ticking = false;
+      window.addEventListener("scroll", () => {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          const curY = window.scrollY || 0;
+          const bar = document.getElementById("mmTopbar");
+          if (bar) {
+            if (curY > 75 && curY > lastY + 6) {
+              bar.classList.add("nav-hidden");
+            } else if (curY < lastY - 4 || curY <= 55) {
+              bar.classList.remove("nav-hidden");
             }
-            p = p.parentElement;
           }
-          return NodeFilter.FILTER_ACCEPT;
-        }
-      });
-      const nodes = [];
-      let cur;
-      while ((cur = walker.nextNode())) nodes.push(cur);
-      nodes.forEach(tn => {
-        const txt = tn.nodeValue;
-        masterRe.lastIndex = 0;
-        if (!masterRe.test(txt)) return;
-        masterRe.lastIndex = 0;
-        const frag = document.createDocumentFragment();
-        let last = 0, m;
-        while ((m = masterRe.exec(txt)) !== null) {
-          if (!m[0].length) { masterRe.lastIndex++; continue; }
-          if (m.index > last) frag.appendChild(document.createTextNode(txt.slice(last, m.index)));
-          const sp = document.createElement("span");
-          sp.className = "notranslate";
-          sp.setAttribute("translate", "no");
-          sp.textContent = m[0];
-          frag.appendChild(sp);
-          last = masterRe.lastIndex;
-        }
-        if (last < txt.length) frag.appendChild(document.createTextNode(txt.slice(last)));
-        if (tn.parentNode) tn.parentNode.replaceChild(frag, tn);
-      });
-    }
+          lastY = curY;
+          ticking = false;
+        });
+      }, { passive: true });
+    })();
 
     function mmSyncHubLangUi(activeCode) {
-      document.querySelectorAll(".lang-bar .lang-btn").forEach(b => {
-        const code = b.getAttribute("data-lang") || b.getAttribute("data-gt") || "";
-        b.classList.toggle("active", code === activeCode);
-      });
+      const code = activeCode || "en";
       const sel = document.getElementById("mm-hub-gt-select");
       if (sel) {
-        const hasOpt = Array.prototype.some.call(sel.options, o => o.value === activeCode);
-        sel.value = hasOpt ? activeCode : "";
+        const hasOpt = Array.prototype.some.call(sel.options, o => o.value === code);
+        sel.value = hasOpt ? code : "en";
       }
       const st = document.getElementById("mm-gt-status");
       const stTxt = document.getElementById("mm-gt-status-txt");
       if (st && stTxt) {
-        if (activeCode && activeCode !== "en" && activeCode !== "hi") {
-          stTxt.textContent = `Google Translate (${activeCode.toUpperCase()}) • Numbers, Ratios & Company Names Locked in English`;
+        if (code && code !== "en" && code !== "hi") {
+          const optTxt = sel && sel.selectedIndex >= 0 ? sel.options[sel.selectedIndex].textContent : code.toUpperCase();
+          stTxt.textContent = `Google Translate (${optTxt})`;
           st.style.display = "flex";
         } else {
           st.style.display = "none";
@@ -1912,7 +2031,6 @@
         render();
       }
       hubActiveGtLang = targetLang;
-      mmProtectIpoFinancialData();
       mmSetHubGtCookie("/en/" + targetLang);
       mmSyncHubLangUi(targetLang);
       const combo = document.querySelector("#mm_gt_host select.goog-te-combo, select.goog-te-combo");
@@ -2488,7 +2606,6 @@
             </tr>
           `;
         }).join("");
-        if (hubActiveGtLang) mmProtectIpoFinancialData();
         return;
       }
 
@@ -2585,7 +2702,6 @@
           </article>
         `;
       }).join("");
-      if (hubActiveGtLang) mmProtectIpoFinancialData();
     }
 
     loadAllIpos();
