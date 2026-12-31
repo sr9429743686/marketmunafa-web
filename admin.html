@@ -340,7 +340,7 @@
         <div id="langPanelsWrap"></div>
 
         <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:10px 14px;margin-top:12px;font-size:13px;color:#334155;">
-          ✅ <strong>ઓટોમેટિક પબ્લિશ થશે:</strong> English + हिन्दी પેજ (અલગ URL સાથે) + <strong>Protected Google Translate Switcher</strong> (ગુજરાતી/મરાઠી/તમિલ/તેલુગુ માટે આંકડા લોક રાખીને) + <code>posts/index.json</code> + <code>sitemap.xml</code> + <code>news-sitemap.xml</code> + <code>rss.xml</code> + આંતરિક લિંક્સ + FAQ Schema.
+          ✅ <strong>ઓટોમેટિક પબ્લિશ થશે:</strong> English + हिन्दी પેજ (અલગ URL સાથે) + <strong>Full-Post Google Translate Switcher</strong> (ગુજરાતી, મરાઠી, તમિલ, તેલુગુ સહિત 30+ ભાષાઓમાં સ્મૂધ ફુલ-પોસ્ટ ટ્રાન્સલેશન) + <code>posts/index.json</code> + <code>sitemap.xml</code> + <code>news-sitemap.xml</code> + <code>rss.xml</code> + આંતરિક લિંક્સ + FAQ Schema.
         </div>
 
         <button class="btn-primary" id="publishBtn" type="button" onclick="publishPost()">🚀 1-ક્લિકમાં EN + HI (જુદા ટાઇટલ, જુદા Slug, Cloudflare AI થમ્બનેલ) &amp; Publish કરો</button>
@@ -1833,6 +1833,46 @@ function renderRelatedLinksHtml(lc, existingPosts, labels, currentUrl) {
       </div>`;
 }
 
+const MM_GT_MORE_OPTIONS_HTML =
+  '<option value="pa">ਪੰਜਾਬੀ (Punjabi)</option>' +
+  '<option value="or">ଓଡ଼ିଆ (Odia)</option>' +
+  '<option value="as">অসমীয়া (Assamese)</option>' +
+  '<option value="ne">नेपाली (Nepali)</option>' +
+  '<option value="gom">कोंकणी (Konkani)</option>' +
+  '<option value="mai">मैथिली (Maithili)</option>' +
+  '<option value="doi">डोगरी (Dogri)</option>' +
+  '<option value="sa">संस्कृतम् (Sanskrit)</option>' +
+  '<option value="sd">सिंधी (Sindhi)</option>' +
+  '<option value="bho">भोजपुरी (Bhojpuri)</option>' +
+  '<option value="mni-Mtei">Manipuri</option>' +
+  '<option value="lus">Mizo</option>' +
+  '<option value="ar">العربية (Arabic)</option>' +
+  '<option value="es">Español</option>' +
+  '<option value="fr">Français</option>' +
+  '<option value="de">Deutsch</option>' +
+  '<option value="ja">日本語</option>' +
+  '<option value="zh-CN">中文</option>' +
+  '<option value="ko">한국어</option>' +
+  '<option value="ru">Русский</option>' +
+  '<option value="pt">Português</option>' +
+  '<option value="id">Bahasa Indonesia</option>' +
+  '<option value="tr">Türkçe</option>' +
+  '<option value="th">ไทย</option>' +
+  '<option value="vi">Tiếng Việt</option>' +
+  '<option value="sw">Kiswahili</option>';
+
+const MM_GT_TOP_OPTIONS_HTML =
+  '<option value="">🌐 Translate ▾</option>' +
+  '<option value="gu">ગુજરાતી (Gujarati)</option>' +
+  '<option value="mr">मराठी (Marathi)</option>' +
+  '<option value="bn">বাংলা (Bengali)</option>' +
+  '<option value="ta">தமிழ் (Tamil)</option>' +
+  '<option value="te">తెలుగు (Telugu)</option>' +
+  '<option value="kn">ಕನ್ನಡ (Kannada)</option>' +
+  '<option value="ml">മലയാളം (Malayalam)</option>' +
+  '<option value="ur">اردو (Urdu)</option>' +
+  MM_GT_MORE_OPTIONS_HTML;
+
 function buildProtectedTranslatorBar(lc, publicUrls, activeLangs) {
   const nativeBtns = activeLangs.map(code => {
     if (code === lc) {
@@ -1849,11 +1889,9 @@ function buildProtectedTranslatorBar(lc, publicUrls, activeLangs) {
     `<button type="button" class="mm-gt-btn" data-mm-lang="${code}" onclick="mmTranslateTo('${code}')">${lbl}</button>`
   ).join("");
 
-  const moreSelect = `<select class="mm-gt-select" aria-label="More Languages" onchange="if(this.value){mmTranslateTo(this.value);}">` +
-    `<option value="">🌐 अन्य भाषा / More ▾</option>` +
-    `<option value="pa">ਪੰਜਾਬੀ (Punjabi)</option><option value="or">ଓଡ଼ିଆ (Odia)</option><option value="as">অসমীয়া (Assamese)</option>` +
-    `<option value="ne">नेपाली (Nepali)</option><option value="bho">भोजपुरी (Bhojpuri)</option><option value="ar">العربية (Arabic)</option>` +
-    `<option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ja">日本語</option>` +
+  const moreSelect = `<select class="mm-gt-select" aria-label="Select Language to Translate" onchange="if(this.value){mmTranslateTo(this.value);}">` +
+    `<option value="">🌐 अन्य भाषा / More Languages ▾</option>` +
+    MM_GT_MORE_OPTIONS_HTML +
     `</select>`;
 
   return `<nav class="mm-langbar notranslate" translate="no" aria-label="Language & Translator Switcher">` +
@@ -1891,7 +1929,8 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
     hreflangTags = "\n" + hl.join("\n");
     ogAltLocales = "\n" + altLoc.join("\n");
   }
-  const edLangsHtml = edLangLinks.length ? edLangLinks.join("") : `<span class="lang-btn active">${m.short}</span>`;
+  const topGtSelect = `<select id="mm-top-gt-select" class="lang-gt-mini notranslate" translate="no" aria-label="Translate Article" onchange="if(this.value&&window.mmTranslateTo){mmTranslateTo(this.value);}">${MM_GT_TOP_OPTIONS_HTML}</select>`;
+  const edLangsHtml = (edLangLinks.length ? edLangLinks.join("") : `<span class="lang-btn active">${m.short}</span>`) + topGtSelect;
   const langBarHtml = buildProtectedTranslatorBar(lc, publicUrls, activeLangs);
 
   const schemaBundle = [{
@@ -2016,6 +2055,7 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
     .ed-langs { display: flex; align-items: center; gap: 4px; }
     .lang-btn { background: transparent; color: var(--muted); font-size: 12px; font-weight: 600; padding: 2px 7px; border-radius: 3px; }
     .lang-btn.active { background: var(--ink); color: var(--paper); font-weight: 700; }
+    .lang-gt-mini { background: var(--paper); color: var(--ink); border: 1px solid var(--rule); border-radius: 4px; padding: 2px 6px; font-size: 11.5px; font-weight: 700; font-family: inherit; cursor: pointer; max-width: 125px; }
     .masthead { background: var(--paper); border-bottom: 2px solid var(--rule-strong); position: sticky; top: 0; z-index: 90; }
     .mast-in { max-width: 1240px; margin: 0 auto; padding: 10px 16px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; }
     .icon-btn { background: transparent; border: 1px solid var(--rule); color: var(--ink); width: 36px; height: 36px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; font-size: 17px; font-weight: 700; }
@@ -2188,7 +2228,7 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
   </main>
 
   <footer class="news-footer">
-    <div class="ftr-title">Market <span>Munafa</span></div>
+    <div class="ftr-title notranslate" translate="no">Market <span>Munafa</span></div>
     <p>&copy; ${yearNum} Market Munafa &bull; Independent Indian Equity News &amp; Financial Data</p>
     <div class="ftr-links">
       <a href="${SITE_BASE}/ipo-fundamental">IPO Hub</a>
@@ -2233,77 +2273,103 @@ function buildLangPageHtml(lc, payload, publicUrls, activeLangs, labels, thumbUr
         document.getElementById("mm-live-strip").style.display = "block";
       }).catch(function () {});
 
-      // Protected Google Translate Engine (Locks Numbers & Company Names in English!)
-      var SRC_LANG = "${lc}";
-      var INC_LANGS = "gu,mr,bn,ta,te,kn,ml,ur,pa,or,as,ne,bho,ar,es,fr,de,ja";
-      var protDone = false, gtLoaded = false, pendLang = "";
-      function protectData() {
-        if (protDone) return;
-        protDone = true;
-        var roots = [document.querySelector(".content"), document.querySelector("h1.article-h1")].filter(Boolean);
-        var re = new RegExp("(\\\\b[A-Z][A-Za-z0-9&.\\\\-]*(?:\\\\s+[A-Z][A-Za-z0-9&.\\\\-]*){0,4}\\\\s+(?:Limited|Ltd\\\\.?|Industries|Infra|Projects|Bank|Motors|Pharma|Power|Energy|Steel|Technologies|Solutions|Engineering|Holdings|Capital|Finance|Enterprises|Corp\\\\.?|Systems|Logistics|Chemicals|Realty|Buildcon|Defence)\\\\b|(?:₹|Rs\\\\.?|INR|USD|\\\\$|EUR|€)\\\\s*[+-]?\\\\d[\\\\d,]*(?:\\\\.\\\\d+)?(?:\\\\s*(?:Cr\\\\.?|Crores?|Lakhs?|Bn|Mn|K))?|[+-]?\\\\d[\\\\d,]*(?:\\\\.\\\\d+)?(?:\\\\s*(?:%|x\\\\b|bps\\\\b|MW\\\\b|Cr\\\\.?\\\\b))?|\\\\b(?:Market\\\\s+Munafa|Nifty\\\\s*50|Sensex|NSE|BSE|SEBI|RBI|PIB|IPO|SME|DRHP|RHP|QIB|NII|FII|DII|MCap|CMP|P\\\\/E|ROE|ROCE|EPS|EBITDA|PAT|USFDA|NCLT|EPC|JV|LoA|PSU|FY\\\\d{2,4}|Q[1-4]|YoY|QoQ)\\\\b)", "g");
-        var skip = { SCRIPT:1, STYLE:1, SVG:1, SELECT:1, OPTION:1, NAV:1, CODE:1, PRE:1 };
-        roots.forEach(function (root) {
-          var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
-            acceptNode: function (n) {
-              if (!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
-              var p = n.parentElement;
-              while (p) { if (skip[p.tagName] || (p.classList && p.classList.contains("notranslate")) || (p.getAttribute && p.getAttribute("translate") === "no")) return NodeFilter.FILTER_REJECT; p = p.parentElement; }
-              return NodeFilter.FILTER_ACCEPT;
-            }
+      // Clean Full-Post Google Translate Engine (Site Chrome Only Locked — Full Article Translates Naturally)
+      if (!window.__MM_GT_ENGINE_INIT__) {
+        window.__MM_GT_ENGINE_INIT__ = true;
+        var SRC_LANG = "${lc}";
+        var INC_LANGS = "gu,mr,bn,ta,te,kn,ml,ur,pa,or,as,ne,gom,mai,doi,sa,sd,bho,mni-Mtei,lus,ar,es,fr,de,ja,zh-CN,ko,ru,pt,id,tr,th,vi,sw";
+        var gtLoaded = false, pendLang = "";
+        function mmProtectSiteChromeOnly() {
+          document.querySelectorAll(".ticker, .ticker-bar, .market-ticker, [class*='ticker'], header.masthead, .edition-bar, .section-strip, nav.mm-langbar, .ftr-title, svg, code").forEach(function (el) {
+            el.classList.add("notranslate");
+            el.setAttribute("translate", "no");
           });
-          var ns = [], c; while ((c = w.nextNode())) ns.push(c);
-          ns.forEach(function (tn) {
-            var t = tn.nodeValue; re.lastIndex = 0; if (!re.test(t)) return; re.lastIndex = 0;
-            var f = document.createDocumentFragment(), l = 0, m;
-            while ((m = re.exec(t)) !== null) {
-              if (!m[0].length) { re.lastIndex++; continue; }
-              if (m.index > l) f.appendChild(document.createTextNode(t.slice(l, m.index)));
-              var sp = document.createElement("span"); sp.className = "notranslate"; sp.setAttribute("translate", "no"); sp.textContent = m[0];
-              f.appendChild(sp); l = re.lastIndex;
-            }
-            if (l < t.length) f.appendChild(document.createTextNode(t.slice(l)));
-            if (tn.parentNode) tn.parentNode.replaceChild(f, tn);
+        }
+        function setCookieAll(v) {
+          var exp = v ? "" : "; expires=Thu, 01 Jan 1970 00:00:00 GMT";
+          document.cookie = "googtrans=" + v + exp + "; path=/";
+          var h = location.hostname || "";
+          if (h && h.indexOf(".") !== -1) {
+            document.cookie = "googtrans=" + v + exp + "; path=/; domain=" + h;
+            var ps = h.split("."); if (ps.length >= 2) document.cookie = "googtrans=" + v + exp + "; path=/; domain=." + ps.slice(-2).join(".");
+          }
+        }
+        function getGtCookieLang() {
+          var m = document.cookie.match(/(?:^|;\\s*)googtrans=\\/[^\\/]+\\/([^;\\s]+)/);
+          return m ? decodeURIComponent(m[1]) : "";
+        }
+        function updUi(lang) {
+          document.querySelectorAll(".mm-langbar .mm-gt-btn").forEach(function (el) {
+            el.classList.toggle("mm-gt-active", el.getAttribute("data-mm-lang") === lang);
           });
-        });
-      }
-      function setCookieAll(v) {
-        var exp = v ? "" : "; expires=Thu, 01 Jan 1970 00:00:00 GMT";
-        document.cookie = "googtrans=" + v + exp + "; path=/";
-        var h = location.hostname || "";
-        if (h.indexOf(".") !== -1) {
-          document.cookie = "googtrans=" + v + exp + "; path=/; domain=" + h;
-          var ps = h.split("."); if (ps.length >= 2) document.cookie = "googtrans=" + v + exp + "; path=/; domain=." + ps.slice(-2).join(".");
+          document.querySelectorAll(".mm-gt-select, #mm-top-gt-select").forEach(function (sel) {
+            var foundOpt = Array.prototype.some.call(sel.options, function (o) { return o.value === lang; });
+            sel.value = foundOpt ? lang : "";
+          });
+          var st = document.getElementById("mm-gt-status"), stT = document.getElementById("mm-gt-status-txt");
+          if (st && stT) {
+            if (lang && lang !== SRC_LANG) {
+              stT.textContent = "Google Translate (" + lang.toUpperCase() + ")";
+              st.style.display = "block";
+            } else {
+              st.style.display = "none";
+            }
+          }
+        }
+        function applyCombo(t, tries) {
+          var c = document.querySelector("#mm_gt_host select.goog-te-combo, select.goog-te-combo");
+          if (c) { c.value = t; c.dispatchEvent(new Event("change", { bubbles: true })); updUi(t); return; }
+          if (tries > 0) setTimeout(function () { applyCombo(t, tries - 1); }, 250);
+        }
+        window.mmGtInit = function () {
+          if (window.google && google.translate && google.translate.TranslateElement) {
+            var host = document.getElementById("mm_gt_host");
+            if (!host) {
+              host = document.createElement("div");
+              host.id = "mm_gt_host";
+              host.className = "notranslate";
+              host.setAttribute("translate", "no");
+              host.style.cssText = "display:none !important;position:absolute;left:-9999px;";
+              document.body.appendChild(host);
+            }
+            new google.translate.TranslateElement({ pageLanguage: SRC_LANG, includedLanguages: INC_LANGS, autoDisplay: false }, "mm_gt_host");
+            if (pendLang) { var t = pendLang; pendLang = ""; applyCombo(t, 28); }
+          }
+        };
+        window.mmClearGtCookie = function () { setCookieAll(""); };
+        window.mmResetOriginalLang = function () {
+          setCookieAll(""); updUi(SRC_LANG);
+          var c = document.querySelector("#mm_gt_host select.goog-te-combo, select.goog-te-combo");
+          if (c) { c.value = SRC_LANG; c.dispatchEvent(new Event("change", { bubbles: true })); }
+          if (document.documentElement.classList.contains("translated-ltr") || document.documentElement.classList.contains("translated-rtl")) location.reload();
+        };
+        window.mmTranslateTo = function (t) {
+          if (!t || t === SRC_LANG) { window.mmResetOriginalLang(); return; }
+          mmProtectSiteChromeOnly();
+          setCookieAll("/" + SRC_LANG + "/" + t);
+          updUi(t);
+          var c = document.querySelector("#mm_gt_host select.goog-te-combo, select.goog-te-combo");
+          if (c) applyCombo(t, 10);
+          else {
+            pendLang = t;
+            if (!gtLoaded) {
+              gtLoaded = true;
+              var s = document.createElement("script");
+              s.src = "https://translate.google.com/translate_a/element.js?cb=mmGtInit";
+              s.async = true;
+              document.head.appendChild(s);
+            }
+          }
+        };
+        var existingLang = getGtCookieLang();
+        if (existingLang && existingLang !== SRC_LANG) {
+          if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", function () { window.mmTranslateTo(existingLang); });
+          } else {
+            window.mmTranslateTo(existingLang);
+          }
         }
       }
-      function updUi(lang) {
-        document.querySelectorAll(".mm-langbar .mm-gt-btn").forEach(function (el) { el.classList.toggle("mm-gt-active", el.getAttribute("data-mm-lang") === lang); });
-        var st = document.getElementById("mm-gt-status"), stT = document.getElementById("mm-gt-status-txt");
-        if (st && stT) { if (lang && lang !== SRC_LANG) { stT.textContent = "Google Translate (" + lang.toUpperCase() + ") • Numbers & Company Names Locked"; st.style.display = "block"; } else { st.style.display = "none"; } }
-      }
-      function applyCombo(t, tries) {
-        var c = document.querySelector("#mm_gt_host select.goog-te-combo, select.goog-te-combo");
-        if (c) { c.value = t; c.dispatchEvent(new Event("change", { bubbles: true })); updUi(t); return; }
-        if (tries > 0) setTimeout(function () { applyCombo(t, tries - 1); }, 250);
-      }
-      window.mmGtInit = function () {
-        if (window.google && google.translate && google.translate.TranslateElement) {
-          new google.translate.TranslateElement({ pageLanguage: SRC_LANG, includedLanguages: INC_LANGS, autoDisplay: false }, "mm_gt_host");
-          if (pendLang) { var t = pendLang; pendLang = ""; applyCombo(t, 28); }
-        }
-      };
-      window.mmClearGtCookie = function () { setCookieAll(""); };
-      window.mmResetOriginalLang = function () {
-        setCookieAll(""); updUi(SRC_LANG);
-        if (document.documentElement.classList.contains("translated-ltr") || document.documentElement.classList.contains("translated-rtl")) location.reload();
-      };
-      window.mmTranslateTo = function (t) {
-        if (!t || t === SRC_LANG) { window.mmResetOriginalLang(); return; }
-        protectData(); setCookieAll("/" + SRC_LANG + "/" + t); updUi(t);
-        var c = document.querySelector("#mm_gt_host select.goog-te-combo, select.goog-te-combo");
-        if (c) applyCombo(t, 10);
-        else { pendLang = t; if (!gtLoaded) { gtLoaded = true; var s = document.createElement("script"); s.src = "https://translate.google.com/translate_a/element.js?cb=mmGtInit"; s.async = true; document.head.appendChild(s); } }
-      };
     })();
   <\/script>
 </body>
