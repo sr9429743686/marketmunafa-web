@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/today-share-news-31-12-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T15:28:26+05:30</news:publication_date>
+      <news:title>SEBI Amends Depository Norms; Raymond Acquires Deharde &amp; Atul Buyback (31 Dec)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/today-share-news-31-12-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T15:28:26+05:30</news:publication_date>
+      <news:title>SEBI ने डिपॉजिटरी और कस्टोडियन नियमों में किए बड़े बदलाव, Atul बायबैक और Raymond डील (31 Dec)</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/rbi-help-desks-fia-firms-portal-2026-12-31</loc>
     <news:news>
       <news:publication>
@@ -65,28 +87,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T13:07:58+05:30</news:publication_date>
       <news:title>Data Patterns को LRDE से मिला ₹148.17 करोड़ का रडार सिस्टम ऑर्डर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/today-share-news-31-12-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T13:05:50+05:30</news:publication_date>
-      <news:title>SEBI New Depository Rules &amp; Raymond Germany Acquisition (31 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/today-share-news-31-12-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T13:05:50+05:30</news:publication_date>
-      <news:title>SEBI के नए डिपॉजिटरी नियम, Raymond की जर्मन डील और आज के बड़े शेयर समाचार (31 Dec)</news:title>
     </news:news>
   </url>
   <url>
