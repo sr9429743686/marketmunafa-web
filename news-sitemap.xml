@@ -20,7 +20,7 @@
         <news:language>hi</news:language>
       </news:publication>
       <news:publication_date>2026-12-31T08:12:09+05:30</news:publication_date>
-      <news:title>यूएस मार्केट अपडेट: एसएंडपी 500 और डॉव जोन्स में तेजी, नैस्डैक में सुस्ती और फेड मिनट्सेज़ का असर</news:title>
+      <news:title>यूएस मार्केट अपडेट: S&amp;P 500 और Dow Jones में तेजी, Nasdaq में सुस्ती और Fed मिनट्स का असर</news:title>
     </news:news>
   </url>
   <url>
@@ -134,39 +134,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://marketmunafa.com/posts/2026/12/bharat-heavy-surya-roshni-order-wins-30-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:28:52+05:30</news:publication_date>
-      <news:title>BHEL Bags Odisha Power Order, Surya Roshni &amp; Magellanic Cloud Secure Wins (30 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/bharat-heavy-surya-roshni-order-wins-30-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:28:52+05:30</news:publication_date>
-      <news:title>BHEL और Surya Roshni को मिले बड़े ऑर्डर, जानिए आज के कॉर्पोरेट अपडेट्स (30 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/yes-bank-open-offer-sumitomo-mitsui-bond-futures-30-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:28:50+05:30</news:publication_date>
-      <news:title>Yes Bank में Sumitomo Mitsui का 26% ओपन ऑफर, Tata Steel मर्जर और आज के बड़े अपडेट्स (30 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://marketmunafa.com/posts/2026/12/aggcon-equipments-international-ipo-drhp-filing</loc>
     <news:news>
       <news:publication>
@@ -229,7 +196,7 @@
         <news:language>hi</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T18:05:49+05:30</news:publication_date>
-      <news:title>यूरो सेफ्टी फुटवियर ने सेबी के पास दाखिल किया DRHP: जानिए बिजनेस, ₹248 करोड़ का रेवेन्यू और बैलेंस शीट की पूरी</news:title>
+      <news:title>यूरो सेफ्टी फुटवियर ने SEBI के पास दाखिल किया DRHP: जानिए बिजनेस और ₹248 करोड़ का रेवेन्यू</news:title>
     </news:news>
   </url>
   <url>
@@ -251,7 +218,7 @@
         <news:language>hi</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T18:02:39+05:30</news:publication_date>
-      <news:title>मूवइनसिंक टेक्नोलॉजी सॉल्यूशंस ने सेबी के पास दाखिल किया DRHP: जानिए बिजनेस और ₹582.40 करोड़ के रेवेन्यू की पूरी</news:title>
+      <news:title>मूवइनसिंक टेक्नोलॉजी सॉल्यूशंस ने SEBI के पास दाखिल किया DRHP: जानिए बिजनेस और ₹582.40 करोड़ का रेवेन्यू</news:title>
     </news:news>
   </url>
   <url>
@@ -310,17 +277,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/solar-industries-3400-cr-order-wins-29-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T22:07:24+05:30</news:publication_date>
-      <news:title>Solar Industries ₹3400 કરોડના ઓર્ડર સાથે મોખરે, Ashoka Buildcon અને SPML Infra ને પણ મોટા ઓર્ડર (29 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/solar-industries-3400-cr-order-wins-29-dec-2026</loc>
     <news:news>
       <news:publication>
@@ -329,61 +285,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T22:07:24+05:30</news:publication_date>
       <news:title>Solar Industries को 3,400 करोड़ का बड़ा डिफेंस ऑर्डर मिला (29 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/solar-industries-3400-cr-order-wins-29-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T22:07:24+05:30</news:publication_date>
-      <news:title>Solar Industries 3400 கோடி ஆர்டர் மற்றும் Ashoka Buildcon முக்கிய ஒப்பந்தங்கள் (29 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/solar-industries-3400-cr-order-wins-29-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T22:07:24+05:30</news:publication_date>
-      <news:title>Solar Industries India Limited కి రూ. 3,400.00 కోట్లు మరియు SPML Infra ఆర్డర్లు (29 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/nse-ipo-listing-29-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T20:20:23+05:30</news:publication_date>
-      <news:title>NSE Exchange Update: Sagar Defence IPO, Dixon JV Cancelled &amp; Top Market Filings (29 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/nse-ipo-listing-29-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T20:20:23+05:30</news:publication_date>
-      <news:title>NSE એ સગર ડિફેન્સ IPO લિસ્ટિંગ જાહેર કર્યું, Tata Steel મર્જર અને આજના મોટા સમાચાર (29 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/nse-ipo-listing-29-dec-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T20:20:23+05:30</news:publication_date>
-      <news:title>NSE ఎక్స్ఛేంజ్ IPO లిస్టింగ్, Gland Pharma స్వాధీనం మరియు నేటి ముఖ్య అప్‌డేట్స్ (29 Dec)</news:title>
     </news:news>
   </url>
   <url>
@@ -398,17 +299,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/s-d-international-ipo-drhp-filing-sebi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:21:18+05:30</news:publication_date>
-      <news:title>એસ.ડી. ઇન્ટરનેશનલ લાવશે IPO: SEBI સમક્ષ DRHP ફાઇલ, ₹302 કરોડથી વધુનું ટર્નઓવર</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/s-d-international-ipo-drhp-filing-sebi</loc>
     <news:news>
       <news:publication>
@@ -417,28 +307,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T16:21:18+05:30</news:publication_date>
       <news:title>एस.डी. इंटरनेशनल ने सेबी के पास दाखिल किया DRHP: जानिए बिजनेस और ₹302.28 करोड़ के रेवेन्यू की पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/s-d-international-ipo-drhp-filing-sebi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:21:18+05:30</news:publication_date>
-      <news:title>எஸ்.டி. இன்டர்நேஷனல் செபி அமைப்பிடம் DRHP தாக்கல்: வணிகம் மற்றும் ₹302.28 கோடியை எட்டிய வருவாய்</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/s-d-international-ipo-drhp-filing-sebi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:21:18+05:30</news:publication_date>
-      <news:title>ఎస్.డి. ఇంటర్నేషనల్ DRHP ఫైలింగ్: ₹302.28 కోట్ల ఆదాయంతో సెబీ ముందుకు</news:title>
     </news:news>
   </url>
   <url>
@@ -453,17 +321,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/battery-smart-ipo-drhp-filing-in-sebi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:59:59+05:30</news:publication_date>
-      <news:title>બેટરી સ્માર્ટ IPO રિવ્યૂ: પ્રાઇસ બેન્ડ, બિઝનેસ મોડેલ અને ફાયનાન્શિયલ આંકડા</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/battery-smart-ipo-drhp-filing-in-sebi</loc>
     <news:news>
       <news:publication>
@@ -471,84 +328,7 @@
         <news:language>hi</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T14:59:59+05:30</news:publication_date>
-      <news:title>बैटरी स्मार्ट आईपीओ रिव्यू: बिजनेस, आकड़े और जरूरी जोखिम</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/battery-smart-ipo-drhp-filing-in-sebi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:59:59+05:30</news:publication_date>
-      <news:title>பேட்டரி ஸ்மார்ட் IPO விமர்சனம்: வணிகம், 3 ஆண்டு நிதி முடிவுகள் மற்றும் முக்கிய அபாயங்கள்</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/battery-smart-ipo-drhp-filing-in-sebi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:59:59+05:30</news:publication_date>
-      <news:title>బ్యాటరీ స్మార్ట్ ఐపీఓ రివ్యూ 2026: బిజినెస్ మోడల్, నా మరియు జీఎంపీ విశ్లేషణ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/battery-smart-ipo-filing-drhp-in-sebi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:28:22+05:30</news:publication_date>
-      <news:title>Battery Smart Files DRHP With SEBI: Inside Its Business &amp; ₹83.60 Cr Revenue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/battery-smart-ipo-filing-drhp-in-sebi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:28:22+05:30</news:publication_date>
-      <news:title>બેટરી સ્માર્ટ એ SEBI સમક્ષ ડ્રૉફ્ટ પેપર રજૂ કર્યા: બિઝનેસ અને ₹83.60 કરોડની આવકનું પૃથ્થકરણ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/battery-smart-ipo-filing-drhp-in-sebi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:28:22+05:30</news:publication_date>
-      <news:title>बैटरी स्मार्ट ने सेबी के पास डीआरएचपी दाखिल किया: बिजनेस, ₹83.60 करोड़ राजस्व और मुख्य आंकड़े</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/battery-smart-ipo-filing-drhp-in-sebi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:28:22+05:30</news:publication_date>
-      <news:title>பேட்டரி ஸ்மார்ட் செபி வசம் DRHP தாக்கல்: வணிகம் மற்றும் ₹83.60 கோடி வருவாய் முழு விவரம்</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/battery-smart-ipo-filing-drhp-in-sebi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:28:22+05:30</news:publication_date>
-      <news:title>బ్యాటరీ స్మార్ట్ సెబీ వద్ద డీఆర్‌హెచ్‌పీ దాఖలు: వ్యాపార వివరాలు మరియు ₹83.60 కోట్ల ఆదాయం</news:title>
+      <news:title>बैटरी स्मार्ट IPO रिव्यू: बिजनेस मॉडल, वित्तीय आंकड़े और जरूरी जोखिम</news:title>
     </news:news>
   </url>
   <url>
@@ -563,17 +343,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/us-nasdaq-dow-wall-street-india-2026-12-29</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:39:40+05:30</news:publication_date>
-      <news:title>US માર્કેટ અપડેટ: એસ એન્ડ પી 500 1.61% અને નાસ્ડેક 0.81% વધીને બંધ</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://marketmunafa.com/hi/posts/2026/12/us-nasdaq-dow-wall-street-india-2026-12-29</loc>
     <news:news>
       <news:publication>
@@ -582,83 +351,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T11:39:40+05:30</news:publication_date>
       <news:title>यूएस मार्केट अपडेट: एसएंडपी 500 +1.61% और नैस्डैक +0.81% उछला, जानिए भारतीय बाजारों पर असर</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/us-nasdaq-dow-wall-street-india-2026-12-29</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:39:40+05:30</news:publication_date>
-      <news:title>அமெரிக்க பங்குச்சந்தை இன்று: எஸ் அண்ட் பி 7,418 புள்ளிகள் உயர்வு | இந்தியச் சந்தை தாக்கம்</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/us-nasdaq-dow-wall-street-india-2026-12-29</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:39:40+05:30</news:publication_date>
-      <news:title>వాల్ స్ట్రీట్ అప్‌డేట్: ఎస్ అండ్ పి 500 +1.61%, నాస్‌డాక్ +0.81% — మార్కెట్ ప్రభావం</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/rbi-imposes-penalty-udhamsinghnagar-district-coo-2026-12-29</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:37:47+05:30</news:publication_date>
-      <news:title>RBI Imposes ₹15 Lakh Penalty on Udhamsinghnagar District Coop Bank For KYC Lapses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/gu/posts/2026/12/rbi-imposes-penalty-udhamsinghnagar-district-coo-2026-12-29</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>gu</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:37:47+05:30</news:publication_date>
-      <news:title>આરબીઆઈએ ઉધમસિંહનગર સહકારી બેંક પર ફટકાર્યો ₹15 લાખનો દંડ: જાણો શું છે કારણ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/rbi-imposes-penalty-udhamsinghnagar-district-coo-2026-12-29</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:37:47+05:30</news:publication_date>
-      <news:title>आरबीआई ने ऊधमसिंह नगर डिस्ट्रिक्ट को-ऑपरेटिव बैंक पर लगाया ₹15 लाख का जुर्माना</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/ta/posts/2026/12/rbi-imposes-penalty-udhamsinghnagar-district-coo-2026-12-29</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>ta</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:37:47+05:30</news:publication_date>
-      <news:title>ஆர்பிஐ அதிரடி: உதம்சிங்நகர் மாவட்ட கூட்டுறவு வங்கிக்கு ₹15 லட்சம் அபராதம்!</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/te/posts/2026/12/rbi-imposes-penalty-udhamsinghnagar-district-coo-2026-12-29</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>te</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:37:47+05:30</news:publication_date>
-      <news:title>ఆర్బీఐ తాజా కొరడా: ఉధమ్‌సింగ్‌నగర్ సహకార బ్యాంకుపై ₹15 లక్షల జరిమానా</news:title>
     </news:news>
   </url>
 </urlset>
