@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/today-share-news-31-12-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T09:47:34+05:30</news:publication_date>
+      <news:title>Raymond Renamed to Aerospace &amp; Defence; German Firm Acquisition &amp; Updates (31 Dec)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/today-share-news-31-12-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T09:47:34+05:30</news:publication_date>
+      <news:title>Raymond ने बदला नाम, जर्मनी की Deharde कंपनी का अधिग्रहण और आज के शेयर समाचार (31 Dec)</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/us-stock-dow-fed-fomc-minutes-2026-12-31</loc>
     <news:news>
       <news:publication>
