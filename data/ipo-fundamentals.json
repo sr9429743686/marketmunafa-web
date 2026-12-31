@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31T10:03:20+05:30",
+  "updated_at": "2026-12-31T13:06:14+05:30",
   "total": 67,
   "hidden_slugs": [],
   "items": [
     {
       "slug": "premier-industrial-corporation-ipo-filing-drhp-in-bse",
       "company": "Premier Industrial Corporation",
-      "segment": "-",
+      "segment": "Mainboard",
       "status_hint": "upcoming",
       "price_band": "To Be Announced",
       "issue_size": "27,90,00,00,22,50,00,00,39,93,600 Equity Shares",
@@ -24,29 +24,13 @@
         "max_score": 75,
         "score_display": "55 / 75",
         "normalized_pct": 73,
-        "star_rating": 3.5,
-        "star_rating_display": "3.5 / 5",
         "verdict_code": "balanced",
         "valuation_code": "price_band_awaited",
+        "valuation_text": "Price Band Awaited (RHP)",
         "ipo_pe": null,
-        "annualised_period": "H1 FY27",
-        "annualised_months": 6,
-        "annualised_eps": 1.09,
-        "annualised_pe": null,
-        "valuation_eps": 1.09,
-        "valuation_pe": null,
-        "valuation_eps_basis": "H1 FY27 Ann. EPS",
-        "blend_mode": "interim_annualised",
         "post_ipo_eps": 1.76,
-        "pre_ipo_eps": 1.91,
-        "eps_basis": "Post-IPO EPS (Auto)",
-        "post_ipo_market_cap_cr": null,
         "peer_median_pe": 37.26,
-        "pe_vs_peer_pct": null,
         "implied_fair_value_inr": null,
-        "valuation_band": {
-          "applicable": false
-        },
         "roe_pct": 20.03,
         "pat_margin_pct": 11.14,
         "rev_growth_yoy_pct": -7.5,
@@ -58,23 +42,6 @@
         "promoter_holding_post_pct": null,
         "cfo_status_code": "mixed",
         "cfo_summary": "Mixed Operating Cash Flow (2 positive, 1 negative periods; Latest: ₹12.68 Cr).",
-        "cfo_rows": [
-          {
-            "period": "FY26",
-            "cfo_str": "₹12.68 Cr",
-            "cfo_cr": 12.68
-          },
-          {
-            "period": "FY25",
-            "cfo_str": "-₹11.41 Cr",
-            "cfo_cr": -11.41
-          },
-          {
-            "period": "FY24",
-            "cfo_str": "₹16.77 Cr",
-            "cfo_cr": 16.77
-          }
-        ],
         "pre_ipo_margin_jump_alert": null,
         "listed_peers": [
           {
@@ -100,13 +67,15 @@
         "rows": [
           {
             "key": "valuation",
+            "label": "Valuation (P/E vs Peers)",
             "metric": "TBA",
             "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
             "score": null,
-            "max": 25
+            "max": null
           },
           {
             "key": "growth",
+            "label": "Revenue & PAT Growth (YoY)",
             "metric": "Income -7.5% YoY | PAT -3.2% YoY",
             "reading": "Slowdown or earnings pressure",
             "score": 4,
@@ -114,6 +83,7 @@
           },
           {
             "key": "profitability",
+            "label": "Profitability (ROE & Margin)",
             "metric": "ROE 20.03% | PAT Margin 11.14%",
             "reading": "Strong return on equity",
             "score": 20,
@@ -121,6 +91,7 @@
           },
           {
             "key": "debt_cfo",
+            "label": "Debt & Cash Flow Check",
             "metric": "Debt/Equity 0.45 (FY26)",
             "reading": "Comfortable, manageable debt",
             "score": 13,
@@ -128,6 +99,7 @@
           },
           {
             "key": "issue_structure",
+            "label": "Issue Structure (Fresh vs OFS)",
             "metric": "Fresh 81% | OFS 19%",
             "reading": "Majority funds go into company growth/debt reduction",
             "score": 10,
@@ -135,10 +107,41 @@
           },
           {
             "key": "quality_balance",
+            "label": "Earnings Consistency",
             "metric": "3/3 Profitable FYs",
             "reading": "Profitable & stable track record",
             "score": 8,
             "max": 10
+          }
+        ],
+        "star_rating": 3.5,
+        "star_rating_display": "3.5 / 5",
+        "annualised_period": "H1 FY27",
+        "annualised_months": 6,
+        "annualised_eps": 1.09,
+        "valuation_eps": 1.09,
+        "valuation_eps_basis": "H1 FY27 Ann. EPS",
+        "blend_mode": "interim_annualised",
+        "pre_ipo_eps": 1.91,
+        "eps_basis": "Post-IPO EPS (Auto)",
+        "valuation_band": {
+          "applicable": false
+        },
+        "cfo_rows": [
+          {
+            "period": "FY26",
+            "cfo_str": "₹12.68 Cr",
+            "cfo_cr": 12.68
+          },
+          {
+            "period": "FY25",
+            "cfo_str": "-₹11.41 Cr",
+            "cfo_cr": -11.41
+          },
+          {
+            "period": "FY24",
+            "cfo_str": "₹16.77 Cr",
+            "cfo_cr": 16.77
           }
         ]
       },
