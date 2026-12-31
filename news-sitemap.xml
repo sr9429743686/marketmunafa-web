@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/today-share-news-31-12-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T23:17:47+05:30</news:publication_date>
+      <news:title>NSE Lifts Dugar Trading Ban as 24 Major Corporate &amp; SEBI Updates Drop</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/today-share-news-31-12-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T23:17:47+05:30</news:publication_date>
+      <news:title>NSE Exchange Update: SEBI ने दग्गड़ ट्रेडिंग बैन हटाया, Tata Steel और आज के बड़े शेयर बाजार समाचार</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-share-order-31-12-2026</loc>
     <news:news>
       <news:publication>
@@ -21,28 +43,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T23:17:10+05:30</news:publication_date>
       <news:title>Rail Vikas Nigam Limited (-) &amp; Transrail Bag ₹674 करोड़ Order (31 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/today-share-news-31-12-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T18:15:57+05:30</news:publication_date>
-      <news:title>SEBI Updates Custodian and Depository Rules; Raymond &amp; Omaxe Moves (31 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/today-share-news-31-12-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T18:15:57+05:30</news:publication_date>
-      <news:title>Raymond ने जर्मन कंपनी का किया अधिग्रहण और SEBI के नए नियम लागू</news:title>
     </news:news>
   </url>
   <url>
