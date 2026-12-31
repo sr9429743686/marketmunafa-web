@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2026/12/today-share-order-31-12-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:08:32+05:30</news:publication_date>
+      <news:title>Rail Vikas Nigam Limited Bags New Railway Contracts (31 Dec)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2026/12/today-share-order-31-12-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:08:32+05:30</news:publication_date>
+      <news:title>Rail Vikas Nigam Limited (-) और Transrail Lighting के ₹674 करोड़ के नए ऑर्डर (31 Dec)</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-share-news-31-12-2026</loc>
     <news:news>
       <news:publication>
@@ -43,28 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T15:27:39+05:30</news:publication_date>
       <news:title>RBI के नए नियम: 1 जनवरी 2027 से फॉरेक्स और क्रॉस-बॉर्डर सेवाओं के लिए नया हेल्पडेस्क</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/today-share-order-31-12-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:26:48+05:30</news:publication_date>
-      <news:title>Transrail Lighting Bags ₹674 Cr Order, Simplex &amp; Enviro Win Big (31 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/today-share-order-31-12-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:26:48+05:30</news:publication_date>
-      <news:title>TRANSRAIL LIGHTING LIMITED को ₹674.00 करोड़ का बड़ा ऑर्डर (31 Dec)</news:title>
     </news:news>
   </url>
   <url>
@@ -395,28 +395,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T22:07:24+05:30</news:publication_date>
       <news:title>Solar Industries को 3,400 करोड़ का बड़ा डिफेंस ऑर्डर मिला (29 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/s-d-international-ipo-drhp-filing-sebi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:21:18+05:30</news:publication_date>
-      <news:title>S.D. International Files DRHP With SEBI: Inside Its Business &amp; ₹302.28 Cr Revenue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/s-d-international-ipo-drhp-filing-sebi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:21:18+05:30</news:publication_date>
-      <news:title>एस.डी. इंटरनेशनल ने सेबी के पास दाखिल किया DRHP: जानिए बिजनेस और ₹302.28 करोड़ के रेवेन्यू की पूरी डिटेल</news:title>
     </news:news>
   </url>
 </urlset>
