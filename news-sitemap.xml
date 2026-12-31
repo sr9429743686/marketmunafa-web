@@ -8,8 +8,8 @@
         <news:name>Market Munafa</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-31T14:54:49+05:30</news:publication_date>
-      <news:title>Simplex Infra Bags ₹200.00 Cr Civil Works Order Along With Other Wins (31 Dec)</news:title>
+      <news:publication_date>2026-12-31T15:26:48+05:30</news:publication_date>
+      <news:title>Transrail Lighting Bags ₹674 Cr Order, Simplex &amp; Enviro Win Big (31 Dec)</news:title>
     </news:news>
   </url>
   <url>
@@ -19,8 +19,8 @@
         <news:name>Market Munafa</news:name>
         <news:language>hi</news:language>
       </news:publication>
-      <news:publication_date>2026-12-31T14:54:49+05:30</news:publication_date>
-      <news:title>Simplex Infrastructures Limited को ₹200.00 करोड़ का नया ऑर्डर मिला (31 Dec)</news:title>
+      <news:publication_date>2026-12-31T15:26:48+05:30</news:publication_date>
+      <news:title>TRANSRAIL LIGHTING LIMITED को ₹674.00 करोड़ का बड़ा ऑर्डर (31 Dec)</news:title>
     </news:news>
   </url>
   <url>
@@ -395,28 +395,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T16:21:18+05:30</news:publication_date>
       <news:title>एस.डी. इंटरनेशनल ने सेबी के पास दाखिल किया DRHP: जानिए बिजनेस और ₹302.28 करोड़ के रेवेन्यू की पूरी डिटेल</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/battery-smart-ipo-drhp-filing-in-sebi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:59:59+05:30</news:publication_date>
-      <news:title>Battery Smart IPO Review: Financials, Debt, Risks &amp; GMP Reality</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/battery-smart-ipo-drhp-filing-in-sebi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:59:59+05:30</news:publication_date>
-      <news:title>बैटरी स्मार्ट IPO रिव्यू: बिजनेस मॉडल, वित्तीय आंकड़े और जरूरी जोखिम</news:title>
     </news:news>
   </url>
 </urlset>
