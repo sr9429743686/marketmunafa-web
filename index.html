@@ -1,29 +1,17 @@
 <!DOCTYPE html>
 <html lang="en-IN">
 <head>
-  <!-- Clarity tracking code for https://marketmunafa.com/ -->
-<script>
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zyiolhmslw");
-</script>
-  <meta name="msvalidate.01" content="9E0367A9E8F545B0AEAA8787FD0C5DAC" />
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N1L369CWM4"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-N1L369CWM4');
-  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="msvalidate.01" content="9E0367A9E8F545B0AEAA8787FD0C5DAC" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <title>Market Munafa — Indian Stock Market News, NSE/BSE Results &amp; Order Wins</title>
   <meta name="description" content="Market Munafa: Official NSE/BSE quarterly results, corporate order wins tracker, filings, debt-free fundamental stocks, IPO updates, and free Indian stock market calculators in English, Gujarati, Hindi, Tamil, and Telugu." />
   <link rel="canonical" href="https://marketmunafa.com/" />
+
+  <!-- Preload Primary Posts Feed Immediately for Fast LCP -->
+  <link rel="preload" href="/posts/index.json" as="fetch" crossorigin="anonymous" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
 
   <link rel="icon" type="image/png" sizes="48x48" href="https://marketmunafa.com/logo.png?v=2" />
   <link rel="icon" type="image/png" sizes="192x192" href="https://marketmunafa.com/logo.png?v=2" />
@@ -37,6 +25,16 @@
   <meta property="og:url" content="https://marketmunafa.com/" />
   <meta property="og:image" content="https://marketmunafa.com/logo.png" />
   <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Start Fetching Posts JSON in Parallel With CSS Parsing (Zero Wait for DOMContentLoaded) -->
+  <script>
+    window.__MM_POSTS_PROMISE = fetch("/posts/index.json", { cache: "default" })
+      .then(function(r) { return r.ok ? r.json() : null; })
+      .catch(function() { return null; });
+    window.__MM_META_PROMISE = fetch("/posts/meta.json", { cache: "default" })
+      .then(function(r) { return r.ok ? r.json() : null; })
+      .catch(function() { return null; });
+  </script>
 
   <script type="application/ld+json">
   [
@@ -66,26 +64,9 @@
   ]
   </script>
 
-  <!-- Google Reader Revenue Manager -->
-  <script async type="application/javascript" src="https://news.google.com/swg/js/v1/swg-basic.js"></script>
-  <script>
-    (self.SWG_BASIC = self.SWG_BASIC || []).push(basicSubscriptions => {
-      basicSubscriptions.init({
-        type: "NewsArticle",
-        isPartOfType: ["Product"],
-        isPartOfProductId: "CAowvrvIDA:openaccess",
-        clientOptions: { theme: "light", lang: "en-GB" }
-      });
-    });
-  </script>
-
-  <!-- Google AdSense -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2926661046211880" crossorigin="anonymous"></script>
-
-  <!-- Editorial Fonts: Newsreader (Mint/FT-style Serif) + Inter + Gujarati + Hindi -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Sans+Gujarati:wght@400;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet" />
+  <!-- Non-Render-Blocking Core Fonts (Indic Fonts Lazy-Loaded Only When Selected) -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Merriweather:wght@700;900&display=optional" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Merriweather:wght@700;900&display=optional" /></noscript>
 
   <style>
     :root {
@@ -96,13 +77,13 @@
       --muted: #6b7280;
       --rule: #e5e7eb;
       --rule-strong: #111827;
-      --accent: #b91c1c;      /* Editorial News Red (like ET / Mint / Reuters) */
+      --accent: #b91c1c;
       --accent-blue: #1d4ed8;
       --accent-green: #047857;
       --up: #15803d;
       --dn: #b91c1c;
-      --serif: 'Merriweather', 'Noto Sans Gujarati', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', Georgia, serif;
-      --sans: 'Inter', 'Noto Sans Gujarati', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', -apple-system, BlinkMacSystemFont, sans-serif;
+      --serif: 'Merriweather', Georgia, 'Times New Roman', serif;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     }
     body.dark-mode {
       color-scheme: dark;
@@ -137,12 +118,13 @@
     a:hover { color: var(--accent-blue); }
     img { max-width: 100%; display: block; }
 
-    /* 1. ULTRA-SLIM NEWSPAPER TOP BAR (Desktop utility) */
+    /* 1. ULTRA-SLIM NEWSPAPER TOP BAR */
     .edition-bar {
       background: var(--paper-alt);
       border-bottom: 1px solid var(--rule);
       font-size: 12px;
       color: var(--muted);
+      min-height: 33px;
     }
     .edition-in {
       max-width: 1240px;
@@ -156,7 +138,8 @@
     .ed-left { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .dot-live { width: 7px; height: 7px; border-radius: 50%; background: #9ca3af; display: inline-block; }
     .dot-live.open { background: #16a34a; box-shadow: 0 0 6px #16a34a; }
-    .ed-langs { display: flex; align-items: center; gap: 4px; }
+    .ed-langs { display: flex; align-items: center; gap: 4px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100%; }
+    .ed-langs::-webkit-scrollbar { display: none; }
     .lang-btn {
       background: transparent;
       border: 1px solid transparent;
@@ -167,6 +150,8 @@
       border-radius: 3px;
       cursor: pointer;
       font-family: inherit;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
     .lang-btn:hover { color: var(--ink); }
     .lang-btn.active {
@@ -174,9 +159,6 @@
       color: var(--paper);
       font-weight: 700;
     }
-    .ed-langs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100%; }
-    .ed-langs::-webkit-scrollbar { display: none; }
-    .lang-btn { white-space: nowrap; flex-shrink: 0; }
     .lang-gt-select {
       background: var(--paper);
       color: var(--ink);
@@ -196,7 +178,7 @@
     .goog-text-highlight { background:transparent !important; box-shadow:none !important; }
     span.notranslate { unicode-bidi:isolate; }
 
-    /* 2. CRISP NEWSPAPER MASTHEAD (Single Compact Row on Mobile & Desktop!) */
+    /* 2. CRISP NEWSPAPER MASTHEAD */
     .masthead {
       background: var(--paper);
       border-bottom: 2px solid var(--rule-strong);
@@ -290,10 +272,11 @@
       font-family: inherit;
     }
 
-    /* 3. CLEAN SECTION STRIP (Like Mint / ET / Moneycontrol) */
+    /* 3. CLEAN SECTION STRIP */
     .section-strip {
       background: var(--paper);
       border-bottom: 1px solid var(--rule);
+      min-height: 41px;
     }
     .sec-nav-in {
       max-width: 1240px;
@@ -321,11 +304,12 @@
     }
     .sec-nav-in a.sec-tool-link { color: var(--accent-green); }
 
-    /* 4. SLEEK LIVE INDICES TICKER (Clean Tabular Numbers) */
+    /* 4. SLEEK LIVE INDICES TICKER (Reserved Height = ZERO CLS!) */
     .ticker-bar {
       background: var(--paper-alt);
       border-bottom: 1px solid var(--rule);
       font-variant-numeric: tabular-nums;
+      min-height: 34px;
     }
     .ticker-in {
       max-width: 1240px;
@@ -337,6 +321,7 @@
       overflow-x: auto;
       scrollbar-width: none;
       font-size: 12.5px;
+      min-height: 33px;
     }
     .ticker-in::-webkit-scrollbar { display: none; }
     .idx-item {
@@ -422,7 +407,7 @@
       gap: 10px;
       flex-wrap: wrap;
     }
-    .archive-banner h2 {
+    .archive-banner h1, .archive-banner h2 {
       font-family: var(--serif);
       font-size: 20px;
       font-weight: 900;
@@ -433,7 +418,7 @@
       color: var(--accent);
     }
 
-    /* 3-Column Editorial Front Page (Desktop) -> Clean Vertical Stream (Mobile) */
+    /* 3-Column Editorial Front Page */
     .front-grid {
       display: grid;
       grid-template-columns: minmax(0, 1.55fr) minmax(0, 1.05fr) 310px;
@@ -441,13 +426,14 @@
       align-items: start;
       padding-bottom: 24px;
       border-bottom: 2px solid var(--rule-strong);
+      min-height: 520px;
     }
     .col-sep {
       border-left: 1px solid var(--rule);
       padding-left: 22px;
     }
 
-    /* Lead Hero Article (Mint / ET Editorial Style) */
+    /* Lead Hero Article */
     .kicker {
       display: inline-block;
       font-size: 11px;
@@ -457,8 +443,13 @@
       color: var(--accent);
       margin-bottom: 6px;
       cursor: pointer;
+      background: transparent;
+      border: none;
+      padding: 0;
+      font-family: inherit;
     }
     .lead-photo {
+      display: block;
       width: 100%;
       aspect-ratio: 16 / 9;
       background: var(--paper-alt);
@@ -466,7 +457,7 @@
       border-radius: 4px;
       margin-bottom: 12px;
     }
-    .lead-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .lead-photo img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 16 / 9; }
     .lead-h1 {
       font-family: var(--serif);
       font-size: 26px;
@@ -499,13 +490,14 @@
     }
     .sublead-card img {
       width: 100%;
+      height: auto;
       aspect-ratio: 16 / 9;
       object-fit: cover;
       border-radius: 4px;
       margin-bottom: 8px;
       background: var(--paper-alt);
     }
-    .sublead-card h3 {
+    .sublead-card h2 {
       font-family: var(--serif);
       font-size: 15px;
       line-height: 1.38;
@@ -513,7 +505,7 @@
       margin-bottom: 5px;
     }
 
-    /* Center Column: Compact Newspaper Wire List (Text Left, Photo Right) */
+    /* Center Column: Compact Newspaper Wire List */
     .sec-label {
       font-size: 12.5px;
       font-weight: 800;
@@ -526,6 +518,15 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+    }
+    .sec-h2 {
+      font-size: 12.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--ink);
+      margin: 0;
+      line-height: 1.3;
     }
     .sec-label a {
       font-size: 11.5px;
@@ -599,7 +600,7 @@
       border-top: 3px solid var(--ink);
       border-radius: 4px;
     }
-    .desk-links-box h3 {
+    .desk-links-box h2 {
       font-size: 12.5px;
       font-weight: 800;
       text-transform: uppercase;
@@ -665,6 +666,7 @@
     }
     .ed-card img {
       width: 100%;
+      height: auto;
       aspect-ratio: 16 / 9;
       object-fit: cover;
       border-radius: 4px;
@@ -761,9 +763,9 @@
       font-size: 12px;
     }
 
-    /* OJAS-Style Responsive Breaking News Table */
+    /* OJAS-Style Breaking News Table (Visible From Frame 1 = ZERO CLS!) */
     .bn-box {
-      display: none;
+      display: block;
       width: 100%;
       background: var(--paper);
       border: 1px solid var(--rule);
@@ -771,6 +773,7 @@
       margin-bottom: 20px;
       overflow: hidden;
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+      contain: layout style;
     }
     .bn-head {
       background: var(--accent);
@@ -780,6 +783,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
+      min-height: 38px;
     }
     .bn-title-wrap {
       display: flex;
@@ -837,9 +841,7 @@
       flex-shrink: 0;
       transition: background 0.15s ease;
     }
-    .bn-pause-btn:hover {
-      background: rgba(255, 255, 255, 0.28);
-    }
+    .bn-pause-btn:hover { background: rgba(255, 255, 255, 0.28); }
     .bn-pause-btn.paused {
       background: #ffffff;
       color: var(--accent);
@@ -865,9 +867,7 @@
       border-bottom: 1px solid var(--rule);
       transition: background 0.15s ease;
     }
-    .bn-table tr:hover {
-      background: var(--paper-alt);
-    }
+    .bn-table tr:hover { background: var(--paper-alt); }
     .bn-table td {
       padding: 9px 12px;
       vertical-align: middle;
@@ -892,10 +892,7 @@
       color: var(--accent-blue);
       display: inline;
     }
-    .bn-link:hover {
-      color: var(--accent);
-      text-decoration: underline;
-    }
+    .bn-link:hover { color: var(--accent); text-decoration: underline; }
     .bn-new-tag {
       display: inline-block;
       margin-left: 6px;
@@ -936,6 +933,15 @@
       margin-right: 6px;
     }
 
+    /* Lightweight Skeleton Lines (Prevents Height Jumps While Loading) */
+    .sk-line {
+      height: 14px;
+      border-radius: 4px;
+      background: var(--paper-alt);
+      margin-bottom: 10px;
+    }
+    .sk-h1 { height: 26px; width: 92%; margin-bottom: 10px; }
+
     /* Responsive Breakpoints */
     @media (max-width: 1020px) {
       .front-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
@@ -967,6 +973,20 @@
       .bn-link { font-size: 13.5px; }
     }
   </style>
+
+  <!-- Google AdSense & Reader Revenue Manager (Async after Critical CSS) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2926661046211880" crossorigin="anonymous"></script>
+  <script async type="application/javascript" src="https://news.google.com/swg/js/v1/swg-basic.js"></script>
+  <script>
+    (self.SWG_BASIC = self.SWG_BASIC || []).push(function(basicSubscriptions) {
+      basicSubscriptions.init({
+        type: "NewsArticle",
+        isPartOfType: ["Product"],
+        isPartOfProductId: "CAowvrvIDA:openaccess",
+        clientOptions: { theme: "light", lang: "en-GB" }
+      });
+    });
+  </script>
 </head>
 <body>
   <script>
@@ -990,17 +1010,17 @@
     </ul>
     <div class="drawer-grp-title">News Sections</div>
     <ul class="drawer-links">
-      <li><a onclick="selectCategory('ALL')">Top Headlines</a></li>
-      <li><a onclick="selectCategory('MARKET NEWS')">Market News (NSE/BSE/SEBI)</a></li>
-      <li><a onclick="selectCategory('ORDER WINS')">Order Wins</a></li>
-      <li><a onclick="selectCategory('STOCKS RESULT')">Stocks Result (Q1/Q2/Q3/Q4)</a></li>
-      <li><a onclick="selectCategory('INTRADAY')">Intraday &amp; Nifty Pivots</a></li>
-      <li><a onclick="selectCategory('IPO')">IPO &amp; Listings</a></li>
-      <li><a onclick="selectCategory('BANK CREDIT CARDS')">Bank / Credit Cards</a></li>
-      <li><a onclick="selectCategory('TOP 10 STOCKS')">Top 10 Stocks</a></li>
-      <li><a onclick="selectCategory('DEBT FREE 10 STOCKS')">Debt-Free 10 Stocks</a></li>
-      <li><a onclick="selectCategory('GOLD')">Gold Rates &amp; News</a></li>
-      <li><a onclick="selectCategory('SILVER')">Silver Rates &amp; News</a></li>
+      <li><a href="#top-news" onclick="event.preventDefault();selectCategory('ALL')">Top Headlines</a></li>
+      <li><a href="#market-news" onclick="event.preventDefault();selectCategory('MARKET NEWS')">Market News (NSE/BSE/SEBI)</a></li>
+      <li><a href="#order-wins" onclick="event.preventDefault();selectCategory('ORDER WINS')">Order Wins</a></li>
+      <li><a href="#results" onclick="event.preventDefault();selectCategory('STOCKS RESULT')">Stocks Result (Q1/Q2/Q3/Q4)</a></li>
+      <li><a href="#intraday" onclick="event.preventDefault();selectCategory('INTRADAY')">Intraday &amp; Nifty Pivots</a></li>
+      <li><a href="#ipo" onclick="event.preventDefault();selectCategory('IPO')">IPO &amp; Listings</a></li>
+      <li><a href="#bank-credit-cards" onclick="event.preventDefault();selectCategory('BANK CREDIT CARDS')">Bank / Credit Cards</a></li>
+      <li><a href="#top-10" onclick="event.preventDefault();selectCategory('TOP 10 STOCKS')">Top 10 Stocks</a></li>
+      <li><a href="#debt-free" onclick="event.preventDefault();selectCategory('DEBT FREE 10 STOCKS')">Debt-Free 10 Stocks</a></li>
+      <li><a href="#gold" onclick="event.preventDefault();selectCategory('GOLD')">Gold Rates &amp; News</a></li>
+      <li><a href="#silver" onclick="event.preventDefault();selectCategory('SILVER')">Silver Rates &amp; News</a></li>
     </ul>
     <div class="drawer-grp-title">About &amp; Alerts</div>
     <ul class="drawer-links">
@@ -1064,16 +1084,16 @@
     </div>
   </div>
 
-  <!-- 2. Crisp Newspaper Masthead (Single Row!) -->
+  <!-- 2. Crisp Newspaper Masthead -->
   <header class="masthead notranslate" translate="no">
     <div class="mast-in">
       <button class="icon-btn" id="menu-open-btn" type="button" aria-label="Open Menu">&#9776;</button>
-      <a class="mast-brand" href="/" onclick="resetHome(event)">
-        <img src="https://marketmunafa.com/logo.png?v=2" alt="Market Munafa" />
+      <a class="mast-brand" href="/" onclick="resetHome(event)" aria-label="Market Munafa Home">
+        <img src="https://marketmunafa.com/logo.png?v=2" width="30" height="30" decoding="async" alt="Market Munafa Logo" />
         <span class="mast-name">Market <span>Munafa</span></span>
       </a>
       <div class="mast-right">
-        <button class="icon-btn" id="search-toggle-btn" type="button" aria-label="Search"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+        <button class="icon-btn" id="search-toggle-btn" type="button" aria-label="Search Articles"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
         <button class="icon-btn" id="dark-mode-btn" type="button" aria-label="Toggle Dark Mode">&#9790;</button>
       </div>
     </div>
@@ -1082,7 +1102,7 @@
   <!-- Expandable Search Bar -->
   <div class="search-drawer" id="search-drawer">
     <form onsubmit="handleSearch(event)">
-      <input id="search-input" type="search" placeholder="Search company, order win, quarterly result, IPO..." />
+      <input id="search-input" type="search" aria-label="Search company, order win, quarterly result, or IPO" placeholder="Search company, order win, quarterly result, IPO..." />
       <button type="submit">Search</button>
     </form>
   </div>
@@ -1090,17 +1110,17 @@
   <!-- 3. Clean Horizontal Section Tabs -->
   <nav class="section-strip notranslate" translate="no" aria-label="News Sections">
     <div class="sec-nav-in" id="nav-list">
-      <a class="active-cat" data-cat="ALL" onclick="selectCategory('ALL')">Top News</a>
-      <a data-cat="MARKET NEWS" onclick="selectCategory('MARKET NEWS')">Market News</a>
-      <a data-cat="ORDER WINS" onclick="selectCategory('ORDER WINS')">Order Wins</a>
-      <a data-cat="STOCKS RESULT" onclick="selectCategory('STOCKS RESULT')">Results</a>
-      <a data-cat="INTRADAY" onclick="selectCategory('INTRADAY')">Nifty &amp; Intraday</a>
-      <a data-cat="IPO" onclick="selectCategory('IPO')">IPO</a>
-      <a data-cat="BANK CREDIT CARDS" onclick="selectCategory('BANK CREDIT CARDS')">Bank / Credit Cards</a>
-      <a data-cat="DEBT FREE 10 STOCKS" onclick="selectCategory('DEBT FREE 10 STOCKS')">Debt-Free</a>
-      <a data-cat="TOP 10 STOCKS" onclick="selectCategory('TOP 10 STOCKS')">Top 10</a>
-      <a data-cat="GOLD" onclick="selectCategory('GOLD')">Gold</a>
-      <a data-cat="SILVER" onclick="selectCategory('SILVER')">Silver</a>
+      <a class="active-cat" href="#top-news" data-cat="ALL" onclick="event.preventDefault();selectCategory('ALL')">Top News</a>
+      <a href="#market-news" data-cat="MARKET NEWS" onclick="event.preventDefault();selectCategory('MARKET NEWS')">Market News</a>
+      <a href="#order-wins" data-cat="ORDER WINS" onclick="event.preventDefault();selectCategory('ORDER WINS')">Order Wins</a>
+      <a href="#results" data-cat="STOCKS RESULT" onclick="event.preventDefault();selectCategory('STOCKS RESULT')">Results</a>
+      <a href="#intraday" data-cat="INTRADAY" onclick="event.preventDefault();selectCategory('INTRADAY')">Nifty &amp; Intraday</a>
+      <a href="#ipo" data-cat="IPO" onclick="event.preventDefault();selectCategory('IPO')">IPO</a>
+      <a href="#bank-credit-cards" data-cat="BANK CREDIT CARDS" onclick="event.preventDefault();selectCategory('BANK CREDIT CARDS')">Bank / Credit Cards</a>
+      <a href="#debt-free" data-cat="DEBT FREE 10 STOCKS" onclick="event.preventDefault();selectCategory('DEBT FREE 10 STOCKS')">Debt-Free</a>
+      <a href="#top-10" data-cat="TOP 10 STOCKS" onclick="event.preventDefault();selectCategory('TOP 10 STOCKS')">Top 10</a>
+      <a href="#gold" data-cat="GOLD" onclick="event.preventDefault();selectCategory('GOLD')">Gold</a>
+      <a href="#silver" data-cat="SILVER" onclick="event.preventDefault();selectCategory('SILVER')">Silver</a>
       <a class="sec-tool-link" href="/orders">Order Tracker &#8599;</a>
       <a class="sec-tool-link" href="/live-buying">Live Buying &#8599;</a>
       <a class="sec-tool-link" href="/ipo-fundamental">IPO Fundamental &#8599;</a>
@@ -1109,9 +1129,14 @@
     </div>
   </nav>
 
-  <!-- 4. Sleek Live NSE/BSE Indices Bar -->
-  <div class="ticker-bar notranslate" translate="no" id="mm-live-strip" style="display:none;">
-    <div class="ticker-in" id="mm-live-indices"></div>
+  <!-- 4. Sleek Live NSE/BSE Indices Bar (Visible Placeholder Prevents Layout Shift) -->
+  <div class="ticker-bar notranslate" translate="no" id="mm-live-strip">
+    <div class="ticker-in" id="mm-live-indices">
+      <span class="idx-item"><span class="idx-name">NIFTY 50</span><span class="idx-val">--</span></span>
+      <span class="idx-item"><span class="idx-name">SENSEX</span><span class="idx-val">--</span></span>
+      <span class="idx-item"><span class="idx-name">BANK NIFTY</span><span class="idx-val">--</span></span>
+      <span class="idx-item"><span class="idx-name">INDIA VIX</span><span class="idx-val">--</span></span>
+    </div>
   </div>
 
   <!-- 5. Main Newspaper Canvas -->
@@ -1125,7 +1150,7 @@
       </div>
     </div>
 
-    <!-- OJAS-Style Breaking News Table (Latest 15 Posts, Pause/Play, Auto-Language Sync) -->
+    <!-- OJAS-Style Breaking News Table (Visible Immediately With Reserved Height = ZERO CLS!) -->
     <section class="bn-box" id="mm-breaking-box" aria-label="Breaking News">
       <div class="bn-head">
         <div class="bn-title-wrap">
@@ -1137,7 +1162,12 @@
       </div>
       <div class="bn-viewport" id="bn-viewport">
         <table class="bn-table" aria-label="Latest 15 Breaking News Posts">
-          <tbody id="bn-tbody-primary"></tbody>
+          <tbody id="bn-tbody-primary">
+            <tr><td class="bn-col-no">1.</td><td class="bn-col-title"><div class="sk-line" style="width:88%;margin:4px 0;"></div></td><td class="bn-col-meta"></td></tr>
+            <tr><td class="bn-col-no">2.</td><td class="bn-col-title"><div class="sk-line" style="width:76%;margin:4px 0;"></div></td><td class="bn-col-meta"></td></tr>
+            <tr><td class="bn-col-no">3.</td><td class="bn-col-title"><div class="sk-line" style="width:82%;margin:4px 0;"></div></td><td class="bn-col-meta"></td></tr>
+            <tr><td class="bn-col-no">4.</td><td class="bn-col-title"><div class="sk-line" style="width:70%;margin:4px 0;"></div></td><td class="bn-col-meta"></td></tr>
+          </tbody>
           <tbody id="bn-tbody-clone" aria-hidden="true"></tbody>
         </table>
       </div>
@@ -1147,15 +1177,19 @@
     <section class="front-grid" id="front-grid">
       <!-- Column 1: Main Lead Story + 2 Sub-Leads -->
       <div>
-        <div id="hero-lead-slot"><p class="byline">Loading latest market updates...</p></div>
+        <div id="hero-lead-slot">
+          <div class="lead-photo" aria-hidden="true"></div>
+          <div class="sk-line sk-h1"></div>
+          <div class="sk-line" style="width:70%;"></div>
+        </div>
         <div class="sublead-pair" id="sublead-slot"></div>
       </div>
 
       <!-- Column 2: Latest Wire Dispatches -->
       <div class="col-sep">
         <div class="sec-label">
-          <span id="lbl-wire">Latest Filings &amp; Dispatches</span>
-          <a onclick="selectCategory('ORDER WINS')">More &rsaquo;</a>
+          <h2 class="sec-h2" id="lbl-wire">Latest Filings &amp; Dispatches</h2>
+          <a href="#order-wins" onclick="event.preventDefault();selectCategory('ORDER WINS')">More &rsaquo;</a>
         </div>
         <div id="wire-list-slot"></div>
       </div>
@@ -1163,29 +1197,29 @@
       <!-- Column 3: Most Read + Investor Desk -->
       <aside class="col-sep front-right-col">
         <div class="sec-label">
-          <span id="lbl-trending">Top Market Stories</span>
+          <h2 class="sec-h2" id="lbl-trending">Top Market Stories</h2>
         </div>
         <ol class="rank-list" id="trending-list"></ol>
 
         <div class="desk-links-box">
-          <h3>Investor Desk</h3>
-          <a class="dl-row" href="/orders"><span>Corporate Order Wins Tracker</span><span>&rsaquo;</span></a>
-          <a class="dl-row" href="/live-buying"><span>Live Buying Tracker</span><span>&rsaquo;</span></a>
-          <a class="dl-row" href="/ipo-fundamental"><span>IPO Fundamental Hub</span><span>&rsaquo;</span></a>
-          <a class="dl-row" href="/results"><span>Quarterly Results Dashboard</span><span>&rsaquo;</span></a>
-          <a class="dl-row" href="/tools"><span>Pivot, Average &amp; SIP Tools</span><span>&rsaquo;</span></a>
+          <h2>Investor Desk</h2>
+          <a class="dl-row" href="/orders"><span>Corporate Order Wins Tracker</span><span aria-hidden="true">&rsaquo;</span></a>
+          <a class="dl-row" href="/live-buying"><span>Live Buying Tracker</span><span aria-hidden="true">&rsaquo;</span></a>
+          <a class="dl-row" href="/ipo-fundamental"><span>IPO Fundamental Hub</span><span aria-hidden="true">&rsaquo;</span></a>
+          <a class="dl-row" href="/results"><span>Quarterly Results Dashboard</span><span aria-hidden="true">&rsaquo;</span></a>
+          <a class="dl-row" href="/tools"><span>Pivot, Average &amp; SIP Tools</span><span aria-hidden="true">&rsaquo;</span></a>
           <a class="wa-inline-btn" href="https://whatsapp.com/channel/0029VbDO2ieL2ATpYUYuPN2T" target="_blank" rel="noopener">Follow on WhatsApp</a>
         </div>
       </aside>
     </section>
 
-    <!-- Category Newspaper Blocks (Results, Orders, Intraday, Debt-Free, IPO, Gold/Silver) -->
-    <section class="cat-sections-grid" id="auto-label-sections"></section>
+    <!-- Category Newspaper Blocks -->
+    <section class="cat-sections-grid" id="auto-label-sections" aria-label="Category Highlights"></section>
 
     <!-- Full Latest / Filtered Archive Grid -->
     <section class="latest-section">
       <div class="sec-label" id="latest-feed-head">
-        <span id="lbl-latest-stories">More From The Market Desk</span>
+        <h2 class="sec-h2" id="lbl-latest-stories">More From The Market Desk</h2>
       </div>
       <div class="latest-grid" id="main-posts-grid">
         <p class="byline">Loading latest market updates...</p>
@@ -1205,15 +1239,15 @@
       <div>
         <div class="ftr-h">Sections</div>
         <ul class="ftr-ul">
-          <li><a onclick="selectCategory('MARKET NEWS')">Market News</a></li>
-          <li><a onclick="selectCategory('ORDER WINS')">Order Wins</a></li>
-          <li><a onclick="selectCategory('STOCKS RESULT')">Quarterly Results</a></li>
-          <li><a onclick="selectCategory('INTRADAY')">Intraday &amp; Nifty Pivots</a></li>
-          <li><a onclick="selectCategory('IPO')">IPO Desk</a></li>
-          <li><a onclick="selectCategory('BANK CREDIT CARDS')">Bank / Credit Cards</a></li>
-          <li><a onclick="selectCategory('DEBT FREE 10 STOCKS')">Debt-Free 10 Stocks</a></li>
-          <li><a onclick="selectCategory('TOP 10 STOCKS')">Top 10 Stocks</a></li>
-          <li><a onclick="selectCategory('GOLD')">Gold &amp; Silver</a></li>
+          <li><a href="#market-news" onclick="event.preventDefault();selectCategory('MARKET NEWS')">Market News</a></li>
+          <li><a href="#order-wins" onclick="event.preventDefault();selectCategory('ORDER WINS')">Order Wins</a></li>
+          <li><a href="#results" onclick="event.preventDefault();selectCategory('STOCKS RESULT')">Quarterly Results</a></li>
+          <li><a href="#intraday" onclick="event.preventDefault();selectCategory('INTRADAY')">Intraday &amp; Nifty Pivots</a></li>
+          <li><a href="#ipo" onclick="event.preventDefault();selectCategory('IPO')">IPO Desk</a></li>
+          <li><a href="#bank-credit-cards" onclick="event.preventDefault();selectCategory('BANK CREDIT CARDS')">Bank / Credit Cards</a></li>
+          <li><a href="#debt-free" onclick="event.preventDefault();selectCategory('DEBT FREE 10 STOCKS')">Debt-Free 10 Stocks</a></li>
+          <li><a href="#top-10" onclick="event.preventDefault();selectCategory('TOP 10 STOCKS')">Top 10 Stocks</a></li>
+          <li><a href="#gold" onclick="event.preventDefault();selectCategory('GOLD')">Gold &amp; Silver</a></li>
         </ul>
       </div>
       <div>
@@ -1232,7 +1266,7 @@
       </div>
     </div>
     <div class="ftr-bottom">
-      <span>&copy; <span id="ftr-year">2026</span> Market Munafa. All Rights Reserved.</span>
+      <span>&copy; <span id="ftr-year">2027</span> Market Munafa. All Rights Reserved.</span>
       <span>Informational &amp; Educational Purpose Only &bull; Not SEBI Registered</span>
     </div>
   </footer>
@@ -1304,6 +1338,25 @@
     var LOADED_ARCHIVE_PAGE = 1;
     var TOTAL_ARCHIVE_PAGES = 1;
     var IS_LOADING_ARCHIVE = false;
+    var LOADED_INDIC_FONTS = {};
+
+    function ensureIndicFont(langCode) {
+      var map = {
+        hi: "Noto+Sans+Devanagari:wght@400;600;700",
+        mr: "Noto+Sans+Devanagari:wght@400;600;700",
+        gu: "Noto+Sans+Gujarati:wght@400;600;700",
+        ta: "Noto+Sans+Tamil:wght@400;600;700",
+        te: "Noto+Sans+Telugu:wght@400;600;700"
+      };
+      var fam = map[langCode];
+      if (!fam || LOADED_INDIC_FONTS[fam]) return;
+      LOADED_INDIC_FONTS[fam] = true;
+      var lnk = document.createElement("link");
+      lnk.rel = "stylesheet";
+      lnk.href = "https://fonts.googleapis.com/css2?family=" + fam + "&display=swap";
+      document.head.appendChild(lnk);
+    }
+    if (ACTIVE_LANG !== "en") ensureIndicFont(ACTIVE_LANG);
 
     function esc(str) {
       return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -1360,10 +1413,10 @@
     function newsRowHtml(rawPost) {
       var p = locPost(rawPost);
       var cat = p.labels[0] || "MARKET NEWS";
-      var img = p.thumb ? '<a href="' + esc(p.url) + '"><img class="news-row-thumb" loading="lazy" src="' + esc(p.thumb) + '" alt="' + esc(p.title) + '" /></a>' : '';
+      var img = p.thumb ? '<a href="' + esc(p.url) + '" aria-hidden="true" tabindex="-1"><img class="news-row-thumb" width="104" height="62" loading="lazy" decoding="async" fetchpriority="low" src="' + esc(p.thumb) + '" alt="" /></a>' : '';
       return '<article class="news-row">' +
         '<div class="news-row-txt">' +
-          '<span class="kicker" onclick="selectCategory(\'' + esc(cat).replace(/'/g, "") + '\')">' + esc(cat) + '</span>' +
+          '<button type="button" class="kicker" onclick="selectCategory(\'' + esc(cat).replace(/'/g, "") + '\')">' + esc(cat) + '</button>' +
           '<h3 class="news-row-title"><a href="' + esc(p.url) + '">' + esc(p.title) + '</a></h3>' +
           '<div class="byline">' + esc(p.date) + '</div>' +
         '</div>' + img +
@@ -1373,9 +1426,9 @@
     function edCardHtml(rawPost) {
       var p = locPost(rawPost);
       var cat = p.labels[0] || "MARKET NEWS";
-      var img = p.thumb ? '<a href="' + esc(p.url) + '"><img loading="lazy" src="' + esc(p.thumb) + '" alt="' + esc(p.title) + '" /></a>' : '';
+      var img = p.thumb ? '<a href="' + esc(p.url) + '" aria-hidden="true" tabindex="-1"><img width="640" height="360" loading="lazy" decoding="async" fetchpriority="low" src="' + esc(p.thumb) + '" alt="" /></a>' : '';
       return '<article class="ed-card">' + img +
-        '<span class="kicker" onclick="selectCategory(\'' + esc(cat).replace(/'/g, "") + '\')">' + esc(cat) + '</span>' +
+        '<button type="button" class="kicker" onclick="selectCategory(\'' + esc(cat).replace(/'/g, "") + '\')">' + esc(cat) + '</button>' +
         '<h3><a href="' + esc(p.url) + '">' + esc(p.title) + '</a></h3>' +
         '<p>' + esc(p.excerpt) + '</p>' +
         '<div class="byline">' + esc(p.date) + '</div>' +
@@ -1394,26 +1447,26 @@
       document.getElementById("lbl-wire").textContent = ui.wire;
       document.getElementById("lbl-trending").textContent = ui.trending;
 
-      // 1. Lead Hero Story
+      // 1. Lead Hero Story (LCP Priority Image with Explicit Dimensions)
       var lead = locPost(ALL_POSTS[0]);
       var leadCat = lead.labels[0] || "MARKET NEWS";
-      var leadImg = lead.thumb ? '<a class="lead-photo" href="' + esc(lead.url) + '"><img fetchpriority="high" loading="eager" src="' + esc(lead.thumb) + '" alt="' + esc(lead.title) + '" /></a>' : '';
+      var leadImg = lead.thumb ? '<a class="lead-photo" href="' + esc(lead.url) + '" aria-label="' + esc(lead.title) + '"><img width="1280" height="720" fetchpriority="high" loading="eager" decoding="async" src="' + esc(lead.thumb) + '" alt="' + esc(lead.title) + '" /></a>' : '';
       document.getElementById("hero-lead-slot").innerHTML =
         leadImg +
-        '<span class="kicker" onclick="selectCategory(\'' + esc(leadCat).replace(/'/g, "") + '\')">' + esc(leadCat) + '</span>' +
+        '<button type="button" class="kicker" onclick="selectCategory(\'' + esc(leadCat).replace(/'/g, "") + '\')">' + esc(leadCat) + '</button>' +
         '<h1 class="lead-h1"><a href="' + esc(lead.url) + '">' + esc(lead.title) + '</a></h1>' +
         '<p class="lead-deck">' + esc(lead.excerpt) + '</p>' +
         '<div class="byline">' + esc(lead.date) + ' &bull; Market Munafa Desk</div>';
 
-      // 2. Two Sub-Lead Stories
+      // 2. Two Sub-Lead Stories (Sequential h2 under h1)
       var subLeads = ALL_POSTS.slice(1, 3);
       document.getElementById("sublead-slot").innerHTML = subLeads.map(function(raw) {
         var p = locPost(raw);
         var c = p.labels[0] || "MARKET NEWS";
-        var img = p.thumb ? '<a href="' + esc(p.url) + '"><img loading="lazy" src="' + esc(p.thumb) + '" alt="' + esc(p.title) + '" /></a>' : '';
+        var img = p.thumb ? '<a href="' + esc(p.url) + '" aria-hidden="true" tabindex="-1"><img width="640" height="360" loading="lazy" decoding="async" fetchpriority="low" src="' + esc(p.thumb) + '" alt="" /></a>' : '';
         return '<article class="sublead-card">' + img +
-          '<span class="kicker" onclick="selectCategory(\'' + esc(c).replace(/'/g, "") + '\')">' + esc(c) + '</span>' +
-          '<h3><a href="' + esc(p.url) + '">' + esc(p.title) + '</a></h3>' +
+          '<button type="button" class="kicker" onclick="selectCategory(\'' + esc(c).replace(/'/g, "") + '\')">' + esc(c) + '</button>' +
+          '<h2><a href="' + esc(p.url) + '">' + esc(p.title) + '</a></h2>' +
           '<div class="byline">' + esc(p.date) + '</div>' +
         '</article>';
       }).join("");
@@ -1446,15 +1499,15 @@
         if (!matched.length) return;
         var first = locPost(matched[0]);
         var rest = matched.slice(1);
-        var leadImg = first.thumb ? '<a href="' + esc(first.url) + '"><img loading="lazy" src="' + esc(first.thumb) + '" alt="' + esc(first.title) + '" /></a>' : '';
+        var leadImg = first.thumb ? '<a href="' + esc(first.url) + '" aria-hidden="true" tabindex="-1"><img width="165" height="98" loading="lazy" decoding="async" fetchpriority="low" src="' + esc(first.thumb) + '" alt="" /></a>' : '';
         var leadBlock = '<div class="cat-col-lead">' + leadImg +
           '<div><h3><a href="' + esc(first.url) + '">' + esc(first.title) + '</a></h3><div class="byline">' + esc(first.date) + '</div></div></div>';
         var listBlock = rest.map(function(raw) {
           var p = locPost(raw);
-          return '<div class="news-row" style="padding:9px 0;"><div class="news-row-txt"><h4 class="news-row-title" style="font-size:13.8px;"><a href="' + esc(p.url) + '">' + esc(p.title) + '</a></h4><div class="byline">' + esc(p.date) + '</div></div></div>';
+          return '<div class="news-row" style="padding:9px 0;"><div class="news-row-txt"><h3 class="news-row-title" style="font-size:13.8px;"><a href="' + esc(p.url) + '">' + esc(p.title) + '</a></h3><div class="byline">' + esc(p.date) + '</div></div></div>';
         }).join("");
         html += '<div class="cat-col">' +
-          '<div class="sec-label"><span>' + esc(displayCatName(cat)) + '</span><a onclick="selectCategory(\'' + esc(cat) + '\')">View All &rsaquo;</a></div>' +
+          '<div class="sec-label"><h2 class="sec-h2">' + esc(displayCatName(cat)) + '</h2><a href="#cat-' + esc(cat).toLowerCase().replace(/[^a-z0-9]+/g, "-") + '" onclick="event.preventDefault();selectCategory(\'' + esc(cat) + '\')">View All &rsaquo;</a></div>' +
           leadBlock + listBlock +
         '</div>';
       });
@@ -1497,9 +1550,9 @@
       var hasMoreLocal = list.length > SHOWN_COUNT;
       var hasMoreArchive = LOADED_ARCHIVE_PAGE < TOTAL_ARCHIVE_PAGES;
       if (IS_LOADING_ARCHIVE) {
-        moreWrap.innerHTML = '<button class="btn-outline" disabled>' + esc(ui.loading) + '</button>';
+        moreWrap.innerHTML = '<button class="btn-outline" type="button" disabled>' + esc(ui.loading) + '</button>';
       } else if (hasMoreLocal || hasMoreArchive) {
-        moreWrap.innerHTML = '<button class="btn-outline" onclick="loadMorePosts()">' + esc(ui.loadMore) + '</button>';
+        moreWrap.innerHTML = '<button class="btn-outline" type="button" onclick="loadMorePosts()">' + esc(ui.loadMore) + '</button>';
       } else {
         moreWrap.innerHTML = "";
       }
@@ -1611,10 +1664,14 @@
     }
 
     function renderAllViews() {
-      renderBreakingNews();
+      // Paint Above-The-Fold Front Page & Breaking News First for Fast LCP
       renderFrontPage();
-      renderCategoryBlocks();
-      renderArchiveGrid();
+      renderBreakingNews();
+      // Paint Below-The-Fold Category & Archive Grids Immediately After First Frame
+      requestAnimationFrame(function() {
+        renderCategoryBlocks();
+        renderArchiveGrid();
+      });
     }
 
     window.loadMorePosts = function() {
@@ -1628,7 +1685,7 @@
         IS_LOADING_ARCHIVE = true;
         renderArchiveGrid();
         var nextPage = LOADED_ARCHIVE_PAGE + 1;
-        fetch("/posts/page-" + nextPage + ".json?v=" + Date.now())
+        fetch("/posts/page-" + nextPage + ".json")
           .then(function(r) { return r.ok ? r.json() : []; })
           .then(function(data) {
             if (Array.isArray(data) && data.length) {
@@ -1751,9 +1808,9 @@
         }, { passive: true });
       }
 
-      // Dark Mode Toggle (Crisp SVG Sun/Moon)
-      var SUN_SVG = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
-      var MOON_SVG = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+      // Dark Mode Toggle
+      var SUN_SVG = '<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
+      var MOON_SVG = '<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
       var darkBtn = document.getElementById("dark-mode-btn");
       function syncDarkIcon() {
         var isDark = document.body.classList.contains("dark-mode");
@@ -1826,6 +1883,7 @@
         }
       };
       function mmTranslateHomeTo(targetLang) {
+        if (targetLang) ensureIndicFont(targetLang);
         if (!targetLang || targetLang === "en" || targetLang === "hi") {
           mmSetGtCookie("");
           homeActiveGt = "";
@@ -1881,20 +1939,21 @@
       var savedGtLang = mmGetGtCookieLang();
       if (savedGtLang && savedGtLang !== "en" && savedGtLang !== "hi") {
         homeActiveGt = savedGtLang;
+        ensureIndicFont(savedGtLang);
         mmSyncHomeLangButtons(savedGtLang);
       } else {
         mmSyncHomeLangButtons(ACTIVE_LANG);
       }
 
-      // Live Cloudflare Worker Indices Ticker
+      // Live Cloudflare Worker Indices Ticker (Updates In-Place = 0 CLS)
       var TICKER_WORKER_URL = "https://mm-live-tracker.sr9429743686.workers.dev";
       function fetchLiveIndices() {
         fetch(TICKER_WORKER_URL)
           .then(function(r) { return r.ok ? r.json() : null; })
           .then(function(data) {
             if (!data || !Array.isArray(data.indices) || !data.indices.length) return;
-            var strip = document.getElementById("mm-live-strip");
             var box = document.getElementById("mm-live-indices");
+            if (!box) return;
             box.innerHTML = data.indices.map(function(idx) {
               var cls = idx.isUp ? "idx-up" : "idx-dn";
               var arrow = idx.isUp ? "&#9650;" : "&#9660;";
@@ -1904,26 +1963,24 @@
                 '<span class="' + cls + '">' + arrow + ' ' + esc(idx.pctStr) + '</span>' +
               '</span>';
             }).join("");
-            strip.style.display = "block";
           })
           .catch(function() {});
       }
       fetchLiveIndices();
       setInterval(fetchLiveIndices, 60000);
 
-      // Load Posts + Auto Archive Meta
-      var cacheBust = Date.now();
-      Promise.all([
-        fetch("/posts/index.json?v=" + cacheBust).then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; }),
-        fetch("/posts/meta.json?v=" + cacheBust).then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; })
-      ]).then(function(results) {
+      // Consume Already-Preloaded Posts + Archive Meta Promises
+      var pIdx = window.__MM_POSTS_PROMISE || fetch("/posts/index.json").then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; });
+      var pMeta = window.__MM_META_PROMISE || fetch("/posts/meta.json").then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; });
+
+      Promise.all([pIdx, pMeta]).then(function(results) {
         var data = results[0], meta = results[1];
         if (meta && Number(meta.total_pages) > 1) TOTAL_ARCHIVE_PAGES = Number(meta.total_pages);
         if (Array.isArray(data) && data.length) {
           addUniquePosts(data);
           finishBoot();
         } else {
-          fetch("/posts.json?v=" + cacheBust)
+          fetch("/posts.json")
             .then(function(r) { return r.ok ? r.json() : []; })
             .then(function(fb) { addUniquePosts(Array.isArray(fb) ? fb : []); finishBoot(); })
             .catch(function() { finishBoot(); });
@@ -1946,6 +2003,39 @@
           setTimeout(function() { mmTranslateHomeTo(homeActiveGt); }, 120);
         }
       }
+
+      // Deferred Analytics (GA4 + Microsoft Clarity) After First Paint / Idle for Maximum Mobile Speed
+      var mmAnalyticsLoaded = false;
+      function loadDeferredAnalytics() {
+        if (mmAnalyticsLoaded) return;
+        mmAnalyticsLoaded = true;
+        // Google Analytics 4 (G-N1L369CWM4)
+        var g = document.createElement("script");
+        g.async = true;
+        g.src = "https://www.googletagmanager.com/gtag/js?id=G-N1L369CWM4";
+        document.head.appendChild(g);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function(){ window.dataLayer.push(arguments); };
+        window.gtag("js", new Date());
+        window.gtag("config", "G-N1L369CWM4");
+
+        // Microsoft Clarity (zyiolhmslw)
+        (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "zyiolhmslw");
+      }
+      window.addEventListener("load", function() {
+        if ("requestIdleCallback" in window) {
+          requestIdleCallback(loadDeferredAnalytics, { timeout: 2200 });
+        } else {
+          setTimeout(loadDeferredAnalytics, 1500);
+        }
+      });
+      ["pointerdown", "keydown", "scroll"].forEach(function(ev) {
+        window.addEventListener(ev, loadDeferredAnalytics, { once: true, passive: true });
+      });
     });
   </script>
   <div id="mm_gt_host" class="notranslate" translate="no" style="display:none !important;position:absolute;left:-9999px;"></div>
