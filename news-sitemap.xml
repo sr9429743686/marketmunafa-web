@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2027/01/kpil-1837-cr-order-win</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:24:43+05:30</news:publication_date>
+      <news:title>KPIL Secures New Orders Worth ₹1,837 Crore Across T&amp;D and B&amp;F Segments</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2027/01/kpil-secures-1837-crore-orders</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:24:43+05:30</news:publication_date>
+      <news:title>KPIL को मिले 1,837 करोड़ रुपये के नए ऑर्डर, पावर और कंस्ट्रक्शन सेक्टर में बड़ा काम</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2026/12/today-share-news-31-12-2026</loc>
     <news:news>
       <news:publication>
@@ -329,28 +351,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T18:02:39+05:30</news:publication_date>
       <news:title>मूवइनसिंक टेक्नोलॉजी सॉल्यूशंस ने SEBI के पास दाखिल किया DRHP: जानिए बिजनेस और ₹582.40 करोड़ का रेवेन्यू</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/us-dow-jumps-gains-nasdaq-slips-2026-12-30</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T08:45:48+05:30</news:publication_date>
-      <news:title>US Market Update 30 Dec 2026: Dow Jumps +1.32%, S&amp;P 500 Gains While Nasdaq Slips</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/us-dow-jumps-gains-nasdaq-slips-2026-12-30</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T08:45:48+05:30</news:publication_date>
-      <news:title>यूएस मार्केट अपडेट: डॉव जोन्स +1.32% उछला, नैस्डैक में सुस्ती और भारत पर असर</news:title>
     </news:news>
   </url>
 </urlset>
