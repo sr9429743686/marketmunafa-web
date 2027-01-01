@@ -5,9 +5,18 @@
     <link>https://marketmunafa.com/</link>
     <description>Indian Stock Market, NSE/BSE Order Wins, Quarterly Results, Intraday Pivots &amp; IPO News</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:25:11 +0530</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:27:36 +0530</lastBuildDate>
     <atom:link href="https://marketmunafa.com/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Ambuja Cements Completes ACC Amalgamation and Sets Record Date (01 Jan)</title>
+      <link>https://marketmunafa.com/posts/2027/01/ambuja-cements-acc-amalgamation-record</link>
+      <guid isPermaLink="true">https://marketmunafa.com/posts/2027/01/ambuja-cements-acc-amalgamation-record</guid>
+      <pubDate>Fri, 01 Jan 2027 09:27:34 +0530</pubDate>
+      <category>STOCK NEWS</category>
+      <description>Ambuja Cements completes ACC amalgamation effective January 1, 2027, fixing January 13, 2027, as the record date for share exchange ratio.</description>
+      <media:content url="https://marketmunafa.com/assets/thumbs/2027/01/ambuja-cements-acc-amalgamation-record.jpg" medium="image" width="1280" height="720" />
+    </item>
     <item>
       <title>LTTS Secures ₹569 Cr International Deal From Software Leader</title>
       <link>https://marketmunafa.com/posts/2027/01/ltts-569-cr-software-order</link>
@@ -268,15 +277,6 @@
       <category>MARKET NEWS</category>
       <description>National Stock Exchange issues revised listing data for Solara Pharma while Lloyds Metals raises its stake in Thriveni Earthmovers to 71 percent.</description>
       <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/nse-ipo-listing-28-dec-2026.jpg" medium="image" width="1280" height="720" />
-    </item>
-    <item>
-      <title>Rail Vikas Nigam bags ₹144.01 Cr rail order along with Premier Explosives (28 Dec)</title>
-      <link>https://marketmunafa.com/posts/2026/12/rail-vikas-premier-explosives-order-wins-28-dec-2026</link>
-      <guid isPermaLink="true">https://marketmunafa.com/posts/2026/12/rail-vikas-premier-explosives-order-wins-28-dec-2026</guid>
-      <pubDate>Mon, 28 Dec 2026 22:08:05 +0530</pubDate>
-      <category>ORDER WINS</category>
-      <description>Check today's corporate order wins brief for 28 Dec 2026. Rail Vikas Nigam and Premier Explosives secure major domestic contracts worth ₹518.85 Cr total.</description>
-      <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/rail-vikas-premier-explosives-order-wins-28-dec-2026.jpg" medium="image" width="1280" height="720" />
     </item>
   </channel>
 </rss>

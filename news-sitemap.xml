@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2027/01/ambuja-cements-acc-amalgamation-record</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:27:34+05:30</news:publication_date>
+      <news:title>Ambuja Cements Completes ACC Amalgamation and Sets Record Date (01 Jan)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2027/01/ambuja-cements-acc-amalgamation-record-hindi-news</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:27:34+05:30</news:publication_date>
+      <news:title>Ambuja Cements ने ACC विलय को दी अंतिम मंजूरी, जानिए रिकॉर्ड डेट (01 Jan)</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2027/01/ltts-569-cr-software-order</loc>
     <news:news>
       <news:publication>
