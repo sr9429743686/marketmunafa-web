@@ -9,7 +9,8 @@
   <meta name="description" content="Market Munafa: Official NSE/BSE quarterly results, corporate order wins tracker, filings, debt-free fundamental stocks, IPO updates, and free Indian stock market calculators in English, Gujarati, Hindi, Tamil, and Telugu." />
   <link rel="canonical" href="https://marketmunafa.com/" />
 
-  <!-- Preload Primary Posts Feed Immediately for Fast LCP -->
+  <!-- Auto-Updated Hero LCP Image Preload (Managed by web_publisher.py) -->
+  <!-- MM_HERO_PRELOAD_START --><!-- MM_HERO_PRELOAD_END -->
   <link rel="preload" href="/posts/index.json" as="fetch" crossorigin="anonymous" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
 
@@ -26,12 +27,9 @@
   <meta property="og:image" content="https://marketmunafa.com/logo.png" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <!-- Start Fetching Posts JSON in Parallel With CSS Parsing (Zero Wait for DOMContentLoaded) -->
+  <!-- Start Fetching Posts JSON Immediately (Never Blocked by meta.json or Third-Party Scripts) -->
   <script>
     window.__MM_POSTS_PROMISE = fetch("/posts/index.json", { cache: "default" })
-      .then(function(r) { return r.ok ? r.json() : null; })
-      .catch(function() { return null; });
-    window.__MM_META_PROMISE = fetch("/posts/meta.json", { cache: "default" })
       .then(function(r) { return r.ok ? r.json() : null; })
       .catch(function() { return null; });
   </script>
@@ -933,7 +931,7 @@
       margin-right: 6px;
     }
 
-    /* Lightweight Skeleton Lines (Prevents Height Jumps While Loading) */
+    /* Lightweight Skeleton Lines (Prevents Height Jumps Before First SSR Sync) */
     .sk-line {
       height: 14px;
       border-radius: 4px;
@@ -974,19 +972,8 @@
     }
   </style>
 
-  <!-- Google AdSense & Reader Revenue Manager (Async after Critical CSS) -->
+  <!-- Google AdSense (Async) -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2926661046211880" crossorigin="anonymous"></script>
-  <script async type="application/javascript" src="https://news.google.com/swg/js/v1/swg-basic.js"></script>
-  <script>
-    (self.SWG_BASIC = self.SWG_BASIC || []).push(function(basicSubscriptions) {
-      basicSubscriptions.init({
-        type: "NewsArticle",
-        isPartOfType: ["Product"],
-        isPartOfProductId: "CAowvrvIDA:openaccess",
-        clientOptions: { theme: "light", lang: "en-GB" }
-      });
-    });
-  </script>
 </head>
 <body>
   <script>
@@ -1089,7 +1076,7 @@
     <div class="mast-in">
       <button class="icon-btn" id="menu-open-btn" type="button" aria-label="Open Menu">&#9776;</button>
       <a class="mast-brand" href="/" onclick="resetHome(event)" aria-label="Market Munafa Home">
-        <img src="https://marketmunafa.com/logo.png?v=2" width="30" height="30" decoding="async" alt="Market Munafa Logo" />
+        <img src="https://marketmunafa.com/logo.png?v=2" width="30" height="30" decoding="async" alt="" />
         <span class="mast-name">Market <span>Munafa</span></span>
       </a>
       <div class="mast-right">
@@ -1129,7 +1116,7 @@
     </div>
   </nav>
 
-  <!-- 4. Sleek Live NSE/BSE Indices Bar (Visible Placeholder Prevents Layout Shift) -->
+  <!-- 4. Sleek Live NSE/BSE Indices Bar (Visible Placeholder = ZERO CLS!) -->
   <div class="ticker-bar notranslate" translate="no" id="mm-live-strip">
     <div class="ticker-in" id="mm-live-indices">
       <span class="idx-item"><span class="idx-name">NIFTY 50</span><span class="idx-val">--</span></span>
@@ -1150,7 +1137,7 @@
       </div>
     </div>
 
-    <!-- OJAS-Style Breaking News Table (Visible Immediately With Reserved Height = ZERO CLS!) -->
+    <!-- OJAS-Style Breaking News Table (Visible Immediately + Auto-SSR Ready) -->
     <section class="bn-box" id="mm-breaking-box" aria-label="Breaking News">
       <div class="bn-head">
         <div class="bn-title-wrap">
@@ -1163,10 +1150,12 @@
       <div class="bn-viewport" id="bn-viewport">
         <table class="bn-table" aria-label="Latest 15 Breaking News Posts">
           <tbody id="bn-tbody-primary">
+            <!-- MM_BN_SSR_START -->
             <tr><td class="bn-col-no">1.</td><td class="bn-col-title"><div class="sk-line" style="width:88%;margin:4px 0;"></div></td><td class="bn-col-meta"></td></tr>
             <tr><td class="bn-col-no">2.</td><td class="bn-col-title"><div class="sk-line" style="width:76%;margin:4px 0;"></div></td><td class="bn-col-meta"></td></tr>
             <tr><td class="bn-col-no">3.</td><td class="bn-col-title"><div class="sk-line" style="width:82%;margin:4px 0;"></div></td><td class="bn-col-meta"></td></tr>
             <tr><td class="bn-col-no">4.</td><td class="bn-col-title"><div class="sk-line" style="width:70%;margin:4px 0;"></div></td><td class="bn-col-meta"></td></tr>
+            <!-- MM_BN_SSR_END -->
           </tbody>
           <tbody id="bn-tbody-clone" aria-hidden="true"></tbody>
         </table>
@@ -1175,12 +1164,14 @@
 
     <!-- Front Page 3-Column Newspaper Grid -->
     <section class="front-grid" id="front-grid">
-      <!-- Column 1: Main Lead Story + 2 Sub-Leads -->
+      <!-- Column 1: Main Lead Story (Auto-SSR Updated by web_publisher.py for Instant LCP!) -->
       <div>
         <div id="hero-lead-slot">
+          <!-- MM_HERO_SSR_START -->
           <div class="lead-photo" aria-hidden="true"></div>
           <div class="sk-line sk-h1"></div>
           <div class="sk-line" style="width:70%;"></div>
+          <!-- MM_HERO_SSR_END -->
         </div>
         <div class="sublead-pair" id="sublead-slot"></div>
       </div>
@@ -1413,7 +1404,7 @@
     function newsRowHtml(rawPost) {
       var p = locPost(rawPost);
       var cat = p.labels[0] || "MARKET NEWS";
-      var img = p.thumb ? '<a href="' + esc(p.url) + '" aria-hidden="true" tabindex="-1"><img class="news-row-thumb" width="104" height="62" loading="lazy" decoding="async" fetchpriority="low" src="' + esc(p.thumb) + '" alt="" /></a>' : '';
+      var img = p.thumb ? '<a href="' + esc(p.url) + '" aria-label="' + esc(p.title) + '"><img class="news-row-thumb" width="104" height="62" loading="lazy" decoding="async" fetchpriority="low" src="' + esc(p.thumb) + '" alt="" /></a>' : '';
       return '<article class="news-row">' +
         '<div class="news-row-txt">' +
           '<button type="button" class="kicker" onclick="selectCategory(\'' + esc(cat).replace(/'/g, "") + '\')">' + esc(cat) + '</button>' +
@@ -1426,7 +1417,7 @@
     function edCardHtml(rawPost) {
       var p = locPost(rawPost);
       var cat = p.labels[0] || "MARKET NEWS";
-      var img = p.thumb ? '<a href="' + esc(p.url) + '" aria-hidden="true" tabindex="-1"><img width="640" height="360" loading="lazy" decoding="async" fetchpriority="low" src="' + esc(p.thumb) + '" alt="" /></a>' : '';
+      var img = p.thumb ? '<a href="' + esc(p.url) + '" aria-label="' + esc(p.title) + '"><img width="640" height="360" loading="lazy" decoding="async" fetchpriority="low" src="' + esc(p.thumb) + '" alt="" /></a>' : '';
       return '<article class="ed-card">' + img +
         '<button type="button" class="kicker" onclick="selectCategory(\'' + esc(cat).replace(/'/g, "") + '\')">' + esc(cat) + '</button>' +
         '<h3><a href="' + esc(p.url) + '">' + esc(p.title) + '</a></h3>' +
@@ -1447,23 +1438,34 @@
       document.getElementById("lbl-wire").textContent = ui.wire;
       document.getElementById("lbl-trending").textContent = ui.trending;
 
-      // 1. Lead Hero Story (LCP Priority Image with Explicit Dimensions)
+      // 1. Lead Hero Story (Preserve Already-Painted SSR Hero When Matching to Keep LCP Instant!)
       var lead = locPost(ALL_POSTS[0]);
-      var leadCat = lead.labels[0] || "MARKET NEWS";
-      var leadImg = lead.thumb ? '<a class="lead-photo" href="' + esc(lead.url) + '" aria-label="' + esc(lead.title) + '"><img width="1280" height="720" fetchpriority="high" loading="eager" decoding="async" src="' + esc(lead.thumb) + '" alt="' + esc(lead.title) + '" /></a>' : '';
-      document.getElementById("hero-lead-slot").innerHTML =
-        leadImg +
-        '<button type="button" class="kicker" onclick="selectCategory(\'' + esc(leadCat).replace(/'/g, "") + '\')">' + esc(leadCat) + '</button>' +
-        '<h1 class="lead-h1"><a href="' + esc(lead.url) + '">' + esc(lead.title) + '</a></h1>' +
-        '<p class="lead-deck">' + esc(lead.excerpt) + '</p>' +
-        '<div class="byline">' + esc(lead.date) + ' &bull; Market Munafa Desk</div>';
+      var heroSlot = document.getElementById("hero-lead-slot");
+      var ssrCard = heroSlot ? heroSlot.querySelector("[data-ssr-url]") : null;
+      var sameAsSsr = Boolean(
+        ssrCard &&
+        ACTIVE_LANG === "en" &&
+        ssrCard.getAttribute("data-ssr-url") === lead.url
+      );
+      if (!sameAsSsr && heroSlot) {
+        var leadCat = lead.labels[0] || "MARKET NEWS";
+        var leadImg = lead.thumb ? '<a class="lead-photo" href="' + esc(lead.url) + '" aria-label="' + esc(lead.title) + '"><img width="1280" height="720" fetchpriority="high" loading="eager" decoding="async" src="' + esc(lead.thumb) + '" alt="' + esc(lead.title) + '" /></a>' : '';
+        heroSlot.innerHTML =
+          '<div data-ssr-url="' + esc(lead.url) + '">' +
+          leadImg +
+          '<button type="button" class="kicker" onclick="selectCategory(\'' + esc(leadCat).replace(/'/g, "") + '\')">' + esc(leadCat) + '</button>' +
+          '<h1 class="lead-h1"><a href="' + esc(lead.url) + '">' + esc(lead.title) + '</a></h1>' +
+          '<p class="lead-deck">' + esc(lead.excerpt) + '</p>' +
+          '<div class="byline">' + esc(lead.date) + ' &bull; Market Munafa Desk</div>' +
+          '</div>';
+      }
 
       // 2. Two Sub-Lead Stories (Sequential h2 under h1)
       var subLeads = ALL_POSTS.slice(1, 3);
       document.getElementById("sublead-slot").innerHTML = subLeads.map(function(raw) {
         var p = locPost(raw);
         var c = p.labels[0] || "MARKET NEWS";
-        var img = p.thumb ? '<a href="' + esc(p.url) + '" aria-hidden="true" tabindex="-1"><img width="640" height="360" loading="lazy" decoding="async" fetchpriority="low" src="' + esc(p.thumb) + '" alt="" /></a>' : '';
+        var img = p.thumb ? '<a href="' + esc(p.url) + '" aria-label="' + esc(p.title) + '"><img width="640" height="360" loading="lazy" decoding="async" fetchpriority="low" src="' + esc(p.thumb) + '" alt="" /></a>' : '';
         return '<article class="sublead-card">' + img +
           '<button type="button" class="kicker" onclick="selectCategory(\'' + esc(c).replace(/'/g, "") + '\')">' + esc(c) + '</button>' +
           '<h2><a href="' + esc(p.url) + '">' + esc(p.title) + '</a></h2>' +
@@ -1499,7 +1501,7 @@
         if (!matched.length) return;
         var first = locPost(matched[0]);
         var rest = matched.slice(1);
-        var leadImg = first.thumb ? '<a href="' + esc(first.url) + '" aria-hidden="true" tabindex="-1"><img width="165" height="98" loading="lazy" decoding="async" fetchpriority="low" src="' + esc(first.thumb) + '" alt="" /></a>' : '';
+        var leadImg = first.thumb ? '<a href="' + esc(first.url) + '" aria-label="' + esc(first.title) + '"><img width="165" height="98" loading="lazy" decoding="async" fetchpriority="low" src="' + esc(first.thumb) + '" alt="" /></a>' : '';
         var leadBlock = '<div class="cat-col-lead">' + leadImg +
           '<div><h3><a href="' + esc(first.url) + '">' + esc(first.title) + '</a></h3><div class="byline">' + esc(first.date) + '</div></div></div>';
         var listBlock = rest.map(function(raw) {
@@ -1664,10 +1666,8 @@
     }
 
     function renderAllViews() {
-      // Paint Above-The-Fold Front Page & Breaking News First for Fast LCP
       renderFrontPage();
       renderBreakingNews();
-      // Paint Below-The-Fold Category & Archive Grids Immediately After First Frame
       requestAnimationFrame(function() {
         renderCategoryBlocks();
         renderArchiveGrid();
@@ -1945,37 +1945,9 @@
         mmSyncHomeLangButtons(ACTIVE_LANG);
       }
 
-      // Live Cloudflare Worker Indices Ticker (Updates In-Place = 0 CLS)
-      var TICKER_WORKER_URL = "https://mm-live-tracker.sr9429743686.workers.dev";
-      function fetchLiveIndices() {
-        fetch(TICKER_WORKER_URL)
-          .then(function(r) { return r.ok ? r.json() : null; })
-          .then(function(data) {
-            if (!data || !Array.isArray(data.indices) || !data.indices.length) return;
-            var box = document.getElementById("mm-live-indices");
-            if (!box) return;
-            box.innerHTML = data.indices.map(function(idx) {
-              var cls = idx.isUp ? "idx-up" : "idx-dn";
-              var arrow = idx.isUp ? "&#9650;" : "&#9660;";
-              return '<span class="idx-item">' +
-                '<span class="idx-name">' + esc(idx.name) + '</span>' +
-                '<span class="idx-val">' + esc(idx.priceStr) + '</span>' +
-                '<span class="' + cls + '">' + arrow + ' ' + esc(idx.pctStr) + '</span>' +
-              '</span>';
-            }).join("");
-          })
-          .catch(function() {});
-      }
-      fetchLiveIndices();
-      setInterval(fetchLiveIndices, 60000);
-
-      // Consume Already-Preloaded Posts + Archive Meta Promises
+      // Render Posts Immediately When index.json Arrives (NEVER Blocked on meta.json or Live Ticker!)
       var pIdx = window.__MM_POSTS_PROMISE || fetch("/posts/index.json").then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; });
-      var pMeta = window.__MM_META_PROMISE || fetch("/posts/meta.json").then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; });
-
-      Promise.all([pIdx, pMeta]).then(function(results) {
-        var data = results[0], meta = results[1];
-        if (meta && Number(meta.total_pages) > 1) TOTAL_ARCHIVE_PAGES = Number(meta.total_pages);
+      pIdx.then(function(data) {
         if (Array.isArray(data) && data.length) {
           addUniquePosts(data);
           finishBoot();
@@ -2004,12 +1976,63 @@
         }
       }
 
-      // Deferred Analytics (GA4 + Microsoft Clarity) After First Paint / Idle for Maximum Mobile Speed
-      var mmAnalyticsLoaded = false;
-      function loadDeferredAnalytics() {
-        if (mmAnalyticsLoaded) return;
-        mmAnalyticsLoaded = true;
-        // Google Analytics 4 (G-N1L369CWM4)
+      // Load Non-Critical Resources (Live Indices, Archive Meta, SWG, GA4, Clarity) After First Paint / Idle
+      var TICKER_WORKER_URL = "https://mm-live-tracker.sr9429743686.workers.dev";
+      function fetchLiveIndices() {
+        fetch(TICKER_WORKER_URL)
+          .then(function(r) { return r.ok ? r.json() : null; })
+          .then(function(data) {
+            if (!data || !Array.isArray(data.indices) || !data.indices.length) return;
+            var box = document.getElementById("mm-live-indices");
+            if (!box) return;
+            box.innerHTML = data.indices.map(function(idx) {
+              var cls = idx.isUp ? "idx-up" : "idx-dn";
+              var arrow = idx.isUp ? "&#9650;" : "&#9660;";
+              return '<span class="idx-item">' +
+                '<span class="idx-name">' + esc(idx.name) + '</span>' +
+                '<span class="idx-val">' + esc(idx.priceStr) + '</span>' +
+                '<span class="' + cls + '">' + arrow + ' ' + esc(idx.pctStr) + '</span>' +
+              '</span>';
+            }).join("");
+          })
+          .catch(function() {});
+      }
+
+      var mmDeferredBooted = false;
+      function loadDeferredServices() {
+        if (mmDeferredBooted) return;
+        mmDeferredBooted = true;
+
+        // 1. Live NSE/BSE Indices Ticker (Updates In-Place = 0 CLS)
+        fetchLiveIndices();
+        setInterval(fetchLiveIndices, 60000);
+
+        // 2. Archive Pagination Meta (Only needed for Load More)
+        fetch("/posts/meta.json", { cache: "default" })
+          .then(function(r) { return r.ok ? r.json() : null; })
+          .then(function(meta) {
+            if (meta && Number(meta.total_pages) > 1) {
+              TOTAL_ARCHIVE_PAGES = Number(meta.total_pages);
+              renderArchiveGrid();
+            }
+          })
+          .catch(function() {});
+
+        // 3. Google Reader Revenue Manager (Deferred so it never injects 4 preconnects before LCP!)
+        (self.SWG_BASIC = self.SWG_BASIC || []).push(function(basicSubscriptions) {
+          basicSubscriptions.init({
+            type: "NewsArticle",
+            isPartOfType: ["Product"],
+            isPartOfProductId: "CAowvrvIDA:openaccess",
+            clientOptions: { theme: "light", lang: "en-GB" }
+          });
+        });
+        var swg = document.createElement("script");
+        swg.async = true;
+        swg.src = "https://news.google.com/swg/js/v1/swg-basic.js";
+        document.head.appendChild(swg);
+
+        // 4. Google Analytics 4 (G-N1L369CWM4)
         var g = document.createElement("script");
         g.async = true;
         g.src = "https://www.googletagmanager.com/gtag/js?id=G-N1L369CWM4";
@@ -2019,22 +2042,23 @@
         window.gtag("js", new Date());
         window.gtag("config", "G-N1L369CWM4");
 
-        // Microsoft Clarity (zyiolhmslw)
+        // 5. Microsoft Clarity (zyiolhmslw)
         (function(c,l,a,r,i,t,y){
           c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
           t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";
           y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
         })(window, document, "clarity", "script", "zyiolhmslw");
       }
+
       window.addEventListener("load", function() {
         if ("requestIdleCallback" in window) {
-          requestIdleCallback(loadDeferredAnalytics, { timeout: 2200 });
+          requestIdleCallback(loadDeferredServices, { timeout: 2000 });
         } else {
-          setTimeout(loadDeferredAnalytics, 1500);
+          setTimeout(loadDeferredServices, 1200);
         }
       });
       ["pointerdown", "keydown", "scroll"].forEach(function(ev) {
-        window.addEventListener(ev, loadDeferredAnalytics, { once: true, passive: true });
+        window.addEventListener(ev, loadDeferredServices, { once: true, passive: true });
       });
     });
   </script>
