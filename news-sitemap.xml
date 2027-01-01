@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2027/01/market-news-today-01-jan-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T18:25:56+05:30</news:publication_date>
+      <news:title>Market News Today (01 Jan 2027): Bank of India Global Business Surpasses ₹19.28 Lakh Crore</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2027/01/market-news-today-01-jan-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T18:25:56+05:30</news:publication_date>
+      <news:title>मार्केट न्यूज़ टुडे (01 Jan 2027): बैंक ऑफ इंडिया के Q3 नतीजे और बैंकिंग अपडेट्स</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2027/01/today-share-news-01-01-2027</loc>
     <news:news>
       <news:publication>
@@ -439,94 +461,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T22:22:49+05:30</news:publication_date>
       <news:title>Bharat Heavy Electricals Limited को मिला नया पावर ऑर्डर और Tejas Networks की बड़ी डील (30 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/aggcon-equipments-international-ipo-drhp-filing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:15:53+05:30</news:publication_date>
-      <news:title>Aggcon Equipments International Files DRHP With SEBI: Inside Its Business &amp; ₹181.60 Cr Total Income</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/aggcon-equipments-international-ipo-drhp-filing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:15:53+05:30</news:publication_date>
-      <news:title>एग्कॉन इक्विपमेंट्स इंटरनेशनल ने सेबी और एक्सचेंज के पास दाखिल किया DRHP, जानिए बिजनेस और बैलेंस शीट के आंकड़े</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/pan-gulf-technologies-drhp-financials-overview</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:11:10+05:30</news:publication_date>
-      <news:title>Pan Gulf Technologies Files DRHP With SEBI: Inside Its Business &amp; ₹175.97 Cr Revenue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/pan-gulf-technologies-drhp-financials-overview</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:11:10+05:30</news:publication_date>
-      <news:title>पैन गल्फ टेक्नोलॉजीज ने सेबी और एक्सचेंज के पास दाखिल किया DRHP, जानिए बिजनेस और बैलेंस शीट के आंकड़े</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/euro-safety-footwear-ipo-filing-drhp</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:05:49+05:30</news:publication_date>
-      <news:title>Euro Safety Footwear Files DRHP With SEBI: Inside Its Business &amp; ₹248.21 Cr Revenue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/euro-safety-footwear-ipo-filing-drhp</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:05:49+05:30</news:publication_date>
-      <news:title>यूरो सेफ्टी फुटवियर ने SEBI के पास दाखिल किया DRHP: जानिए बिजनेस और ₹248 करोड़ का रेवेन्यू</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/moveinsync-technology-solutions-ipo-details</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:02:39+05:30</news:publication_date>
-      <news:title>MoveInSync Technology Solutions Files DRHP With SEBI: Inside Its Business &amp; ₹582.40 Cr Revenue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/moveinsync-technology-solutions-ipo-details</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T18:02:39+05:30</news:publication_date>
-      <news:title>मूवइनसिंक टेक्नोलॉजी सॉल्यूशंस ने SEBI के पास दाखिल किया DRHP: जानिए बिजनेस और ₹582.40 करोड़ का रेवेन्यू</news:title>
     </news:news>
   </url>
 </urlset>
