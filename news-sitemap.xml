@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2027/01/market-news-today-01-jan-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T20:55:56+05:30</news:publication_date>
+      <news:title>Market News Today (01 Jan 2027): RBI Holds Floating Rate Savings Bond Coupon at 8.05%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2027/01/market-news-today-01-jan-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T20:55:56+05:30</news:publication_date>
+      <news:title>मार्केट न्यूज़ टुडे (01 Jan 2027): RBI ने फ्लोटिंग रेट सेविंग्स बॉन्ड पर ब्याज दर का किया ऐलान</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2027/01/rbi-issues-banknotes-enhanced-security-features-2027-01-01</loc>
     <news:news>
       <news:publication>
@@ -21,28 +43,6 @@
       </news:publication>
       <news:publication_date>2027-01-01T18:50:32+05:30</news:publication_date>
       <news:title>RBI के नए ₹10 और ₹20 नोट: सुरक्षा फीचर्स और असली पहचान</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2027/01/market-news-today-01-jan-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T18:25:56+05:30</news:publication_date>
-      <news:title>Market News Today (01 Jan 2027): Bank of India Global Business Surpasses ₹19.28 Lakh Crore</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2027/01/market-news-today-01-jan-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T18:25:56+05:30</news:publication_date>
-      <news:title>मार्केट न्यूज़ टुडे (01 Jan 2027): बैंक ऑफ इंडिया के Q3 नतीजे और बैंकिंग अपडेट्स</news:title>
     </news:news>
   </url>
   <url>
