@@ -5,9 +5,18 @@
     <link>https://marketmunafa.com/</link>
     <description>Indian Stock Market, NSE/BSE Order Wins, Quarterly Results, Intraday Pivots &amp; IPO News</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:24:44 +0530</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:25:11 +0530</lastBuildDate>
     <atom:link href="https://marketmunafa.com/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>LTTS Secures ₹569 Cr International Deal From Software Leader</title>
+      <link>https://marketmunafa.com/posts/2027/01/ltts-569-cr-software-order</link>
+      <guid isPermaLink="true">https://marketmunafa.com/posts/2027/01/ltts-569-cr-software-order</guid>
+      <pubDate>Fri, 01 Jan 2027 09:25:09 +0530</pubDate>
+      <category>ORDER WINS</category>
+      <description>L&amp;T Technology Services bags a USD 68.62 million international five-year agreement worth ₹569.54 Cr to deploy Engineering Intelligence for a software giant.</description>
+      <media:content url="https://marketmunafa.com/assets/thumbs/2027/01/ltts-569-cr-software-order.jpg" medium="image" width="1280" height="720" />
+    </item>
     <item>
       <title>KPIL Secures New Orders Worth ₹1,837 Crore Across T&amp;D and B&amp;F Segments</title>
       <link>https://marketmunafa.com/posts/2027/01/kpil-1837-cr-order-win</link>
@@ -268,15 +277,6 @@
       <category>ORDER WINS</category>
       <description>Check today's corporate order wins brief for 28 Dec 2026. Rail Vikas Nigam and Premier Explosives secure major domestic contracts worth ₹518.85 Cr total.</description>
       <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/rail-vikas-premier-explosives-order-wins-28-dec-2026.jpg" medium="image" width="1280" height="720" />
-    </item>
-    <item>
-      <title>ABC Infratech Files DRHP With BSE SME: Inside Its Business &amp; ₹99.55 Cr Revenue</title>
-      <link>https://marketmunafa.com/posts/2026/12/abc-infratech-ipo-details</link>
-      <guid isPermaLink="true">https://marketmunafa.com/posts/2026/12/abc-infratech-ipo-details</guid>
-      <pubDate>Mon, 28 Dec 2026 20:13:55 +0530</pubDate>
-      <category>IPO</category>
-      <description>ABC Infratech Engineering filed its DRHP with BSE SME for a 100% fresh issue IPO. Explore its 3-year financials, revenue growth, and debt profile.</description>
-      <media:content url="https://marketmunafa.com/assets/thumbs/2026/12/abc-infratech-ipo-details.jpg" medium="image" width="1280" height="720" />
     </item>
   </channel>
 </rss>

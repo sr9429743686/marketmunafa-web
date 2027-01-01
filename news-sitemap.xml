@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2027/01/ltts-569-cr-software-order</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:25:09+05:30</news:publication_date>
+      <news:title>LTTS Secures ₹569 Cr International Deal From Software Leader</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2027/01/ltts-secures-international-deal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:25:09+05:30</news:publication_date>
+      <news:title>LTTS ने हासिल किया 569 करोड़ रुपये का बड़ा इंटरनेशनल ऑर्डर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2027/01/kpil-1837-cr-order-win</loc>
     <news:news>
       <news:publication>
