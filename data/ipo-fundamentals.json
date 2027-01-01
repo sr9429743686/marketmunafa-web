@@ -1,8 +1,143 @@
 {
-  "updated_at": "2026-12-31T13:06:14+05:30",
-  "total": 67,
+  "updated_at": "2027-01-01T09:49:25+05:30",
+  "total": 68,
   "hidden_slugs": [],
   "items": [
+    {
+      "slug": "chartered-speed-ipo-drhp-submitted-sebi",
+      "company": "Chartered Speed",
+      "segment": "Mainboard",
+      "status_hint": "upcoming",
+      "price_band": "To Be Announced",
+      "issue_size": "₹600.00 Cr",
+      "lot_size": 0,
+      "open_date": "TBA",
+      "close_date": "TBA",
+      "registrar": "MUFG Intime India Private Limited",
+      "latest_period": "Q1 FY27",
+      "revenue": "-",
+      "pat": "₹15.52 Cr",
+      "net_worth": "₹201.99 Cr",
+      "borrowings": "₹581.07 Cr",
+      "scorecard": {
+        "score": 54,
+        "max_score": 75,
+        "score_display": "54 / 75",
+        "normalized_pct": 72,
+        "star_rating": 3.5,
+        "star_rating_display": "3.5 / 5",
+        "verdict_code": "balanced",
+        "valuation_code": "price_band_awaited",
+        "ipo_pe": null,
+        "annualised_period": null,
+        "annualised_months": null,
+        "annualised_eps": null,
+        "annualised_pe": null,
+        "valuation_eps": null,
+        "valuation_pe": null,
+        "valuation_eps_basis": "EPS",
+        "blend_mode": "full_fy",
+        "post_ipo_eps": null,
+        "pre_ipo_eps": null,
+        "eps_basis": "EPS",
+        "post_ipo_market_cap_cr": null,
+        "peer_median_pe": 11.49,
+        "pe_vs_peer_pct": null,
+        "implied_fair_value_inr": null,
+        "valuation_band": {
+          "applicable": false
+        },
+        "roe_pct": 47.93,
+        "pat_margin_pct": null,
+        "rev_growth_yoy_pct": null,
+        "pat_growth_yoy_pct": 27.6,
+        "debt_to_equity": 3.21,
+        "fresh_issue_pct": 75.0,
+        "ofs_pct": 25.0,
+        "promoter_holding_pre_pct": null,
+        "promoter_holding_post_pct": null,
+        "cfo_status_code": "not_disclosed",
+        "cfo_summary": "",
+        "cfo_rows": [],
+        "pre_ipo_margin_jump_alert": null,
+        "listed_peers": [
+          {
+            "name": "FirstGroup PLC",
+            "pe": 11.12,
+            "roe": 16.66,
+            "revenue": "₹59,793.16 Cr"
+          },
+          {
+            "name": "ComfortDelGro Corporation Limited",
+            "pe": 11.49,
+            "roe": 8.87,
+            "revenue": "₹35,359.61 Cr"
+          },
+          {
+            "name": "Kelsian Group Limited",
+            "pe": 18.41,
+            "roe": 6.67,
+            "revenue": "₹15,732.97 Cr"
+          }
+        ],
+        "document_source_label": "Official DRHP PDF",
+        "rows": [
+          {
+            "key": "valuation",
+            "metric": "TBA",
+            "reading": "Will be calculated once RHP Price Band & Post-IPO EPS are announced",
+            "score": null,
+            "max": 25
+          },
+          {
+            "key": "growth",
+            "metric": "PAT +27.6% YoY",
+            "reading": "Consistent growth",
+            "score": 15,
+            "max": 20
+          },
+          {
+            "key": "profitability",
+            "metric": "ROE 47.93%",
+            "reading": "Strong return on equity",
+            "score": 20,
+            "max": 20
+          },
+          {
+            "key": "debt_cfo",
+            "metric": "Debt/Equity 3.21 (FY26)",
+            "reading": "High leverage (Debt > Net Worth)",
+            "score": 4,
+            "max": 15
+          },
+          {
+            "key": "issue_structure",
+            "metric": "Fresh 75% | OFS 25%",
+            "reading": "Majority funds go into company growth/debt reduction",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "key": "quality_balance",
+            "metric": "2/3 Profitable FYs",
+            "reading": "Mixed signals — review risks carefully",
+            "score": 5,
+            "max": 10
+          }
+        ]
+      },
+      "urls": {
+        "en": "https://marketmunafa.com/posts/2027/01/chartered-speed-ipo-drhp-submitted-sebi",
+        "hi": "https://marketmunafa.com/hi/posts/2027/01/chartered-speed-ipo-drhp-submitted-sebi"
+      },
+      "titles": {
+        "en": "Chartered Speed Files DRHP With SEBI for ₹600 Cr IPO: Inside Fleet & Finances",
+        "hi": "चार्टर्ड स्पीड ने सेबी के पास दाखिल किया DRHP, जानिए बिजनेस और ₹600 करोड़ के IPO की पूरी डिटेल"
+      },
+      "thumbnail": "https://marketmunafa.com/assets/thumbs/2027/01/chartered-speed-ipo-drhp-submitted-sebi.jpg",
+      "updated_at": "2027-01-01T09:49:25+05:30",
+      "ipo_post_stage": "drhp_filing"
+    },
     {
       "slug": "premier-industrial-corporation-ipo-filing-drhp-in-bse",
       "company": "Premier Industrial Corporation",
