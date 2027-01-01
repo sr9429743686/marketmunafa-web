@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2027/01/market-news-today-01-jan-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T21:47:40+05:30</news:publication_date>
+      <news:title>Market News Today (01 Jan 2027): RBI Holds FRSB Rate at 8.05% and Rolls Out Digital Reforms</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2027/01/market-news-today-01-jan-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T21:47:40+05:30</news:publication_date>
+      <news:title>भारतीय रिजर्व बैंक ने आज नए साल की शुरुआत में निवेशकों और बैंकिंग सेक्टर के लिए दो बड़े अपडेट जारी किए</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2027/01/today-share-news-01-01-2027</loc>
     <news:news>
       <news:publication>
@@ -43,28 +65,6 @@
       </news:publication>
       <news:publication_date>2027-01-01T21:16:36+05:30</news:publication_date>
       <news:title>Rail Vikas Nigam Limited और अन्‍य कंपनियों को मिले नए ऑर्डर्स (01 Jan)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2027/01/market-news-today-01-jan-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T20:55:56+05:30</news:publication_date>
-      <news:title>Market News Today (01 Jan 2027): RBI Holds Floating Rate Savings Bond Coupon at 8.05%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2027/01/market-news-today-01-jan-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T20:55:56+05:30</news:publication_date>
-      <news:title>मार्केट न्यूज़ टुडे (01 Jan 2027): RBI ने फ्लोटिंग रेट सेविंग्स बॉन्ड पर ब्याज दर का किया ऐलान</news:title>
     </news:news>
   </url>
   <url>
