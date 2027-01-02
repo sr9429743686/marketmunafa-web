@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2027/01/today-share-order-02-01-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T18:24:25+05:30</news:publication_date>
+      <news:title>Technocraft Ventures Bags ₹88.59 Cr Deal Along With KNR Constructions (02 Jan)</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2027/01/today-share-order-02-01-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T18:24:25+05:30</news:publication_date>
+      <news:title>Technocraft Ventures और KNR Constructions को मिले नए ऑर्डर (02 Jan)</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2027/01/market-news-today-02-jan-2027</loc>
     <news:news>
       <news:publication>
@@ -351,50 +373,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T23:17:10+05:30</news:publication_date>
       <news:title>Rail Vikas Nigam Limited (-) &amp; Transrail Bag ₹674 करोड़ Order (31 Dec)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/rbi-help-desks-fia-firms-portal-2026-12-31</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:27:39+05:30</news:publication_date>
-      <news:title>RBI FX Help Desks &amp; e-FIA FIRMS Portal Rollout From January 01, 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/rbi-help-desks-fia-firms-portal-2026-12-31</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:27:39+05:30</news:publication_date>
-      <news:title>RBI के नए नियम: 1 जनवरी 2027 से फॉरेक्स और क्रॉस-बॉर्डर सेवाओं के लिए नया हेल्पडेस्क</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2026/12/data-patterns-148-cr-radar-order</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T13:07:58+05:30</news:publication_date>
-      <news:title>Data Patterns Bags ₹148.17 Cr Radar System Order From LRDE</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2026/12/data-patterns-lrde-radar-order</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T13:07:58+05:30</news:publication_date>
-      <news:title>Data Patterns को LRDE से मिला ₹148.17 करोड़ का रडार सिस्टम ऑर्डर</news:title>
     </news:news>
   </url>
 </urlset>
