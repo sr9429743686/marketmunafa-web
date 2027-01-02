@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://marketmunafa.com/posts/2027/01/market-news-today-02-jan-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T18:33:19+05:30</news:publication_date>
+      <news:title>Market News Today (02 Jan 2027): RBI Imposes Penalty, Holds Savings Bond Rates Steady &amp; Launches</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://marketmunafa.com/hi/posts/2027/01/market-news-today-02-jan-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Market Munafa</news:name>
+        <news:language>hi</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T18:33:19+05:30</news:publication_date>
+      <news:title>मार्केट न्यूज़ टुडे (02 Jan 2027): कर्नाटक बैंक पर आरबीआई जुर्माना और एफआरएसबी ब्याज दर</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://marketmunafa.com/posts/2027/01/today-share-order-02-01-2027</loc>
     <news:news>
       <news:publication>
@@ -21,28 +43,6 @@
       </news:publication>
       <news:publication_date>2027-01-02T18:24:25+05:30</news:publication_date>
       <news:title>Technocraft Ventures और KNR Constructions को मिले नए ऑर्डर (02 Jan)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/posts/2027/01/market-news-today-02-jan-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-02T12:33:13+05:30</news:publication_date>
-      <news:title>Market News Today (02 Jan 2027): RBI Penalizes Karnataka Bank ₹66 Lakh Over KYC and Compensation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://marketmunafa.com/hi/posts/2027/01/market-news-today-02-jan-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Market Munafa</news:name>
-        <news:language>hi</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-02T12:33:13+05:30</news:publication_date>
-      <news:title>मार्केट न्यूज़ टुडे (02 Jan 2027): कर्नाटक बैंक पर आरबीआई का बड़ा जुर्माना और आज के मुख्य वित्तीय अपडेट</news:title>
     </news:news>
   </url>
   <url>
